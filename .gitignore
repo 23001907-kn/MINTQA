@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Local secrets and temporary files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+*.tmp
+*.temp
+*.log
+~$*
+.cache/
+data/cache/
+# Raw third-party snapshots require a separate license review.
+data/raw/
+data/expanded/*/sources/
+# Local review records can contain personal information.
+data/review/
+configs/reviewers_03g.json

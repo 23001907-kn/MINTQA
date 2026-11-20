@@ -1,0 +1,17 @@
+﻿source_registry:
+  ministry_culture:
+    url: https://bvhttdl.gov.vn/thong-cao-bao-chi-ky-niem-250-nam-ngay-sinh-dai-thi-hao-nguyen-du-danh-nhan-van-hoa-the-gioi-17652015-7219.htm
+    publisher: Ministry of Culture, Sports and Tourism
+    source_type: official_press_release
+    license_access: Public page; reuse terms not confirmed, attribution required; short excerpts only
+    retrieval_method: HTTPS; honor robots.txt
+    domain: literature_history
+    trust_notes: Institutional source; claims still require independent human review
+  viwiki_kieu:
+    url: https://vi.wikipedia.org/wiki/Truy%E1%BB%87n_Ki%E1%BB%81u?oldid=75668390
+    publisher: Vietnamese Wikipedia contributors
+    source_type: encyclopedia_revision
+    license_access: CC BY-SA; attribution and share-alike apply
+    retrieval_method: saved Wikimedia API revision
+    domain: literature
+    trust_notes: Collaborative encyclopedia; infobox evidence is not independent verification
