@@ -1,0 +1,7 @@
+-r requirements-research.txt
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0+cpu
+transformers==5.24.1
+sentence-transformers==6.3.0
+accelerate==1.16.0
+sentencepiece==0.2.3
