@@ -1,0 +1,14 @@
+{
+  "documents_inspected": 2,
+  "source_derived_claims": 2,
+  "concrete_relation_candidates": 2,
+  "contradictions_requiring_adjudication": 1,
+  "entities_linked_candidates": [
+    "Q1301168",
+    "Q313322"
+  ],
+  "entity_linking_pending": 1,
+  "human_approved_facts": 0,
+  "human_approved_chains": 0,
+  "gold_eligible_chains": 0
+}

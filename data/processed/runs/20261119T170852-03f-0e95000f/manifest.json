@@ -1,0 +1,23 @@
+{
+  "run_id": "20261119T170852-03f-0e95000f",
+  "inputs": {
+    "data\\candidates\\source_first_facts.jsonl": "814879ca659743476be7710bb8a044f66130dd52a5477be58d818bdd1060c281",
+    "data\\candidates\\source_first_chains.jsonl": "1fe54f9d92f94c98fec8cd2f678bfc8ea2454e3654e4832d68f63f1d5e5ff246",
+    "data\\review\\contradiction_review.csv": "501f3cdf5ee6a1d92ad15b8d927a6cc9553a24f6676c04b929b13ceb425c88e9",
+    "data\\raw\\phase03f_sources\\metadata.json": "7255be07f4b460e60dc1370bd4653315a62fc80cf07b74605c7e3305f9cd836c",
+    "docs\\review_packets\\phase03f_nguyen_du_review.md": "4c930535762b708e60040b6b84add6984228bd8741c41afe2e6d81a5ca4686a7"
+  },
+  "configuration": {
+    "pending_representation": "blank decision and metadata",
+    "release_enabled": false,
+    "qa_preview_policy": "empty until verified importer and gold-export integration"
+  },
+  "config_sha256": "5ba2863da4a21a085fb0a2f9807a971c618b2e56c2f393aaf4efc834ee640ace",
+  "outputs": {
+    "phase03f_fact_decisions.csv": "c3a7db8dbd6886ef17381dc38af0c5c68e8cf869e04feeea2eda4a8c03448ce3",
+    "phase03f_chain_decisions.csv": "9312931eab38125ef9dd0b08510391a695da9415e6fb4481222bf9a1c88d1ebf",
+    "phase03f_reviewable_chains.jsonl": "1fe54f9d92f94c98fec8cd2f678bfc8ea2454e3654e4832d68f63f1d5e5ff246",
+    "qa_ready_input_preview.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "completed_at": "2026-11-19T17:08:52.884251+00:00"
+}

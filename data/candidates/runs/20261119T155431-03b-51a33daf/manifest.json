@@ -1,0 +1,23 @@
+{
+  "run_id": "20261119T155431-03b-51a33daf",
+  "source_run": "20261119T100153-03bc7f32",
+  "input_sha256": {
+    "data\\processed\\runs\\20261119T100153-03bc7f32\\facts.csv": "6e48f07b1c3bd79df013039821225cfa5a0bd33984015b7dfaa298e33e2bb879",
+    "data\\candidates\\chain_candidates.jsonl": "5079da04576b61fac18e6ca6f4d328e0c664c76c0825d0eed3e4232fa87e4936",
+    "data\\review\\phase02d_review.csv": "332403e2001180a3e5be6bb83bb4ea413a3d1eb7e9324763915d8df38994a415"
+  },
+  "config_sha256": "59f32629a6e2fbb0040d4881c2e43ee7aa23cb57bba0a3257b9ce4f44eea45a8",
+  "seed": 42,
+  "python": "3.13.7",
+  "execution_seconds": 0.9701640999992378,
+  "peak_tracemalloc_bytes": 15793826,
+  "output_sha256": {
+    "chain_candidates_03b.jsonl": "5d4f62ffa738b8021a86bc27cc12db1cce2ff82ac3436d2b48df04772c2ad6a9",
+    "chain_selected_03b.jsonl": "424690bff50a41ad99b5797ed34d9db00481c99ebdf47e43013abda645830d99",
+    "chain_quality_stats.json": "34521e03dfe40f7c9ba1af72ad852b7dd042e0e76fee75aeca6a8fdb4cdca862",
+    "property_patterns.json": "0e9f153f1a8e077c8ddf8eb749b690802d60a6c899222f0627683a1aefe5dc17",
+    "chain_sampling_stats.json": "5ad8d38728130557db705e50262288ac90b9e7f97874d6296a8e5b8161818226",
+    "phase03b_chain_review.csv": "7e07d2ef4964b23d11cb96295c62817a733b585f2a6e69399979204f6450eb3d"
+  },
+  "completed_at": "2026-11-19T15:54:31.546697+00:00"
+}

@@ -1,0 +1,77 @@
+{
+  "method": "stratified 40 per group, seed=42; local rights at earliest revision; current page length",
+  "total_sample": 200,
+  "counts": {
+    "no_current_local_bot_flag": 155,
+    "unknown_anonymous": 45
+  },
+  "historical_counts": {
+    "no_local_bot_evidence": 150,
+    "unknown": 45,
+    "bot_at_creation": 5
+  },
+  "strata": {
+    "people": {
+      "population": 233,
+      "sample": 40,
+      "bot_flag_count": 0,
+      "unknown_count": 9,
+      "short_count": 0,
+      "bot_and_short_count": 0,
+      "bot_at_creation_count": 3,
+      "historical_unknown_count": 9,
+      "bot_at_creation_and_short_now_count": 0
+    },
+    "places": {
+      "population": 233,
+      "sample": 40,
+      "bot_flag_count": 0,
+      "unknown_count": 15,
+      "short_count": 2,
+      "bot_and_short_count": 0,
+      "bot_at_creation_count": 2,
+      "historical_unknown_count": 15,
+      "bot_at_creation_and_short_now_count": 2
+    },
+    "organizations": {
+      "population": 233,
+      "sample": 40,
+      "bot_flag_count": 0,
+      "unknown_count": 9,
+      "short_count": 0,
+      "bot_and_short_count": 0,
+      "bot_at_creation_count": 0,
+      "historical_unknown_count": 9,
+      "bot_at_creation_and_short_now_count": 0
+    },
+    "works": {
+      "population": 232,
+      "sample": 40,
+      "bot_flag_count": 0,
+      "unknown_count": 3,
+      "short_count": 0,
+      "bot_and_short_count": 0,
+      "bot_at_creation_count": 0,
+      "historical_unknown_count": 3,
+      "bot_at_creation_and_short_now_count": 0
+    },
+    "events": {
+      "population": 69,
+      "sample": 40,
+      "bot_flag_count": 0,
+      "unknown_count": 9,
+      "short_count": 0,
+      "bot_and_short_count": 0,
+      "bot_at_creation_count": 0,
+      "historical_unknown_count": 9,
+      "bot_at_creation_and_short_now_count": 0
+    }
+  },
+  "historical_weighted_bot_short_current_rate": 0.01165,
+  "historical_weighted_bot_rate": 0.029125,
+  "historical_weighted_unknown_rate": 0.22515000000000002,
+  "weighted_flagged_rate": 0.0,
+  "weighted_unknown_rate": 0.22515000000000002,
+  "approx_95_normal_interval": null,
+  "warning": "Historical local rights logs are a proxy; global bots, missing or suppressed logs may be missed, anonymous users remain unknown; current length is not historical. No confidence interval calculated."
+}

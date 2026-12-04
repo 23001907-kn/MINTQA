@@ -1,0 +1,12 @@
+{
+  "temporal_status": {
+    "NOT_REQUIRED": 6,
+    "UNKNOWN": 32
+  },
+  "semantic_status": {
+    "SEMANTICALLY_PLAUSIBLE": 2,
+    "SEMANTICALLY_AMBIGUOUS": 36
+  },
+  "ready_for_fact_review": 0,
+  "warning": "Candidate passages and observed source-graph paths are not verification; review source, conflicting statements and time context."
+}

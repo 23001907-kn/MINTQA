@@ -1,0 +1,11 @@
+{
+  "source_first_chains": 1,
+  "reviewable_chains": 1,
+  "facts_prepared_for_review": 2,
+  "meaningful_multihop_candidates": 1,
+  "limitations": [
+    "Terminal place entity not yet linked",
+    "Conflicting birthplace needs human adjudication",
+    "No real reviewer has decided"
+  ]
+}

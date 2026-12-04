@@ -1,0 +1,12 @@
+{
+  "records": 283,
+  "decisions": {
+    "candidate": 283
+  },
+  "classes": {
+    "TEMPORAL_CONTEXT_UNKNOWN": 283
+  },
+  "reasons": {
+    "retained with temporal uncertainty; review required": 283
+  }
+}

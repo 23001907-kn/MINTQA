@@ -1,0 +1,176 @@
+{
+  "literature/Q1301168": {
+    "query": "SELECT ?property ?object WHERE { VALUES ?property { wdt:P50 wdt:P19 wdt:P20 wdt:P569 wdt:P570 } wd:Q1301168 ?property ?object . FILTER(isIRI(?object)) FILTER(STRSTARTS(STR(?object), \"http://www.wikidata.org/entity/Q\")) } ORDER BY ?property ?object LIMIT 15 OFFSET 0",
+    "edges": [
+      [
+        "P50",
+        "Q313322"
+      ]
+    ]
+  },
+  "literature/Q313322": {
+    "query": "SELECT ?property ?object WHERE { VALUES ?property { wdt:P50 wdt:P19 wdt:P20 wdt:P569 wdt:P570 } wd:Q313322 ?property ?object . FILTER(isIRI(?object)) FILTER(STRSTARTS(STR(?object), \"http://www.wikidata.org/entity/Q\")) } ORDER BY ?property ?object LIMIT 15 OFFSET 0",
+    "edges": [
+      [
+        "P19",
+        "Q33351"
+      ],
+      [
+        "P20",
+        "Q36167"
+      ]
+    ]
+  },
+  "history/Q511375": {
+    "query": "SELECT ?property ?object WHERE { VALUES ?property { wdt:P19 wdt:P20 wdt:P569 wdt:P570 wdt:P17 } wd:Q511375 ?property ?object . FILTER(isIRI(?object)) FILTER(STRSTARTS(STR(?object), \"http://www.wikidata.org/entity/Q\")) } ORDER BY ?property ?object LIMIT 15 OFFSET 0",
+    "edges": [
+      [
+        "P19",
+        "Q36681"
+      ],
+      [
+        "P20",
+        "Q36729"
+      ]
+    ]
+  },
+  "history/Q8740": {
+    "query": "SELECT ?property ?object WHERE { VALUES ?property { wdt:P19 wdt:P20 wdt:P569 wdt:P570 wdt:P17 } wd:Q8740 ?property ?object . FILTER(isIRI(?object)) FILTER(STRSTARTS(STR(?object), \"http://www.wikidata.org/entity/Q\")) } ORDER BY ?property ?object LIMIT 15 OFFSET 0",
+    "edges": [
+      [
+        "P17",
+        "Q881"
+      ]
+    ]
+  },
+  "geography/Q1858": {
+    "query": "SELECT ?property ?object WHERE { VALUES ?property { wdt:P17 wdt:P131 wdt:P36 wdt:P150 wdt:P30 } wd:Q1858 ?property ?object . FILTER(isIRI(?object)) FILTER(STRSTARTS(STR(?object), \"http://www.wikidata.org/entity/Q\")) } ORDER BY ?property ?object LIMIT 15 OFFSET 0",
+    "edges": [
+      [
+        "P131",
+        "Q881"
+      ],
+      [
+        "P150",
+        "Q1048241"
+      ],
+      [
+        "P150",
+        "Q1048617"
+      ],
+      [
+        "P150",
+        "Q1048634"
+      ],
+      [
+        "P150",
+        "Q1048642"
+      ],
+      [
+        "P150",
+        "Q1134500"
+      ],
+      [
+        "P150",
+        "Q1134523"
+      ],
+      [
+        "P150",
+        "Q1134529"
+      ],
+      [
+        "P150",
+        "Q1365138"
+      ],
+      [
+        "P150",
+        "Q16479957"
+      ],
+      [
+        "P150",
+        "Q16480194"
+      ],
+      [
+        "P150",
+        "Q267015"
+      ],
+      [
+        "P150",
+        "Q4403404"
+      ],
+      [
+        "P150",
+        "Q5116478"
+      ],
+      [
+        "P150",
+        "Q5214204"
+      ]
+    ]
+  },
+  "geography/Q881": {
+    "query": "SELECT ?property ?object WHERE { VALUES ?property { wdt:P17 wdt:P131 wdt:P36 wdt:P150 wdt:P30 } wd:Q881 ?property ?object . FILTER(isIRI(?object)) FILTER(STRSTARTS(STR(?object), \"http://www.wikidata.org/entity/Q\")) } ORDER BY ?property ?object LIMIT 15 OFFSET 0",
+    "edges": [
+      [
+        "P150",
+        "Q1854"
+      ],
+      [
+        "P150",
+        "Q1858"
+      ],
+      [
+        "P150",
+        "Q216075"
+      ],
+      [
+        "P150",
+        "Q2332060"
+      ],
+      [
+        "P150",
+        "Q25282"
+      ],
+      [
+        "P150",
+        "Q26575"
+      ],
+      [
+        "P150",
+        "Q33271"
+      ],
+      [
+        "P150",
+        "Q33304"
+      ],
+      [
+        "P150",
+        "Q33351"
+      ],
+      [
+        "P150",
+        "Q33354"
+      ],
+      [
+        "P150",
+        "Q33369"
+      ],
+      [
+        "P150",
+        "Q33379"
+      ],
+      [
+        "P150",
+        "Q33396"
+      ],
+      [
+        "P150",
+        "Q72818"
+      ],
+      [
+        "P150",
+        "Q7333405"
+      ]
+    ]
+  }
+}

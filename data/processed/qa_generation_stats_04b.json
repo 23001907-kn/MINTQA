@@ -1,0 +1,26 @@
+{
+  "chains_analyzed": 794,
+  "drafts": 7,
+  "evidence_complete_verified": 0,
+  "hop_counts": {
+    "2": 7
+  },
+  "input_sha256": {
+    "data/candidates/chain_candidates_03b.jsonl": "5d4f62ffa738b8021a86bc27cc12db1cce2ff82ac3436d2b48df04772c2ad6a9",
+    "data/candidates/evidence_first_chains.jsonl": "f336dba9a55434f48c45f15933d16785278d4d5498e888e098becc3fbc0a8742",
+    "data/candidates/source_first_chains.jsonl": "1fe54f9d92f94c98fec8cd2f678bfc8ea2454e3654e4832d68f63f1d5e5ff246",
+    "data/processed/evidence_index_03d.jsonl": "f70f536157385191ce2434ca0ee1ad255f6e567480c206f8da6309b30be04f5b",
+    "data/processed/runs/20261119T100153-03bc7f32/facts.csv": "6e48f07b1c3bd79df013039821225cfa5a0bd33984015b7dfaa298e33e2bb879",
+    "data/review/contradiction_review.csv": "501f3cdf5ee6a1d92ad15b8d927a6cc9553a24f6676c04b929b13ceb425c88e9"
+  },
+  "insufficient_evidence": 7,
+  "multiple_observed_answers": 0,
+  "relation_patterns": {
+    "P131 -> P30": 3,
+    "P131 -> P36": 3,
+    "P50 -> P20": 1
+  },
+  "reviewable_later": 0,
+  "unknown_uniqueness": 7,
+  "unverified": 7
+}

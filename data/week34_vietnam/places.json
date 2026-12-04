@@ -1,0 +1,4172 @@
+{
+  "head": {
+    "vars": [
+      "item",
+      "article"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q881"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1207323"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q622778"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Mi%E1%BB%81n_B%E1%BA%AFc_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q123782"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Fansipan"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1284826"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%C3%ACnh_Tri%E1%BB%87u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1284845"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Phan_Thi%E1%BA%BFt"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q11708"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%C3%B4ng_Nam_%C3%81"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25282"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25281"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0_L%E1%BA%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q36399"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Hu%E1%BA%BF"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q386184"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%C3%B9_lao_Ch%C3%A0m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q527753"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%93ng_H%E1%BB%9Bi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1658385"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%B2n_Tro"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1001816"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Long_Tuy%E1%BB%81n_(l%C3%A0ng_c%E1%BB%95)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1109565"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%93ng_%C4%90%C4%83ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1072362"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%E1%BB%99ng_h%C3%B2a_mi%E1%BB%81n_Nam_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1766698"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Phu_Xai_Lai_Leng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1809812"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Nh%E1%BB%8F"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q994118"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Hu%E1%BA%BF"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q800154"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%A0_Ti%C3%AAn_(th%C3%A0nh_ph%E1%BB%91)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q36485"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C6%B0ng_Y%C3%AAn_(th%C3%A0nh_ph%E1%BB%91)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q36576"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ki%C3%AAn_Giang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q36903"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ninh_Thu%E1%BA%ADn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q43467"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/B%C3%A1n_%C4%91%E1%BA%A3o_%C4%90%C3%B4ng_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2012224"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Bi%C3%AAn_H%C3%B2a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2014618"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%C3%A2n_Ti%E1%BA%BFn_(ph%C6%B0%E1%BB%9Dng)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2092726"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Ch%E1%BB%A9a_Chan"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2215367"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%C3%A1p_Ch%C3%A0m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2234243"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%E1%BB%91_%C4%91%C3%B4_Hu%E1%BA%BF"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2232196"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%C3%B9_lao_Ph%E1%BB%91"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2463567"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_T%C3%A0_C%C3%BA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2673539"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%A0i_G%C3%B2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2586962"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A7u_B%C3%A2y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3217169"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Langbiang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3031601"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Nam_S%C3%A1ch_(huy%E1%BB%87n)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3055063"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BA%A3i_Ph%C3%B2ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3096350"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3096348"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%A0_L%E1%BA%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3096367"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Di%C3%AAu_Tr%C3%AC"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3097164"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Nam_%C4%90%E1%BB%8Bnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3097205"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Nha_Trang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3942671"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C6%B0_Th%E1%BB%A7y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3542967"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C4%A9nh_Tr%C3%AC"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3798365"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Indrapura"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4922113"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_B%C3%A0_%C4%90en"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5004767"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_B%C3%A0_R%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5005742"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/B%E1%BA%A3y_N%C3%BAi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4837081"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C3%A3y_n%C3%BAi_Ba_V%C3%AC"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4838555"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%AFc_Giang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4838561"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%AFc_Ninh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4914343"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%C3%ACnh_Thu%E1%BA%ADn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5119043"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ch%E1%BB%A3_Th%E1%BB%A7"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5221511"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%C3%A0o_X%C3%A1_(l%C3%A0ng)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5270017"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_D%C4%A9_An"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5278298"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Dinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5295707"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%B4ng_Anh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5295730"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%B4ng_H%C3%A0"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5962539"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Long_Bi%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5962872"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%C3%A0o_Cai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6393088"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_K%C3%A9p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5557794"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Gia_L%C3%A2m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5558563"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Gi%C3%A1p_B%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5607758"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C3%A0_Ki%E1%BB%87u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5636439"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BA%A1_Long"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5638921"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BA%A3i_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5649322"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/V%C3%B9ng_th%E1%BB%A7_%C4%91%C3%B4_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5651495"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Th%C3%B4n_H%E1%BA%A3o_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5874026"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%93_C%E1%BB%91c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5874482"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C3%A3y_n%C3%BAi_Ho%C3%A0nh_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6482797"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Lan_M%E1%BA%ABu"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6485616"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%E1%BA%A1ng_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6462754"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/La_Gi_(th%E1%BB%8B_x%C3%A3)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6706057"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%C6%B0u_X%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6753588"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BA%A1o_Kh%C3%AA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6790521"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%C3%A1_L%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7187239"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Phong_H%C3%B2a_(%C4%91%E1%BB%8Bnh_h%C6%B0%E1%BB%9Bng)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7023385"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Nh%E1%BB%93i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7059238"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Trung_du_v%C3%A0_mi%E1%BB%81n_n%C3%BAi_ph%C3%ADa_B%E1%BA%AFc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7187240"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Phong_Ch%C3%A2u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7188250"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%A7_L%C3%BD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7188249"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Ph%C3%BA_L%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7188266"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Th%E1%BB%8D"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7188263"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Pu_Si_Lung"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7188371"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ph%C6%B0%E1%BB%9Bc_T%C3%ADch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6887454"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%E1%BB%ADa_kh%E1%BA%A9u_M%E1%BB%99c_B%C3%A0i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6922067"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/M%E1%BA%ABu_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6949921"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_M%C3%A2y_T%C3%A0o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6956419"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%E1%BB%ADa_kh%E1%BA%A9u_Na_M%C3%A8o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7022474"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Kh%E1%BB%91i_n%C3%BAi_Ng%E1%BB%8Dc_Linh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7022656"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Ng%E1%BB%B1_B%C3%ACnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7242373"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Panduranga"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7263979"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Khu_di_t%C3%ADch_P%C3%A1c_B%C3%B3"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7268828"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Qu%C3%A1n_Tri%E1%BB%81u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7268850"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Qu%E1%BA%A3ng_Ng%C3%A3i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7273045"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Quy_Nh%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7293667"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_R%C3%A0o_C%E1%BB%8F"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7913293"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C4%83n_%C4%90i%E1%BB%83n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928448"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Vi%E1%BB%87t_Tr%C3%AC"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7857223"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tuy_H%C3%B2a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7862068"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%C3%A2n_H%C6%B0ng_T%C3%A2y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7897882"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_U%C3%B4ng_B%C3%AD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7710349"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Thanh_H%C3%B3a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7710360"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Thanh_Kh%C3%AA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7496098"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Khoan_La_San"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7560606"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C6%A1n_Tr%C3%A0"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7560607"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Phong_Nha"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7561033"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%B4ng_Pha"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7561050"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%B3ng_Th%E1%BA%A7n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7680466"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tam_K%E1%BB%B3"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7682014"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_T%C3%A2n_%E1%BA%A4p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7932534"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Vinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10733378"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/An_T%E1%BB%AD_H%E1%BA%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7945078"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/L%C3%A0ng_l%E1%BB%A5a_V%E1%BA%A1n_Ph%C3%BAc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8052178"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_C%C6%B0"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8052177"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_B%C3%A1i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8052198"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_Vi%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q8062576"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Y%C3%AAn_Th%C6%B0%E1%BB%A3ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10733145"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/An_C%E1%BB%91c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10743160"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/B%E1%BA%A3n_C%C3%A1t_C%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10743458"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ph%C3%A0_V%C3%A0m_C%E1%BB%91ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10744197"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Cao_Ba_Lanh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10748657"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Ch%C6%B0_J%C3%B4r"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10752775"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%E1%BB%ADa_Thu%E1%BA%ADn_An"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10760429"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BB%93ng_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10757586"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_Phong_(%C4%91%E1%BB%8Bnh_h%C6%B0%E1%BB%9Bng)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10779426"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Khu_du_l%E1%BB%8Bch_B%E1%BB%ADu_Long"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10779496"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Khu_%C4%91%C3%B4_th%E1%BB%8B_Trung_H%C3%B2a_%E2%80%93_Nh%C3%A2n_Ch%C3%ADnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10783830"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/La_G%C3%A0n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10787433"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%C3%B4ng_S%C6%A1n_(l%C3%A0ng_c%E1%BB%95)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10788666"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/L%E1%BB%87_M%E1%BA%ADt"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10796617"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/M%E1%BB%99_Tr%E1%BA%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10801969"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%A2m_Nung"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802014"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Ba_Th%C3%AA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802017"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_B%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802022"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_C%E1%BA%A5m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802029"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_H%C3%A0m_R%E1%BB%93ng_(Sa_Pa)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802040"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_N%C6%B0a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802044"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Sam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802050"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Thi%C3%AAn_%E1%BA%A4n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802059"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Y%C3%AAn_T%E1%BB%AD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10802179"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%E1%BA%ADm_P%E1%BB%93"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10822911"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_C%C3%A0i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10810559"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Qu%E1%BA%A7n_th%E1%BB%83_danh_th%E1%BA%AFng_Tr%C3%A0ng_An"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10825619"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Th%C3%A0nh_ph%E1%BB%91_m%E1%BB%9Bi_B%C3%ACnh_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10826616"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Th%E1%BB%95_H%C3%A0"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10828864"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_L%C6%B0u_(l%C3%A0ng)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10831516"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C5%A9_Ch%E1%BB%89_S%C6%A1n_(n%C3%BAi_Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10831041"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%C3%A2y_C%C3%B4n_L%C4%A9nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10831648"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%B2n_Ch%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10831840"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%A9_gi%C3%A1c_Long_Xuy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10833338"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/V%C3%B9ng_%C4%91%E1%BB%99ng_l%E1%BB%B1c_ph%C3%ADa_B%E1%BA%AFc_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10834109"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/V%E1%BA%A1n_Kh%C3%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10834898"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Xu%C3%A2n_C%E1%BA%A7u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480070"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%C6%B0%C6%A1ng_S%C6%A1n_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_B%E1%BA%AFc_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480744"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_L%E1%BB%9Bn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16877130"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ninh_B%C3%ACnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16481471"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/V%C3%A2n_H%E1%BB%93_(huy%E1%BB%87n)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q17266852"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Ch%C3%A2u_Th%E1%BB%9Bi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q17517640"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Kottinagar"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q17990937"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_G%C3%B2_V%E1%BA%A5p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q21669363"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/B%E1%BA%BFn_S%C3%BAc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q31615043"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C3%A3y_n%C3%BAi_Ch%C6%B0_Yang_Sin"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q31631548"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ky_Quan_San"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q31639725"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_%C4%90%C3%A1_Bia"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q31644605"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C3%A3y_n%C3%BAi_B%E1%BA%A1ch_M%C3%A3"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q31645057"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_H%C3%A0m_L%E1%BB%A3n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q32033230"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Th%E1%BB%A7_D%E1%BA%A7u_M%E1%BB%99t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q32176492"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%C3%B9_lao_Gi%C3%AAng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q32005019"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Th%E1%BB%A7_%C4%90%E1%BB%A9c_(th%C3%A0nh_ph%E1%BB%91)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q32200295"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%B2n_Th%C6%A1m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q49054261"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/B%C3%ACnh_%C4%90%C3%A0"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843063"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ch%C3%AD_Ch%E1%BB%A7"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843071"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%A7_%C4%90%E1%BB%A9c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843069"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ti%C3%AAn_Ki%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843076"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%A1ch_H%E1%BA%A1c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843077"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C6%B0%E1%BB%9Bng_L%E1%BA%A1i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843081"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C6%B0%C6%A1ng_Canh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843086"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BAc_Y%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843088"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BA%A1ch_L%E1%BB%97i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55950512"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%C3%A1t_%C4%90%E1%BA%B1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55950540"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A7u_Y%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q57307316"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%E1%BA%A1n_%C4%90i%E1%BB%83m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60195839"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Th%E1%BB%A5y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60195849"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%E1%BA%A1c_%C4%90%E1%BA%A1o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60195858"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tu%E1%BA%A5n_L%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60195876"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A9m_Gi%C3%A0ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60195896"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Cao_X%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60195905"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ti%E1%BB%81n_Trung"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60195925"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Lai_Kh%C3%AA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60258761"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%C3%A1i_L%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60298456"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Na_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60298484"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_T%C3%A2n_Li%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299749"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Kh%C3%BAc_R%E1%BB%93ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299789"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BA%A1m_X%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299803"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Th%C3%A1i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299810"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%E1%BA%ADt_C%C3%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299808"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_D%E1%BB%A5_Ngh%C4%A9a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299815"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%C6%B0%E1%BB%A3ng_L%C3%BD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299831"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%C3%ACnh_L%E1%BB%A5c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299835"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BA%B7ng_X%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299833"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A7u_H%E1%BB%8D"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299861"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BB%91_Nai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299868"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_Trung"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60299874"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A7u_Gi%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60325211"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_N%C3%BAi_G%C3%B4i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60325235"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Gh%E1%BB%81nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60325243"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%93ng_Giao"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60325247"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%B2_L%C3%A8n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60325245"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BB%89m_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60325250"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ngh%C4%A9a_Trang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363448"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BA%A3i_V%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363449"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BA%A3i_V%C3%A2n_B%E1%BA%AFc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363452"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BA%A3i_V%C3%A2n_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363471"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%C4%83ng_C%C3%B4"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363478"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Kim_Li%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363499"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C6%B0%C6%A1ng_Th%E1%BB%A7y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363505"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tru%E1%BB%93i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363513"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A7u_Hai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363520"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BB%ABa_L%C6%B0u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363881"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%E1%BB%87_Tr%E1%BA%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363889"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_N%C3%B4ng_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363895"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Cang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363898"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_An_M%E1%BB%B9"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363892"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%C3%A0_Ki%E1%BB%87u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363901"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Di%C3%AAm_Ph%E1%BB%95"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363906"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_N%C3%BAi_Th%C3%A0nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363911"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%C3%AC_B%C3%ACnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363915"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%C3%ACnh_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363919"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BA%A1i_L%E1%BB%99c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363926"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Kim_N%E1%BB%97"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363937"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Di%E1%BB%85n_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_B%E1%BA%AFc_H%E1%BB%93ng_%E2%80%93_V%C4%83n_%C4%90i%E1%BB%83n)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363948"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%A0_%C4%90%C3%B4ng_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_B%E1%BA%AFc_H%E1%BB%93ng_%E2%80%93_V%C4%83n_%C4%90i%E1%BB%83n)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60363991"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_Th%C3%A1i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364004"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Minh_Kh%C3%B4i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364012"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BB%8B_Long"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364039"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C4%83n_Trai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364045"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Khoa_Tr%C6%B0%E1%BB%9Dng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364054"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%C6%B0%E1%BB%9Dng_L%C3%A2m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364060"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ho%C3%A0ng_Mai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364063"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_L%C3%BD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364070"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ch%E1%BB%A3_Sy"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364078"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BB%B9_L%C3%BD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364079"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Qu%C3%A1n_H%C3%A0nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364381"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%E1%BB%87_K%E1%BB%B3"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364390"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Long_%C4%90%E1%BA%A1i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364400"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BB%B9_%C4%90%E1%BB%A9c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364411"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_H%C3%B2a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364424"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BB%B9_Tr%E1%BA%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364433"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%C6%B0%E1%BB%A3ng_L%C3%A2m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364443"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Sa_Lung"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364450"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ti%C3%AAn_An"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54186555"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BB%95_Loa"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54305883"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Lim"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54306404"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_T%E1%BB%AB_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54308872"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BB%8B_C%E1%BA%A7u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54310802"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Sen_H%E1%BB%93"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54311011"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%91_Tr%C3%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54311543"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Chi_L%C4%83ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54313522"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_Tr%E1%BA%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54313729"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%B4ng_H%C3%B3a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54314050"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%93ng_M%E1%BB%8F"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54314315"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%AFc_Th%E1%BB%A7y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54314436"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%A3n_Th%C3%AD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54314586"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%AFc_L%E1%BB%87"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54314681"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%91_V%E1%BB%8B"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54314779"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Voi_X%C3%B4"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54333320"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54335890"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%C6%B0%C6%A1ng_S%C6%A1n_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_H%C3%A0_N%E1%BB%99i_%E2%80%93_Quan_Tri%E1%BB%81u)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54336232"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%95_Y%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54336542"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Trung_Gi%C3%A3"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54336614"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90a_Ph%C3%BAc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54353665"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C4%A9nh_Y%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54887447"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%C6%B0%E1%BB%9Dng_T%C3%ADn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54887484"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ch%E1%BB%A3_T%C3%ADa"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54887496"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Xuy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q54887531"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%93ng_V%C4%83n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55840782"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%AFc_H%E1%BB%93ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842970"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A7u_Nh%C3%B2"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842968"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%91_Lu"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842978"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%C3%A1i_Ni%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842979"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%E1%BA%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842977"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%C3%A0ng_Gi%C3%A0ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842988"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%C3%A1i_V%C4%83n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842993"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%A3o_H%C3%A0"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842996"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Lang_Th%C3%ADp"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55842997"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Lang_Khay"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843002"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%C3%A2m_Giang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843005"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%C3%A1i_H%C3%BAt"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843018"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BA%ADu_%C4%90%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843019"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BA%ADu_A"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843021"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ng%C3%B2i_H%C3%B3p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843026"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BB%95_Ph%C3%BAc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843033"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C4%83n_Ph%C3%BA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843052"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90oan_Th%C6%B0%E1%BB%A3ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843057"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%E1%BA%A4m_Th%C6%B0%E1%BB%A3ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q55843062"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C5%A9_%E1%BA%BAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364455"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C4%83n_X%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364461"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%A0_Thanh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364469"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Qu%E1%BA%A3ng_Tr%E1%BB%8B"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364476"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Di%C3%AAn_Sanh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364483"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BB%B9_Ch%C3%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364492"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%B2_Tr%E1%BA%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364498"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Hi%E1%BB%81n_S%E1%BB%B9"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364533"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_Xu%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364548"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%A9c_L%E1%BA%A1c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364556"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_Du%E1%BB%87"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364563"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%B2a_Duy%E1%BB%87t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364567"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Thanh_Luy%E1%BB%87n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364575"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Chu_L%E1%BB%85"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364585"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C6%B0%C6%A1ng_Ph%E1%BB%91"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364594"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BAc_Tr%E1%BA%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364609"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_La_Kh%C3%AA_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_B%E1%BA%AFc_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364671"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%93ng_Chu%E1%BB%91i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364683"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Kim_L%C5%A9"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364689"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%93ng_L%C3%AA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364695"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ng%E1%BB%8Dc_L%C3%A2m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364703"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%E1%BA%A1c_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364707"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_L%E1%BB%87_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364715"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Minh_L%E1%BB%87"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364721"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ng%C3%A2n_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364727"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BB%8D_L%E1%BB%99c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364731"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ho%C3%A0n_L%C3%A3o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364734"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BAc_T%E1%BB%B1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364774"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Su%E1%BB%91i_V%E1%BA%ADn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364783"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%B4ng_Phan"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364789"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%B4ng_Dinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364792"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Su%E1%BB%91i_Ki%E1%BA%BFt"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364797"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Gia_Huynh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364802"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%E1%BA%A3n_T%C3%A1o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364805"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Gia_Ray"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364809"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%A3o_Ch%C3%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364815"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Long_Kh%C3%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364820"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_D%E1%BA%A7u_Gi%C3%A2y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60364822"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%E1%BA%A3ng_Bom"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367150"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%B9_M%E1%BB%B9"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367167"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%E1%BA%A1n_Ph%C3%BA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367176"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Gi%C3%A3"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367190"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%C3%A2y_C%E1%BA%A7y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367197"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Phong_Th%E1%BA%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367202"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ninh_H%C3%B2a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367205"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%B2a_Hu%E1%BB%B3nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367212"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tam_Quan"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367216"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%B2a_Vinh_T%C3%A2y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367224"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ma_L%C3%A2m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367228"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Long_Th%E1%BA%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367240"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%B4ng_T%C3%A1c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367245"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Hi%E1%BB%87p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367251"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BA%A3o_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367255"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BA%A1i_L%C3%A3nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367261"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tu_B%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367271"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%B2a_T%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367283"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C4%A9nh_H%E1%BA%A3o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367289"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%C3%A0_N%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367294"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%B2a_Trinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367302"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%B4ng_L%C3%B2ng_S%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367386"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%B4ng_Mao"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367395"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ch%C3%A2u_Hanh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367402"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_S%C3%B4ng_L%C5%A9y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367413"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C6%B0%E1%BB%9Bc_Nh%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367418"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Su%E1%BB%91i_C%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367429"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ng%C3%A3_Ba"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367433"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_K%C3%A0_R%C3%B4m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367442"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%B2a_%C4%90a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367454"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_T%C3%A2n_Vinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367466"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_La_Hai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367461"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C3%A2n_Canh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367464"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C6%B0%E1%BB%9Bc_L%C3%A3nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367471"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ch%C3%AD_Th%E1%BA%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367481"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_M%E1%BB%99_%C4%90%E1%BB%A9c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367487"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BB%A9c_Ph%E1%BB%95"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367484"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BA%A1ch_Tr%E1%BB%A5"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367493"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Sa_Hu%E1%BB%B3nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367504"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Kh%C3%A1nh_Ph%C6%B0%E1%BB%9Bc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367510"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%C3%ACnh_%C4%90%E1%BB%8Bnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60367505"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%B9_C%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60368169"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%E1%BA%A1i_M%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60370304"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_C%E1%BA%A9m_L%C3%BD"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60433644"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%A3o_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60433746"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ch%C3%AD_Linh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60433772"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%C3%B4ng_Tri%E1%BB%81u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60433801"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Y%C3%AAn_D%C6%B0%E1%BB%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60433821"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%C3%A0n_C%E1%BB%9D"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61128011"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%A1nh_Ngh%C3%AA"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61129645"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Tr%C6%B0%E1%BB%9Dng_L%E1%BB%87"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q63725495"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_%C4%90%E1%BA%A1i_T%E1%BB%AB"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61133207"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%E1%BB%A3p_Ti%E1%BA%BFn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q67898988"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BB%8Bnh_Ch%C3%A2u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109439528"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%A0m_C%C6%B0%E1%BB%9Dng_T%C3%A2y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109439529"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Cam_Th%E1%BB%8Bnh_%C4%90%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q111181407"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tr%C3%ACnh_Xuy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q115861039"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Nghi_Long"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q116009528"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Pu_Ta_Leng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q112053877"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Vinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q112066665"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Trung_H%C3%B2a_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_B%E1%BA%AFc_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q112130166"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_V%C4%A9nh_T%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q117212825"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%BAi_Th%E1%BB%A7ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q113991198"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Phong_Ph%C3%BA_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_B%E1%BA%AFc_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q113991207"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Tam_Th%C3%A0nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q113289473"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%B2n_S%C3%B3c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q118581513"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BB%A7y_Th%E1%BA%A1ch"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q130321397"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_An_H%C3%B2a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q130495455"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_B%C3%A0u_C%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q130514609"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_An_C%E1%BB%B1u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q130516136"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Xu%C3%A2n_S%C6%A1n_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q130516167"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_H%C3%A0m_Li%C3%AAm"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q130516259"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Chi%C3%AAm_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q130735953"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ga_Ng%E1%BB%8Dc_H%E1%BB%93i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q131344745"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/L%C3%A0ng_H%E1%BB%9Bi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q134889318"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/M%E1%BB%B9_Tho"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q136950356"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%A0_Huy_T%E1%BA%ADp_(ph%C6%B0%E1%BB%9Dng)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q137221800"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Di%E1%BB%85n_Ch%C3%A2u_(x%C3%A3)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q136065311"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/G%C3%B2_V%E1%BA%A5p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q136373729"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Th%E1%BB%A7_%C4%90%E1%BB%A9c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q136332475"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/B%C3%A0_R%E1%BB%8Ba"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q136366102"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/V%C5%A9ng_T%C3%A0u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q139858536"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Phja_D%E1%BA%A1"
+        }
+      }
+    ]
+  }
+}

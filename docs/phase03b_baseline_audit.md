@@ -1,0 +1,7 @@
+# Phase 03B baseline audit
+
+Baseline tests: 27 passed. All 1,423 distinct chain IDs were checked against the 300 Phase 02C facts for existing fact IDs, directed joins, hop count, literal terminal, no repeated fact/entity, and stable ID computation. Evidence status and source URL/statement ID/retrieval metadata were checked against source facts; these checks do not prove provenance is complete or source evidence is valid. All outputs from earlier phases remain unchanged.
+
+The 300 facts yield 299 structurally valid one-hop paths because one is a self-loop: fact_af0591a467756d507eedf2c3d70da48876e81410ba3fda92926778d7724691be, Q881 --P17--> Q881, statement Q881$6735D973-A915-4D31-BE39-B605B77359F0. It is excluded by the no-repeated-entity rule, not deleted from source.
+
+Phase 03A complete simple-path counts before sampling were 299, 1,890, 8,628, and 9,860 for lengths 1-4. The bounded traversal observed 273, 1,958, 9,592, 12,659 extension attempts by depth; these include invalid or censored attempts and are not unique valid paths. It emitted 130, 293, 500, 500 distinct candidate chains. Counts of 5,000 repeated-entity attempts, 9,791 pattern-cap and 8,268 hop-cap events are not unique path counts. Two start-node searches reached the expansion limit: unexplored paths are censored, not individually enumerated or classified. The complete count was produced separately under a safety bound.

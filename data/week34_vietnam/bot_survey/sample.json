@@ -1,0 +1,2002 @@
+[
+  {
+    "qid": "Q3339359",
+    "title_viwiki": "Nguyễn Khắc Trường",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Kh%E1%BA%AFc_Tr%C6%B0%E1%BB%9Dng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3339359",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799057",
+    "title_viwiki": "Nguyễn Doãn Khánh",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Do%C3%A3n_Kh%C3%A1nh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799057",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1033947",
+    "title_viwiki": "Lê Chân Tông",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/L%C3%AA_Ch%C3%A2n_T%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1033947",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4016762",
+    "title_viwiki": "Võ Hoàng Yến",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%C3%B5_Ho%C3%A0ng_Y%E1%BA%BFn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4016762",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10806979",
+    "title_viwiki": "Phạm Phương Thảo (chính khách)",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Ph%C6%B0%C6%A1ng_Th%E1%BA%A3o_(ch%C3%ADnh_kh%C3%A1ch)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10806979",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799541",
+    "title_viwiki": "Nguyễn Thành Thơ (Cần Thơ)",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Th%C3%A0nh_Th%C6%A1_(C%E1%BA%A7n_Th%C6%A1)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799541",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799504",
+    "title_viwiki": "Nguyễn Thanh Toàn",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_To%C3%A0n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799504",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799270",
+    "title_viwiki": "Nguyễn Lộ Trạch",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_L%E1%BB%99_Tr%E1%BA%A1ch",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799270",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3999926",
+    "title_viwiki": "Hương Giang (sinh 1987)",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/H%C6%B0%C6%A1ng_Giang_(sinh_1987)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3999926",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799054",
+    "title_viwiki": "Nguyễn Danh Trình",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Danh_Tr%C3%ACnh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799054",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q342102",
+    "title_viwiki": "Đoàn Việt Cường",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/%C4%90o%C3%A0n_Vi%E1%BB%87t_C%C6%B0%E1%BB%9Dng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q342102",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q926038",
+    "title_viwiki": "Lê Tấn Tài",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/L%C3%AA_T%E1%BA%A5n_T%C3%A0i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q926038",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q210417",
+    "title_viwiki": "Gia Long",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Gia_Long",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q210417",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799002",
+    "title_viwiki": "Nguyễn Châu",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ch%C3%A2u",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799002",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2899211",
+    "title_viwiki": "Trần Hiếu Ngân",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Hi%E1%BA%BFu_Ng%C3%A2n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2899211",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1354825",
+    "title_viwiki": "Giuse Maria Trịnh Như Khuê",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Giuse_Maria_Tr%E1%BB%8Bnh_Nh%C6%B0_Khu%C3%AA",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1354825",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1049682",
+    "title_viwiki": "Nguyễn Phúc Thuần",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ph%C3%BAc_Thu%E1%BA%A7n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1049682",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1033985",
+    "title_viwiki": "Đặng Trần Côn",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%B7ng_Tr%E1%BA%A7n_C%C3%B4n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1033985",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799008",
+    "title_viwiki": "Nguyễn Chí Vịnh",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ch%C3%AD_V%E1%BB%8Bnh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799008",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799491",
+    "title_viwiki": "Nguyễn Thanh Nghị",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Ngh%E1%BB%8B",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799491",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799507",
+    "title_viwiki": "Nguyễn Thanh Tùng (Thái Nguyên)",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_T%C3%B9ng_(Th%C3%A1i_Nguy%C3%AAn)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799507",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1923748",
+    "title_viwiki": "Võ Quý",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%C3%B5_Qu%C3%BD",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1923748",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3017975",
+    "title_viwiki": "Lê Thị Hoàng Ngọc",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/L%C3%AA_Th%E1%BB%8B_Ho%C3%A0ng_Ng%E1%BB%8Dc",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3017975",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q926076",
+    "title_viwiki": "Nguyễn Vũ Phong",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C5%A9_Phong",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q926076",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2368890",
+    "title_viwiki": "Hoàng Diệu",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Di%E1%BB%87u",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2368890",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799468",
+    "title_viwiki": "Nguyễn Sơn Hà",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_S%C6%A1n_H%C3%A0",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799468",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3739509",
+    "title_viwiki": "Hoàng Thi Thơ",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Thi_Th%C6%A1",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3739509",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3339364",
+    "title_viwiki": "Nguyễn Tiến Trung",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ti%E1%BA%BFn_Trung",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3339364",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3541426",
+    "title_viwiki": "Trương Thanh Hằng",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Thanh_H%E1%BA%B1ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3541426",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q714121",
+    "title_viwiki": "Niels Lan Doky",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Niels_Lan_Doky",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q714121",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1320245",
+    "title_viwiki": "Kiều Chinh",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ki%E1%BB%81u_Chinh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1320245",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799494",
+    "title_viwiki": "Nguyễn Thanh Phương",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Thanh_Ph%C6%B0%C6%A1ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799494",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1460430",
+    "title_viwiki": "Phaolô Nguyễn Thanh Hoan",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Phaol%C3%B4_Nguy%E1%BB%85n_Thanh_Hoan",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1460430",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q284978",
+    "title_viwiki": "Hoàng Thanh Trang",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ho%C3%A0ng_Thanh_Trang",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q284978",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10806985",
+    "title_viwiki": "Phạm Quang Khải",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ph%E1%BA%A1m_Quang_Kh%E1%BA%A3i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10806985",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1033812",
+    "title_viwiki": "Phan Huy Ích",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Phan_Huy_%C3%8Dch",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1033812",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4194873",
+    "title_viwiki": "Dương Bạch Mai",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/D%C6%B0%C6%A1ng_B%E1%BA%A1ch_Mai",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4194873",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10799336",
+    "title_viwiki": "Nguyễn Ngọc Huy",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_Ng%E1%BB%8Dc_Huy",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10799336",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3541424",
+    "title_viwiki": "Trương Quốc Huy (nhân vật bất đồng chính kiến)",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%C6%A1ng_Qu%E1%BB%91c_Huy_(nh%C3%A2n_v%E1%BA%ADt_b%E1%BA%A5t_%C4%91%E1%BB%93ng_ch%C3%ADnh_ki%E1%BA%BFn)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3541424",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q711416",
+    "title_viwiki": "Trần Minh Tông",
+    "group": "people",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%A7n_Minh_T%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q711416",
+    "selection_basis": "P31=Q5; P27=Q881",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q54314586",
+    "title_viwiki": "Ga Bắc Lệ",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%AFc_L%E1%BB%87",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q54314586",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q36576",
+    "title_viwiki": "Kiên Giang",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ki%C3%AAn_Giang",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q36576",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q130516259",
+    "title_viwiki": "Ga Chiêm Sơn",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Chi%C3%AAm_S%C6%A1n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q130516259",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2463567",
+    "title_viwiki": "Núi Tà Cú",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/N%C3%BAi_T%C3%A0_C%C3%BA",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2463567",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60433644",
+    "title_viwiki": "Ga Bảo Sơn",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%A3o_S%C6%A1n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60433644",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q54314436",
+    "title_viwiki": "Ga Bản Thí",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_B%E1%BA%A3n_Th%C3%AD",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q54314436",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q112066665",
+    "title_viwiki": "Ga Trung Hòa (đường sắt Bắc Nam)",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Trung_H%C3%B2a_(%C4%91%C6%B0%E1%BB%9Dng_s%E1%BA%AFt_B%E1%BA%AFc_Nam)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q112066665",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10834109",
+    "title_viwiki": "Vạn Khánh",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%E1%BA%A1n_Kh%C3%A1nh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10834109",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q55842978",
+    "title_viwiki": "Ga Thái Niên",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Th%C3%A1i_Ni%C3%AAn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q55842978",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q109439529",
+    "title_viwiki": "Ga Cam Thịnh Đông",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Cam_Th%E1%BB%8Bnh_%C4%90%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q109439529",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q54336614",
+    "title_viwiki": "Ga Đa Phúc",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_%C4%90a_Ph%C3%BAc",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q54336614",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7561050",
+    "title_viwiki": "Ga Sóng Thần",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_S%C3%B3ng_Th%E1%BA%A7n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7561050",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q54314681",
+    "title_viwiki": "Ga Phố Vị",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%91_V%E1%BB%8B",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q54314681",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60364683",
+    "title_viwiki": "Ga Kim Lũ",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Kim_L%C5%A9",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60364683",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q31645057",
+    "title_viwiki": "Núi Hàm Lợn",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/N%C3%BAi_H%C3%A0m_L%E1%BB%A3n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q31645057",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7059238",
+    "title_viwiki": "Trung du và miền núi phía Bắc",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Trung_du_v%C3%A0_mi%E1%BB%81n_n%C3%BAi_ph%C3%ADa_B%E1%BA%AFc",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7059238",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10802014",
+    "title_viwiki": "Núi Ba Thê",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/N%C3%BAi_Ba_Th%C3%AA",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10802014",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60367454",
+    "title_viwiki": "Ga Tân Vinh",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_T%C3%A2n_Vinh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60367454",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60195925",
+    "title_viwiki": "Ga Lai Khê",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Lai_Kh%C3%AA",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60195925",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60364060",
+    "title_viwiki": "Ga Hoàng Mai",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Ho%C3%A0ng_Mai",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60364060",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q116009528",
+    "title_viwiki": "Pu Ta Leng",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Pu_Ta_Leng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q116009528",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q55842968",
+    "title_viwiki": "Ga Phố Lu",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Ph%E1%BB%91_Lu",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q55842968",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10831516",
+    "title_viwiki": "Ngũ Chỉ Sơn (núi Việt Nam)",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ng%C5%A9_Ch%E1%BB%89_S%C6%A1n_(n%C3%BAi_Vi%E1%BB%87t_Nam)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10831516",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60364381",
+    "title_viwiki": "Ga Lệ Kỳ",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_L%E1%BB%87_K%E1%BB%B3",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60364381",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4922113",
+    "title_viwiki": "Núi Bà Đen",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/N%C3%BAi_B%C3%A0_%C4%90en",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4922113",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60364727",
+    "title_viwiki": "Ga Thọ Lộc",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Th%E1%BB%8D_L%E1%BB%99c",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60364727",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60364715",
+    "title_viwiki": "Ga Minh Lệ",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Minh_L%E1%BB%87",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60364715",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q54887447",
+    "title_viwiki": "Ga Thường Tín",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Th%C6%B0%E1%BB%9Dng_T%C3%ADn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q54887447",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60364461",
+    "title_viwiki": "Ga Hà Thanh",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_H%C3%A0_Thanh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60364461",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q17517640",
+    "title_viwiki": "Kottinagar",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Kottinagar",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q17517640",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60367395",
+    "title_viwiki": "Ga Châu Hanh",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Ch%C3%A2u_Hanh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60367395",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10822911",
+    "title_viwiki": "Núi Cài",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/N%C3%BAi_C%C3%A0i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10822911",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7862068",
+    "title_viwiki": "Tân Hưng Tây",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%C3%A2n_H%C6%B0ng_T%C3%A2y",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7862068",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60364822",
+    "title_viwiki": "Ga Trảng Bom",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Tr%E1%BA%A3ng_Bom",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60364822",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2673539",
+    "title_viwiki": "Ga Sài Gòn",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_S%C3%A0i_G%C3%B2n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2673539",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q622778",
+    "title_viwiki": "Miền Bắc (Việt Nam)",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Mi%E1%BB%81n_B%E1%BA%AFc_(Vi%E1%BB%87t_Nam)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q622778",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q49054261",
+    "title_viwiki": "Bình Đà",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/B%C3%ACnh_%C4%90%C3%A0",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q49054261",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7268828",
+    "title_viwiki": "Ga Quán Triều",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Qu%C3%A1n_Tri%E1%BB%81u",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7268828",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3031601",
+    "title_viwiki": "Nam Sách (huyện)",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nam_S%C3%A1ch_(huy%E1%BB%87n)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3031601",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q112053877",
+    "title_viwiki": "Ga Phú Vinh",
+    "group": "places",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ga_Ph%C3%BA_Vinh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q112053877",
+    "selection_basis": "P17=Q881; P31 in places types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q160094",
+    "title_viwiki": "Sân bay quốc tế Phú Bài",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Ph%C3%BA_B%C3%A0i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q160094",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10832802",
+    "title_viwiki": "Viện Đại học Vạn Hạnh",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%E1%BA%A1n_H%E1%BA%A1nh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10832802",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q193408",
+    "title_viwiki": "Sân bay Phù Cát",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Ph%C3%B9_C%C3%A1t",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q193408",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q5317667",
+    "title_viwiki": "Đại học Duy Tân",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Duy_T%C3%A2n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q5317667",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7928543",
+    "title_viwiki": "Tập đoàn Bưu chính Viễn thông Việt Nam",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_B%C6%B0u_ch%C3%ADnh_Vi%E1%BB%85n_th%C3%B4ng_Vi%E1%BB%87t_Nam",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7928543",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1423325",
+    "title_viwiki": "Sân bay quốc tế Phú Quốc",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Ph%C3%BA_Qu%E1%BB%91c",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1423325",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10829104",
+    "title_viwiki": "Trường Đại học Nguyễn Tất Thành",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Nguy%E1%BB%85n_T%E1%BA%A5t_Th%C3%A0nh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10829104",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1425356",
+    "title_viwiki": "Sân bay quốc tế Cát Bi",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_C%C3%A1t_Bi",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1425356",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1320404",
+    "title_viwiki": "Sân bay Gia Lâm",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Gia_L%C3%A2m",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1320404",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10829139",
+    "title_viwiki": "Trường Đại học Thái Bình Dương",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_B%C3%ACnh_D%C6%B0%C6%A1ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10829139",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q5873959",
+    "title_viwiki": "Trường Đại học Quốc tế, Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_t%E1%BA%BF,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q5873959",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10831592",
+    "title_viwiki": "Tập đoàn Hóa chất Việt Nam",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_H%C3%B3a_ch%E1%BA%A5t_Vi%E1%BB%87t_Nam",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10831592",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q60245505",
+    "title_viwiki": "WinMart",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/WinMart",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q60245505",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q5873989",
+    "title_viwiki": "Trường Đại học Ngoại ngữ – Tin học Thành phố Hồ Chí Minh",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ngo%E1%BA%A1i_ng%E1%BB%AF_%E2%80%93_Tin_h%E1%BB%8Dc_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q5873989",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q5468340",
+    "title_viwiki": "Trường Đại học Ngoại thương",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ngo%E1%BA%A1i_th%C6%B0%C6%A1ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q5468340",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10811024",
+    "title_viwiki": "Quốc sử quán (nhà Nguyễn)",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Qu%E1%BB%91c_s%E1%BB%AD_qu%C3%A1n_(nh%C3%A0_Nguy%E1%BB%85n)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10811024",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4750013",
+    "title_viwiki": "Trường Đại học An Giang, Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_An_Giang,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4750013",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q913972",
+    "title_viwiki": "Dòng Anh Em Hèn Mọn",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/D%C3%B2ng_Anh_Em_H%C3%A8n_M%E1%BB%8Dn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q913972",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10829111",
+    "title_viwiki": "Trường Đại học Phú Yên",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ph%C3%BA_Y%C3%AAn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10829111",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2740474",
+    "title_viwiki": "Trường Đại học Nha Trang",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Nha_Trang",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2740474",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q6122995",
+    "title_viwiki": "Ngân hàng thương mại cổ phần Ngoại thương Việt Nam",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_Ngo%E1%BA%A1i_th%C6%B0%C6%A1ng_Vi%E1%BB%87t_Nam",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q6122995",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10829166",
+    "title_viwiki": "Trường Đại học Xây dựng Miền Trung",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_X%C3%A2y_d%E1%BB%B1ng_Mi%E1%BB%81n_Trung",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10829166",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q86012653",
+    "title_viwiki": "Tổng công ty Ba Son",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_Ba_Son",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q86012653",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1993204",
+    "title_viwiki": "Sân bay Rạch Giá",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_R%E1%BA%A1ch_Gi%C3%A1",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1993204",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q945839",
+    "title_viwiki": "Đại học Đà Nẵng",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_N%E1%BA%B5ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q945839",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10831597",
+    "title_viwiki": "Tập đoàn Vingroup",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_Vingroup",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10831597",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q5324611",
+    "title_viwiki": "EVNTelecom",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/EVNTelecom",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q5324611",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q5874003",
+    "title_viwiki": "Trường Đại học Luật Thành phố Hồ Chí Minh",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Lu%E1%BA%ADt_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q5874003",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3177493",
+    "title_viwiki": "Trường Đại học Đà Lạt",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_L%E1%BA%A1t",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3177493",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10829147",
+    "title_viwiki": "Trường Đại học Tiền Giang",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ti%E1%BB%81n_Giang",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10829147",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q5873997",
+    "title_viwiki": "Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Thành phố Hồ Chí Minh",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Khoa_h%E1%BB%8Dc_T%E1%BB%B1_nhi%C3%AAn,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q5873997",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q121756130",
+    "title_viwiki": "Chống Lừa Đảo",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%91ng_L%E1%BB%ABa_%C4%90%E1%BA%A3o",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q121756130",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7188370",
+    "title_viwiki": "Hãng phim Phước Sang",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/H%C3%A3ng_phim_Ph%C6%B0%E1%BB%9Bc_Sang",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7188370",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7400085",
+    "title_viwiki": "Tổng công ty Du lịch Sài Gòn",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_Du_l%E1%BB%8Bch_S%C3%A0i_G%C3%B2n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7400085",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10798335",
+    "title_viwiki": "NetNam",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/NetNam",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10798335",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10829151",
+    "title_viwiki": "Trường Đại học Trần Đại Nghĩa",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Tr%E1%BA%A7n_%C4%90%E1%BA%A1i_Ngh%C4%A9a",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10829151",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10771885",
+    "title_viwiki": "Học viện Hành chính và Quản trị công",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_H%C3%A0nh_ch%C3%ADnh_v%C3%A0_Qu%E1%BA%A3n_tr%E1%BB%8B_c%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10771885",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1109534",
+    "title_viwiki": "Tập đoàn Công nghiệp – Viễn thông Quân đội",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_C%C3%B4ng_nghi%E1%BB%87p_%E2%80%93_Vi%E1%BB%85n_th%C3%B4ng_Qu%C3%A2n_%C4%91%E1%BB%99i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1109534",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q16480995",
+    "title_viwiki": "Trường Đại học Công nghiệp Việt – Hung",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_nghi%E1%BB%87p_Vi%E1%BB%87t_%E2%80%93_Hung",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q16480995",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q843490",
+    "title_viwiki": "VNG",
+    "group": "organizations",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/VNG",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q843490",
+    "selection_basis": "P17=Q881; P31 in organization types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10801189",
+    "title_viwiki": "Những cô gái chân dài",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nh%E1%BB%AFng_c%C3%B4_g%C3%A1i_ch%C3%A2n_d%C3%A0i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10801189",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q117463274",
+    "title_viwiki": "Nguyễn Ái Quốc ở Hồng Kông",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C3%81i_Qu%E1%BB%91c_%E1%BB%9F_H%E1%BB%93ng_K%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q117463274",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q136783001",
+    "title_viwiki": "Khách ở quê ra",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Kh%C3%A1ch_%E1%BB%9F_qu%C3%AA_ra",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q136783001",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7857296",
+    "title_viwiki": "Tuổi thơ dữ dội",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tu%E1%BB%95i_th%C6%A1_d%E1%BB%AF_d%E1%BB%99i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7857296",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q30920875",
+    "title_viwiki": "Lạc giới",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/L%E1%BA%A1c_gi%E1%BB%9Bi",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q30920875",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q130413469",
+    "title_viwiki": "Tôi là ai? (phim Việt Nam)",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%C3%B4i_l%C3%A0_ai%3F_(phim_Vi%E1%BB%87t_Nam)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q130413469",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q96180873",
+    "title_viwiki": "Sky Tour (phim)",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Sky_Tour_(phim)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q96180873",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q19507879",
+    "title_viwiki": "Xuôi ngược đường trần",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Xu%C3%B4i_ng%C6%B0%E1%BB%A3c_%C4%91%C6%B0%E1%BB%9Dng_tr%E1%BA%A7n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q19507879",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q136135942",
+    "title_viwiki": "Đất lành",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A5t_l%C3%A0nh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q136135942",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q134236947",
+    "title_viwiki": "Sang sông",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Sang_s%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q134236947",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q17005080",
+    "title_viwiki": "Âm mưu giày gót nhọn",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/%C3%82m_m%C6%B0u_gi%C3%A0y_g%C3%B3t_nh%E1%BB%8Dn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q17005080",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q135484611",
+    "title_viwiki": "Tử chiến trên không",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%E1%BB%AD_chi%E1%BA%BFn_tr%C3%AAn_kh%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q135484611",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q114343144",
+    "title_viwiki": "578: Phát đạn của kẻ điên",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/578:_Ph%C3%A1t_%C4%91%E1%BA%A1n_c%E1%BB%A7a_k%E1%BA%BB_%C4%91i%C3%AAn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q114343144",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q124416163",
+    "title_viwiki": "Song song (phim)",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Song_song_(phim)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q124416163",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q111645596",
+    "title_viwiki": "Nguyễn Văn Trỗi (phim)",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_V%C4%83n_Tr%E1%BB%97i_(phim)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q111645596",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1193051",
+    "title_viwiki": "Mùi đu đủ xanh",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/M%C3%B9i_%C4%91u_%C4%91%E1%BB%A7_xanh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1193051",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4188390",
+    "title_viwiki": "Nụ hôn thần chết (phim)",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/N%E1%BB%A5_h%C3%B4n_th%E1%BA%A7n_ch%E1%BA%BFt_(phim)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4188390",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q136782975",
+    "title_viwiki": "Người yêu đi lấy chồng",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ng%C6%B0%E1%BB%9Di_y%C3%AAu_%C4%91i_l%E1%BA%A5y_ch%E1%BB%93ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q136782975",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q136695442",
+    "title_viwiki": "Mảnh đất tình đời",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/M%E1%BA%A3nh_%C4%91%E1%BA%A5t_t%C3%ACnh_%C4%91%E1%BB%9Di",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q136695442",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7400073",
+    "title_viwiki": "Sài Gòn Yo!",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/S%C3%A0i_G%C3%B2n_Yo!",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7400073",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q42011019",
+    "title_viwiki": "Cô Ba Sài Gòn",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/C%C3%B4_Ba_S%C3%A0i_G%C3%B2n",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q42011019",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q138020445",
+    "title_viwiki": "Một mình",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/M%E1%BB%99t_m%C3%ACnh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q138020445",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q134385261",
+    "title_viwiki": "Cỏ lau",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/C%E1%BB%8F_lau",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q134385261",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q61132890",
+    "title_viwiki": "Sang thu",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Sang_thu",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q61132890",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q134237300",
+    "title_viwiki": "Con gà trống",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Con_g%C3%A0_tr%E1%BB%91ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q134237300",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q133231512",
+    "title_viwiki": "Chị dâu",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ch%E1%BB%8B_d%C3%A2u",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q133231512",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q117661877",
+    "title_viwiki": "Hải Nguyệt",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/H%E1%BA%A3i_Nguy%E1%BB%87t",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q117661877",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q72236475",
+    "title_viwiki": "Vợ ba",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%E1%BB%A3_ba",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q72236475",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q136193302",
+    "title_viwiki": "Tóc, Giấy và Nước...",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/T%C3%B3c,_Gi%E1%BA%A5y_v%C3%A0_N%C6%B0%E1%BB%9Bc...",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q136193302",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q136026380",
+    "title_viwiki": "Nguyễn Ái Quốc – Hồ Chí Minh",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Nguy%E1%BB%85n_%C3%81i_Qu%E1%BB%91c_%E2%80%93_H%E1%BB%93_Ch%C3%AD_Minh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q136026380",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10834218",
+    "title_viwiki": "Vị đắng tình yêu",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%E1%BB%8B_%C4%91%E1%BA%AFng_t%C3%ACnh_y%C3%AAu",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10834218",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4499131",
+    "title_viwiki": "Scandal: Bí mật thảm đỏ",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Scandal:_B%C3%AD_m%E1%BA%ADt_th%E1%BA%A3m_%C4%91%E1%BB%8F",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4499131",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10783080",
+    "title_viwiki": "Kính vạn hoa (truyện)",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/K%C3%ADnh_v%E1%BA%A1n_hoa_(truy%E1%BB%87n)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10783080",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q109431206",
+    "title_viwiki": "Trước vòng chung kết",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Bc_v%C3%B2ng_chung_k%E1%BA%BFt",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q109431206",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q115661529",
+    "title_viwiki": "Lật mặt: 48h",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/L%E1%BA%ADt_m%E1%BA%B7t:_48h",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q115661529",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q15271049",
+    "title_viwiki": "Vợ chồng A Phủ",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%E1%BB%A3_ch%E1%BB%93ng_A_Ph%E1%BB%A7",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q15271049",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q115784638",
+    "title_viwiki": "Người chiến sĩ trẻ",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Ng%C6%B0%E1%BB%9Di_chi%E1%BA%BFn_s%C4%A9_tr%E1%BA%BB",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q115784638",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q22130973",
+    "title_viwiki": "Vũ khúc con cò",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%C5%A9_kh%C3%BAc_con_c%C3%B2",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q22130973",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q134350252",
+    "title_viwiki": "Vào Nam ra Bắc",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%C3%A0o_Nam_ra_B%E1%BA%AFc",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q134350252",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q138843993",
+    "title_viwiki": "Heo 5 móng",
+    "group": "works",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Heo_5_m%C3%B3ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q138843993",
+    "selection_basis": "P495=Q881; P31 in work types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q125631437",
+    "title_viwiki": "Vương Đình Huệ từ chức Chủ tịch Quốc hội",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%C6%B0%C6%A1ng_%C4%90%C3%ACnh_Hu%E1%BB%87_t%E1%BB%AB_ch%E1%BB%A9c_Ch%E1%BB%A7_t%E1%BB%8Bch_Qu%E1%BB%91c_h%E1%BB%99i",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q125631437",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q487431",
+    "title_viwiki": "Trận Quang Thạnh (1967)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Quang_Th%E1%BA%A1nh_(1967)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q487431",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4873055",
+    "title_viwiki": "Trận Đức Cơ",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_%C4%90%E1%BB%A9c_C%C6%A1",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4873055",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q697053",
+    "title_viwiki": "Trận Mậu Thân tại Huế",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_M%E1%BA%ADu_Th%C3%A2n_t%E1%BA%A1i_Hu%E1%BA%BF",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q697053",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3539853",
+    "title_viwiki": "Trận Ngọc Hồi – Đống Đa",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Ng%E1%BB%8Dc_H%E1%BB%93i_%E2%80%93_%C4%90%E1%BB%91ng_%C4%90a",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3539853",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q107176729",
+    "title_viwiki": "Trận thành Hà Nội (1873)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_th%C3%A0nh_H%C3%A0_N%E1%BB%99i_(1873)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q107176729",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4871591",
+    "title_viwiki": "Trận Long Khánh",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Long_Kh%C3%A1nh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4871591",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4872414",
+    "title_viwiki": "Trận Sông Bé",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_S%C3%B4ng_B%C3%A9",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4872414",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10829781",
+    "title_viwiki": "Trận Như Nguyệt",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Nh%C6%B0_Nguy%E1%BB%87t",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10829781",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7849268",
+    "title_viwiki": "Trịnh – Nguyễn phân tranh",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BB%8Bnh_%E2%80%93_Nguy%E1%BB%85n_ph%C3%A2n_tranh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7849268",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q635533",
+    "title_viwiki": "Chiến tranh biên giới Việt Nam – Campuchia",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_bi%C3%AAn_gi%E1%BB%9Bi_Vi%E1%BB%87t_Nam_%E2%80%93_Campuchia",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q635533",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4818018",
+    "title_viwiki": "Đột kích tàu USNS Card",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/%C4%90%E1%BB%99t_k%C3%ADch_t%C3%A0u_USNS_Card",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4818018",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q89930532",
+    "title_viwiki": "Trận Bình Lệ Nguyên",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_B%C3%ACnh_L%E1%BB%87_Nguy%C3%AAn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q89930532",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2026397",
+    "title_viwiki": "Chiến dịch Speedy Express",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_Speedy_Express",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2026397",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q901263",
+    "title_viwiki": "Chiến dịch Đăk Tô – Tân Cảnh (1967)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_%C4%90%C4%83k_T%C3%B4_%E2%80%93_T%C3%A2n_C%E1%BA%A3nh_(1967)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q901263",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4871119",
+    "title_viwiki": "Trận Gò Công",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_G%C3%B2_C%C3%B4ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4871119",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q23020685",
+    "title_viwiki": "Trận Đồng Đăng (1979)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_%C4%90%E1%BB%93ng_%C4%90%C4%83ng_(1979)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q23020685",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q714749",
+    "title_viwiki": "Trận Ia Đrăng",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Ia_%C4%90r%C4%83ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q714749",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q220882",
+    "title_viwiki": "Chiến dịch Junction City",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_Junction_City",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q220882",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2888227",
+    "title_viwiki": "Chiến dịch Tây Nguyên",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_T%C3%A2y_Nguy%C3%AAn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2888227",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q131438310",
+    "title_viwiki": "Trận thành Đông Quan",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_th%C3%A0nh_%C4%90%C3%B4ng_Quan",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q131438310",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q3380491",
+    "title_viwiki": "Trận Sài Gòn (1955)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_S%C3%A0i_G%C3%B2n_(1955)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q3380491",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10369782",
+    "title_viwiki": "Thi Đình",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Thi_%C4%90%C3%ACnh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10369782",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1998999",
+    "title_viwiki": "Trận thành Gia Định, 1859",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_th%C3%A0nh_Gia_%C4%90%E1%BB%8Bnh,_1859",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1998999",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q796498",
+    "title_viwiki": "Chiến tranh Đông Dương lần thứ ba",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_tranh_%C4%90%C3%B4ng_D%C6%B0%C6%A1ng_l%E1%BA%A7n_th%E1%BB%A9_ba",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q796498",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1320031",
+    "title_viwiki": "Trận Bình Giã",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_B%C3%ACnh_Gi%C3%A3",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1320031",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4871659",
+    "title_viwiki": "Trận Đak Pơ",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_%C4%90ak_P%C6%A1",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4871659",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q10786579",
+    "title_viwiki": "Sao Mai (chương trình truyền hình)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Sao_Mai_(ch%C6%B0%C6%A1ng_tr%C3%ACnh_truy%E1%BB%81n_h%C3%ACnh)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q10786579",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4870828",
+    "title_viwiki": "Trận Cầu Giấy (1883)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_C%E1%BA%A7u_Gi%E1%BA%A5y_(1883)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4870828",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q2237223",
+    "title_viwiki": "Chiến dịch Trị Thiên",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_Tr%E1%BB%8B_Thi%C3%AAn",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q2237223",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4871237",
+    "title_viwiki": "Chiến dịch Hòa Bình",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_H%C3%B2a_B%C3%ACnh",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4871237",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q1465784",
+    "title_viwiki": "Trận Tầm Bó",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_T%E1%BA%A7m_B%C3%B3",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q1465784",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q130616488",
+    "title_viwiki": "Chiến dịch Hoàng Diệu (1955)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_Ho%C3%A0ng_Di%E1%BB%87u_(1955)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q130616488",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q247395",
+    "title_viwiki": "Trận Đồi Thịt Băm",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_%C4%90%E1%BB%93i_Th%E1%BB%8Bt_B%C4%83m",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q247395",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q692885",
+    "title_viwiki": "Vụ tập kích Sơn Tây",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/V%E1%BB%A5_t%E1%BA%ADp_k%C3%ADch_S%C6%A1n_T%C3%A2y",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q692885",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4273438",
+    "title_viwiki": "Trận Kontum",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Kontum",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4273438",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q7510313",
+    "title_viwiki": "Chiến dịch Plei Me",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Chi%E1%BA%BFn_d%E1%BB%8Bch_Plei_Me",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q7510313",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q23020683",
+    "title_viwiki": "Trận Cao Bằng (1979)",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_Cao_B%E1%BA%B1ng_(1979)",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q23020683",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q18457775",
+    "title_viwiki": "Giải Mai Vàng",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Gi%E1%BA%A3i_Mai_V%C3%A0ng",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q18457775",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  },
+  {
+    "qid": "Q4870486",
+    "title_viwiki": "Trận Bình Ba",
+    "group": "events",
+    "viwiki_url": "https://vi.wikipedia.org/wiki/Tr%E1%BA%ADn_B%C3%ACnh_Ba",
+    "wikidata_url": "https://www.wikidata.org/wiki/Q4870486",
+    "selection_basis": "P17=Q881; P31 in event types",
+    "review_status": "candidate_unverified",
+    "t1_existence": "not_checked"
+  }
+]

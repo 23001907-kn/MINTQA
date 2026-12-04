@@ -1,0 +1,32 @@
+
+# robots.txt - bvhttdl.gov.vn
+# SharePoint 2019 Public Portal
+
+User-agent: *
+
+# SharePoint internal and system paths
+Disallow: /_vti_bin/
+Disallow: /_private/
+Disallow: /_login/
+Disallow: /_layouts/15/settings.aspx
+Disallow: /_layouts/15/viewlsts.aspx
+Disallow: /_layouts/15/user.aspx
+
+# Internal search pages
+Disallow: /tim-kiem
+Disallow: /chi-tiet-tim-kiem
+Disallow: /tim-kiem-van-ban
+Disallow: /tim-kiem-ngay-le
+Disallow: /tim-kiem-su-kien
+Disallow: /tim-kiem-hoat-dong
+
+# Allow public content
+Allow: /Pages/
+Allow: /SiteAssets/
+Allow: /Style%20Library/
+Allow: /_layouts/15/
+Allow: /uploads/
+Allow: /PublishingImages/
+
+# Sitemap
+Sitemap: https://bvhttdl.gov.vn/uploads/sitemap.xml

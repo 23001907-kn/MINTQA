@@ -1,0 +1,32 @@
+{
+  "selected_chains": 80,
+  "distinct_facts": 75,
+  "facts_with_revision": 75,
+  "evidence_status": {
+    "AMBIGUOUS_EVIDENCE": 68,
+    "SOURCE_LOCATED": 6,
+    "RELATION_SUPPORT_CANDIDATE": 1
+  },
+  "chain_coverage": {
+    "NO_RELATION_CANDIDATE": 72,
+    "PARTIAL_CANDIDATE": 7,
+    "FULL_CANDIDATE": 1
+  },
+  "composition_rule_counts": {
+    "UNKNOWN": 62,
+    "ADMIN_MULTIANSWER": 17,
+    "AUTHOR_LIFE_EVENT": 1
+  },
+  "multiple_observed_full_graph": 31,
+  "temporal_status": {
+    "UNKNOWN": 79,
+    "NOT_REQUIRED": 1
+  },
+  "review_ready_candidates": 0,
+  "approved_facts": 0,
+  "approved_chains": 0,
+  "qa_eligible": 0,
+  "reused_phase02d_pages": 10,
+  "request_errors": [],
+  "scope": "source graph is incomplete; name/infobox matches are not human verification"
+}

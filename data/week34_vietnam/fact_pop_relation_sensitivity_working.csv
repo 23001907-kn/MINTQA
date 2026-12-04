@@ -1,0 +1,13 @@
+﻿group,filter,metric_a,metric_b,n,spearman
+all,all,fact_pop_2026,sitelinks_t1,926,0.4021
+all,all,fact_pop_2026,vi_views_2024,875,0.6304
+all,fact_in_t1,fact_pop_2026,sitelinks_t1,867,0.4124
+all,fact_in_t1,fact_pop_2026,vi_views_2024,816,0.6488
+country_3_props,all,fact_pop_2026,sitelinks_t1,748,0.3477
+country_3_props,all,fact_pop_2026,vi_views_2024,704,0.5516
+country_3_props,fact_in_t1,fact_pop_2026,sitelinks_t1,696,0.3537
+country_3_props,fact_in_t1,fact_pop_2026,vi_views_2024,651,0.5744
+other_props,all,fact_pop_2026,sitelinks_t1,178,0.5592
+other_props,all,fact_pop_2026,vi_views_2024,171,0.6381
+other_props,fact_in_t1,fact_pop_2026,sitelinks_t1,171,0.5449
+other_props,fact_in_t1,fact_pop_2026,vi_views_2024,165,0.62

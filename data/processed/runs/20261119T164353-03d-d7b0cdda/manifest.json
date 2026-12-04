@@ -1,0 +1,18 @@
+{
+  "run_id": "20261119T164353-03d-d7b0cdda",
+  "inputs": {
+    "data\\processed\\runs\\20261119T100153-03bc7f32\\facts.csv": "6e48f07b1c3bd79df013039821225cfa5a0bd33984015b7dfaa298e33e2bb879",
+    "data\\candidates\\chain_candidates_03b.jsonl": "5d4f62ffa738b8021a86bc27cc12db1cce2ff82ac3436d2b48df04772c2ad6a9",
+    "data\\processed\\runs\\20261119T101450-02d-c36cbc6a\\wikipedia_response.json": "3b2e2affe32e51295a287e717e4a72e2a37335f26eb8332a2a2f27f05261f109",
+    "data\\processed\\runs\\20261119T163234-03c-65cb849c\\wikipedia_response.json": "56715dd6a50c71467e45b9e5ca805adaf5abf6edfb79b51f9900ddd69986108e"
+  },
+  "outputs": {
+    "evidence_index_03d.jsonl": "6808448186629c266b57646ed2665e08147707749cd5146e434db2175820e003",
+    "evidence_coverage_03d.json": "0ef75c4b0452d3859387781dd6b4f37170d4bb7daa06ed97ab300f094b565240",
+    "chain_quality_03d.json": "b8b07199092dff670d70ddb9b99c4de3075e894ddb67d503dbcb42fc35998e2e",
+    "evidence_first_chains.jsonl": "5c16b28694b90cc2b438a0e655c15169ec7251305a8bcd98776728627cf34c7b",
+    "phase03d_fact_review.csv": "1187649cdae0129a4b8b246388e6899a69cdd9ff04f505c018f79e9b636fb1fe",
+    "phase03d_chain_review.csv": "38654231665c9ba12dcff67180cb582123722de37d49c04fb6ed7d19f6d65730"
+  },
+  "completed_at": "2026-11-19T16:43:57.659718+00:00"
+}

@@ -1,0 +1,100 @@
+dataset:
+  name: mintqa_vi
+  version: 0.1.0
+  language: vi
+  min_hops: 1
+  max_hops: 4
+  pilot_target: 40
+  random_seed: 42
+paths:
+  facts: data\processed\runs\20261119T100153-03bc7f32\facts.csv
+  chains: data/candidates/chains.jsonl
+  samples: data/final/mintqa_vi.jsonl
+  report: data/final/report.md
+sources:
+  preferred_language: vi
+  require_verifiable_evidence_for_acceptance: true
+  allowed_types: []
+review:
+  require_human_review: true
+  initial_status: pending
+collection:
+  domains:
+  - literature
+  - history
+  - geography
+  target_min_facts: 100
+  target_max_facts: 300
+  request_timeout_seconds: 30
+  max_retries: 3
+  request_delay_seconds: 2
+  random_seed: 42
+  sparql_endpoint: https://query.wikidata.org/sparql
+  api_endpoint: https://www.wikidata.org/w/api.php
+  user_agent: MINTQA-Research/0.1
+  contact: https://github.com/23001907-kn
+  raw_path: data/raw
+  stats_path: data\processed\runs\20261119T100153-03bc7f32\collection_stats.json
+  cache: false
+  seeds:
+    literature:
+    - Q1301168
+    - Q313322
+    - Q33351
+    - Q36167
+    history:
+    - Q36681
+    - Q36729
+    - Q511375
+    - Q8740
+    - Q881
+    geography:
+    - Q1048241
+    - Q1048617
+    - Q1048634
+    - Q1048642
+    - Q1134500
+    - Q1134523
+    - Q1134529
+    - Q1365138
+    - Q16479957
+    - Q16480194
+    - Q1854
+    - Q1858
+    - Q216075
+    - Q2332060
+    - Q25282
+    - Q26575
+    - Q267015
+    - Q33271
+    - Q33304
+    - Q33351
+    - Q33354
+    - Q33369
+    - Q33379
+    - Q33396
+    - Q4403404
+    - Q5116478
+    - Q5214204
+    - Q72818
+    - Q7333405
+    - Q881
+  properties:
+    literature:
+    - P50
+    - P19
+    - P20
+    - P569
+    - P570
+    history:
+    - P19
+    - P20
+    - P569
+    - P570
+    - P17
+    geography:
+    - P17
+    - P131
+    - P36
+    - P150
+    - P30

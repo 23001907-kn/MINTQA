@@ -1,0 +1,16 @@
+{
+  "run_id": "20261119T095138-42c91dca",
+  "completed_at": "2026-11-19T09:51:56.022109+00:00",
+  "discovery_cache_hits": 0,
+  "discovery_cache_misses": 6,
+  "note": "Per-file publication; manifest written last; full API requests are not cached.",
+  "outputs": [
+    "discovery.json",
+    "config.yaml",
+    "facts.csv",
+    "collection_stats.json",
+    "connectivity_stats.json",
+    "conflicts.json",
+    "evidence_review.csv"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "dump_date": "2026-11-01",
+  "md5": "62cf2f70c26601ac4723759d2cf6d8b5",
+  "pages": 1305528,
+  "sentences": 131369,
+  "facts": 1000,
+  "alias_keys": 1878,
+  "ambiguous_alias_keys": 2,
+  "method": "raw text same-segment prefilter; mwparserfromhell strip_code; regex sentence split; Unicode tone-position normalization; whole-word aliases; potential missed matches due to markup; cooccurrence does not verify relation"
+}

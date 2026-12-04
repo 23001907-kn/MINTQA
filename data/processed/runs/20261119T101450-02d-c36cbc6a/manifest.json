@@ -1,0 +1,13 @@
+{
+  "run_id": "20261119T101450-02d-c36cbc6a",
+  "completed_at": "2026-11-19T10:14:52.648735+00:00",
+  "source_sha256": "6e48f07b1c3bd79df013039821225cfa5a0bd33984015b7dfaa298e33e2bb879",
+  "outputs": [
+    "balanced_candidates.csv",
+    "phase02d_review.csv",
+    "graph_readiness.json",
+    "stats.json"
+  ],
+  "evidence_retrieval_errors": [],
+  "caution": "Manifest indicates artifact generation, not research approval."
+}

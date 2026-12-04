@@ -1,0 +1,19 @@
+{
+  "run_id": "20261119T165657-03e-c49e9e11",
+  "input_hashes": {
+    "source_registry": "6af3fd8a74fb6e0be46ac8462b785a4cc20e6abeb0ea3d9351d97dd4c5672b4d",
+    "phase03d_evidence_index": "f70f536157385191ce2434ca0ee1ad255f6e567480c206f8da6309b30be04f5b",
+    "ministry_content": "426a6ae84e20a6a81107aba01a61a7445a63c2fedc6af9bf6c60bc8a090f60aa"
+  },
+  "outputs": {
+    "source_first_facts.jsonl": "814879ca659743476be7710bb8a044f66130dd52a5477be58d818bdd1060c281",
+    "source_first_chains.jsonl": "0e056bef11d339ab651ae12952ac46231e62ffbe68909ab1d9de6fbf05b0018c",
+    "phase03e_fact_review.csv": "fff536d726c89e8bcfccfe9629f3ae7cabc5d2e437d672c8f00be8cb09ec1283",
+    "phase03e_chain_review.csv": "3a84ebed1192b4e4739b56a28c40a483eb7d6f08b6eec4af3e1b3b379b699d4c",
+    "contradiction_review.csv": "501f3cdf5ee6a1d92ad15b8d927a6cc9553a24f6676c04b929b13ceb425c88e9",
+    "source_coverage_03e.json": "7cbee0be1aff95ee1eef6cf23688094c6ba4608d95c95c4387ebd712ad1decfd",
+    "phase03e_quality_stats.json": "2a9263933e923f7e46bd3cc57f42561eac48d08bd2bf36a58920e0949cc30ee9"
+  },
+  "completed_at": "2026-11-19T16:56:58.184634+00:00",
+  "warning": "review materials, not factual or gold approval"
+}

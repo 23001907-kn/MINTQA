@@ -1,0 +1,7 @@
+# Phase 03B chain review guide
+
+For each row in `data/review/phase03b_chain_review.csv`, inspect each ordered fact ID, source statement, Wikidata URL, revision URL and the complete relation composition. An empty revision or passage means it was not available in the Phase 02D subset; absence is not evidence of falsity. A matching passage may be a citation or unrelated mention and does not establish the relation. Preserve original qualifiers, date precision, calendar and rank from the Phase 02C source facts.
+
+Temporal NOT_REQUIRED only says temporal overlap is not logically required for a specified composition; it does not establish factual validity. UNKNOWN and direct structural shortcuts require further assessment, and semantic shortcut equivalence is not inferred. Multiple observed answers can reflect genuine multiplicity, conflicting statements, or sampling; investigate before choosing any answer.
+
+Allowed review decisions: PENDING_REVIEW, APPROVED, REJECTED, NEEDS_CONTEXT, CONFLICTED. A human must record reviewer, reviewed_at, decision and reason with source revision and exact supporting passages. A chain may be approved only after each required fact and the entire composition have been reviewed. No fact or chain has been approved automatically, and no QA eligibility follows from sampling. The current CSV does not enforce these conditions; an approval workflow with provenance validation remains to be implemented.

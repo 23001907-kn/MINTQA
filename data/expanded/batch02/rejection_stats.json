@@ -1,0 +1,49 @@
+{
+  "count": 0,
+  "items": [],
+  "per_batch": {
+    "1": 1,
+    "2": 1,
+    "3": 2,
+    "4": 2,
+    "5": 2
+  },
+  "stats": {
+    "sources_used": 7,
+    "facts": 16,
+    "chains": 8,
+    "qa": 8,
+    "rejected": 0,
+    "quality": {
+      "REVISE": 7,
+      "KEEP_DRAFT": 1
+    },
+    "domains": {
+      "văn học – sân khấu": 1,
+      "lịch sử": 1,
+      "văn hóa – khảo cổ": 2,
+      "khoa học – thiên nhiên": 2,
+      "địa lý – khảo cổ": 2
+    },
+    "patterns": {
+      "SOURCE_IN_COLLECTION → SOURCE_COLLECTION_COUNT": 1,
+      "SOURCE_ERA_RULER → SOURCE_PERSONAL_NAME": 1,
+      "SOURCE_NAMED_AFTER_SITE → SOURCE_SITE_DISCOVERER": 1,
+      "SOURCE_RESEARCH_BEGAN_WITH_EXCAVATION → SOURCE_EXCAVATOR": 1,
+      "SOURCE_REPORTED_SPECIES → SOURCE_TAXONOMIC_ORDER": 1,
+      "SOURCE_SCIENTIFIC_NAME_FOR_SPECIES → SOURCE_REDISCOVERED_AT": 1,
+      "SOURCE_NAMED_AFTER_SITE → SOURCE_SITE_RIVER": 1,
+      "SOURCE_EXCAVATION_SITE → SOURCE_SITE_DISTRICT": 1
+    },
+    "retrieval": {
+      "SINGLE_DOCUMENT_SUFFICIENT": 8
+    },
+    "per_batch": {
+      "1": 1,
+      "2": 1,
+      "3": 2,
+      "4": 2,
+      "5": 2
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "all_structural_candidates": {
+    "unique_entities": 226,
+    "entity_edges": 270,
+    "isolated_nodes": 0,
+    "isolated_nodes_scope": "edge endpoints only; seed-only nodes are not available",
+    "weak_components": 1,
+    "largest_weak_component": 226,
+    "degree_distribution": {
+      "1": 190,
+      "2": 14,
+      "3": 5,
+      "4": 2,
+      "9": 2,
+      "10": 3,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 2,
+      "16": 1,
+      "25": 1,
+      "32": 1,
+      "49": 1
+    },
+    "directed_simple_paths": {
+      "2": 1419,
+      "3": 4935,
+      "4": 7750
+    },
+    "direct_shortcut_paths": {
+      "2": 42,
+      "3": 198,
+      "4": 26
+    },
+    "raw_paths": {
+      "2": 1419,
+      "3": 4935,
+      "4": 7750
+    },
+    "temporally_compatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_unknown_paths": {
+      "2": 1419,
+      "3": 4935,
+      "4": 7750
+    },
+    "temporally_incompatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporal_compatibility": "conservatively unknown for all paths; interval comparison is not implemented",
+    "caution": "Preliminary topology only; no claims of valid reasoning chains."
+  },
+  "temporally_interpretable_candidates": {
+    "unique_entities": 0,
+    "entity_edges": 0,
+    "isolated_nodes": 0,
+    "isolated_nodes_scope": "edge endpoints only; seed-only nodes are not available",
+    "weak_components": 0,
+    "largest_weak_component": 0,
+    "degree_distribution": {},
+    "directed_simple_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "direct_shortcut_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "raw_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_compatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_unknown_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_incompatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporal_compatibility": "conservatively unknown for all paths; interval comparison is not implemented",
+    "caution": "Preliminary topology only; no claims of valid reasoning chains."
+  },
+  "evidence_located_candidates": {
+    "unique_entities": 0,
+    "entity_edges": 0,
+    "isolated_nodes": 0,
+    "isolated_nodes_scope": "edge endpoints only; seed-only nodes are not available",
+    "weak_components": 0,
+    "largest_weak_component": 0,
+    "degree_distribution": {},
+    "directed_simple_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "direct_shortcut_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "raw_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_compatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_unknown_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_incompatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporal_compatibility": "conservatively unknown for all paths; interval comparison is not implemented",
+    "caution": "Preliminary topology only; no claims of valid reasoning chains."
+  },
+  "human_approved_facts": {
+    "unique_entities": 0,
+    "entity_edges": 0,
+    "isolated_nodes": 0,
+    "isolated_nodes_scope": "edge endpoints only; seed-only nodes are not available",
+    "weak_components": 0,
+    "largest_weak_component": 0,
+    "degree_distribution": {},
+    "directed_simple_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "direct_shortcut_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "raw_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_compatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_unknown_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporally_incompatible_paths": {
+      "2": 0,
+      "3": 0,
+      "4": 0
+    },
+    "temporal_compatibility": "conservatively unknown for all paths; interval comparison is not implemented",
+    "caution": "Preliminary topology only; no claims of valid reasoning chains."
+  },
+  "note": "No evidence passages have been verified as relation support; temporal interpretation is not completed. Empty groups are conservative, not proof of absence."
+}

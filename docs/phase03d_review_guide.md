@@ -1,0 +1,7 @@
+# Phase 03D review guide
+
+Open `data/review/phase03d_chain_review.csv` and its fact rows in `phase03d_fact_review.csv`. Each exact excerpt belongs to the specified Wikipedia revision, which must be inspected in context and attributed. An infobox field or a simple subject/birth/location text rule is only a candidate, not independent or human verification. AMBIGUOUS_EVIDENCE is not relational support. NO_EVIDENCE means the automated method did not find a relation, not that the relation is false.
+
+First review each Wikidata statement, qualifiers, original dates, precision, rank and source revisions. Then review whether the chain composition, time context and answer interpretation are defensible. Check both potentially inconsistent birthplace mentions in the Nguyen Du article and consult appropriate historical sources. A single endpoint in this incomplete graph does not guarantee uniqueness.
+
+Record APPROVED, REJECTED, NEEDS_CONTEXT or CONFLICTED with real reviewer ID, timezone-aware timestamp, source references and rationale. Review each fact separately before reviewing the chain; no automatic approval is performed. `src.review_import` checks manual decisions, while the separate prospective policy in `src.eligibility_policy` requires explicit approvals, complete provenance, accepted semantics and answer, resolved time and ambiguity, and release permission. The active `qa_eligible` function remains false. No reviewer decisions have been supplied.

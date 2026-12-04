@@ -1,0 +1,40 @@
+{
+  "run_id": "20261119T095149-47245a8a",
+  "started_at": "2026-11-19T09:51:49.328836+00:00",
+  "completed_at": "2026-11-19T09:51:55.932351+00:00",
+  "config_sha256": "179a1a9f408a26a630ed1a0eecd06746ae47b014cf43d91e5013794abcbd7491",
+  "source_endpoints": [
+    "https://www.wikidata.org/w/api.php"
+  ],
+  "statements_examined": 102,
+  "accepted": 13,
+  "rejected": {
+    "missing_temporal_qualifier": 89
+  },
+  "duplicates": 0,
+  "domain_counts": {
+    "history": 4,
+    "literature": 7,
+    "geography": 2
+  },
+  "property_counts": {
+    "P19": 2,
+    "P569": 3,
+    "P570": 3,
+    "P30": 2,
+    "P20": 2,
+    "P50": 1
+  },
+  "datatype_counts": {
+    "wikibase-item": 7,
+    "time": 6
+  },
+  "vietnamese_wikipedia_links": 13,
+  "verified_evidence": 0,
+  "pending_evidence": 13,
+  "missing_evidence": 0,
+  "warnings": [
+    "Live Wikidata; no historical snapshot",
+    "Wikipedia link is not statement verification"
+  ]
+}

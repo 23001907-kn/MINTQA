@@ -1,0 +1,25 @@
+{
+  "unique_entities": 10,
+  "entity_edges": 7,
+  "isolated_nodes": 0,
+  "isolated_nodes_scope": "edge endpoints only; seed-only nodes are not available",
+  "weak_components": 3,
+  "largest_weak_component": 4,
+  "degree_distribution": {
+    "1": 7,
+    "2": 2,
+    "3": 1
+  },
+  "directed_simple_paths": {
+    "2": 2,
+    "3": 0,
+    "4": 0
+  },
+  "direct_shortcut_paths": {
+    "2": 0,
+    "3": 0,
+    "4": 0
+  },
+  "temporal_compatibility": "not assessed; all paths require temporal review",
+  "caution": "Preliminary topology only; no claims of valid reasoning chains."
+}

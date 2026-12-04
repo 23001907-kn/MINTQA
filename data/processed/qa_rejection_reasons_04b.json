@@ -1,0 +1,4943 @@
+{
+  "candidates": [
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_00079367e996519916c8a0f49487525a79c87706759a93a32ccb346b7081ec10",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_00431ea8152995018f5507ecf65b724baac260b1f02414561f2b9998b086acb9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_004bf2879350af8588b455e142e5a2c51410c6bd8987451050537dafef7a53b1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_00670e9dcfa7a40899b233c4992e2a6b99d784621fe61f97031a581ad8efb734",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_011f6ef683df2c57d5c93428398134ad738956bde6c070d1080460553e11283a",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_01aad7d16a6f827bdc3b43c043fe00bf5dcd68e760d95588289be31614f45ea2",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_02a4580303a292df87d0c686ace66ca13b1d06ba5a7a2e67d99a12f46285118e",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_02d1eb99282e589391497af4dec8f494b15c9215a786d9ec0fc059040774ccbf",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_039de42c7d41699480f5cf3513c23009c0a3fe49e72f7fbc44c1a841365051c3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_043cef38acecdfe892d4a262747e04d5e41668c6c93ace8b9fba1ef91b0933df",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_048629ad88b85c1c3c301fc0456fe30e2c3db0a9140a00441e161c5ed56033bf",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_04c76a7ed0a2d97bcd0c3c86976a36e486d5b614d53baf12eab748b30f9abc0f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_05543deb7de7fa94b733ed4656e55b5be5a5c324682123ac6a51a3d53a08615c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_05593dc0a30609ab57f9647af16b0c27bbe9747fcb9c27e3d79a8acd41cdbc0a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_05fdb8aecc3e61daa231a1a4f58bc4ce56b0f7727af247990111bc9b71accbf2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_062c19afddb6f6670b8919e29a536a8680bb07d108361a716a46f7484c176f71",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_06791613f3390d636571d00697e73b5827f3562dfbded149b2239dab4b2ab2ae",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_07ddcf3664eb6c612ba8f1d37cc150c65f9ccccee0a233a75126c635ea8eff28",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "B_DRAFT_UNVERIFIED",
+      "chain_id": "chain_081ad4ef22652f67386edbce39ca963bf8eabbde94855656be3bdc2f21f4b72f",
+      "primary_reason": null,
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_084c3cf568cc18ddf6664d228ba98be46267ec52278ecdc00968d9fba4682f46",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_086db02fd1baac6fd8c7e06dee4fa0cb5bc6bf6be4c8386fcc9e602d98de6131",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_086feda0f962cef913e92d02298128b93340c41da87341f2be3ca7df6acd29ca",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "B_DRAFT_UNVERIFIED",
+      "chain_id": "chain_08909e336e795f8e69315b813a3aa45dfa5a47b6c2616a82e573a3afb52c227b",
+      "primary_reason": null,
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_08d9c93cba3778cc9365f3505b99d8c96d4f9a8bb542d265214a07e95589acee",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_08fd8c73a471f29399170687bc975b66a0499df2d8bcf3b685807061def74c6f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0922eefbd91190c1cc6e8d335155d1cd3a78d9c70c673fadf9d29bd3d5b6b362",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "B_DRAFT_UNVERIFIED",
+      "chain_id": "chain_09548960a94b7ae523b2f6bcd0a17e266a059aef0666b558f5323f62f7b13a7c",
+      "primary_reason": null,
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_09685318642043f5962da4db47b11cda78d9a2d916ceab43b9c72608cc00ddc7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0a3292bb8a350d0e1f7e9182c4cdd23540d51666cf2cf94809efefddd95acf9e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0a381c24056ba25b5ff6618f8891e38545150b670405558eed85a344cf5ee64a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0a55dd632ee48d493b891f67e3cfaeeaa8623e18ab399216584845e37a247214",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0ad6be7dc89561a9bf7dd2fed06f58effef75a1bf9eb51d63de19623b40cdb4d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0ae958aa8ac6ac3c9c1e70205f48e7c5ef24182c4a8e051000151c3eefa227de",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0b4a13786f2e051364377f7644c0ae714255f1bb3c0f0267d5b71b2f8d33bde8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0b561ed4b2c0a177bbc997e2661c019b7aaf8efc2cb31c9e232f7de024e873bf",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0bbfde756ab36db550e523c16c93a7c7810c8d61730facfbcd343aa062587784",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0be3ee041dcb1f70cc0b6de5d312a2c0add6188f82f7440ed466e9c7f9b54618",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0c5c130d51a346d5a6c67f605adc00a71adc0fa8d890326af52196a1d07e1853",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0c787eb4a7571bae1a1ba45c660eedbd2be5510058de48eff1b38b5b2a311d4f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0ca03e828181b2a4f33e5e3b2aaedf83ee277c8fb85f2006a57d3f299c1fa076",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0d8106df1058c5deeed0c898f00d463812643712f8c324ac50cd79f3f1cc2a36",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0d9c7f9d3c9ba1d5830fdf5f8b51fe71ce84fbcfc0a92cd6ba2287500ddf391b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0df140d51f377b198ce175665556103f58b396678eb96d2bca13898e1c47b82f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0df8a22bd5c124fce04b5e3d4cf8f4f260c6c2f68dd175fff03872f3e590d8ec",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0e2b445ad90ea4e9e15ee9f8db267e11d8005257945116659cba0ccee0ff438b",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0e507b0cbb7a40e52aec14a79de80f96e8545e92a52323bf19eafd5048470c52",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0e8a689eb829d654f553679964ed76a4d5fda84b23e6b71e37dba8920b90853c",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0eefd7b343a44bbe03eb13eb8a03e6c629c70d754a3a394c8da5ef7383e5e34f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0f37d1c91e5b4758621c316a9150ce8e5961ef3f5f38503c6573b6203aa90bce",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0fa91c32e86a7a9a3847aac13d846272becc83e67317ac27821edc1e95a04580",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0fac784c1f5b90b2fc32f8590cb27df1029761edd71359525bddb1d8a71b4b06",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_0ff5989abcd1f6da486c5d10c9799bbd08b1019e350d736c98f31215d19abb71",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_10f8f1bc6fa7f44cc02e02d17908c4e849bfa0632ac1850f3282a35a64f4eeb7",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_114c692ee829ac03ccc75860df7dece4556957ea5850c4d85d1f2e2703d8b987",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_11b7a37a8226d97884253aa00e748b1fac17adc64a06108990d82c01be7d2645",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_11c5a652290d8d396bb410171db6f18255dcbd01a53a57462ee29ae355c6b2c1",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_12249887ca931530552daaa1b0db574d8284c28a764e56b3aaa8a2f530b46332",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_13288490afabbc3d320da53de04e66fac954f8fddfddaf4d2d4577fe6d342e74",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_132deca1254c47e860f620214be5ab0b722483eea1cb9ca08f6599c60e80f694",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_139723dfd3f0fe3949ca4fd53fc1cf0985a9d9cb1c386b33b761df20daf29840",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_13ab2658df78009d292d2d1536e419401255fdb12e00a4f19f134f077de3290b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_13eb77b5a2b7e0508c3dbb801552d826de4664946b6dbcad4a445b745da86898",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_13ff1690c2d4bec5fd0fb9c89c5cdb230422f24064f75ff922c545433fa01dc5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_141792c537754ccc2b47e6df54460db79c3eb9e3c5cbe484edd7c2f0b8a7ddf6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1439a53db9593146da95f77b0810e9456e7c72b90fcd713b8759dbe582df6ed0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_144cb72ddc469898b17be6a88e7dfd71a0d253ecd4a4b5ae108874b3e2fefcd6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_14ff73099829542bc3a14693a1af87710f706e84cc946d5c1bcebddf33e7a33a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_157cff1d8d241df406f4ddd985e30248dbbcc9f8f00fb2ab85e2cd2a225a4020",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_162c10939ebf459c5157ac2329b7ca556107ca24beaa73dc9f18678c15256b14",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1673aee2746ca42404c6673c2eb424668da911ccc4521fc226d2db3af2769f5d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_16e9f177f33a59de7b7fedc703eaa74fb40f8ebed5796a735131ee41d254d197",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_173346ae59c7889feecd076ba4a3e35ddd137d2e05365abe3cce47d1ebe195c3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_17381d144f206922796b33432e33c660d48a3a45af0af44b71ac6c6927980bad",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1778b735814a323f1445580805a19ee9aea2fbcbcbefa8dd78251901c6d9a1fd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1794bf77a9b7dfff1e4d552e666e7d8c221a6f3a6147920bd6a0b7875987abc4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_17ff6b4047dac268e11b3697e85387635467b204b12a912905fc99794688d758",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1868c77d94b0a5005e3ccc47057a595e4c59da9786b217d12a50de81dcb35a74",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1885500b0cb90791efa457feb75c6c42569644898de6a39edf4c83c5413d64bb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_18b8c44b04416ae4fb68acdb0be41b811aed8dd3cbb02005ddfaf80cdf556ce3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_18cd9ff647f2de04d9791f7a09a9fc23026ca77e31cce032f4ec4b72a10ab3ff",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_18f17ccb7bbedaf0c8a562e1875a99337113e8be99f276e7f1acc92fe5ec2bc8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_197109f666cc391f5fcfef3b99ae449aac71171c88af16fc42897ba1030ec460",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_19c278864de6220c7416bd9ddece9bb018897996c90f93dcfaccf0e3ead6ff11",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_19ecc4656e9f38218461413050c8241554ee617ca4854273d70cd2d02d131622",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "B_DRAFT_UNVERIFIED",
+      "chain_id": "chain_19f279e4ee14cca2102f9aee0bc73bcd2d02001d58bc88f5b5d3b3c5ed5eb548",
+      "primary_reason": null,
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1a00fe1ffffd1cf32d7988f3c255a7987661cd1af641594fb698d948bfaf3fe7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1a052a7df504929ac36f6b106ceb75414a17e813fdc9f2771f048b3b516fe912",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1a1cd65644583cdf7b05a9a0d35acd5cfca4f6281245030f0467a101e0508c96",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1a802dfbad70e1baa366580ed4ac58e2e98152446fc0f7d0f0806d0a958b4b99",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1b14ab2f02b54ef5d7c5c4317dbb25c8a1a20b0622fd7daaf00b098df1f23800",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1b2007412e7d2f555fcd523e11726ba24400e9caf21b822ba4a5d0004da00404",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1b473acdcecc2ca7dabd4ce90769e5748b3ebbaf97b83fc5416d5da23ed01a20",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1bbe8ed386b3697b93066a317754f3f320731c27d7f8381169b6fdf68685df89",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1bc217be4e0c05b3ceb3d33cd3469823dc87bb5dcdee0c20f0151c513354c393",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1bda1fbc4fec7802bfc29a944852f6e03b97eb5e5da8125b07ddb57abf528211",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1c515e418f2fb138660f87dd0726d6790d9c52df19f3fd33014616452963f7b7",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1c70937d14fc4c8aea543275de440696a162e97bc4b0c36f80ea359cf6f957d9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1cb9ce38473290d6031d2fe27d173ba8403e20baa883b6d73b80416bd6a85454",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1cc188846d6453e6717c6a81a1bdb339c3c7e65e27834de0cc9030cfd216579b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1e03f82ccd645a7422aede61bf5e9af4996c9fad442d0b313db3be88fb525ef1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1e20878d65efe62408b368b42c6d2ff16b5584cba68b6bb40d0e7b7d935b1f2c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1e6d5bbd8af4dda427caedfa8e14a85ee2a1d70971b11b9f7da32d7b810b1420",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1f51a89e6fe372a90b1f4e845d594cef8b1f0ff182e27858a68fd8729c1e84c8",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1f6b0a9ed868ab08052aa48414feaa4fc1495c53df99b8a9230c75d1d7f2955a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1f7e6d8ce6db5d0de79d44d77c28055d1dccfa6b0c756d05f6c60515f6c2d869",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_1f9a2e5e8213d44d96f8bd089aaed3957cabb855f6f6c197bc0fad711c763db2",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_20168f52a7592d71e0e00f5d7d67eb4ae7ff90d84ff38b67ed8ef9bd8f8b538e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_206b5b4f4737a761d0ed8129e39e4c55a80d1fc0178232d191dcfbcac9236cb1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2191301807ca9119dd7f7ad039385d6a440de160c00c8961c30385993ceaba0b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2194264676213866a6931e12587011e4f92a0e1f8752f834a94d70a71516ea69",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_21b38c048d23b21fff741f27ab92eb37238bc1fca394634b27bc36bcf23b9f2f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_21bf821ec280a51589f6857e155087c2a1529e83867adb7938cf62c26fd234e8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_21e61bd0a34dbedf86341e4c78dc85040889a762c3eb93df449c3c7b92be05b0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_21ec0405140bbdde293710952f116b6bb4506bc54a5e2988cfcf26e303def1a3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_22850876c8e0eac8f97e9b0b9536f06a5966a6394c438421edd9b128deeb3c6a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2291757adb8a69f93fcdda2a0b19b96718120bbbcd475d0e758507b85d478da0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_22fdb592cee52ef22d7c63ba89a6bbfb370671502ba98ab44095ba4a17c33167",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_23e15bee0093f175e114a15b88461519bc60fbaa5c34719ecac633d63d5b25db",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_240543abeb71bed607d80074c0ac2a6e0a992a3af2f9431bc1c3981aa3269042",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_240bb33c6a3d4e23013d25db303bb8ec8c967e74772430019e0bbbeaa31545bb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_24e57a764343aac9f5ecae040a479cdb03b0c8ef9cfddf8a353a920014f102f9",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_251c5764c0d4e0a6ce77c18073b340423861e5a6a9bea3716da5289246276e8f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_258e817cc59db7df482f47fd9dbb8f419d4e1d4664d91e3251634f71242008e8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_259d10b92b53be64decb1d6b6d34667e28ec39517ff61be0148c628a0a68d404",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_261d8e2443fcbd920c123f2b1a716e5c2e0156686b8d0f84a3ebef6dcfcb777c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_264f624647af91677d0e8ffdbe0559fe5133073d7bbf5d2d32d5b765ae57f1ec",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2668c2f95962de12c36196954f46343f3d482285e8915bca68655c4119390762",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_287a38a3be34ffe1ef7cabd906f2813a3834e91877cff0e7a05134a2c918c7d1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2900817dcbe9a79859e910653e7baaba7805722d1f04ef98a25ada0a4ee10209",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_290be4205d427e37336004f461357ad79f6edc5bbcf4d0ed219e65602460b520",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_291f91ce7d747b17d31b8fc8d3cbb7235fa4a00208dff32c934fbc01ae2f163c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_292c6af79878538296da0376844545de2906ea247f05f0cc87fd9721c792ee7d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2a0eabd83283780610bf87dce0b3a97bb8540101545f15c2dfd24d63a04d60b2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2a5d1f13b9905f4bdd7830b5f2171908b4d4baf939100d9113cfef77700c7076",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2a77260ae31ceaa50494f51fd5f4d58f3fb35bf57f5b40af56e433f69b155d9a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2a82caaf7155b39640143acbcf52bf8043eab029623f456263e9d1aa4826b47c",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2aa338a62ccba84d739718900ec85b7195f080a644334d6db54be44a39d1e9ee",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2b0e92e9fc178c8f3e46bc848fa730e7e37287f4f0b41ec3b3fdd514dcaf302b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2b0f80630cd73fa41add775b958ae8bafefbd530d0e88892e677d2a2b83f7c55",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2b2246883451247bb5d17c3595c222432d1d50199f9d814cc2427ba7324131b2",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2b507ec341f897bb34dfc731c82eb7d4ae92fcb2bee044b5fcf1e0a5691a437f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2cf580eeee0f490ab9b76fe984c33ca8fe278e0537cf044c6eacabaff0a6ecab",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2d219833135ed3f0b41fe6e195e9189e4ee9a85cccbe779f57cb52165188f5a6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2d495f005e29fd5455e633afaab6c3fcffadbf9918b7567c4cf7dbc07bb241e9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2d79a6ec20c554ffd906e867ed58cdb2a2b7b2a89d3f5f4ab0928892241648d7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2d8333fbd83f0e22c9cf57c54f58da12e6019de6f60102f847b6adfbbb0f1e35",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2dad30d283f853fb1f0327de3f97a9614e846b1fc726f277bfb1eaff95e9ec97",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2e77016613476b216d5ef67b4d2df54a34ee3cf31be7270f30dee702c1681202",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2ef52311d087e1b9262c1d3aa77ba39213b528c9af3b2f1c04269ee136def0fa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2f58c533205b0c99dfbb8211facf6c91fd7bf2948d902fbf513659b2e580a7c2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2f77b66a48783c0e7c396f989680bfaff7432c3aa83a1e2bc08059d0c4f491de",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_2f98682b947801ad232d89eece4991c4ff9d0da4aa41e733a658dc7313ae38b5",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3017f2f4cee9aa48fba264c7f181a292815754d513cf9e9b52050b6ef2230f3f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3027e1c5986088dfed23a4aa9a26fad1fc0a20028b0bfee9d16e7bd703ad511e",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_30712143d80944a7f25f42b0c6f8e0da5ec0142a262d9cdbb0c35f409a62ed7d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_30e0d62cbdc87f6a8ba03cf294f6c6c2c1c59ead509f13228a585cf78540c934",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_30e3fa66aac1c716b08cb6f62615a07f73690daabb0d272a49ef0703c2fc244e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_30f8b675db78e39f336979eb6652bc375e7e0649621cc8a9a5237a06ae451904",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_315d99cf7cfeb37fa2cd33d733a2248faabd4dc0aced540c4e4dc06b79312d3a",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3161dee5cacd022026193a8b1c202f14b95ab0e8bfb2af862daa54ed81f691ac",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3165ba10315d31dbca5281d91a474f6d83de73f34ef0be2088bcdac4a67624ef",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_31a8e04115aafce6cfc81a0ac7e851858db7027ba9bdc2a9744f5cf8be74268c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_32982eb8f30df6836a1b6b6bb799378670fd97c312ca321b489cb34533fbb7cb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_32a7e0cd0e482950026b37d0b4a0e703dc82b5e1c8c6177b5b202b5d99947c1d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_32ce3d5ece97cb9745aa87541a391cd9b47fe1cfa06e9633bc3803e05256a383",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_334ff7c97c937ab41100bc1d2c3637da636ea748c41ed8a5ca288699f648c375",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_33cc4f6f7608230dbd28a42b50ef8b55a401d33fb9b6e6f85c5b850b2a98ef40",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_33db3487941a91bb6e4bd280e578234e3f9ff975f269c4af4fc302f8566df365",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_340d63cf9899fd973f7769ddb40396620e1a5e324d16a98b31b375f40bc89873",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_344b0685f83c5382050872f22d3d2b8c5e31a71a1434c03eeac002435a56ad0c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_345309ef9814277f0f682a5dbb457c5904294774a0ea280fe6f9230b293d6c83",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3481a45cd23b3562df80a0ac0d376a853ebf6dea5c92f5718afc93d298ee4781",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_34e48c8afdced61dfc738797185756038b5d1bf60d816a128453aab271ced45d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_354cc9553b280077a5a749c7ba38a8807a5e017cc07647fbeebea80620435476",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_356e7b0bc4d7c8fc4846f8cb2713a123a6bb7af259fbb36e2c726f5644db99b4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_358fb8914a158def3454be2dc8fb9ac1bcb6b3ef7972c2a26c0838361a9c940f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_368084b17c400bc31538b99c6f16a1788d0aca9f557ebd8eba48b43faeb4a452",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3681ed601fbc1d0c57d80eb4efc088fcf8a53a4ca306441f5ebe0ee5bab3373b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_36b559d31f09c9eb9da3a2bd158a26d827e25a72689bc3a32de53417fa9707c4",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_36f4e9f6a5395c97ccba9d7c212c00fbdf9f9e285aae5573584b93c002c49388",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_371266e04cb3dbf2b3941351cf694da1821502fe6edb405adc024ba1b794212d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_384ec9929352110153607f11c6222dfc2306e09e30bc770b6d080e0e920859b8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3889f46788b6484273026ad8d5e7c8f6027914315942057648037537b924edb8",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_399eb9fdbd6713469409d70ee271fcf3d648c4cd8876a2f6ef64c3ccd201c439",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_39aeb3aede9fc2cb03e0cbe0c3f984d728bb5aeaa3e560f5bc0146b48c848d3a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_39bf2ca7ddbdb5fcd2c13f801589f3b00739d2ce714bb64ff441c809431ab1b3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3a6b891b47195cdea50ef499088296ce1975722dde14d431844a817fac78986d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3a867e43c2cfd7f23f2a3d842de91f630217fa947087e3321b89b94b303e6d01",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3a908a491392097c55edf3d9ef8b54e95f7068bfac289a009d7d6290dd4937ad",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3a9b42d3de510f80154091597eeff62e285586c65cd00cc4fd1b6a6364495d08",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3b7e5846f301eb4fe09b08d5728d1d89e9c1416cb5abc90a83e42641166dde23",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3b8c6ba6f3e88315c56779d8adf881dc9ab1e21a880cf656adb0d79216bc3d88",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3bf22cac5b174572fc7d32c2254646d511980b4f382e52a9eb316b12b560ba42",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3ca71bdb5297577d93d448dca49fafe89d07496e44944f419160e946ef28f665",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3cdd1b24252bd11201bb2eef06a1c7b3da2f826735ef585485362f5fea5409b5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3d345b81dbc8781b91a1696de403e48fc17a50fb4209a2170c24e6f686aa7e74",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3d5c0148a99d9e91b276347bf55ff16cfdcf75b03b5f7113d4c9cb9c6b0b77a1",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3d6a93b5a4f720eb038aacf98b990a1e3b094d2622f8ae39c81ce5e5ff202e69",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3de8e88e5a8cce361e1ce46970514a16aee5f50480db61f32d9a434cf0d19d01",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3de913ab6d738622da187afd35c0fe3d9100bda375b1211a015504a5a78e12c4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3e040707a9f66c5767054ca39c30e140b213f0f205c6cf67000233ca7ed52cbd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3e0703903efaf3801bb7217f432ac3acf5cc284c2c41c40661cb7c3eb9338836",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3e25fcda560c3fea50bfce9dcab772593dd858494a567b6b6dfe3fb3c3a1e32e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3e31ef900a6884a4f55b62a18e7dba0101922c7492dd928ff60070a274658d8b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3e402606367e0834170e20ff17eaf6dab328f59b7754e7e3110e286bb83b9912",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3ee52570eedc57c0e4a9acea730999b3c5c147b4a5a27bb465fc0434450a87e9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3efc9ecf0086e2b503502d987898dda78c82e1ae4b38b18344f0084d610e2564",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "B_DRAFT_UNVERIFIED",
+      "chain_id": "chain_3f1376218975731a36f8e22d1ebc1777e01cbaaf7d45d42b47c41b4ee4240c9b",
+      "primary_reason": null,
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3f9583f96094c884877d6cb6eb345595e1b17088f2e1e3a895fd154ac3dcf366",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3fa8558f65b75dc4b17cb840c0ae6e86d3f12d8cf1fff00aeb1a7cef96710d6c",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3fd81195c431df7ef8098e0f7fc424b14dbbce244b2bc411ccb971e482c1901c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_3fd923d3f9a6cb12bbe273ae23747b8ef7120aae1716f693e1914b8ea48d64ac",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_402a7fb9be26c6c78ba949e26347ecbd3c3cc3a5a07ff7415d14845135173280",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_405b19810ef18ee1c5a9754df79c683b822a83f80fddc351f32ce8fbbba933aa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_409afa0b51b5b1b3da42ade29b61c2bf25a4f59d5581ede5499313538c128298",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_40afb34d1f8c4b34de006875aca49ac8eb50e378f4a060f6023b277f6df01a0f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_40b9acff52d80003268573e418e978837c672a2198483e6f4216f345bb1937fd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4235d658b3b0bab0a9cdee372ebd81c8a17ced1ece458a4f1d5e5741d5009af4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_42e3695f643576ef74a9f5efd1605eadca97616c8866d242b61632b8014d0fdb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_434136d45e04849e0bc5ef8c30b6fc37b73ffc138025b5624fac61637fac961f",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4386b649b90ce4056ef3dc7a690ae816902b512415ada624e935602ad25abd96",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_43b416ac66ea7659c0e92c92ba7ffe479346434b420affb062aa88636dc12561",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_44734093a673d419ba0fdf110acf230f40419a292ecd1144c3cfc7f02885359e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_44b03beaf0e2e749ff48927b9711b1295ad30104e046770362b1f8e5aed1aa0b",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_44b213d6c992be04a49f54cc30303f6a06940f00dc51a25fc763c7f1acafedb1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_44bbacacd4065ecaa24b1a15819c99952d93255d21e2b269aba9855c9c610995",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_44d7ca7a21c8f053d7a341575fd8193c831105f3123d1f835e928cb089e2b23f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_44d9cdead98242c8a7de59e645da57a07721bd3ee81d6d789003e36e2127740c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_46508b03f32e638ae8009938c1f7703b0f19beb5b5aabdc0161dedd41965ccc6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_46a48582940a6cefc8ce54e8f71f1ef33e05b2fbf07974119fab9b0ec9911bab",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_46aa0a900302619321e1b40e12e6e515af8e83751b74895b1397ca0952a9910d",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_472b5a8b9c29741bf7f62983af3b465ea213b6f22278cab3eb8072b57b96673c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4774ed24250ec6b2af64b9ceba22cc18662fa75181c983f16b430915ab138473",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_47f7d8ca01edb250f855f1d4ccabf5c148dff667d0a2e9ff4fc59b226fb530ff",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_48ebc92daecd5714e7576b49f56027a60b86361fa641324d8122a1be597652fa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4b3cadd8c5185af8a1a27da1297c2b7b3b914b136e9aa76be88c6fcfa8de0a3f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4b754662964dbe990e350b3a74bee6d3fb5d68c8392271af8a828ef18b00b682",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4bbcd543d8fe39b09d1696147745a0b45843ff6ebf3e6b6defa6d05013d99755",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4bdad7c1b6550166edacc8da1a43fdeb6b1a90da09ca4afc64013923dca1f7f1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4d2d69bac20518a6c6589acaae7a2f69b90b5ff66d7a31f0f7177abbe6d629ef",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4d39ff0c12d1b65c96b83a2b69893b1702536081257b88db7b0b00564ffe7d89",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4dafa9b04ca356ccc4510dfc83d6f518125c4d5f173d669c93f79724e396251d",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4ddecf9516f5c3d9e70517c627f5d0da17d14051baf5041c4398f9d1ee550cfd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4e418e0cda6e2ab005f189b0513fac2022cdc577baa07f5c88eeda709245e993",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4f04ff1c1e1797033a18486a528fa2f83526f0e68c1de5549a5b2a3ba175d480",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4f1b0f8a2955f730705f83e43648081f0aa41e6354551341f8c78800a77f5bd9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4f61267b2f8eed948a23fa8eabd6fbd48d59c4d0c8afe5124b4bd399abde16ea",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_4ff8599a4fc7ffd4cc206eacaf09a35b7f24c9393365a1fd205b275929b2e3a6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5023a671063eb1e22131b19c8c171d8b072f9cb4282c7131aa0d0bd0ba0b0adc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5147e48cca2e947c49458c6e2226fe3ae52ddd712986c42b69a36625e21696a5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5170abdcd06df662dcf1011f52ce7f005696fe30df2c9f9395ee6d454bfc5616",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5178136d5b0d233863addfe3ca9e7c599ddb8bfdf434c7d4f8aae8611caac472",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_51f67d74e34ffe1339ba86b71fd55451841fa0c49eb95f172c456429869522ab",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_51fbf2b36ce67e95dd2370b5f646f5b0157647846f0e8824937eeb9053c5567c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_52211d389325cfe00e40e3fe6d87a33c013b01cb81b05bf880a8066962f218cc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_52776577e7c497a2b0186b66397f750bd41b0e88b4bfd48c5795a7b0d7d37b54",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_52d23ea66508b33467379ef9636508c40bb5647a8580e708e69405fadd90a647",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_52e2e0b19304d907dcd6fc9a6f6d6954862bd15ba5cfb8ad8af81ad38cc90565",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_531ed42e2260caacbb03d4d0435f3f57556516ff3b4694ceefee0dab1aab716b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5333f0ebf23881ec7ffea4ba05e791228379f797ed072cf10b66274c8772e2ec",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_53460d71723bdf2c44b2473915e359fa42610678210db3a9662df749b7a0e3b9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5360bb9e98281edca399605c1ba52427ba39f3c9bbdc57d526a83abe74e79087",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_54a4b9fa2cf7894f14abed01dfc78312412f555e5e82dc03097a85e973a56abe",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5567b01e448997601e8269720a50be6f27b5f6533dc9ffb9f362e33dbfa72815",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_556de8b195692392263dc0fab0b8c5ed48524563a4ac5cc678ea1d47bc670ce5",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5627afd9f2905a456d5a74f9898c346f403cfc0c3af1cebdc2f252a7f2aa40bc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_56a532d1824f7c80774f9911bd164a8063806d32bb6f5bee773ffc16efbcd9ad",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_56eded40083ea38281238e3acdd0f54cc1a5a47c8749a9ff3d48f990b339556e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_578a323329d61e6bc79a0070623cf09348f64e5c8a663f44ede9dbc99776a3aa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_57a48e6a52548263677c616175141476ede7783477a590c899bd91c5a787f443",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_57e9191a35142556543ac3232cccd7cc914eac21299e0522c7f1993d86279715",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_583ab9ce24535b2be741a6bd6c60a03dfdd0f139b16d6afbf980b01f48551505",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_584d60d74df3ca37da9e0779451a3cceb18992906fe30dcb3b4d06f0848ce140",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5889243ea364281c1d2de0355dc65dd2be9b599678ea5b9e9efcf2a886dff9e7",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_59236e070c4cc563525b17ad5df3233779db83b741f2af5afc723eab12286da6",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_593d9235455c7d92c616654c7a96a96b5dc7aba50bc3108900f6663310acb07e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_59a1e4ea75efc89a425804886b528afaeb46c6f0f160cfb9e7948dacd6530e24",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_59c37da857980264083262d1d25efcca410ca72b612e7cb2651909b3769fc088",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5a20274d659ca40dfff70404cfecaee24e90aca721c79042eb158ba36a165434",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5ad4d65a42d0373961209709551dc37fdc9ae1afe502aac104864efba9abe471",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5bd6def4718985de7b23e274c30902e7992dbf9da3e9f671140c4452b789e7bb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "B_DRAFT_UNVERIFIED",
+      "chain_id": "chain_5c3f695e7ad0ed1a3e235ccaf62a66025761495529a6a6e5a2d8491005482f70",
+      "primary_reason": null,
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5c8a4661010e16df29ab6224166e90d8973083268c2cda752c999ca5227ef322",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5d4a6c162e5eabb209d33873cbd897a9c422b5e4a4cbdcbef744a692b86aecc4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5d7e0dac02f94afe6e2502292b736667478f21c1191135ee108b6cf7f15cdcbc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5dc2e49d132453a45bf76ea441beaa1a12e36ec7e12caaecd9cc681628c9cec1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5e002b79f15a1001723a60d59d81158cd81896bde84743b20e5b7f8bbcdd37e0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5e120e9cffa19c9e0ed6dadff33c3c0da15e09e2c552fe887ca41db8821a6023",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5e52f93d3af6081086804b9de1334c1080a7f9a00e4e94d93df6bcab5f937e40",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5ea1142a0c0391e01c5dc1423ffdef79abedc66490da8d95b6face9f2c14822a",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5ed65193a54eb4a5e800445979303ce8996e1ade3133f9dbf69679e6097f6a30",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5f0787811ce0f0cd3730575bdfe73cd743ea06fc49ba477b9aaffcf8e77d68c1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5f447c6722a2808d02cb5f80389f4367c70a6517a3813552a5ba0c77b105cad5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5f5ffe83077b713a44e1b5b7598e981804dda4be65de50c018c4b963febe75bc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5fcd3ae68eed5c064b8bf634badf57d5999fd1a2c8b70073dec14098100a74cc",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_5ff8662cee587684cca7b5c84d35cd569d605372ea4a5fcf2d68f13d43efb2d8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_60143f4905d1fac839cfae206674cdd9c2017ad83a702d066367e6432a7b3b55",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_602baced041b6047ff6aa6ea2e18f991c92da7e6896efff72d0be803495486ad",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_607236f4d875b427f9c229918dcc7a8ce24b426304909fffb5b663bfe6694cd5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_60b47f5225ecdc2a740faa82a052a78337df26374e11d074b05509d5b6db9b51",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_60fd7d3bc8a4cfc7f96220fbdd8c726d2f682e878c6f5b260a3401759c22083d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6108212b965dfda2cbf1d51fdd440458231ac694383d1964ab579fec4f235795",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_61353a7ece66b1f4007e5abe5b1a7745e945f23afc8e72a6fa51cabf1383faf3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_61f7c1d5d3215e696bbff148ef1340be28875d1aeaf4d1e2c5a55c6d9ef9dae2",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6201da3d66f2ed345c3bb4f830ea3e34e4ad9094601731ba5f9aa3588befc4ef",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6240ea90ce74d4cd1b67aa60227e91f0ad9942748cad028c1f3bbe124c0b0b6d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_62628299ea9ccd513739ee1035817b90613e8211500519a4a4ae8b58e74ca69e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_628d557233c6bb2ef66a331b2d7c44cd395e3a6af594f678855480534ad32e72",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6319819070e3dd4f8e10cd9b52765659cf945651cb75cc9938ac633000c2e733",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_635a72fe80700cb36255989b63522ef977de08acf17045663d555698497c3201",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6388299cc3fe96f80e9533e5915c7fd36b9dfd26a74f578e564ee1509678e1aa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_639baee51812fcf1acff45bbb38e4d96a47b16b62dd8a1f307b1f447720017f2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_63c2e3ce108688576246a16d64d4a9e5a8bdc45840d13bffe07d394adb0232d4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_640b7aec734fbda285cf37c792704a726c1fbe57f712a032f6d0da7b1fcc76e6",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_64962e385b5fca9805c16d9a1344ff6aa7890c6a8a6a26861bf99973cf798ca5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6502828ce0eb7da07d9136d14ef8cf35b1aba983c247f6090aab0a9235d1c6f7",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_655157b73f5d1b9990d06030a0152628fe2c8f6a9b30d227bafafbed48a030dd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_656cc09cc271a11d43a7e0948cdb69953fd1ceccf540d49e9e3cc84b5c4a416f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_65a471532141ad0fc1a1995b73e6080226dc2ad5e349d97c61c348a25ccc92e7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_65b88ae9353a0aed7b8140ac0c85e84b92a37f12c9e8a773d322eb0aa5c3ff77",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_66916277e66e687dfae79529da8e89199c48ddbc10ec64d7bb096a1f9b2a635c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_66eef437ca1cc4631904d27538f267c82e7979153952acc2dfeb24931de49270",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_670497f4daa7557c195c4955fa7c12cfda8720abff2d94fc55f79062f0352af6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6738dc6e4a93979d8cef30e75c8534c31a5858724f0a06a910194b07b653e953",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6763d8f6151a0cd73a110da5f9e76f21f82ed0e9e70f41c73562c4c01845a7f6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_682b1c8711228e969f9ef700fc9b5a029c9f9c4c9fc77c620e6c568451331ad6",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_69ae5e0077859370c90023a32989f743c86cfa7e95b049445c0cf4b0b04ff8c9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6a4a822cc6547a65f994f72f682adf2dd6d3abd0d3979fb2aa2467d19c4924e0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6a59f5cd89dfcfbe24198df6c59ebf7740815043b507fb061bec5f6f58bbd6d1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6aa9ca669057d4df69f8e5c90e163d3b2206739324dca48d8787e36a65dd23a9",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6ab3dfb986ded3b66e640bd5a37d82d5627dc20d1b45f553c74741125f3ccc83",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6abb38e94bf88bab8fcf973396188dd42f85b3dc64ceafde3a838686575ccf37",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6b1466aed6a3d9d529a189e9dfe7e39332ddac441ff248be9b8da006419e5eca",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6b216396c20c5c043fe654bbf3dc1274a1f87e5f5b69f2d0e60a63c6cc1149fa",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6b5cf8f721f06c83a0bff607d3a21a6fee44046ea794ae00ad996509ffe8f928",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6ba632670e1f505ff8ac43d28c79d00a3c38ee2d4b576e324e157e573e043c6f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6bc5f44800d31d806115b8ed5b73bcb944db3b007e8b93e19636b884966e3e5f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6c548c58673b9809bcfe4f736cb0ab82455f3a7876df3d0a065f8a564db4cb3e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6c922e64d8da1e526733d6768779bd0d297ba5e2997be53b52be30b506485d33",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6cb49d3527c22c602616e1b52d471178586ac20597ebb2f77c9b1837b238955f",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6ce40255bad1749d654949a42d993fd046cce7c239dcd9005e5503d955b81df8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6d449f87659cf7d1aa1a91d4e03602ce169b2c6206a6c9d3a8e7ddc77a97c17c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6d6eda7e038c99a887db2c816e0ca70f629c110c03b1417460d08a340e0f5292",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6df7cb216bd4150605a0d59a3fd01a66a8e7a5fafbafd773c97ef877d1f79120",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6e10ee6e1720fa3acf57991c99c133f1f18d3b3d4be47ad499b13dc5ec584fba",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6e946007056675ec1fa96e1ce323ec1fc016860fbe6467365d9c24f1bf0d4621",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6f43b757ba0353fc915f8f1e011aff09a4f9a9c7b94031d7dfb63380186f8516",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6f6bacfe82ce2cd126c83540a66ff76c93403d4576153b0e8ce2155fd1285b33",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6f773060abe355d05e38b18585095773b9cc3717cf37b5f1174608bdf32c398e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6fc45082da4fa2cafbf4918df6f01207ed5aa8e35d2cbdb049131c624ee41850",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_6fc65da1cd711181ed8dced6900f5c6b1d7bc4fd9f309abe69ff0a84043bacd2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7093f5392397fed40196fbfc7ac50d08383b72d560005a784fe0d2cdf5fbfc62",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_709be417db7de42fb084c9bac3990a9aa5ebcb9c695a32fcb1390558695486b7",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_70c82d32de87f0fe86af6919d1488d2396a4a5b74fc6c5d8492cebd1af3bb610",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7169c79c56e0e1dc8cda9ef981f30c42c8fc338b587af6633cf5ef0bb1739fe9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_71ff83395f5325f8017a8f52feb17ed76fbf8dad7f3fa19f54e8494ae10c1ee7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7323a7d2be9f26e5926f042f464f863debdc0636af84f97704b400bb978cc1cd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7333eb5119c0e3a70f4db6b475f6ed93f390eea33883c0b0d6779eb813e7d11f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_735337772de030d84cb9c8507e483777904be8c84f810f7b13d66f59ec0e3285",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_73784629ac084ebbed0d42fcbb741060477859cb382a788884920c068ca0d26b",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_74c09e087f72da91f58c04c9d3f986819d718d13c202be5d4566c90dd91931b8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_757e33220fd7de5422e90377d51b033cd05a7c22249881cd362dcb25aa94c36a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_75bf259d6ba7da8599ca9a6441d693be23ed0862a7f1f7c43b45a5975e4792ec",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_75c7d5b5c89fb8de6e84c0b3ab4938189dbe8311a4d84b9a2829d3fe59d00bb2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_767371dd18db3dd59c7bb58af0843b9e9d406264ed4a692ee131583a0c057fa4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_76d4960a710888c8ea227799cf7bbcede6c6adcaedba18260ce3722d725b999b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7701086d856e49430e4a527e1b18edac8251a35372163c944cede1414f50f6e8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_770d9e02ade27402253e1e0ca87fd566a92490fffffb74c12a8e03e1f06b6415",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_772f5e8bc504e56a577ac8eb3a0df9d77cc50a4e802bfbba997d77063eb3cd55",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7746495a500b1a022f55072bc1bfbab091abbb2193801874cc20ea9cf874fca6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_774a948591223eb8cb22bb55b70445dd63179fa927a334b0c78710dfabd3c359",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7755271136c02a9e4e6cedaa775b0a091934a8f869cffdacdee8191faa8885dd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_776a817f3639a963fc268c5349d67f4c34b09e7408a0ce92d1766abcc6e0af8d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_777c25fc0a61d2bc4d75f1feb4364152cf94720b668fd927689c921420814bad",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_78eb8a7449bd4d72639da2a05355a055e0e7a58c68a9e2e450ce468fc11d2a52",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_799ac6971531355d1b3fb85723100b7d3172bb61893c9a64c7db25c1fc9a022a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_79d306c99badff91443b70b700db1232e01266f34af9042414489559764a386d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_79e283215584919f50d61fa6f80dcad8428231f9a9879d2857af304a69db07b7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "B_DRAFT_UNVERIFIED",
+      "chain_id": "chain_7a3fa32d271f28195ffaaa4a46fff0d8f36aa2d3fd45e2bbe0057b8b73e112ba",
+      "primary_reason": null,
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7a699b00bf3330806d29edbc8c9bb4cb5db1bdf091e3ca57c9037a7eca318b0a",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7a7cc5f9715d0e1df7b16693eabb02c56d08702a7b9294bbef298d62d9be7b85",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7a8461f79792815dd036f71ec88be8384759803a7a09582015d5dcc978bb7320",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7a872b1a190e41209f1cb240d3b347e75bd3a2e9700428875ca2fc6481b06fac",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7a8b1b91ab8ca1d3be0c40b5021890b8a4123f0600b35f59ab410adbde294a1b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7ac7ec34134b15addd6da337832b5e5f235859f4df05e0a0f5814bda13d55626",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7b91007e3bc34f5bb7d820784ba56b8bb4017b27e1ccb1fe48662f446c347b0d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7bf5ed9458abacc05462ede41db2810d0753b54c82b300d02f6a974190ba2fc8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7c23d2a2ebbcbf2c0ea11512b3eedbb39d044a1ee66ab05ddf556507b180c628",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7c9c37a44341507ab3f6da643793d66fde9c400cc2e1453944fb91167f6c4a84",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7cfeaa3e427adf4707f73d08c362b73a6c6aa1d271266af15973e05d55142f7f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7d1f5ed21d059656145995d9d91325bcc0a7992bdfb53b6367b76d14c587dfce",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7d3a638a12b70d8ea94d0dd8a08e47b20bde4dc73de9671b9a6098bca6cb11d2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7d63bc5bdb6aea2ca5f8042cac271d65278d8b0b54031c586dd920c6071d8054",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7d83fc1754180bbe87cc62fab91f37f49a220f23d1030202028bda2bfd4e0154",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7dd71bbc6600647a9fce02b71c3b4bd0ddd36bbf3bc25b97e029ff05564a96ac",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7ddcbc97f721ea7cd39a276b101aaec5ce6e67c7c25ebc3c171bee3c9ecd61e9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7e48f33d27a908c169c957a2515fe8b3e4b9a4c1dd37c1b0d7fca5bd8924934e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7eab4f9dfecfe3b7a37058cf656a85ac02ce65af89785c89bfa31fd1b104f9f5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7ec42a0ebe864cf592bc1cd779dd04318a57fabc1568d7589f507917616c2d4d",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7ee5be3f5478dd3b8a9c0ff9e457a7bfe5c28b001d2e96dddfd0733f45cd7781",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7f35a33f1e604bf2da4a0e40835409bb229eb9d31c65e2bcfaac2978c129ca6a",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7fcd036fd47cb6434494ddf34a7da1186c317675780794f05db5139518606228",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7fd558134c3568845d4037286340bc8666a2c56d3c23ef83aa2a27b68e71e2e0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7fe7db222a76c16913af158269c86e8297a43376d9d27c5b3d86ce62aa6a9570",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_7feb02f9fcbc7c34347e42849625bfeb0aeab05b5e4db22acd0f184abc05cf61",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_802354bdc1b437e44748f6e0057547478ab600f23acaf8de68012dadea9ce887",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_80a64523a4fd48f8bece3c65fc9d746499d3566e9cc5d9fc2b7e20ae620a6773",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_81350e067b4d16b600f5bfd516b0dd849f01155dd4ad89dc5467c86455f07fb1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_81ae69f6532ccdf03a6f11a1e8c1d3f5caa6c74faa72def59197cebb544c58fa",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_81c49e5f0f6ebf61eafd63e35d1033a11f596a5c4947273683cb6ac8dedd311c",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8247f91459c368573cec1fd9233cbe6a394944b2703333b7549ce7f44947ceec",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8264300399666abf034a53b9ec5ad0e67e238722e94e1e4148553aaee540312a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_82ece98e2efb6039469ac227cf88f8cf0064ef0730d1ae05a04b5a3e5d7d1a57",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_831cd539855e5b509c1df1aea5ebd9f951d071656748815d1646e0266af0c072",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_83261a5d7382dd96a77650004c67c42a5ca259eae003059bbc761c023e6924e0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_837b67df83b3d212544497c09b48a068dd6c531caf311811fd405cee39007d45",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_83c3038bb893035081fe9b3075976ec8b147813bf0a92445715cd8af80c909f6",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8462fe4b645a28d20725677b1319968322d6c2706bb5845d251fe4586827d01d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_846c0cef99257a3a46d0e1d79ff14790bf7ac67547d3ff5c3ce36270a457ba78",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_846c6edb662de20b00e4ffdb89dde8520981c94e981c1b75f924526e358fb700",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_84f5e48ca0cf13d221b1e2738d61b692c5ae8a6f73db37d29346b5f0f298ff09",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_85115572638ae1634b0b8dabb0eecde3a31d6219e51a8eb0bbed5bf54dea1ac8",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8565f91f6d6fa5bec5f0c20423330cb41bfd3462e29543945ff43913effdc789",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8566d3087762f03741ad134440b4461f58c2b851b041f38edb83c5aca7aa0091",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_85829f26efe3211f520ca6c100fdb712e3bf9d5038d0898f84ae97b93bdf70ee",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8589f6d55f35dccba6cd753c37f1269954d62a264d5da50e6a20927439f1cbba",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_859ba50942574fd67bec7d6e2842494055f255519a3b483981863a4a51d20174",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8653568a8a9ae0574d862a08b2127874041be5f50ade79679bd69716ed0caa79",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8668db77ffc14b3f5791dfea0326c2274c2621170930a58fe040de8228e43619",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_876ce1544685e89b25a713e9257d10cf10f4088f2b3c08459167be85f1cfc32a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8838b9bd13438f3a6a40eaef98cd2d34a7d7234c44bd86c9b57ae4911b8bcfe4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_88b8bc164c8185724dc1368b11510a04f47bb180ad0729bd195e8f55e221828f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_89290e881dcd00ad3df661b149a0c7b28d2ade57328bd5553f4d155021141e3a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_89d935a7c22539247c6ed9730dfa92196c8779b4c39fea6c13be80fcae41e718",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8a0b0a48bff8f5bae4dc7e74ea786cdba239b36b2645640903b8144ae37ba323",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8a3ef3bd2096164306503bf88b7f7205664b8b2c678595b85d6d28180f645829",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8ab3fa222da18d6a73ced4f269e02a8beb745e8679c69cff09a92f79463c715d",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8afef26ef548ab4d1fc1ee327c629c643a9bbbb2143cbf50187881ec2de5fe56",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8bac10edfb5378227a1e1ebc9134b66f1e3af5d159bcbe18f986aa9df3bb355c",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8c0f4d05d459f74156dc56839de7d7eabf0d633ef0f9589eec63c53f8636a04f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8c37e677d114a88d518018af38d85bea7999d6bb483e0aaa3bb7203796c293dd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8cbef0cb38f40ad725b35dd9c50e6f78ad12cdcb35b33e9f48d3c43a65f10c4f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8d054a71109208880b9ce8eb7525aa6ccba40abfb8708bfefdd25140aa97593f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8d3db14c6f0a402b3ee3942c4d07e21a027ad0f07a5934b963cb9079e7d60834",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8dd0aabaca37a4bdbcee3b74da8e316742420c8100288a39482eac7e8feed8c0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8e0684a2749bbb1b24b80500f375af39c0b1d477ba5762888ec710f28f4a9279",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8e22d9e64ed9e12ea23828fb54c593ca8c1106b5a9abc47b0ad370a2ead8193f",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8e32676334585cb924cc9f89690d310ccaacd7820cb78a6873c55ae82dc3fbca",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8e41077ff9b2c3422d27d6aa76680717efc9930075e5142fdbd05d1f5ba7a635",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8ecc04585d634b883c870556b5697d40623b8efb94adfdf36c79db668358cbeb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8f2080743ce2eaa31f394200ffbdf1951a946a8db86a7ad6c753cd9f718554fa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8f46ab9950543564f5aaaf7a2f8172e4f296ba6dffcdf026c7d112cbc827ae96",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8f752327637ce36b8a1b41114d7595c96b9ee5a6179900b490fa4e9adfc1bdc5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_8ffffb8364c53368c140e4b3191195f8e1fa8be7c6575a9494887dc70b9b5307",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_902141838bbc39f6a18d2d011d673d50ccfb2adb72ab8cda4e6e4823cca00a94",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_906d540c30cf71c4929f2528b03e087e74744353f7703570374de99028662979",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_91619d8b92edc9d3ad1049e8b29dfdafa5149336481fe58d0e43a748ef20bf3f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_916d2c635628b6acfbab2b1bac87d7ea2019d5b71ba81d76788835b38666505e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_917531807393575e07dd791e6a581d20ed5948310ae30a2f90c78e43191500f1",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_918ede224b152a7029a4d05d11822a22ee45563e2951be1805e93d0f97da03b2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9217392c936fc47e38a25709a2a431c7beaa84dabe9f7b557cd9e1a0765df9a4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_921c4d2a889861431d26cda470201b76230bb994a0dc91132352e01e1b679ba4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_922572e471d7bb85c2381d598d2ca6e7bff20912208b225b8a10f5cff9e80c18",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_928fdf7561df76908f95ca49f2717a8e26a308b809d6a9dfb7e25f90478e2d15",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_929e125d58ce6c8186c370e17241a739ba995a940d656027e32beb0c44702e24",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_930ac27d620793d6792a6fbeeb6ea274d6a313e91e5a98dae7d1cc59607ddf51",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_93283efc34f7fc4ad4d0495c4401390e10f6c48697794b6c3391c970b1b1e1b2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_93a5baef0ea7de6d4b4d6279366026cd697ad66befb0065e81ac3fa2c6e785cb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_93af5c37fe8085a237ff745a66c9ce212d11621b54f38cfebdddf53da47affe2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_94090ff44596e66689253b3ae30a6e8fce3ad6f7cc9087950961b85378f7a9dc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9416072730d7f2d53006f64a99f30a6435d294b7f6d3be732a25ecd718c98df4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_945f8b7592ede6252cf606926b9b3c193f7066ee025b6b3daa0608f15f8ac5fb",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_946f01fb7e3862ff08168a1673008918ea988980b5645c64c128250a16603fbb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_949863ae825d7c9b26f7e323536e5c8d66b08310c4d12f2cd3af120b209333f0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_949a54fdcf6ae8d807feb2eeb61901b7b9b1cac523eca0eccdbdcfc1fae9104c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_94ad743fea9997ef5469c70995ba89a09ea9dc31e93bee6e19307ec276d353b1",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_94bb7a2d32416da414a138931aeea6acaf2242e049b7add8e7fdb79e26688e40",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_959df9afb13f59186ff477923bad68487cf4e3073697e0a40dc4fcd5197ca857",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_95f5c656b3ced4bd5942f737f4a3842e17c7e345f1a9cd73bed0d53be724ade4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_96366c27ce951a445e8785a3e64292c20a4f5f7c21a928926d8fc3783401f75f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_964b36b7b557cb435103447cd7e0e55bb85f3c7eca3d7981a42e6c96eca52048",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_96755b10488b4aa163adb4e97ce59ecf0297a8e4ad1bc8e1dd95f0004f4a65c3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_96b6320b45442f2b2585bc33ebdb1eefb6c69d0f607e5fbe0296f316706c3bd4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_96d1a9458e6be272726d23713128e1291c8dfb9c7e1d54980819bffb90646db2",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_96e7505134f43c99c7c0a91ced3954d5ab1ad5eb5260b3e263c0fb6890d14c98",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_96f3373b934b0ef4ee0576ec3efb29d7c60a0538c21c10fa2f04acae84421e21",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_97466a40ff31fb75ca7a7b54e2f7266c0a33e900f309f3dbea701b92cb598739",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_982525984cc81dd39f3f078f3c8c216d5491aa1f1a6b883b86d97dfe19b5e787",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9844b89a69c34cfe1ec1134edfed680541ab765b5bf90393cc6ed90b01fb2ff3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9870e7da6a182805a3efd369f577479a92326df072020618f64f6a9db6a668aa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_989e86713f112ec28abafef39dedd58958f800888088c4c79c27b7836e329b5b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_98a3441e87ed24fa4bfcaed1c08377d22d0c4541dbf7e591a911b00b2688152e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_99104d573d61f30fa277b5f67560cb8a597e4cedfe2b08907e7fcdd5e24d3799",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_99c0336cde920c745da7302533c1ee14476282f982652c01c3969dc882028e94",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_99eadd5aa911f531113e9f0f8f5c66cf57541405ed62cbf4a8f4307757416af9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_99ec56c4e1432d5e00e692ee63facf5a143732a43102eeedd6e09179c2794b8b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_99f11cd6d93c069b298c48e5bac801aa28569f27c2c213248bac49dfffbaa304",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9acae87cd83a7b6f14d6379c97b41557d54293bb6bb89311b01e939f0025441a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9b8620b7c471467aaaf8b3745566cc97d738edfadacee7d9fb7e4945e22031f9",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9ba95c0911f92a69b49535f1817483a0c2ea837b850724763fe6e08ac7fec379",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9c970d90cec13b4a05acf94adae8734a94ef6adfdf68c4b015f3f6c705bf149c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9d088d146cf9c11b05914a4ae11feac5db5c172f87aa27133f360d93583a1b0e",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9e1d16f864c027663b29ea81b0d61f9a7faf8741a566e0011b1154424af79207",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9ea386bf6b76cdb138df9b3be40fc6d59652d2c0b9934eb6103dc20ff0a12b5e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9ead7e370eae73901be3fe8856ccb2132efb466916adfaaa01c07f5536a67f00",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9ef2bac18bcc198725a4f0d1ad88315a2883de5d2c6c35d481594db27c2ed16f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9f83566ef044b85ffd45c0da0fff501574415afa7b5c32f0e4327c02c05e6122",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9f9d98c7dcbd77c4ca7d28964cf2a6bf65d191218fdf0d9a63826a50e2a4b16a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_9ff96c858d0a37af46a1ec0a51b0e4d37e4015ec7b212878448afdab3294f020",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a0346094fd7b0a48124b269f5d90d6290043c35f0c9ae1ff7763889706d3ddc0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a11c9baf73764bb3a1a8f6cb19f4bbce194f49c237ab01bf7f64909f09b60fd8",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a2bd0c987e8da557b2a2fb6c26d6f3d62c2418e6ac86a48d79c32d629b27f5d5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a310547e1f258bb8a65702d501311274b48eebaa063ea03250d154d5cb7cc7d9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a3387ba3363231b3b3d010b41aea8673c681681106b0aa39366d02bc49d1c483",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a39ad58cb7c3d6d90ce080322dfcf77121beba602f352173b11392701c91f3aa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a3bca0444bffb2f18b6b2ca7370984f3329498d663682dd35d0a8487479426ff",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a42b24f6cf95b043dc99cfa7fa744c78e236aca0a9822e4eebbffc1e6a8b3e07",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a4e680654ccffd3d48359ff9dd9ccc5f0470a08b7bee8d032ef470084e92f241",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a559b6a0d8211cd2913796042deba9235c24da6aa6df350c0020e54c44ff2225",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a55cc053103cfeae2178256a50ed317b132764e73f17686cccbd83c491fcfb32",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a613023681458440e89a448d973677beea2d82a1ce4d83c843ac85c33b3dbba0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a72dc56e680dc105072b7764b517b2723d5fdeb525ef412dae4d21b128c3e6a6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a76037462eacd54af1079441d73e7579f039537ccfebc52b48882993ce52c65b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a803e223731d437e374368dd8121cea1c5a658670cc78c22e16c8253453fd33f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a90532466ee1c1a6fa417002051c48f7b9639b296f7fc3f6d4c3392c2d07cca2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a909d7ce9e1931f10029a38b2673b600c79b69561f6572fd7fc71e4c9af60a89",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a920ec8c020bac5d8af140834ed940b17453f1f65aba02e232d2c791bb54ab31",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a9bf2dfc9d1ac008752e43a91d1f2cd7a72e91db197d17eef9d8b2ede7bc0cd8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_a9c98e8d857323f9bcc518313790ce0761bc7f0c46d4e6463a6ef417d754a224",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aa142e7d23f926ba3a554126bb98422245acdd706075d5acd2804254be3aab2c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aa1f0f4a20e5db58089e5933777180724579b187b3fcd4c7fc1f81cbc8ff0407",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aa46f8312f976579041bd9cad03eeb50b6d6827580e5f489b0bb7605871d9fe6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aa4f984512b8791b3867bd9748c2bf6fd794e88a2ba5725d3ad45d5e88dc16a2",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aa613e4e5d216bc5da29b31f3d79acdcb2e697f64c3a3e0a3432ecdfe909c044",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aa911c653986695ed8d0f0d5ef90774ea9be10baa490c739dab9b3d56f432093",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aaba86b03c9e6564003d74177192d909a536c5b42da0f524839dbc9e2521cb5a",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aabd751e3462165c9993ab1896191544e857bd5f883c48c59afea80b23bf567b",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aaea67ac04c15cab4c0bd13bc2bf710c9e5ec099a92b75493c68f2996a35e075",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aaf911e2644f715eb672d27ee9865f1b7e563285d1ca32454200ec3b76bb98d1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ab759a58253061d943bc6bb11040bdde54058681baa51025dfa885460da65df4",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_abb65504a94954191995849555008a5902bb23246fc2bdd676bcdb405ba5fd40",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_abf2792785e6a921d18494ff15bf49530e74f979f8799d5b73019773d882fdac",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_abfa418fd0a62899cfb20d9c2507bfd66340e804735f0eeffec3aa8f85f55483",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ac665525a0e6933c8d13fe6062d78beec3fbc32c99711c1d8823d226a9ab6027",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ad1b6bc9123f9b8db17a2e0edb8e6d0daca8d72a123235320be7ae38b90d0843",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ad89d3b7fffc7203495b36dbe194420ffb414f628f53bb38f92b01bcf4ddd025",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_adb5caef336cf9fd9f05894c43fc6ba37f8cff5e23875e726fd43fd9a9bf496d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ade42b907dc8766a6c65dc24cfd940c705cd48a70d9dd13d2ffcc2160281ef98",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ae0c9e67328fadd1ca953f7dc7889749649b2f89b2ff0d3f3532bb40ce609e43",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_aec15d9415802d53628827908ee549f1bcef08d785d27a16763aab0dfe90eee2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_af02e5e434afb06edbc9897b59293afc7546edf3cbe22e977c96d57bd2b62831",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_af285226ed4f8e4441e839377eb5fc15f1c3110264bbb592f444d1dbe84c2b6f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_af372065cb79b7cee5954286c3a81f08484a0e3e3e4419163d5ad73c6b67fed8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_af626a860c627887f5a4df333939c5762aa35ddbe9eb8ea44cd3f4d2871a0a43",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_afb278088945cfe74e6b22e6410f77e4a50fdb733b373ac20f702510c560ec22",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_afff634795f744e05fe5c10a0402c2e9dd41c428b7ca38c2e62f2dd2d13b4b27",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b061e813adeb1fb666f9fdb36e6f8993f0fde3adc6e2d89877fde0f8af2c7c1b",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b0ce223197dc36aad50cbb5074f56e7fedf89e6b32ca311f523ca054c7896178",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b146e290488d2e2655e6568eb5518616a1c107d686e191d51e47c60d925bdbe5",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b1887c0b66d8ffd011371f7aa8395aa3f7b27ed9243b91e01d90534f6c597e56",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b1efaf5d692c22394ff607c5e44db031745ac0c808af82e7e0eea648a27bcd2a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b25b184f7b6f3b7a83dcc0552aaa3d1afa609719cfdcff504a25461a35881621",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b272d141052b3482ac8b20381c06774876249fb64c1147d7c5b3ff4794a1b49c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b2a2871d5d07083d2bf6bd2a8dd42a00a0ed69d7f4680fe06662dc6a6122113a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b362bf762782490481e55301cb54b96c4ddadc356332e857bb95d472abf3e2e0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b3c675dd7f1d7fa611eeaaa4d129dbb9ee308f08ef298162d2055e36525f5179",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b3e913c373f885051e5b8c28461bc95eb32c21e1d51499d369cd808baabcee6e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b419e2e2dbd115751461148d2b6fd618967010ba475d82d8f7b38ad852afabe1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b4347fe8cb84bf092dbaaf08915b489147a82958c744c97479d9196fee9446de",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b49dc151cacc34ede3881f387c12f3616bc1bc38e3af6774c0775032866e44be",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b50e601b3899f2ea331ee5896cc31bfd3905654ee4efc588be4f8d6b4d8edf5d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b5257a76f0a751d6369686542f16033f230af75f187211c18ab8137bbbb8447e",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b58625fcbc9f1782c7c926326c6cb10ea687efc367c9a41822349a1de89a1282",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b5dcf4eb8ee28a4e0afc9aafc58bb2faf6af951d8d77777f91d20411125a97a5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b63430d687eebb0560308a47d5a5f4d0d70820361c4bdc654f1a8ad9838c70a4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b6dad3755ed0f390148fc4e7056a8843c24879da82053f9b3f5f1367449e13a7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b709381737ffbe2ec2ec395d1f973150652bf5dce41e836b7fde46bf693c087b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b741a65b0c47c132ef8e733aa022c2bc413b56a283d94f64bbf52ea4772cc1fa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b75ae7aa9161b042c642a25f86e68b4a66296ef15306e5403f06190e90ac9cff",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b7ac79b503da424c4c28e049a093f1ff56f2aee4e1f49b8b3063e3effc6e717f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b7c9978fc2141855d4547cf81e32439d6e7d60a212fc7e267b0344f81b684ddd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_b8babf54bf4a7621a019b140f121b51a1228975ed3bc36f4c10db6398bbbeb67",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ba0215f6695cdf7005847c3bf44991189737433bc248d95a3f06c03cf91b2417",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ba35d4e8a4884167eaab6d117f6188a1ac204da1ca10dce33298ff9e2ff36f56",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ba5f5e14e2e4b37aefc53de0efc3e74247ff4bc4dbd2cccf613cbd3bc9968a07",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ba745aff3a0b3469cb999cfeb581b0f3c7b6e6ea7c337ce740115f12e6180af5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ba89cebff1c4e081989966dfd35520d716460f9433271a073facd091ccc11060",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bb78985cdd83b809817b8bc368f07e5b6ba30b8913bf0c9a96eea98010e8c121",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bbc75429565fa8299201fc487c8abc37887e6ec65b5e3e096cd256e35d1234e7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bbf4d78851712d4b10e9232085499ee51dff3918095aee3ba1df034680e99192",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bc3c3eb6e6ba79a9dac025c8b8e708a5ab36252320a5327db9f795aa6c385051",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bce38cace299580c465063c1aaad507980e74e2dce3bd676f5da59a119738de1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bd40590045eeac5ed6fdd0f41e0b5cbee0cf2d8bb6b5bb465d3ebdb0e054ae12",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bd63a339298c4316f181a41f088e276007ef1caa9a8931c5d76bed98b0044cb2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bda87497d86859cbef976326201f7346a8a25f39956c7ae0c868e267e812a3e5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_be85d60c0b38d2297c230233d8c3bdbe4573830554eb3471bfae7bef9884c9af",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_be8d54dd92fecf4a053db599d85abc21a1935a65574129790cf594eb7fd18073",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_be98c4c0e0763ba737a7866b0f53ec69f25f2ee0eaf2bd1f5a5dc466d260cce4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bef3ba230374d5331f2fbd7a983479a376576325ef2bd7bd5f3167e9a06f2ea0",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bf590ef98ace86dfd0aec065fa0868609ce21e5450957a11137bb64d5650dd7b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_bffccb644aa54ad50fbf19ae28c529b0896dd89fc3139ea8191ea94bd0cd838a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c06e51a6810c9cb951eddffe520c6277ec03b7574c99175b7b13eef38a144499",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c1d085b67451b64326d1ad9a93d8a60c19444aca0a0947f8e96a244d1ac0737b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c2152ef155acfd06353fce97fa5f436c89d298c8c6ef0715dde310c5ea91a088",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c291b1b1fae79538344babbfdb40f396746ee8216d65ee19e4cb64801b4875a5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c296016bac5bbc558b60f174358197e1e4d1fcb02fa33afd1e831717ec20c19c",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c2e0ccaacc8e8ecd506fe6a744de0704832f270d82df7acbb632c4842075de17",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c3b444b59b86c5b6c64d16749f66c964f628523d3aa919ac933d0cff8c3611fa",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c430423c23b49b17fcaacfb5aa6c3d79c81a8f7fd15ff867a279113ea684cae3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c4640e0a5369fa54464f8995277af5093c1e4098d65bfbfc47a7a8b38b0bd790",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c4768fbea098c91059765961387ae3106d1e983ee573118875e04e3039c3b6d3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c4d44d044bcc0fdc87c07df038b0a812e689fabb0f02d053410af9066c2daf54",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c5331baf40f747578c12735d99293548402eb72b9c861f97e6bd376574259228",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c5cd57f28498afa1f6dfa1e769734a56bccddd4792830277f0e3b50441ce93c6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c5da18bc12f002d304c250453260155fdddaa092ce58a10c318417dbed24aeed",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c6091a1762918db1e35cbbc5db1fec38cfe14ca02ae72be4a1fe6da71885b116",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c6258791bd26903e3ac5633337eefc8ef1d5873dd82cb492721abb96f7d63f1e",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c69c3fd69843168716b32e6c617fe7a7e615826e17512cea6501a96b762ffa00",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c7ec0f05bfd93a8de6dbcd2a1a226bf673c64b699877808149da5ee15168c89c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c7ec54735a567ff93614c5427470b253910ae24132119a7a0384ac8edb36fe2d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c8639cd3ab9ec44dafd05bc3dbab72a7fb2ba90fd1b86ab4fb39bc2d7b950c52",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c8e59ae4fca2539fcbe1de43324a1f6a948b5a4ab2a89b9d83aa0f87862641a6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c9048a9aeba035b1376915548901cd6e64ecffb00d03d7d6f937472fd853ee87",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c9331aebb111bf9e181504481c2f9137acf68da030d1d5e890cec230803140f7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c98ee47da28378ab85ae3049277a5f4f4d67751edede06c8be0ab2de8c77200a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c99ad581d62676392ac64297c3cefee7a37d9ca84eb73d29180a7d622f720388",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_c9ab876acc210a1d9747af1396bdaf76cbb77d99d86710dc573d6a17404a353c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ca1d31dbbbd5dd6b051d5f9df4727ef94894b806ed7199671f8743f45f5e79d0",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ca57d060c6117bdd146c6dfa61e8f907a095f02b3a5d6a0cb783d251f692df20",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ca6d5caf825cbab5b2ab7ff38c7be94bcf85d014790a62441de515d1bbb27df4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cb2e7ef8b1b0953cbea1d976071a4025c816b10880294de9320437d90ba92f13",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cb7bc139cfbcea260a4f8076f495d7991c4b7f81e35782df957c5931766bd81f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cc82496e37395960abd00ed9aa3fdc9a8b398c1a07ba6c49a573f00db20c237c",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ccb983258872d98f9a0c7501cd461cd19a4b8f31fcd5e304e76babd3735a22b1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cce948c174e21c855bf0fb42e13bf1a6927a363ca72517802c0f368194f86114",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ccf64212ec4d3a149a8fbd074bb107f08b0c52e21263a4b35dc4cdc9daa62680",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cd115f10bd0f68b1140a0c7e3451ef954c9c8fe4c76d74d9bc442c52964034d8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cda44e5deb1679b2224cb998cac81308b5fc1b5490958b9d629aa4d24a118037",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cdae2744eec982d7f319470f1813c38fd00644457a344d4f59a95ddbf9be33bd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cdcf478490ca85282455b158cd922d3aa4e7c68186290566d096e39c742d9c73",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ce2b0afbe24bdea85c188dc4baa44bdcfc8a8c32c360c304adc59180ddb38a5a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ced33b465259648148334d979e2c37c5b29f3186ce1bcba185edf4cb3c328997",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_cf6b7c41ed148bf94b7fc9b6a301a16f65bf4ad8e3f7d161c489edf5762e5109",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d00e396417eec88819925eb46f4df64c3f2e062040fc180545e88d95eef7677f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d013cb8b3f1e13742676aab05465dfc8ea9e4209696350e07c4a1290e59e2b4e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d025dc00d58c021fd3b74d0cff9da14ad9850bea928e1117937c74534299b8bb",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d0702673dd37ec33efb8ae5358e6e867197c490e233e2fd791adcab643d9f218",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d08cf03e80dabc7329ce7d10a6c748b8b78b6a3d75a104cb60916c8c0663d4b3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d0c5fbde62628f44eff56c4f0c1eb083e9b99fc61f6120f225c312f88c2074ca",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d0f526a3fbc7f2abde7ceff42670ef090f65722f5c94e3887ebff2a6cab00d7b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d12a92b9f266662ff49abbe6856abf94452122cf131b055b16f6cc29e082ce49",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d18101b88eba24853e101446ff0bb1410ec4ba161d8124ae736ec70614ada8e2",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d19cc91bd84e195a2efd8d36ff641427f1da09033e80cc11485c6189acc2b2c9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d1d36795932fc66ca948e3fbf86593628461c34a08c6317edcecb46ef82fe783",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d1d521a7842e4e86eb9bf5eedddb810db740d2d2f085a8487c89743f69ad96f0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d30666a60b131c38bd0d7085875cb766584ac066478f2270a35350e191c2a7bd",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d3473b7f3018a8ac850c9fbdef53db57a9b9addf72a345e5bf2cdf57e160d1b1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d34baea6624bb88cc708d7b15418c6d591244cfc7df6d0a21a74fbb0ddd9b3f0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d35d505e3a4acda29773f960850d62031126a98511e4a47d5786d761bb6fef42",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d361e2bdd61751b55a2dc5f54da2d2dc6c818459d211f4145f49c49302dc29fa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d3c7faf5b8ed3a65dfe245d6896950caad46a1ec752bc8c74b9e78d513668f15",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d3e2d155cdb586e39b4eb80d5e6a25075eeeb9a1af9de720cefbb83ea0d32d74",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d4a91b18a971876a74657b27a85cbfaf2c20073685cce31eddbbff14f1fbe7b8",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d4c18881ef2e898ccf90219769038e54397cf74ba22a109453e299fc87e6e3cc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d51035ec2523de4bf8eee3b693a9d5f68b7b2de9060a6179a9ea4cd1630c9760",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d5c903b07bca67b478974b52c2ce7fb2863161d0584993f3f686e4f11579af5a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d5dd780f825068d9be44803bb2ce991746a806cfad10aaa43d8ea1d1aab2a4ce",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d653c2f6d9291a077bd524a98d34da35aaeb47ce5665e7072d809b2f860fa3d4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d74ddda151ef10a676c702a2187b61845195f7af8783e2ba5a584b3f7fe33bdb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d758a1e30f3f19a925ca352095e0aeb031c7646a2f66296604107bfa52f6fd7b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d76f7d1782aaf4b1db0f2915af3972dd562652528c4b69a0fe273338c3cd981f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d7a2b25995d909622a206816f14217949da8d96caa8a53537123cc45fca24c25",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d7ac79b7db144e60c77869c049df796e3af3112b29b49c297c9b5513fb9109ad",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d7f0b95d8be5c92e45138aced3392294395d2eda43c546018f835bcbcb7df079",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d832fbd36fcfa3d47c67b89233de0cec839e922e7b88ce948e82913792d1f4b1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d8d460e465738be4a52785273a11993c5a88f7c9f0c95fa2da54e4eec75b4976",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d9d3167154602285869028bc4e8d427e1e445861279849c0d0af185ab8c3f73e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_d9f8aaf347d4f4e9045915dcc3e5fd029add3119f19377d1fe474d9721d25b7c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_da0953e3cad365cb6d6ccf17a9d309459c34f81864a9f27f1ff5cf51492f831b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_da4d45d0c0bdc3e0600b1722581db0013bf40bd873c2b834a354f837acbbfac5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_da9f9d6dfb8d22b2ab6c7f143e0738fd61707335f962981c60ab7fb67b6d6272",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_daf278eab4b742e8004a0793ed9a88c01c59630aa14c6dd006c5ced79ad66db2",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_db47b334936892338f3f9e2401f37d77e1c9a6598ff2791ae3fc271f2e7ab74d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_db840a7218d8066d520bbd5cee7b78acbe05ee5018a65bb8c3789db151612b9b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dc3c53cf6b5069f9607505506244c7a9e47a68646d4e69179ef84362ff9e378e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dc535c6be355d7bac83bebf487915ee224d2ecf657503dd7a508cb2c7bc708de",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dc58b738a973dba94e3974d5ddfa57b601cbbb355ba21285de8183dd851b4b22",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dcd375c405f11b48b5aab87429659cd929428ed024021c3d39dee5d78b49d347",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dd270a046d30f3ce43ea2d1d4652cf6a3e63e4ada9edde345183a6da760e8018",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dd8bc166390e9607811f6c00a4263d20f72146b55b1cfc6a204b16820848b0c1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ddcdf4f0ebba216767fbd134025ae5b74b8aa82d9994a4fc67dd09e797fce5b5",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dddfaf9de3ca50b9ccb7f8ec180ed9316088d5fc0f4c1608a16b6d69c299e1a9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_de8b61dd1e714c4ba3fd9228c4d084d89db58a5b4efc25d2275b23bc389a7ac9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dedd786ff10e7629fbbabf1f338bfe8c092de53dee4f1f99b92d1078f283416e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dfad73ce8b0c77e3dac5d66250eec7ba3004abb70a3e92ed59ffb6671254b5fa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_dfbd09b3b23974139bd02d96e5d58eab589bd2bf28f6c7d8ea74ab68b81bc9c0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e040989a527a23fec27dc2b99546489cb2c819df87161bc61ce7ad5652a3e8f3",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e050755e9ca3db1e72936208515da891eb6bc1d1780c08abcab03d1599715dbf",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e06c8a9e85c6f3356f4a62f0d400defcfb65bd2631a0ac5fb00ec4b3982e1472",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e07c819caaa45315e727ff0af16dbb9f1a32cdad439564e8b7f5f1769064f984",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e083daee683cd3c65dab3fcc5c066636ab74e425486372c4f2266c56ffd485fa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e1a408815c349d3e11f7d829bb6cd1ddd67ee4ef1004f3dee3ed5d9b03f7ef98",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e2a61fbddd518457d0967cdfce53b14db4aa15d8a43e4a961112cca0f47b5efa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e2a67629b7dcd98c0dbd1e6d54c2141fae8185c7dfbd0776228a74ef79f6b45f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e3c6ef1a4ffcbc61f9b564ad9c9fbb9d1aafe3003ae1d78c0e150546359b24ec",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e3e446743495426cd8ab99c85304309d0f4429fe0bdbc816ae24f1cfc47408eb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e4e894276caba655d19cb7d2ab293565c07f38364e170351cc23ea79958a5797",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e5117d298960b3e5015dccdbec5d50237e0eecd578ae80eb24b13fb90961c9ab",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e543b595e0f9465bba5bf76ff7838bfcc972224d301200fc615873e65915abdc",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e5c068b539eccf1ab0b4b7d97fa4894193eb5e0df3ec197e87a1a2322c5e53ab",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e5d70f7f262f91696b6f2ee0b34cd334b65c69c53925ae0daff43b948ed345fb",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e65092b70b8df68ab8d8fa81970108ed18b117982cbc86009b6d38631a0038b6",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e6869da70084f85fbe81dc6a9b81eed76317bdf809c7a558e0e5015854a11920",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e687187d00f4716d7972f5fa5e04015fce8e2b723ce91ab949fab8353accdf98",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e6a171d59f557718998ccb9916cfd7af9519f3d0d34d99bfc72b691a3954710d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e6dd65dc7e9bab3d8cc464972e4ec693540b323619535131cc40a98641c5eecf",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e70eb1ae45c1da85a483010334873c86136b6e9dc6026765ebbaff14ab2b91bc",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e7672e4924d4ad692e5621315f10e29e8bd3c5fa799dadadf61656fef4038fe4",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e7caf76bf7915dd064a901597959fe01aecda69199dd3a4aa172a49ba7792ce5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e7df9eeef1f9128984e938bb7f8d370b3a4dc20009a96403f40fca3c4713dff0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e8442003ec481d6466576d2bf5bc688e237df8968e5fb9d3fd1ec06bb2ea55a3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e84c4e6b1c12d92dc285116dd56efc0b651a0095b9c225ec3c650101fe0d6868",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e8b986057f99252fec4acbab7c549b6102cc59f71e2026b5b760fe1784c950ba",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e9087caf479826956810ebb8178521d0cd5b8e71e750265ecc16a8b3414d21c7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e9ab623c37d69af2e7dda47c718f87d5e04fcafbadf9cd519ff8e22178d3b837",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e9c802f3c0de7b24e2a13ed95abf8dbbac9d0f16dcb984c05c04d220de537ed6",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_e9e08f5231a14b814904a7c98830353fb09cc95454184d2af15c78dcc45eda8f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ea2f4e6d573783ff47c8583a6581b38b9047d22f0da55e6c6d9f76c32b1ee9f1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_eb214099358d2dc245ec1d50b746b9e1e284be2f0251a2bdbb8625808aedc4f7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ecd8de63a8daa53cb0dd02f48192d91f63b4ef7e6188dc565cf1222c1c18190a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_eceffe7a884ba4fb2452c7f7173685ff228a6772736f8fae3e6dc82b30e69c1e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ed00950298cb3cb50aed69285b2dc4116c964b5cfa60547a490a80b9fdb776ca",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_edaca4b1466a17bde6b85f007260e885332145c692fc05c3a70a4209b24a4303",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_edd4d575496c8084e9656c1deb925ec7e8f61179cee926de00b5ae1e6e07dfc3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_edef02bdcd4d27d256525c9bb440cdc9d6b4a40a3e13f4945397ca2e2cd27b46",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ee6e045ae33aa2050cee30a909b4ed33073b8985858d320c42f53b8cba4d5b3f",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ee8f46e49a56b322f37b38ad87aac804b6cf6f3b9ad652f24e922b38598a8e1c",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_eeca81c058e594db496ae87ffeb419f9a5c1f3b74523767992d5cb7a10201da3",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_eecb6729729bb1cdface4d669c37162690e6ef94e6a02c93b9043c6cb57bbdfe",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ef2da7cb67c9a443abac717da65951fed5287f28e265f334852398e6ea93ff72",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ef52cde868a248085ee8e6234b8f47f31bb366ab03b51c237b631d4304cc91e0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_efc333fc0d0da6089864d10a5988fe6dea1dcd165c010fec1c4ef9c6ac529ca6",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_efc91e4fbeefa03d987b3064eefbc5a079134116cbfa6510062ae4447f3db3e5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_efd0a2e5c1d23568760bac748cbdf1c073aeb55036922f30b53344968a843a05",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f010a1be1b23e4ffc3f66cae7de4c995b38ff2b466143f50e4176e026e5ab827",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f01888db7f7eaac33e77660b6c663ba4020744e5ba6f7e7c40f5929217f3f1aa",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f01b0e074e2453cc5c6a775b74cb219ccd45f2f2c4fceadcfcf2644d6f33835a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f05aee155553ef0cf31801545ca61c464578fbf96407ae89f2e4e903a495424a",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f096022b10a4c7c743b1a31a409a6d8dc8cc56e6380369de78a4440085d258d7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f0f3ba782bac0aaf5c87f7b64a9f82e1b0fecb773713accb17aa4b70db3e1858",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f10f46d86e128e3ffa667ed5da978642a4308ef45cc84f85f7f85f28e30b5d8a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f12e15b445853e5446c3a6cf6148f98ba10be8aa53e1c9c9a7cc2a94e17be118",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f19e67b823a9966234ecd3127a6c40975f175a3ff507f8e4bf15205ca1934ae9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f2cf2bc87c35f34a71a59b757623a04d639df9a2a7fbc2c8bf57ee3c473345e2",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f2ea5407dfed03b5d3e80d8a9e5484950d62d1c6ff7b2d6b1303cf4578e2a37e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f337646613b10b26b2e31837a62a851019ffa7719df1c3e1272e4c328f5c7656",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f3d6841336e0bcc8bbd40f8ff95a32c41b835673507bf34d8d00e640537aff77",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f428c9c1fa99eac2ab173a992f55d48227f62e914f37210e8c4a6f9f2e3d8965",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f498aee6ae9ac2bb479b408bfe802308d6828855b4e5a5b949de55eca4856e18",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f53f45a6ace2e2241b30a0c0bb88101d4a6be0929a0068dbd00b2d21eeb5122c",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f54ac720c7050c1d59db635251ea1e8e38c062a1177811d4fa85eeddc672b414",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f566c8127b4eb406167e54ddb23d0c1f05baf94e030e50bd96256a66be4958ce",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f56cf4d9643cbe564bd565d856e8b98706d14973c7a42b0605ee86bac2ae032d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f6558411e6d3c0a4139997c72e80ad73c1ac34ac568988a7a4cadb681d0d0cb5",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f6fce4b134c235828ed38df8c0c79383b643e8c3d60c4099152db1a7427a6d43",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f74ae81c5b7b093290e2d828af9c0257382de9e8c1d274f86e10b2a28e5824d0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f754efbd08878df04c2ec18eb2b56870cbd4ab41eaaf748a6fb39237bd1308c1",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f78e3f33aea2b4cb999538bee9d9e609972b0c4e3fdc0f1dedf94602e02fbe7f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f81f905d9f98371a31fd3c1f9f874debf9a4ba85d0358825d94729d2b0d4cb3d",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f860a434ca134ba7063c201e04556bbb4778a10bb19999e435145f23ee5abcef",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f886d16847a161f958e699654b325b94148bfec6f612e65092bc443f8d4fc27b",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_f8977c59ac2c8ae51a611efb1a0081c32633cc77f9259a0fed8935e272187325",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fa49363f1657af7f7b2615fa3b6b763bdeccbed0d3eb0cb16bafffe9150b3c47",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fa4f8e459346b756680d308747a9441469796ac5b10de4afa3eb05f53606d3ca",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fa92fc79edbbbc6e3971e7efac8c753f7856e8baa1e852168ac7287c8fe2aa91",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_faa912e5779a8a1b479cd57141dc4dacd90593279248887e6a63a88e4a69a54f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fb0427121b4d1e1ca2b87bcd31a4dd67ace23194dd3f15a9edc20c48adb7cbab",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fb75acb1ad0c42f78a6155edf1fde921eb4f2ef545f2d77c491e42e55dfd1889",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fba6be67497b7e13bba5676770beb8efd1876c77da1944b60e34e584cb92377f",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fbaf6d8178a4b30ca9cb774072af49883d12101528f572120724336118eb46ff",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fbca293ff535cf87e7f4d2eafe7843d1a168e4634b265b40234828bc2d7df6d5",
+      "primary_reason": "excessive_redundancy_pattern_cap",
+      "secondary_reasons": [
+        "INSUFFICIENT_OR_AMBIGUOUS_EVIDENCE",
+        "TEMPORAL_CONTEXT_UNKNOWN",
+        "ANSWER_UNIQUENESS_NOT_ESTABLISHED"
+      ]
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fbf3b0772e3c8a239ea08d828e1e6007a8a9b6fa732577405ddcb9695698cf19",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fc455533792203aa9967fc2536ba0e363ee0bff62ff6d6bf16e24fb5ae12d9c9",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fc65e8746a32886d45aa770b3f203e7b877df8ab860fd0853220c547858d16ec",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fd397586fdedfed371c05b2588e9c59b399ff77c9d5849e8531cfb7fde26a535",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fdd00bcdc8074acf17a11820aa7aa474ce30a6e1b66e6df34dd7576dbfc665a7",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fddff9cc84558913529793ca00141267fe145e3f996d174d1e9e1106723a45c0",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fdeb4508b45bf7f9647fdc016e1fe20b95524095f30a43361752fd4444121959",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ff04f14dceccd54d908bbd31a726cbce1bb474c5c58cad848844a1a6d881a65c",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ff3a4da77b71224fff884c55131f14685095c11b081be526f351f46e3f61df64",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ff68b77f96e8019817d0e521de67e5efd13acfe3017a7a5082599705a1ddb41a",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_ffb3822f8c051cfd35f252c14020986538b8b12a94cae62602269d261c1884af",
+      "primary_reason": "structural_shortcut",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "chain_fff735536153dda1c310857049ab6f9a7429719a5dc13876ee11e362e2ab9c3e",
+      "primary_reason": "unsupported_composition_or_template",
+      "secondary_reasons": []
+    },
+    {
+      "category": "A_NOT_SELECTED",
+      "chain_id": "sourcechain_22ce6b788d4b96535425dc2c64e5db7691f9c15ba892f4a44126b80315de0f69",
+      "primary_reason": "known_contradiction",
+      "secondary_reasons": [
+        "Ministry birthplace and existing Wikidata/Wikipedia candidate differ; human adjudication required."
+      ]
+    }
+  ],
+  "primary_reason_counts": {
+    "excessive_redundancy_pattern_cap": 35,
+    "known_contradiction": 38,
+    "structural_shortcut": 103,
+    "unsupported_composition_or_template": 611
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "administrative_only": 1235,
+  "human_verified": 0,
+  "invalid_references": 0,
+  "loaded": 1423,
+  "multiple_observed_answers": 915,
+  "pattern_count": 77,
+  "qa_eligible": 0,
+  "semantic": {
+    "SEMANTICALLY_AMBIGUOUS": 1421,
+    "SEMANTICALLY_PLAUSIBLE": 2
+  },
+  "source_evidence_statuses": {
+    "unverified": 4216
+  },
+  "structural_shortcuts": 121,
+  "temporal": {
+    "NOT_REQUIRED": 6,
+    "UNKNOWN": 1417
+  },
+  "valid_references": 1423
+}

@@ -1,0 +1,1 @@
+{"username": "NHHP", "responses": [{"batchcomplete": true, "limits": {"logevents": 500}, "query": {"logevents": [{"ns": 2, "title": "Thành viên:NHHP", "params": {"oldgroups": [], "newgroups": ["extendedconfirmed"], "oldmetadata": [], "newmetadata": [{"group": "extendedconfirmed", "expiry": "infinity"}]}, "timestamp": "2025-01-16T05:19:22Z"}]}}], "complete": true, "error": null}

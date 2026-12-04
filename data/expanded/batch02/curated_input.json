@@ -1,0 +1,247 @@
+[
+  {
+    "batch": 1,
+    "domain": "văn học – sân khấu",
+    "subject": "Lý Thánh Tông tuyển hiền",
+    "middle": "Bài ca giữ nước",
+    "answer": "3 vở",
+    "relations": [
+      "SOURCE_IN_COLLECTION",
+      "SOURCE_COLLECTION_COUNT"
+    ],
+    "question": "Vở chèo Lý Thánh Tông tuyển hiền thuộc bộ chèo gồm bao nhiêu vở?",
+    "subquestions": [
+      "Vở chèo Lý Thánh Tông tuyển hiền thuộc bộ chèo nào?",
+      "Bài ca giữ nước gồm bao nhiêu vở?"
+    ],
+    "source_url": "https://baotangvanhoc.vn/giai-thuong-ho-chi-minh/dot-1/nha-viet-kich-tao-mat-1930-1993/",
+    "excerpt1": "Bộ ba vở chèo Bài ca giữ nước: gồm các vở: Lý Thánh Tông tuyển hiền",
+    "excerpt2": "Bộ ba vở chèo Bài ca giữ nước",
+    "locations": [
+      "Mục Tác phẩm, L80",
+      "Mục Tác phẩm, L80"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_01.txt",
+    "quality_status": "REVISE",
+    "reason": "Một câu nguồn chứa cả hai fact và đáp án; cần kiểm tra tính cần thiết của hop trung gian.",
+    "warnings": [
+      "SINGLE_PASSAGE_ANSWER"
+    ],
+    "temporal_status": "SOURCE_CONTEXT_1979_1985"
+  },
+  {
+    "batch": 2,
+    "domain": "lịch sử",
+    "subject": "Long Chương Thiên Tự",
+    "middle": "Lý Thánh Tông",
+    "answer": "Lý Nhật Tôn",
+    "relations": [
+      "SOURCE_ERA_RULER",
+      "SOURCE_PERSONAL_NAME"
+    ],
+    "question": "Vị vua dùng niên hiệu Long Chương Thiên Tự có tên thật là gì?",
+    "subquestions": [
+      "Niên hiệu Long Chương Thiên Tự được gắn với vị vua nào?",
+      "Lý Thánh Tông có tên thật là gì?"
+    ],
+    "source_url": "https://baotanglichsu.vn/VI/Articles/3096/15428/nien-hieu-cua-vua-trieu-ly-mang-y-nghia-gi.html",
+    "excerpt1": "Lý Thánh Tông mừng rỡ đã đổi niên hiệu Chương Thánh Gia Khánh thành Long Chương Thiên Tự",
+    "excerpt2": "Lý Thánh Tông tên thật là Lý Nhật Tôn",
+    "locations": [
+      "L21",
+      "L43"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_02.txt",
+    "quality_status": "KEEP_DRAFT",
+    "reason": "Nguồn nêu niên hiệu và tên ở các đoạn, nhưng vẫn cùng một tài liệu; cần xác nhận định danh lịch sử.",
+    "warnings": [
+      "SINGLE_DOCUMENT_SUFFICIENT"
+    ],
+    "temporal_status": "ERA_1066_1068"
+  },
+  {
+    "batch": 3,
+    "domain": "văn hóa – khảo cổ",
+    "subject": "văn hóa Sa Huỳnh",
+    "middle": "khu di tích mộ chum Sa Huỳnh",
+    "answer": "M. Vinet",
+    "relations": [
+      "SOURCE_NAMED_AFTER_SITE",
+      "SOURCE_SITE_DISCOVERER"
+    ],
+    "question": "Theo tư liệu bảo tàng, ai phát hiện khu di tích mà văn hóa Sa Huỳnh được đặt tên theo?",
+    "subquestions": [
+      "Văn hóa Sa Huỳnh được đặt tên theo di tích nào?",
+      "Theo nguồn, ai phát hiện khu di tích mộ chum Sa Huỳnh?"
+    ],
+    "source_url": "https://baotanglichsu.vn/vi/Articles/2001/66082/dau-xua-quy-nhon-bai-1-quy-nhon-di-chi-cu-tru-cua-cu-dan-van-hoa-sa-huynh.html",
+    "excerpt1": "được đặt tên theo khu di tích mộ chum Sa Huỳnh",
+    "excerpt2": "do M. Vinet phát hiện năm 1909",
+    "locations": [
+      "L20",
+      "L20"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_03.txt",
+    "quality_status": "REVISE",
+    "reason": "Hai quan hệ cùng câu, đáp án lộ trực tiếp; tên người phát hiện cần xác minh thêm.",
+    "warnings": [
+      "SINGLE_PASSAGE_ANSWER",
+      "NAME_IDENTITY_UNRESOLVED"
+    ],
+    "temporal_status": "SITE_DISCOVERY_1909"
+  },
+  {
+    "batch": 3,
+    "domain": "văn hóa – khảo cổ",
+    "subject": "văn hóa Óc Eo",
+    "middle": "cuộc khai quật di tích Óc Eo năm 1944",
+    "answer": "L. Malleret",
+    "relations": [
+      "SOURCE_RESEARCH_BEGAN_WITH_EXCAVATION",
+      "SOURCE_EXCAVATOR"
+    ],
+    "question": "Theo Bảo tàng Lịch sử Quốc gia, cuộc khai quật khởi đầu việc nghiên cứu văn hóa Óc Eo do ai thực hiện?",
+    "subquestions": [
+      "Việc nghiên cứu văn hóa Óc Eo được nguồn gắn với cuộc khai quật nào?",
+      "Ai thực hiện cuộc khai quật di tích Óc Eo năm 1944?"
+    ],
+    "source_url": "https://baotanglichsu.vn/vi/Articles/3101/68757/van-hoa-oc-eo-mot-nen-van-hoa-co-o-nam-bo.html",
+    "excerpt1": "công cuộc nghiên cứu văn hóa này chỉ thực sự bắt đầu",
+    "excerpt2": "cuộc khai quật của L.Malleret tại di tích Óc Eo vào năm 1944",
+    "locations": [
+      "L15",
+      "L15"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_04.txt",
+    "quality_status": "REVISE",
+    "reason": "Hai fact cùng một câu; nguồn nêu khởi đầu nghiên cứu, không đồng nhất với mọi phát hiện trước đó.",
+    "warnings": [
+      "SINGLE_PASSAGE_ANSWER",
+      "INITIALS_ENTITY_UNRESOLVED"
+    ],
+    "temporal_status": "EXCAVATION_1944"
+  },
+  {
+    "batch": 4,
+    "domain": "khoa học – thiên nhiên",
+    "subject": "cá thể vượn ghi nhận ở Hòa Bắc",
+    "middle": "vượn đen má hung",
+    "answer": "bộ linh trưởng",
+    "relations": [
+      "SOURCE_REPORTED_SPECIES",
+      "SOURCE_TAXONOMIC_ORDER"
+    ],
+    "question": "Theo báo VnExpress, cá thể vượn đen má hung được ghi nhận tại xã Hòa Bắc thuộc bộ động vật nào?",
+    "subquestions": [
+      "Cá thể vượn được báo ghi nhận tại Hòa Bắc thuộc loài nào?",
+      "Vượn đen má hung thuộc bộ động vật nào?"
+    ],
+    "source_url": "https://vnexpress.net/phat-hien-vuon-den-ma-hung-o-da-nang-4568164.html",
+    "excerpt1": "Một cá thể vượn đen má hung quý hiếm lần đầu được phát hiện tại một khu dân cư ở xã miền núi Hòa Bắc",
+    "excerpt2": "Vượn đen má hung (tên khoa học Nomascus gabriellae) thuộc bộ linh trưởng",
+    "locations": [
+      "L44",
+      "L54"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_05.txt",
+    "quality_status": "REVISE",
+    "reason": "Câu chính đã nêu tên trung gian nên có đường tắt một hop; cần viết lại và xác minh phân loại trước khi dùng.",
+    "warnings": [
+      "INTERMEDIATE_REVEALED",
+      "SINGLE_DOCUMENT_SUFFICIENT"
+    ],
+    "temporal_status": "REPORTED_EVENT_ONLY"
+  },
+  {
+    "batch": 4,
+    "domain": "khoa học – thiên nhiên",
+    "subject": "Tragulus versicolor",
+    "middle": "cheo cheo lưng bạc",
+    "answer": "Vườn quốc gia Núi Chúa",
+    "relations": [
+      "SOURCE_SCIENTIFIC_NAME_FOR_SPECIES",
+      "SOURCE_REDISCOVERED_AT"
+    ],
+    "question": "Theo báo VnExpress, loài Tragulus versicolor được tái phát hiện năm 2018 tại vườn quốc gia nào?",
+    "subquestions": [
+      "Tragulus versicolor là tên khoa học của loài nào?",
+      "Cheo cheo lưng bạc được bài báo nói tái phát hiện năm 2018 tại đâu?"
+    ],
+    "source_url": "https://vnexpress.net/phat-hien-nhieu-loai-quy-hiem-o-vuon-quoc-gia-nui-chua-4846895.html",
+    "excerpt1": "cheo cheo lưng bạc hay cheo cheo Việt Nam (Tragulus versicolor)",
+    "excerpt2": "Trước đó, vào năm 2018, Vườn quốc gia Núi Chúa đã thu hút sự chú ý của giới khoa học khi loài cheo cheo lưng bạc hay cheo cheo Việt Nam (Tragulus versicolor), một loài thú chỉ được ghi nhận ở Việt Nam, được tái phát hiện tại đây",
+    "locations": [
+      "L52",
+      "L52"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_06.txt",
+    "quality_status": "REVISE",
+    "reason": "Tên khoa học và nơi tái phát hiện trong cùng câu; cần đoạn nguồn đầy đủ và xác minh thông tin sự kiện.",
+    "warnings": [
+      "SINGLE_PASSAGE_ANSWER",
+      "TAXON_IDENTITY_REVIEW"
+    ],
+    "temporal_status": "REDISCOVERY_2018"
+  },
+  {
+    "batch": 5,
+    "domain": "địa lý – khảo cổ",
+    "subject": "văn hóa Đông Sơn",
+    "middle": "di tích khảo cổ Đông Sơn",
+    "answer": "sông Mã",
+    "relations": [
+      "SOURCE_NAMED_AFTER_SITE",
+      "SOURCE_SITE_RIVER"
+    ],
+    "question": "Theo tư liệu Bảo tàng Lịch sử, di tích đặt tên cho văn hóa Đông Sơn nằm ở vùng sông nào?",
+    "subquestions": [
+      "Văn hóa Đông Sơn được đặt tên theo di tích nào?",
+      "Di tích khảo cổ Đông Sơn được nguồn đặt ở vùng sông nào?"
+    ],
+    "source_url": "https://baotanglichsu.vn/VI/Articles/3099/14397/van-hoa-djong-son-phat-hien-va-nghien-cuu.html",
+    "excerpt1": "Văn hoá Đông Sơn được đặt tên theo di tích khảo cổ Đông Sơn",
+    "excerpt2": "xã Đông Sơn thuộc vùng sông Mã",
+    "locations": [
+      "L15",
+      "L15"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_07.txt",
+    "quality_status": "REVISE",
+    "reason": "Một câu nêu cả hai bước; địa danh lịch sử và phạm vi vùng sông cần kiểm chứng.",
+    "warnings": [
+      "SINGLE_PASSAGE_ANSWER"
+    ],
+    "temporal_status": "SITE_DISCOVERED_1924"
+  },
+  {
+    "batch": 5,
+    "domain": "địa lý – khảo cổ",
+    "subject": "cuộc khai quật di tích Óc Eo năm 1944",
+    "middle": "di tích Óc Eo",
+    "answer": "huyện Thoại Sơn",
+    "relations": [
+      "SOURCE_EXCAVATION_SITE",
+      "SOURCE_SITE_DISTRICT"
+    ],
+    "question": "Theo tư liệu bảo tàng, di tích Óc Eo được L. Malleret khai quật năm 1944 nằm ở huyện nào?",
+    "subquestions": [
+      "L. Malleret khai quật di tích nào năm 1944?",
+      "Theo nguồn, di tích Óc Eo thuộc huyện nào?"
+    ],
+    "source_url": "https://baotanglichsu.vn/vi/Articles/3101/68757/van-hoa-oc-eo-mot-nen-van-hoa-co-o-nam-bo.html",
+    "excerpt1": "cuộc khai quật của L.Malleret tại di tích Óc Eo vào năm 1944",
+    "excerpt2": "cánh đồng Óc Eo- Ba Thê thuộc xã Vọng Thê - huyện Thoại Sơn",
+    "locations": [
+      "L15",
+      "L14"
+    ],
+    "snapshot_path": "data/expanded/batch02/sources/source_08.txt",
+    "quality_status": "REVISE",
+    "reason": "Tên di tích lộ sẵn trong câu chính, nên chưa chứng minh hop đầu cần thiết; địa giới theo nguồn cần review.",
+    "warnings": [
+      "INTERMEDIATE_REVEALED",
+      "ADMINISTRATIVE_TIME_CONTEXT"
+    ],
+    "temporal_status": "SOURCE_HISTORICAL_ADMINISTRATION"
+  }
+]

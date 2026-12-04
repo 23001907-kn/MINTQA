@@ -1,0 +1,16 @@
+{
+  "run_id": "20261119T102637-03a-b9e30f75",
+  "input_sha256": "6e48f07b1c3bd79df013039821225cfa5a0bd33984015b7dfaa298e33e2bb879",
+  "config": {
+    "input": "data/processed/runs/20261119T100153-03bc7f32/facts.csv",
+    "max_per_hop": 500,
+    "max_per_pattern": 40,
+    "max_expansions_per_start": 1000,
+    "seed": 42,
+    "allowed_domains": null,
+    "run_only": true
+  },
+  "config_sha256": "31bfb03b0d2e1b06ca4c2ec384d8402bb216b859db3e4e29245eea037b2fd316",
+  "completed_at": "2026-11-19T10:26:37.666184+00:00",
+  "warning": "unverified candidates, not QA eligible"
+}

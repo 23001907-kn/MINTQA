@@ -1,0 +1,35 @@
+{
+  "sample": 1000,
+  "vi_views_2024_complete": 875,
+  "en_views_2024_complete": 463,
+  "enwiki_sitelink_missing": 500,
+  "sitelinks_current": 1000,
+  "vi_inlinks_current_complete": 1000,
+  "fact_pop_computed": 0,
+  "correlations": {
+    "vi_views_2024__en_views_2024": {
+      "n": 440,
+      "rho": 0.5917
+    },
+    "vi_views_2024__global_sitelinks_current": {
+      "n": 875,
+      "rho": 0.4745
+    },
+    "vi_views_2024__vi_inlinks_current": {
+      "n": 875,
+      "rho": 0.2733
+    },
+    "en_views_2024__global_sitelinks_current": {
+      "n": 463,
+      "rho": 0.6169
+    },
+    "en_views_2024__vi_inlinks_current": {
+      "n": 463,
+      "rho": 0.2733
+    },
+    "global_sitelinks_current__vi_inlinks_current": {
+      "n": 1000,
+      "rho": 0.3038
+    }
+  }
+}

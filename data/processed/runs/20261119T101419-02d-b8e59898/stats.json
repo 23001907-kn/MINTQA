@@ -1,0 +1,41 @@
+{
+  "source_run": "20261119T100153-03bc7f32",
+  "source_sha256": "6e48f07b1c3bd79df013039821225cfa5a0bd33984015b7dfaa298e33e2bb879",
+  "sampling": {
+    "seed": 42,
+    "target_per_domain": 40,
+    "max_per_subject": 4,
+    "domain_method": "inherited seed, unreviewed; not a verified classification"
+  },
+  "baseline_count": 300,
+  "subset_count": 53,
+  "subset_domains": {
+    "literature": 5,
+    "history": 8,
+    "geography": 40
+  },
+  "subset_properties": {
+    "P20": 2,
+    "P50": 1,
+    "P569": 3,
+    "P570": 2,
+    "P17": 12,
+    "P19": 1,
+    "P150": 27,
+    "P131": 4,
+    "P30": 1
+  },
+  "review_count": 21,
+  "review_domains": {
+    "literature": 4,
+    "history": 7,
+    "geography": 10
+  },
+  "evidence_status": {
+    "EVIDENCE_NOT_FOUND": 5,
+    "EVIDENCE_AMBIGUOUS": 16
+  },
+  "revision_available": 21,
+  "human_approved": 0,
+  "errors": []
+}

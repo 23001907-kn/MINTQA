@@ -1,0 +1,720 @@
+{
+  "Q101244278": {
+    "type": "item",
+    "id": "Q101244278",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Ánh Hoa"
+      },
+      "en": {
+        "language": "en",
+        "value": "Ánh Hoa"
+      }
+    }
+  },
+  "Q105076255": {
+    "redirects": {
+      "from": "Q105076255",
+      "to": "Q105076326"
+    },
+    "type": "item",
+    "id": "Q105076326",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Sài Gòn"
+      },
+      "en": {
+        "language": "en",
+        "value": "Saigon"
+      }
+    }
+  },
+  "Q10746114": {
+    "type": "item",
+    "id": "Q10746114",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Chi Bảo"
+      },
+      "en": {
+        "language": "en",
+        "value": "Chi Bảo"
+      }
+    }
+  },
+  "Q10799063": {
+    "type": "item",
+    "id": "Q10799063",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Nguyễn Duy (nhà thơ)"
+      },
+      "en": {
+        "language": "en",
+        "value": "Nguyễn Duy"
+      }
+    }
+  },
+  "Q10799422": {
+    "type": "item",
+    "id": "Q10799422",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Nguyễn Quang Sáng"
+      },
+      "en": {
+        "language": "en",
+        "value": "Nguyễn Quang Sáng"
+      }
+    }
+  },
+  "Q10799706": {
+    "type": "item",
+    "id": "Q10799706",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Nguyễn Thị Thu An"
+      },
+      "en": {
+        "language": "en",
+        "value": "Thu An"
+      }
+    }
+  },
+  "Q10800594": {
+    "type": "item",
+    "id": "Q10800594",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Đinh Ngọc Diệp"
+      },
+      "en": {
+        "language": "en",
+        "value": "Đinh Ngọc Diệp"
+      }
+    }
+  },
+  "Q10825364": {
+    "type": "item",
+    "id": "Q10825364",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Thu Bồn"
+      },
+      "en": {
+        "language": "en",
+        "value": "Thu Bồn"
+      }
+    }
+  },
+  "Q10829460": {
+    "type": "item",
+    "id": "Q10829460",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Trần Quốc Trọng"
+      },
+      "en": {
+        "language": "en",
+        "value": "Trần Quốc Trọng"
+      }
+    }
+  },
+  "Q10830530": {
+    "type": "item",
+    "id": "Q10830530",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Tân Hồng"
+      },
+      "en": {
+        "language": "en",
+        "value": "Tân Hồng"
+      }
+    }
+  },
+  "Q110419914": {
+    "type": "item",
+    "id": "Q110419914",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Trần Đắc"
+      },
+      "en": {
+        "language": "en",
+        "value": "Trần Đắc"
+      }
+    }
+  },
+  "Q111481698": {
+    "type": "item",
+    "id": "Q111481698",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Dũng Nhi"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Lê Dũng Nhi"
+      }
+    }
+  },
+  "Q113976470": {
+    "type": "item",
+    "id": "Q113976470",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Trịnh Mai Nguyên"
+      }
+    }
+  },
+  "Q124660748": {
+    "type": "item",
+    "id": "Q124660748",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Phi Tiến Sơn"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Phi Tiến Sơn"
+      }
+    }
+  },
+  "Q129765766": {
+    "type": "item",
+    "id": "Q129765766",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Hoàng Yến"
+      },
+      "en": {
+        "language": "en",
+        "value": "Lê Thị Hoàng Yến"
+      }
+    }
+  },
+  "Q133728519": {
+    "type": "item",
+    "id": "Q133728519",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Alexandr Goloboroďko"
+      }
+    }
+  },
+  "Q133728520": {
+    "type": "item",
+    "id": "Q133728520",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Akhim Petri"
+      }
+    }
+  },
+  "Q133728521": {
+    "type": "item",
+    "id": "Q133728521",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Alexandr Andrijenko"
+      }
+    }
+  },
+  "Q133728522": {
+    "type": "item",
+    "id": "Q133728522",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Valerij Karen"
+      }
+    }
+  },
+  "Q133728524": {
+    "type": "item",
+    "id": "Q133728524",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Valerij Kosenkov"
+      }
+    }
+  },
+  "Q133728546": {
+    "type": "item",
+    "id": "Q133728546",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Dmitrij Gerasimov"
+      }
+    }
+  },
+  "Q133728547": {
+    "type": "item",
+    "id": "Q133728547",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Valerij Anisimov"
+      }
+    }
+  },
+  "Q133728548": {
+    "type": "item",
+    "id": "Q133728548",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Vadim Gusev"
+      }
+    }
+  },
+  "Q133804710": {
+    "type": "item",
+    "id": "Q133804710",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Quốc Quân"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Quốc Quân"
+      }
+    }
+  },
+  "Q136069078": {
+    "type": "item",
+    "id": "Q136069078",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Nguyễn Thu Dung"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Nguyễn Thu Dung"
+      }
+    }
+  },
+  "Q136291396": {
+    "type": "item",
+    "id": "Q136291396",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Nguyen Phuong Tra My"
+      },
+      "en": {
+        "language": "en",
+        "value": "Nguyen Phuong Tra My"
+      }
+    }
+  },
+  "Q169256": {
+    "type": "item",
+    "id": "Q169256",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "11th arrondissement of Marseille"
+      }
+    }
+  },
+  "Q1854": {
+    "type": "item",
+    "id": "Q1854",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Ho Chi Minh City"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Thành phố Hồ Chí Minh"
+      }
+    }
+  },
+  "Q1858": {
+    "type": "item",
+    "id": "Q1858",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Hanoi"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Hà Nội"
+      }
+    }
+  },
+  "Q19491": {
+    "type": "item",
+    "id": "Q19491",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Nha Trang"
+      },
+      "en": {
+        "language": "en",
+        "value": "Nha Trang"
+      }
+    }
+  },
+  "Q19509011": {
+    "type": "item",
+    "id": "Q19509011",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Yury Kuzmenko"
+      }
+    }
+  },
+  "Q1984374": {
+    "type": "item",
+    "id": "Q1984374",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Ngô Quang Hải"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Ngô Quang Hải"
+      }
+    }
+  },
+  "Q25282": {
+    "type": "item",
+    "id": "Q25282",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Đà Nẵng"
+      },
+      "en": {
+        "language": "en",
+        "value": "Da Nang"
+      }
+    }
+  },
+  "Q26575": {
+    "type": "item",
+    "id": "Q26575",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Thái Nguyên"
+      },
+      "en": {
+        "language": "en",
+        "value": "Thái Nguyên"
+      }
+    }
+  },
+  "Q30": {
+    "type": "item",
+    "id": "Q30",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "United States"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Hoa Kỳ"
+      }
+    }
+  },
+  "Q3033236": {
+    "type": "item",
+    "id": "Q3033236",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Do Thi Hai Yen"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Đỗ Thị Hải Yến"
+      }
+    }
+  },
+  "Q32005019": {
+    "type": "item",
+    "id": "Q32005019",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Thủ Đức"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Thủ Đức"
+      }
+    }
+  },
+  "Q33381": {
+    "type": "item",
+    "id": "Q33381",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Bắc Ninh"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Bắc Ninh"
+      }
+    }
+  },
+  "Q334": {
+    "type": "item",
+    "id": "Q334",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Singapore"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Singapore"
+      }
+    }
+  },
+  "Q33421": {
+    "type": "item",
+    "id": "Q33421",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Long Xuyên"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Long Xuyên"
+      }
+    }
+  },
+  "Q3378040": {
+    "type": "item",
+    "id": "Q3378040",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Nguyen Phan Quang Binh"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Nguyễn Phan Quang Bình"
+      }
+    }
+  },
+  "Q35661": {
+    "type": "item",
+    "id": "Q35661",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Tam Kỳ"
+      },
+      "en": {
+        "language": "en",
+        "value": "Tam Kỳ"
+      }
+    }
+  },
+  "Q36676": {
+    "type": "item",
+    "id": "Q36676",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Đồng Tháp"
+      },
+      "en": {
+        "language": "en",
+        "value": "Đồng Tháp"
+      }
+    }
+  },
+  "Q4527263": {
+    "type": "item",
+    "id": "Q4527263",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Boris Shuvalov"
+      }
+    }
+  },
+  "Q511375": {
+    "type": "item",
+    "id": "Q511375",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Trần Hưng Đạo"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Trần Hưng Đạo"
+      }
+    }
+  },
+  "Q54313522": {
+    "type": "item",
+    "id": "Q54313522",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "Yên Trạch railway station"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Ga Yên Trạch"
+      }
+    }
+  },
+  "Q60298456": {
+    "type": "item",
+    "id": "Q60298456",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Ga Na Dương"
+      }
+    }
+  },
+  "Q60298484": {
+    "type": "item",
+    "id": "Q60298484",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Ga Tân Liên"
+      }
+    }
+  },
+  "Q6603580": {
+    "type": "item",
+    "id": "Q6603580",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "list of Vietnamese submissions for the Academy Award for Best Foreign Language Film"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "Danh sách phim Việt Nam được gửi tranh Giải Oscar cho phim quốc tế hay nhất"
+      }
+    }
+  },
+  "Q6650220": {
+    "type": "item",
+    "id": "Q6650220",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Mường Lay"
+      },
+      "en": {
+        "language": "en",
+        "value": "Mường Lay"
+      }
+    }
+  },
+  "Q702734": {
+    "type": "item",
+    "id": "Q702734",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Lý Thường Kiệt"
+      },
+      "en": {
+        "language": "en",
+        "value": "Lý Thường  Kiệt"
+      }
+    }
+  },
+  "Q7833343": {
+    "type": "item",
+    "id": "Q7833343",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Trần Văn Thủy"
+      },
+      "en": {
+        "language": "en",
+        "value": "Trần Văn Thủy"
+      }
+    }
+  },
+  "Q853982": {
+    "type": "item",
+    "id": "Q853982",
+    "labels": {
+      "en": {
+        "language": "en",
+        "value": "coadjutor bishop"
+      },
+      "vi": {
+        "language": "vi",
+        "value": "giám mục phó"
+      }
+    }
+  },
+  "Q881": {
+    "type": "item",
+    "id": "Q881",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Việt Nam"
+      },
+      "en": {
+        "language": "en",
+        "value": "Vietnam"
+      }
+    }
+  },
+  "Q96949810": {
+    "type": "item",
+    "id": "Q96949810",
+    "labels": {
+      "vi": {
+        "language": "vi",
+        "value": "Bùi Thạc Chuyên"
+      },
+      "en": {
+        "language": "en",
+        "value": "Bùi Thạc Chuyên"
+      }
+    }
+  }
+}

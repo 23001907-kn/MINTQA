@@ -1,0 +1,21 @@
+# Methodology and current limitations
+
+A fact expresses a subject, property and object. Wikidata entity and property IDs are retained. Entity objects use QIDs; literal objects retain their original Wikidata value and datatype, including time precision or quantity unit. Labels are normalized to NFC with whitespace normalized and must be explicitly Vietnamese. English labels are never promoted to Vietnamese. The full statement qualifiers and references are stored as JSON-compatible objects. No automatic claim is made that Wikidata references or a Wikipedia article verify a triple.
+
+The pilot uses the official Wikidata `wbgetentities` Action API with bounded configured seeds and property lists. Configured seed and property IDs should be reviewed by a domain expert before use as a sampling frame. API responses, parameters and retrieval times are retained under a unique raw run directory. The timestamp is not a snapshot date; snapshot_date remains null. The code preserves preferred and normal ranks, rejects deprecated and unsupported values, and supports entity, time and quantity values. A conservative rule rejects P17, P131, P36 and P150 without a temporal qualifier; this is a heuristic, not proof that other statements are timeless or that qualified statements are contextually sufficient. Conflicting statements are retained and need review.
+
+Vietnamese Wikipedia sitelinks are discovery links to the subject article. No revision lookup or statement-level verification is implemented. A link results in `unverified`, and an absent link in `missing`; neither is `verified`. References and qualifiers do not establish source quality. Automated and human review remain necessary for claim correctness, temporal validity, source reliability, language and answerability.
+
+The sample strategy does not guarantee a representative dataset or connected graph. Entity-valued records may support future graph construction, but 2-4 hop chains require actual adjacency, sufficient coverage, and temporal compatibility, none of which are established by fact counts. Literal values may terminate a chain. Future work must audit graph connectivity before generating chains, and must not infer that article availability proves a multi-hop answer. Question generation may introduce ambiguity, unsupported claims, and errors; human validation is planned.
+
+Current limitations: no SPARQL acquisition, disk cache, Wikipedia revision metadata, label aliases, reference merging on duplicate identities, comprehensive raw HTTP headers, or atomic publication of the CSV and statistics as a pair. The simple configured QID/property lists have not received domain-expert review. Tests are offline and do not establish scientific validity. Phase 02 remains incomplete.
+
+## Phase 02C candidate triage
+
+Collector classification now separates relatively stable candidates, statements with time qualifiers, and statements with unknown temporal context; potential conflicting date groups are flagged after collection. Unknown context is retained as a candidate only, never declared timeless or QA-eligible. All candidate evidence remains unverified. Entity labels and explicit Vietnamese aliases are retained alongside original label objects. Cached Action API response retrieval timestamps refer to the original request, not replay time. Wikidata and Wikipedia revision tracking, full temporal interval analysis, source passage matching and expert review remain incomplete.
+
+The run manifest is written last; this does not make multiple files a single atomic transaction. Discovery is one hop with a result cap per seed; domain sampling and high-degree nodes bias the resulting graph. Candidate statistics are not estimates of evidence coverage or correct reasoning paths.
+
+## Phase 03A chain candidates
+
+A directed multigraph joins entity endpoints by QID, keeps separate fact edges and permits literals only as terminal answers. Bounded deterministic simple-path traversal produces unverified candidates. Direct shortcuts are structural warnings with unknown semantic equivalence. Without a reviewed rule requiring simultaneous validity, temporal compatibility remains unknown. Fact references resolve to the preserved source run; candidate chains are not QA-eligible. See `phase03a_report.md`.

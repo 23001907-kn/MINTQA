@@ -1,0 +1,3072 @@
+{
+  "head": {
+    "vars": [
+      "item",
+      "article"
+    ]
+  },
+  "results": {
+    "bindings": [
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q28831"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Vinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4156"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_%C4%90%E1%BB%93ng_H%E1%BB%9Bi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25226"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Cam_Ranh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q47724"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_C%C3%B4n_%C4%90%E1%BA%A3o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q59669"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Th%E1%BB%8D_Xu%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1457082"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_T%C3%B4n_%C4%90%E1%BB%A9c_Th%E1%BA%AFng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q129330"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_C%E1%BB%95_ph%E1%BA%A7n_Bia_-_R%C6%B0%E1%BB%A3u_-_N%C6%B0%E1%BB%9Bc_gi%E1%BA%A3i_kh%C3%A1t_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q138579"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C3%B2ng_La_San"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q151846"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Pleiku"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q160094"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Ph%C3%BA_B%C3%A0i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q165146"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Li%C3%AAn_Kh%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q170343"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_C%E1%BA%A7n_Th%C6%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q193408"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Ph%C3%B9_C%C3%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q203395"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_D%C6%B0%C6%A1ng_%C4%90%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q302448"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_H%C3%A0ng_kh%C3%B4ng_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q368923"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C3%A0i_G%C3%B2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q900492"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_C%C3%A0_Mau"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q844098"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_N%E1%BB%99i_B%C3%A0i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q877269"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_M%E1%BB%B9_thu%E1%BA%ADt_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q773330"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q717262"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Y_khoa_Vinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q727019"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_%C3%81_Ch%C3%A2u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q835285"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Vi%E1%BB%87t_%C4%90%E1%BB%A9c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q843490"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/VNG"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q844084"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Tuy_H%C3%B2a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1423325"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Ph%C3%BA_Qu%E1%BB%91c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1425356"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_C%C3%A1t_Bi"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q695570"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Bu%C3%B4n_Ma_Thu%E1%BB%99t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1310048"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Hu%E1%BA%BF"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1320404"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Gia_L%C3%A2m"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1389839"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/FULRO"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1396854"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_B%E1%BA%A3o_Vi%E1%BB%87t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1406198"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Chu_Lai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1529230"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_N%C3%A0_S%E1%BA%A3n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1654720"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_%C4%90i%E1%BB%87n_Bi%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q478595"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_T%C3%A2n_S%C6%A1n_Nh%E1%BA%A5t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q610220"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_FPT"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q610241"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_FPT"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q661322"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_t%E1%BA%BF_H%E1%BB%93ng_B%C3%A0ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2089536"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_C%C3%B4ng_nghi%E1%BB%87p_%E2%80%93_N%C4%83ng_l%C6%B0%E1%BB%A3ng_Qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1872414"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Ki%E1%BA%BFn_An"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1924723"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_N%C3%B4ng_nghi%E1%BB%87p_v%C3%A0_Ph%C3%A1t_tri%E1%BB%83n_N%C3%B4ng_th%C3%B4n_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1003180"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_Th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_%C4%90%E1%BA%A7u_t%C6%B0_v%C3%A0_Ph%C3%A1t_tri%E1%BB%83n_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1076729"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1109534"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_C%C3%B4ng_nghi%E1%BB%87p_%E2%80%93_Vi%E1%BB%85n_th%C3%B4ng_Qu%C3%A2n_%C4%91%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q913972"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/D%C3%B2ng_Anh_Em_H%C3%A8n_M%E1%BB%8Dn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q935878"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%E1%BB%A6y_h%E1%BB%99i_s%C3%B4ng_M%C3%AA_C%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q943759"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q945839"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1960359"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_H%C3%A0n_l%C3%A2m_Khoa_h%E1%BB%8Dc_x%C3%A3_h%E1%BB%99i_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q1993204"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_R%E1%BA%A1ch_Gi%C3%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2042079"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Cam_Ly"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2227403"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%E1%BB%9F_Giao_d%E1%BB%8Bch_Ch%E1%BB%A9ng_kho%C3%A1n_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2496369"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Khoa_Qu%E1%BB%91c_t%E1%BA%BF_Ph%C3%A1p_ng%E1%BB%AF,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2553839"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Long_Xuy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2562140"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Kinh_t%E1%BA%BF_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2595987"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Gmobile"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2406422"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BA%A3ng_B%C3%ACnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2446044"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_V%C5%A9ng_T%C3%A0u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q2740474"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Nha_Trang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3558046"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_%C4%90i%E1%BB%87n_l%E1%BB%B1c_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3559391"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vinacafe"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3815307"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_M%E1%BB%B9_thu%E1%BA%ADt_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3037890"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ki%E1%BA%BFn_tr%C3%BAc_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3075696"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%C3%A1ch_khoa_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3101701"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%C3%A1ch_khoa,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q3177493"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_L%E1%BA%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5029090"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%E1%BA%A7n_Th%C6%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4120048"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_ki%E1%BB%83m_s%C3%A1t_nh%C3%A2n_d%C3%A2n_t%E1%BB%91i_cao_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4130078"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_K%E1%BB%B9_thu%E1%BA%ADt_Qu%C3%A2n_s%E1%BB%B1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4130084"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Li%C3%AAn_doanh_Vi%E1%BB%87t_%E2%80%93_Nga_Vietsovpetro"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4292690"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Technocom"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4392092"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_C%C3%B4ng_nghi%E1%BB%87p_T%C3%A0u_th%E1%BB%A7y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5146680"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Kinh_t%E1%BA%BF,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5207273"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Kinh_t%E1%BA%BF,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5207276"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%C3%A1ch_khoa,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4698984"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_C%E1%BA%A3ng_h%C3%A0ng_kh%C3%B4ng_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4750013"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_An_Giang,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4808711"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_h%E1%BB%A3p_Thanh_ni%C3%AAn_D%C3%A2n_ch%E1%BB%A7"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q4856328"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ng%C3%A2n_h%C3%A0ng_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5317667"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Duy_T%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5324611"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/EVNTelecom"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5357466"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90i%E1%BB%87n_l%E1%BB%B1c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5468340"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ngo%E1%BA%A1i_th%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5504319"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_nh%E1%BB%AFng_ng%C6%B0%E1%BB%9Di_b%E1%BA%A1n_c%E1%BB%A7a_di_s%E1%BA%A3n_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5649329"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C6%B0_ph%E1%BA%A1m_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5638944"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_H%E1%BA%A3i_Ph%C3%B2ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5649320"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_%C3%82m_nh%E1%BA%A1c_Qu%E1%BB%91c_gia_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5649335"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_N%C3%B4ng_nghi%E1%BB%87p_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5649339"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Khoa_h%E1%BB%8Dc_T%E1%BB%B1_nhi%C3%AAn,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5873959"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_t%E1%BA%BF,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5873976"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_N%C3%B4ng_L%C3%A2m_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5873981"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%C4%83n_h%C3%B3a_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5873989"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ngo%E1%BA%A1i_ng%E1%BB%AF_%E2%80%93_Tin_h%E1%BB%8Dc_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5873999"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Khoa_h%E1%BB%8Dc_X%C3%A3_h%E1%BB%99i_v%C3%A0_Nh%C3%A2n_v%C4%83n,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5873997"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Khoa_h%E1%BB%8Dc_T%E1%BB%B1_nhi%C3%AAn,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q5874003"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Lu%E1%BA%ADt_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6413825"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_c%E1%BB%95_ph%E1%BA%A7n_Mondelez_Kinh_%C4%90%C3%B4"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7102288"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_Ph%C6%B0%C6%A1ng_%C4%90%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6006352"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Qu%E1%BB%91c_T%E1%BB%AD_Gi%C3%A1m_(Hu%E1%BA%BF)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6108503"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_b%C3%B3ng_%C4%91%C3%A1_JMG"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6122995"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_Ngo%E1%BA%A1i_th%C6%B0%C6%A1ng_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6131246"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ki%E1%BA%BFn_tr%C3%BAc_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6134439"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_X%C3%A2y_d%E1%BB%B1ng_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6123772"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_S%C3%A0i_G%C3%B2n_T%C3%A0i_L%E1%BB%99c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6886703"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_Vi%E1%BB%85n_th%C3%B4ng_MobiFone"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q6972380"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Kinh_t%E1%BA%BF_Qu%E1%BB%91c_d%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7188370"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%A3ng_phim_Ph%C6%B0%E1%BB%9Bc_Sang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7277005"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_t%E1%BA%BF_RMIT_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7387062"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S-Fone"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7400071"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_T%E1%BB%AB_thi%E1%BB%87n_Tr%E1%BA%BB_em_S%C3%A0i_G%C3%B2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7400087"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_S%C3%A0i_G%C3%B2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7400085"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_Du_l%E1%BB%8Bch_S%C3%A0i_G%C3%B2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7579810"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%E1%BB%83_d%E1%BB%A5c_th%E1%BB%83_thao_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7801033"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_Th%C6%B0%C6%A1ng_m%E1%BA%A1i_C%E1%BB%95_ph%E1%BA%A7n_Ti%C3%AAn_Phong"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10489198"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C6%B0_ph%E1%BA%A1m_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928684"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vietnamobile"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7931361"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/VinaPhone"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7931367"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_D%E1%BB%87t_may_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7973360"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%E1%BB%A7y_l%E1%BB%A3i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7862995"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_N%E1%BA%A1n_nh%C3%A2n_ch%E1%BA%A5t_%C4%91%E1%BB%99c_da_cam/%C4%91ioxin_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7895548"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_nghi%E1%BB%87p_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7895616"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ngo%E1%BA%A1i_ng%E1%BB%AF,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7913402"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%C4%83n_Hi%E1%BA%BFn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7913477"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%C4%83n_Lang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7913787"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_V%E1%BA%A1n_Xu%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928459"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_Th%C6%B0%C6%A1ng_m%E1%BA%A1i_C%E1%BB%95_ph%E1%BA%A7n_C%C3%B4ng_Th%C6%B0%C6%A1ng_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928490"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_N%C4%83ng_l%C6%B0%E1%BB%A3ng_nguy%C3%AAn_t%E1%BB%AD_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928518"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_Kh%E1%BA%A3o_c%E1%BB%95_h%E1%BB%8Dc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928523"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_H%C3%A0ng_h%E1%BA%A3i_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928533"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_H%E1%BA%A3i_qu%C3%A2n_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928543"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_B%C6%B0u_ch%C3%ADnh_Vi%E1%BB%85n_th%C3%B4ng_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928578"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Li%C3%AAn_hi%E1%BB%87p_c%C3%A1c_H%E1%BB%99i_V%C4%83n_h%E1%BB%8Dc_ngh%E1%BB%87_thu%E1%BA%ADt_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928627"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_Chuy%C3%AAn_gia_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928650"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Danh_s%C3%A1ch_tr%C6%B0%E1%BB%9Dng_%C4%91%E1%BA%A1i_h%E1%BB%8Dc,_cao_%C4%91%E1%BA%B3ng_qu%C3%A2n_s%E1%BB%B1_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7928558"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%E1%BB%B1u_chi%E1%BA%BFn_binh_Vi%E1%BB%87t_Nam_ph%E1%BA%A3n_chi%E1%BA%BFn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q7896405"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_K%E1%BB%B9_thu%E1%BA%ADt_H%C6%B0ng_Y%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10752014"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_C%E1%BB%95_ph%E1%BA%A7n_D%E1%BB%8Bch_v%E1%BB%A5_B%C6%B0u_ch%C3%ADnh_Vi%E1%BB%85n_th%C3%B4ng_S%C3%A0i_G%C3%B2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10761708"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_Th%C3%A1nh_Cao_%C4%90%C3%A0i_T%C3%B2a_Th%C3%A1nh_T%C3%A2y_Ninh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771879"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_Ch%C3%ADnh_tr%E1%BB%8B_Qu%E1%BB%91c_gia_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771877"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_B%C3%A1o_ch%C3%AD_v%C3%A0_Tuy%C3%AAn_truy%E1%BB%81n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771881"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_C%C3%B4ng_ngh%E1%BB%87_B%C6%B0u_ch%C3%ADnh_Vi%E1%BB%85n_th%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771885"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_H%C3%A0nh_ch%C3%ADnh_v%C3%A0_Qu%E1%BA%A3n_tr%E1%BB%8B_c%C3%B4ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771890"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_K%E1%BB%B9_thu%E1%BA%ADt_M%E1%BA%ADt_m%C3%A3_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771894"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_Ng%C3%A2n_h%C3%A0ng_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771896"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_Qu%C3%A2n_y_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771903"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_Qu%E1%BB%91c_ph%C3%B2ng_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10771907"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_Y_%E2%80%93_D%C6%B0%E1%BB%A3c_h%E1%BB%8Dc_c%E1%BB%95_truy%E1%BB%81n_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10772320"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_%C4%90i%E1%BB%87n_%E1%BA%A3nh_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10798335"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/NetNam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10800288"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_An_B%C3%ACnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10805505"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Phong_tr%C3%A0o_Li%C3%AAn_%C4%91%E1%BB%9Bi_Ph%E1%BB%A5_n%E1%BB%AF_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10805714"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ph%C3%A2n_hi%E1%BB%87u_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_N%E1%BA%B5ng_t%E1%BA%A1i_Kon_Tum"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10805767"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Li%C3%AAn_%C4%91o%C3%A0n_Th%C6%B0%C6%A1ng_m%E1%BA%A1i_v%C3%A0_C%C3%B4ng_nghi%E1%BB%87p_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10811024"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Qu%E1%BB%91c_s%E1%BB%AD_qu%C3%A1n_(nh%C3%A0_Nguy%E1%BB%85n)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10828441"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_K%E1%BB%B9_thu%E1%BA%ADt_%E2%80%93_C%C3%B4ng_ngh%E1%BB%87_C%E1%BA%A7n_Th%C6%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10828782"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Cao_%C4%91%E1%BA%B3ng_C%C3%B4ng_ngh%E1%BB%87_v%C3%A0_Th%C6%B0%C6%A1ng_m%E1%BA%A1i_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10828807"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Kh%C3%A1nh_H%C3%B2a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10828883"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_S%C4%A9_quan_T%C4%83ng_%E2%80%93_Thi%E1%BA%BFt_gi%C3%A1p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829164"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%C4%83n_h%C3%B3a_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829151"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Tr%E1%BA%A7n_%C4%90%E1%BA%A1i_Ngh%C4%A9a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829155"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_T%C3%A2n_T%E1%BA%A1o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829152"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_T%C3%A0i_ch%C3%ADnh_%E2%80%93_Marketing"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829156"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_T%C3%A2y_B%E1%BA%AFc"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829162"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%C4%83n_h%C3%B3a,_Th%E1%BB%83_thao_v%C3%A0_Du_l%E1%BB%8Bch_Thanh_H%C3%B3a"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829166"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_X%C3%A2y_d%E1%BB%B1ng_Mi%E1%BB%81n_Trung"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829169"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Y_D%C6%B0%E1%BB%A3c,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829182"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%E1%BA%A1i_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829181"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%B4ng_%C4%90%C3%B4"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829177"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Gia_%C4%90%E1%BB%8Bnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829018"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%C3%A0_R%E1%BB%8Ba_%E2%80%93_V%C5%A9ng_T%C3%A0u"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829016"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_nghi%E1%BB%87p_Vi%E1%BB%87t_Tr%C3%AC"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829017"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_H%E1%BB%93ng_%C4%90%E1%BB%A9c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829020"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%C3%ACnh_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829021"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_B%E1%BA%A1c_Li%C3%AAu"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829025"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_nghi%E1%BB%87p_Qu%E1%BA%A3ng_Ninh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829030"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_th%C3%B4ng_tin_v%C3%A0_Truy%E1%BB%81n_th%C3%B4ng,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829032"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_%C4%90%E1%BB%93ng_Nai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829035"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BA%A3n_l%C3%BD_v%C3%A0_C%C3%B4ng_ngh%E1%BB%87_H%E1%BA%A3i_Ph%C3%B2ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829037"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Yersin_%C4%90%C3%A0_L%E1%BA%A1t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829043"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Giao_th%C3%B4ng_v%E1%BA%ADn_t%E1%BA%A3i_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829040"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_D%E1%BA%A7u_kh%C3%AD_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829041"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Giao_th%C3%B4ng_V%E1%BA%ADn_t%E1%BA%A3i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829051"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_H%C3%A0_T%C4%A9nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829049"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829053"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_H%C3%B9ng_V%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829057"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Khoa_h%E1%BB%8Dc,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829064"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Khoa_h%E1%BB%8Dc_X%C3%A3_h%E1%BB%99i_v%C3%A0_Nh%C3%A2n_v%C4%83n,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829075"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Kinh_t%E1%BA%BF_C%C3%B4ng_nghi%E1%BB%87p_Long_An"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829073"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Kinh_t%E1%BA%BF_%E2%80%93_Lu%E1%BA%ADt,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829082"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_K%E1%BB%B9_thu%E1%BA%ADt_C%C3%B4ng_nghi%E1%BB%87p,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829086"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Lao_%C4%91%E1%BB%99ng_-_X%C3%A3_h%E1%BB%99i_c%C6%A1_s%E1%BB%9F_2,_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829084"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_K%E1%BB%B9_thu%E1%BA%ADt_Y_t%E1%BA%BF_H%E1%BA%A3i_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829090"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_L%C3%A2m_nghi%E1%BB%87p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829094"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_M%E1%BB%9F_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829092"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_L%E1%BA%A1c_H%E1%BB%93ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829093"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_M%E1%BB%8F_%E2%80%93_%C4%90%E1%BB%8Ba_ch%E1%BA%A5t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829106"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_N%C3%B4ng_L%C3%A2m,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829104"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Nguy%E1%BB%85n_T%E1%BA%A5t_Th%C3%A0nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829111"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ph%C3%BA_Y%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829112"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ph%C6%B0%C6%A1ng_%C4%90%C3%B4ng_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829114"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ph%E1%BA%A1m_V%C4%83n_%C4%90%E1%BB%93ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829118"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_t%E1%BA%BF_B%E1%BA%AFc_H%C3%A0"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829116"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Quy_Nh%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829117"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BA%A3ng_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829126"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C6%B0_ph%E1%BA%A1m,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829127"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C6%B0_ph%E1%BA%A1m,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Hu%E1%BA%BF"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829124"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C3%A2n_kh%E1%BA%A5u_%E2%80%93_%C4%90i%E1%BB%87n_%E1%BA%A3nh_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829125"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C6%B0_ph%E1%BA%A1m,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829128"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C6%B0_ph%E1%BA%A1m_H%C3%A0_N%E1%BB%99i_2"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829134"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_S%C6%B0_ph%E1%BA%A1m_Th%E1%BB%83_d%E1%BB%A5c_Th%E1%BB%83_thao_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829138"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_B%C3%ACnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829139"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_B%C3%ACnh_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829137"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A0nh_%C4%90%C3%B4"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829143"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%E1%BB%83_d%E1%BB%A5c_Th%E1%BB%83_thao_B%E1%BA%AFc_Ninh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829147"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ti%E1%BB%81n_Giang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829144"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%E1%BB%83_d%E1%BB%A5c_Th%E1%BB%83_thao_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829145"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%E1%BB%A7_D%E1%BA%A7u_M%E1%BB%99t"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829131"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_K%E1%BB%B9_thu%E1%BA%ADt_Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10829149"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Tr%C3%A0_Vinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10831591"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_C%C3%B4ng_nghi%E1%BB%87p_Cao_su_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10831592"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_H%C3%B3a_ch%E1%BA%A5t_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10831597"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_Vingroup"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10832798"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Hu%E1%BA%BF"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10832802"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_V%E1%BA%A1n_H%E1%BA%A1nh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10841229"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%A1i_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q10843012"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%E1%BB%A6y_ban_Ki%E1%BB%83m_tra_Trung_%C6%B0%C6%A1ng_%C4%90%E1%BA%A3ng_C%E1%BB%99ng_s%E1%BA%A3n_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q14655485"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Cao_%C4%91%E1%BA%B3ng_Ngo%E1%BA%A1i_ng%E1%BB%AF_%E2%80%93_C%C3%B4ng_ngh%E1%BB%87_Vi%E1%BB%87t_Nh%E1%BA%ADt"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q15729124"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ng%C3%A2n_h%C3%A0ng_Th%C6%B0%C6%A1ng_m%E1%BA%A1i_c%E1%BB%95_ph%E1%BA%A7n_L%E1%BB%99c_Ph%C3%A1t_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16481353"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_M%E1%BB%B9_thu%E1%BA%ADt_C%C3%B4ng_nghi%E1%BB%87p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16944333"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_D%C6%B0%E1%BB%A3c_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16892082"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_nghi%E1%BB%87p_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480733"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%C3%B4ng_ty_c%E1%BB%95_ph%E1%BA%A7n_T%E1%BA%ADp_%C4%91o%C3%A0n_Tr%C6%B0%E1%BB%9Dng_H%E1%BA%A3i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480995"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_nghi%E1%BB%87p_Vi%E1%BB%87t_%E2%80%93_Hung"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16481063"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ph%C3%BA_Xu%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16481176"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ngh%E1%BB%87_An"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480474"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_Th%C3%B4ng_tin_v%C3%A0_Truy%E1%BB%81n_th%C3%B4ng_Vi%E1%BB%87t_%E2%80%93_H%C3%A0n,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480583"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_T%C3%A2y_Nguy%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480704"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_%C4%91o%C3%A0n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16480503"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_S%C4%A9_quan_Th%C3%B4ng_tin_%E2%80%93_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Th%C3%B4ng_tin_Li%C3%AAn_l%E1%BA%A1c"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18208200"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/M%E1%BA%A1ng_l%C6%B0%E1%BB%9Bi_Nh%C3%A2n_quy%E1%BB%81n_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q16989923"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_D%C6%B0%E1%BB%A3c_h%E1%BB%8Dc_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18461615"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_T%C3%A0i_nguy%C3%AAn_v%C3%A0_M%C3%B4i_tr%C6%B0%E1%BB%9Dng_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18458592"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_Ph%E1%BB%A5_n%E1%BB%AF_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q18458608"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_Nh%C3%A0_b%C3%A1o_%C4%90%E1%BB%99c_l%E1%BA%ADp_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20025751"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%C3%B4ng_ngh%E1%BB%87_Giao_th%C3%B4ng_v%E1%BA%ADn_t%E1%BA%A3i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20026193"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Nh%C3%A0_m%C3%A1y_Z189"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20026262"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Vi%E1%BB%87t_Nh%E1%BA%ADt,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20026263"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Y_D%C6%B0%E1%BB%A3c_C%E1%BA%A7n_Th%C6%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20026260"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_C%E1%BA%A3nh_s%C3%A1t_nh%C3%A2n_d%C3%A2n_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20026261"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ph%C3%B2ng_ch%C3%A1y_ch%E1%BB%AFa_ch%C3%A1y_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q24957210"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_C%C3%B4ng_gi%C3%A1o_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q24959054"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Hoa_kh%C3%B4i_%C3%81o_d%C3%A0i_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20809601"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%E1%BB%A6y_ban_M%E1%BA%B7t_tr%E1%BA%ADn_T%E1%BB%95_qu%E1%BB%91c_Vi%E1%BB%87t_Nam_th%C3%A0nh_ph%E1%BB%91_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q20984308"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Vinh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q22908056"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Trung_t%C3%A2m_Gi%C3%A1o_d%E1%BB%A5c_Thi%C3%AAn_nhi%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q24884974"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%E1%BB%93ng_Nai"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q24902367"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Qu%E1%BB%91c_t%E1%BA%BF,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q30263747"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_%C4%90%E1%BB%93ng_Th%C3%A1p"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q25417473"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_An_ninh_nh%C3%A2n_d%C3%A2n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q30920888"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%A3ng_phim_Ph%C6%B0%C6%A1ng_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q50480350"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/CMC_Telecom"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q49054340"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/St.319_Entertainment"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q49054742"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/HD_SAISON"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q49056112"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Trung_t%C3%A2m_Con_ng%C6%B0%E1%BB%9Di_v%C3%A0_Thi%C3%AAn_nhi%C3%AAn"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q49084870"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/N%C3%B3n_S%C6%A1n"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q39048823"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vietnam_Enterprise_Investments"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61128886"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Nam_C%E1%BA%A7n_Th%C6%A1"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60775742"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/The_Coffee_House"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61127290"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/K%2B"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61128838"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_X%C3%A2y_d%E1%BB%B1ng_Mi%E1%BB%81n_T%C3%A2y"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60742976"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vinhomes"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q56660561"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/VinFast"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q59200802"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_Li%C3%AAn_hi%E1%BB%87p_Ph%E1%BB%A5_n%E1%BB%AF_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q60245505"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/WinMart"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61132693"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/VinSmart"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61931979"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_Nh%C3%A0_b%C3%A1o_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q61933650"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Vi%E1%BB%87n_nghi%C3%AAn_c%E1%BB%A9u_X%C3%A3_h%E1%BB%99i,_Kinh_t%E1%BA%BF_v%C3%A0_M%C3%B4i_tr%C6%B0%E1%BB%9Dng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q65172277"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_M%C3%BAa_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q65172352"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Ki%C3%AAn_Giang"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q86008293"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_%C4%91%E1%BB%93ng_Gi%C3%A1o_s%C6%B0_Nh%C3%A0_n%C6%B0%E1%BB%9Bc_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q86012406"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_An_ninh_nh%C3%A2n_d%C3%A2n_(Th%C3%A0nh_ph%E1%BB%91_H%E1%BB%93_Ch%C3%AD_Minh)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q86012653"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_Ba_Son"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q105335883"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Y_D%C6%B0%E1%BB%A3c,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109438508"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/FPT_Retail"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q108550831"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Bier_Hoi_Brewing_Company"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109295941"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/BTaskee"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109341251"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_Sa_Pa"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109429619"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Milano_Coffee"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109430241"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/SpaceSpeakers_Group"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109430255"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Rikkeisoft"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q109435303"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_K%E1%BB%B9_thu%E1%BA%ADt_Y_D%C6%B0%E1%BB%A3c_%C4%90%C3%A0_N%E1%BA%B5ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q107518125"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Phenikaa"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q112150791"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_B%C6%B0u_%C4%91i%E1%BB%87n_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q117210355"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%C3%A3ng_phim_Gi%E1%BA%A3i_Ph%C3%B3ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q114132145"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Lu%E1%BA%ADt,_%C4%90%E1%BA%A1i_h%E1%BB%8Dc_Qu%E1%BB%91c_gia_H%C3%A0_N%E1%BB%99i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q124331722"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/C%E1%BB%A5c_Ph%C3%A1t_tri%E1%BB%83n_doanh_nghi%E1%BB%87p_nh%C3%A0_n%C6%B0%E1%BB%9Bc_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q124175321"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Tr%C6%B0%E1%BB%9Dng_Y_khoa_%C4%90%C3%B4ng_D%C6%B0%C6%A1ng"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q120204727"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%99i_Ph%E1%BB%95i_Vi%E1%BB%87t_Nam"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q122457706"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BB%95ng_c%C3%B4ng_ty_S%C3%B4ng_Thu"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q121756130"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/Ch%E1%BB%91ng_L%E1%BB%ABa_%C4%90%E1%BA%A3o"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q122143828"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/H%E1%BB%8Dc_vi%E1%BB%87n_Ch%C3%ADnh_tr%E1%BB%8B_C%C3%B4ng_an_nh%C3%A2n_d%C3%A2n_(Vi%E1%BB%87t_Nam)"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q124426061"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/T%E1%BA%ADp_%C4%91o%C3%A0n_S%C6%A1n_H%E1%BA%A3i"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q124713825"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/B%C3%A1o_v%C3%A0_ph%C3%A1t_thanh,_truy%E1%BB%81n_h%C3%ACnh_Hu%E1%BA%BF"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q132813625"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/S%C3%A2n_bay_qu%E1%BB%91c_t%E1%BA%BF_Gia_B%C3%ACnh"
+        }
+      },
+      {
+        "item": {
+          "type": "uri",
+          "value": "http://www.wikidata.org/entity/Q132774642"
+        },
+        "article": {
+          "type": "uri",
+          "value": "https://vi.wikipedia.org/wiki/May_10"
+        }
+      }
+    ]
+  }
+}

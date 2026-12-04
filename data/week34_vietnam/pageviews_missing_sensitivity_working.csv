@@ -1,0 +1,7 @@
+﻿language,scenario,n,spearman
+vi,complete,875,0.6304
+vi,observed_only,912,0.6064
+vi,assume_missing_zero,1000,0.5427
+en,complete,463,0.3784
+en,observed_only,474,0.3673
+en,assume_missing_zero,500,0.3287

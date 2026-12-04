@@ -1,0 +1,32 @@
+{
+  "actual_approved_chains": 0,
+  "actual_approved_facts": 0,
+  "actual_gold_eligible": 0,
+  "completed_at": "2026-11-19T17:19:37.728027+00:00",
+  "input_hashes": {
+    "data/candidates/source_first_chains.jsonl": "1fe54f9d92f94c98fec8cd2f678bfc8ea2454e3654e4832d68f63f1d5e5ff246",
+    "data/candidates/source_first_facts.jsonl": "814879ca659743476be7710bb8a044f66130dd52a5477be58d818bdd1060c281",
+    "data/processed/runs/20261119T101450-02d-c36cbc6a/wikipedia_response.json": "3b2e2affe32e51295a287e717e4a72e2a37335f26eb8332a2a2f27f05261f109",
+    "data/processed/runs/20261119T165546-03e-29c5c6ac/ministry_source.html": "426a6ae84e20a6a81107aba01a61a7445a63c2fedc6af9bf6c60bc8a090f60aa",
+    "data/review/contradiction_review.csv": "501f3cdf5ee6a1d92ad15b8d927a6cc9553a24f6676c04b929b13ceb425c88e9"
+  },
+  "output_hashes": {
+    "data/candidates/qa_ready_input_preview.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data/review/phase03g_chain_decisions.csv": "f516ba19dbb1630defe5d2f862970e2e6ce396b51f30d083b7818ea7fc2e15a3",
+    "docs/phase03g_report.md": "3ce929b9ce854bb96b980b0db1df8a0a97743b9007e98ba3c14a9e4256277ad5",
+    "docs/review_packets/phase03f_nguyen_du_review.md": "65e432afb402dffd3abf653488bf5b76429fc79963dc3cc421719f5926bad071",
+    "docs/review_packets/phase03g_review_checklist.md": "d4451f1840c4aed9ad9e2e466b01e1863022592be71c3155870b4fd639b12e6f"
+  },
+  "release_enabled": false,
+  "run_id": "20261119T171937-03g-c62efb88",
+  "software_configuration_hashes": {
+    "configs/reviewers_03g.json": "40047182bc7ed8b33484d6d6d61ab228624e2504113396d12a3e7316d402c45b",
+    "src/export_gold_preview.py": "a15b0a7f642f873570c6568c82ae74caadd16aef5bc8eaceeacc749ecef9011b",
+    "src/gold_policy.py": "32958c4fd6768e28662bdc7195197d2e9f26f434f794e3fc231bdd197ef91bd5",
+    "src/review_cli.py": "367da5e8b359299118bffbda4a2879f9e497ed7abd2710ca2215a55b8bc5dd4e",
+    "src/review_import.py": "1d15cbcb5a27298f358c6698ace05e3b20f5331e35cb34f66b54ea08b4a5b257",
+    "tests/test_phase03g.py": "397e6b4498a9982a60577ebdd9bfd1115f076fc80fce8084461f7c2e752edcaa"
+  },
+  "test_command": "python -m pytest -q",
+  "test_result": "48 passed"
+}

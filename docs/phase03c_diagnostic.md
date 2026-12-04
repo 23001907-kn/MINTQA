@@ -1,0 +1,11 @@
+# Phase 03C diagnostic
+
+Baseline pytest: 29 passed. Phase 03B labels 1,421 chains ambiguous because the heuristic recognizes only four two-hop authorship/life-event patterns and treats all remaining supported compositions as ambiguous; multiplicity and shortcuts add uncertainty. This is a software policy limit, not proof that all those chains are intrinsically ambiguous.
+
+Only 3 of 25 review chains had at least one revision URL because phase03b.py joins facts against the 21-row Phase 02D review sample, not the available Wikipedia revision corpus. Phase 03C indexes all 75 distinct facts in the 80 selected chains and uses subject-page revisions, but a page or co-occurring name is not relation evidence.
+
+The most frequent fact in the 25-chain package is fact_1fc53fa6424f6361a221d7c8c5957cd9d8087b503f867cd386626913e940e380 (7 occurrences); fact_1e907c20be50a81f33fc7755814fa7b759f6d3ec04d35d4075d5d0e0cb064bb4 occurs 4 times. Several others occur 3 times. Prioritizing such shared facts may reduce repeated review, but their high frequency is not evidence that they are correct or that their temporal contexts are sufficient.
+
+P150 containment and authorship P50 can have multiple values; administrative relations may also change over time. P131 -> P150 does not determine a unique child. The full available 300-fact graph is itself incomplete and sampled, so observed answer counts are lower bounds, not proofs of uniqueness. Administrative patterns containing P17/P131/P150/P36 need temporal context. The 80 selected chains contain 79 UNKNOWN and one NOT_REQUIRED temporal status; the latter concerns overlap only and does not approve individual facts.
+
+Weaknesses split into: missing source-level relation evidence (pages and name matches are insufficient), missing temporal intervals, multiple endpoints, unsupported composition rules, geography-heavy seed sampling and capped traversal. Software limitations include simplistic exact infobox matching, limited semantic rules, no general historical interval reasoning, no complete provenance-merge audit, no reviewer UI, and limited edge-case test coverage. The test count alone is not a coverage measure. Domain labels are inherited and unreviewed.

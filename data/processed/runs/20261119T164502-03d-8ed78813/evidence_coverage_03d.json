@@ -1,0 +1,22 @@
+{
+  "facts_investigated": 300,
+  "revision_available": 300,
+  "evidence_status": {
+    "AMBIGUOUS_EVIDENCE": 287,
+    "NO_EVIDENCE": 11,
+    "RELATION_SUPPORT_CANDIDATE": 2
+  },
+  "chains_considered": 1423,
+  "evidence_anchored_multihop": 38,
+  "chain_categories": {
+    "NEEDS_SEMANTIC_REVIEW": 1,
+    "NEEDS_EVIDENCE": 37
+  },
+  "full_candidate_coverage": 1,
+  "partial_candidate_coverage": 37,
+  "review_prepared": 8,
+  "human_approved_facts": 0,
+  "human_approved_chains": 0,
+  "qa_eligible": 0,
+  "errors": []
+}

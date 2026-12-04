@@ -130,3 +130,39 @@ Repository [10] hiện công bố hai tập dữ liệu và README; README nêu 
 9. Nghị quyết 202/2025/QH15: https://vanban.chinhphu.vn/?pageid=27160&docid=213930
 10. Repository MINTQA: https://github.com/probe2/multi-hop
 11. Dataset card MINTQA: https://huggingface.co/datasets/probejie/MINTQA
+
+
+---
+
+# Cập nhật tuần 3–4
+
+**T₁ đã chốt:** hết ngày 31/12/2024 giờ Việt Nam (ranh giới loại trừ 2024-12-31T17:00:00Z). T₂ chưa chốt.
+
+**Trạng thái: chưa hoàn thành.** Cấu hình chỉ có 6 thực thể hạt giống; chưa khảo sát 1.000 thực thể, chưa đo popularity, tương quan, tỷ lệ bài bot hay đếm fact New và Updated đủ bằng chứng. Pilot nguồn có 2 tài liệu, 2 ứng viên và 0 fact đã được người phê duyệt (data/processed/source_coverage_03e.json). API viwiki phản hồi HTTP 200 khi kiểm tra kết nối.
+
+Nguồn sắp xếp cấp xã năm 2025: https://xaydungchinhsach.chinhphu.vn/danh-sach-3321-don-vi-hanh-chinh-cap-xa-tai-34-tinh-thanh-sau-sap-xep-sap-nhap-119250710102358656.htm . Số 3.321 đơn vị hành chính không tương đương số fact Updated hợp lệ. Đơn vị mới không mặc nhiên cùng định danh với đơn vị cũ.
+
+Cần lấy mẫu và thu thập chỉ số; đo tương quan, bài bot; đếm và xác minh fact theo nguồn, đánh giá chain và đề xuất quy mô VI-TI/VI-UPD. Chưa thể xác nhận hoàn thành tuần 3–4.
+
+
+## Kết quả khảo sát bổ sung ngày 03/12/2026
+
+Đã thu thập mẫu ngẫu nhiên 1.000 trang viwiki hiện có; 974 có QID, không là trang định hướng và có revision đầu trước T₁. Có 938 trang đủ 12 tháng pageviews 2024, 995 trang có số sitelinks hiện tại. Trên 936 trang đủ điều kiện ghép hai chỉ số và tạo trước T₁, Spearman ρ = 0,5283. Đây là phân tích thăm dò, chưa phân tầng và sitelinks không phải số đo tại T₁.
+
+Trong nhóm 974 trang, 6 người tạo thuộc nhóm bot hiện tại; một trang trong số đó có độ dài hiện tại dưới 1.000 byte. Cách đo chỉ là proxy, không xác nhận trạng thái bot hoặc độ dài bài lúc tạo. Danh sách mẫu và số liệu ở data/week34/, phương pháp và giới hạn ở docs/bao_cao_tuan_3-4.md; câu hỏi GVHD ở README_CAU_HOI_TUAN_3-4.md. Khảo sát nguồn sơ bộ có 3 ứng viên Updated nhân sự và 1 ứng viên New, chưa xác nhận đủ điều kiện, tại docs/week34_sources.md.
+
+**Chưa hoàn thành tuần 3–4:** còn thiếu fact_pop theo corpus, inlinks, pageviews toàn cầu, phân tầng loại thực thể, xác minh ước lượng bài bot và đếm fact đủ chuẩn theo từng nguồn sau khi chốt T₂. Không dùng số ứng viên làm số fact đã xác minh.
+
+
+## Điều chỉnh phạm vi mẫu theo yêu cầu
+
+Ngày 03/12/2026, người thực hiện yêu cầu chọn thực thể gắn với Việt Nam. Đã tuyển 1.000 ứng viên có bài viwiki theo quan hệ Wikidata: 233 người có quốc tịch Việt Nam, 233 địa điểm ở Việt Nam, 233 tổ chức ở Việt Nam, 232 tác phẩm có xuất xứ Việt Nam và 69 sự kiện gắn với Việt Nam. Danh sách, điều kiện chi tiết và giới hạn tại `data/week34_vietnam/sample_1000.csv` và `data/week34_vietnam/README.md`.
+
+Đây là mẫu ứng viên theo thông tin Wikidata hiện tại, chưa xác minh thủ công hoặc kiểm tra tồn tại trước T₁; truy vấn giới hạn không đại diện ngẫu nhiên toàn bộ thực thể Việt Nam. Các chỉ số từ mẫu cũ 1.000 trang ngẫu nhiên **không áp dụng cho mẫu mới**. Tuần 3–4 vẫn chưa hoàn thành: cần kiểm tra T₁, đo popularity, tương quan, bài bot và fact New/Updated đủ bằng chứng theo nguồn.
+
+
+## Popularity trên mẫu gắn Việt Nam — 03/12/2026
+
+Đã thu thập popularity cho 1.000 thực thể ứng viên: 875 đủ 12 tháng viwiki 2024; 463 đủ 12 tháng enwiki 2024; 1.000 có sitelinks Wikidata hiện tại và 1.000 có số trang liên kết vào viwiki hiện tại. Mẫu, kết quả và giới hạn ở `data/week34_vietnam/popularity_1000.csv` và `data/week34_vietnam/BAO_CAO_POPULARITY.md`. Mốc thời gian không đồng nhất: sitelinks và inlinks là hiện tại, chưa phải snapshot T₁; chưa gộp tên cũ, redirect trong pageviews.
+
+Đã chọn 1.000 fact ứng viên hiện tại từ Wikidata và tải dump viwiki 01/11/2026 để tính fact_pop; fact còn chưa được xác minh và tập quan hệ bị lệch về P17, P27, P495. Phép quét corpus và báo cáo fact_pop chưa hoàn thành tại thời điểm cập nhật; số thiếu không phải 0. Do đó chưa thể xác nhận đã tính đủ toàn bộ chỉ số hay hoàn thành tuần 3–4.

@@ -1,0 +1,5 @@
+# Phase 03E source policy
+
+Two source documents are used: the Ministry of Culture, Sports and Tourism press release listed in `configs/sources_03e.yaml`, and the saved Vietnamese Wikipedia Truyen Kieu revision 75668390. The Ministry page was fetched only after checking its robots.txt, with the configured descriptive User-Agent, a two-second delay, and a timeout. The HTML, retrieval timestamp, SHA-256 and robots snapshot are retained in the run. Public access does not itself grant a reuse license; terms are unconfirmed, so the output uses a short attributed excerpt. Wikipedia source text is attributed to the revision and is subject to its license and attribution requirements.
+
+An institutional publisher is not a guarantee of factual correctness. Automated prose and infobox extraction produces candidate claims, not approval; maintain source-native IDs and source text separately from Wikidata facts. No original statement is overwritten, no source contradiction is merged, no LLM is used. Only a real reviewer can decide a claim.

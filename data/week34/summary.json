@@ -1,0 +1,15 @@
+{
+  "sample": 1000,
+  "metadata": 1000,
+  "revision": 1000,
+  "views_full_12_months": 938,
+  "sitelinks": 995,
+  "disambiguation": 12,
+  "created_after_t1": 13,
+  "bot_known": 1000,
+  "bot_count": 6,
+  "bot_and_stub_under_1000_bytes": 1,
+  "bot_and_stub_denominator": 81,
+  "spearman_pairs": 936,
+  "spearman_views_sitelinks": 0.5282520811101009
+}

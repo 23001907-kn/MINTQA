@@ -1,0 +1,1561 @@
+{
+  "P131": {
+    "administrative_only": true,
+    "answer_entities": 3,
+    "chains": 32,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 32
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 32
+    },
+    "shortcuts": 0,
+    "start_entities": 28,
+    "temporal": {
+      "UNKNOWN": 32
+    }
+  },
+  "P131 > P131": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 14,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 28
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 14
+    },
+    "shortcuts": 14,
+    "start_entities": 14,
+    "temporal": {
+      "UNKNOWN": 14
+    }
+  },
+  "P131 > P131 > P150": {
+    "administrative_only": true,
+    "answer_entities": 25,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P131 > P150 > P150": {
+    "administrative_only": true,
+    "answer_entities": 40,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P131 > P150 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 10,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 40
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 10
+    },
+    "shortcuts": 0,
+    "start_entities": 10,
+    "temporal": {
+      "UNKNOWN": 10
+    }
+  },
+  "P131 > P131 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 7,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 6,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P150": {
+    "administrative_only": true,
+    "answer_entities": 30,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 80
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P150 > P131": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 38,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 114
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 38
+    },
+    "shortcuts": 6,
+    "start_entities": 10,
+    "temporal": {
+      "UNKNOWN": 38
+    }
+  },
+  "P131 > P150 > P150": {
+    "administrative_only": true,
+    "answer_entities": 40,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P150 > P150 > P131": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 16,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 64
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 16
+    },
+    "shortcuts": 0,
+    "start_entities": 4,
+    "temporal": {
+      "UNKNOWN": 16
+    }
+  },
+  "P131 > P150 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 4,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 16
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 4
+    },
+    "shortcuts": 0,
+    "start_entities": 4,
+    "temporal": {
+      "UNKNOWN": 4
+    }
+  },
+  "P131 > P150 > P17": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 40,
+    "start_entities": 4,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P150 > P17 > P150": {
+    "administrative_only": true,
+    "answer_entities": 25,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P150 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 5,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 15
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 5
+    },
+    "shortcuts": 3,
+    "start_entities": 3,
+    "temporal": {
+      "UNKNOWN": 5
+    }
+  },
+  "P131 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 9,
+    "chains": 33,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 99
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 33
+    },
+    "shortcuts": 0,
+    "start_entities": 13,
+    "temporal": {
+      "UNKNOWN": 33
+    }
+  },
+  "P131 > P17": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 14,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 28
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 14
+    },
+    "shortcuts": 14,
+    "start_entities": 14,
+    "temporal": {
+      "UNKNOWN": 14
+    }
+  },
+  "P131 > P17 > P150": {
+    "administrative_only": true,
+    "answer_entities": 25,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P17 > P150 > P150": {
+    "administrative_only": true,
+    "answer_entities": 40,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P17 > P150 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 10,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 40
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 10
+    },
+    "shortcuts": 0,
+    "start_entities": 10,
+    "temporal": {
+      "UNKNOWN": 10
+    }
+  },
+  "P131 > P17 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 7,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 6,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 14,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 28
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 14
+    },
+    "shortcuts": 0,
+    "start_entities": 14,
+    "temporal": {
+      "UNKNOWN": 14
+    }
+  },
+  "P131 > P36": {
+    "administrative_only": true,
+    "answer_entities": 2,
+    "chains": 27,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 54
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 27
+    },
+    "shortcuts": 0,
+    "start_entities": 27,
+    "temporal": {
+      "UNKNOWN": 27
+    }
+  },
+  "P131 > P36 > P150": {
+    "administrative_only": true,
+    "answer_entities": 30,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P131 > P36 > P150 > P131": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 13,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 52
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 13
+    },
+    "shortcuts": 0,
+    "start_entities": 4,
+    "temporal": {
+      "UNKNOWN": 13
+    }
+  },
+  "P131 > P36 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 3,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 12
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 3
+    },
+    "shortcuts": 0,
+    "start_entities": 3,
+    "temporal": {
+      "UNKNOWN": 3
+    }
+  },
+  "P131 > P36 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 2,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 6
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 1,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 2
+    }
+  },
+  "P131 > P36 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 2,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 6
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 2
+    }
+  },
+  "P150": {
+    "administrative_only": true,
+    "answer_entities": 40,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 40
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 4,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P150 > P131": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P150 > P150": {
+    "administrative_only": true,
+    "answer_entities": 40,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 80
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P150 > P17": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 6,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 12
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 6
+    },
+    "shortcuts": 6,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 6
+    }
+  },
+  "P150 > P17 > P150": {
+    "administrative_only": true,
+    "answer_entities": 25,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P150 > P17 > P150 > P150": {
+    "administrative_only": true,
+    "answer_entities": 40,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P150 > P17 > P150 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 6,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 24
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 6
+    },
+    "shortcuts": 6,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 6
+    }
+  },
+  "P150 > P17 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 7,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P150 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 2,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 4
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 2
+    }
+  },
+  "P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 8,
+    "chains": 8,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 16
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 8
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 8
+    }
+  },
+  "P17": {
+    "administrative_only": true,
+    "answer_entities": 2,
+    "chains": 32,
+    "domains": [
+      "geography",
+      "history"
+    ],
+    "evidence": {
+      "unverified": 32
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 32
+    },
+    "shortcuts": 0,
+    "start_entities": 31,
+    "temporal": {
+      "UNKNOWN": 32
+    }
+  },
+  "P17 > P150": {
+    "administrative_only": true,
+    "answer_entities": 26,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 80
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 2,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P17 > P150 > P150": {
+    "administrative_only": true,
+    "answer_entities": 40,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P17 > P150 > P150 > P131": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 6,
+    "start_entities": 11,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P17 > P150 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 13,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 52
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 13
+    },
+    "shortcuts": 0,
+    "start_entities": 13,
+    "temporal": {
+      "UNKNOWN": 13
+    }
+  },
+  "P17 > P150 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 22,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 66
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 22
+    },
+    "shortcuts": 2,
+    "start_entities": 11,
+    "temporal": {
+      "UNKNOWN": 22
+    }
+  },
+  "P17 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 8,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 5,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P17 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 31,
+    "domains": [
+      "geography",
+      "history"
+    ],
+    "evidence": {
+      "unverified": 62
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 31
+    },
+    "shortcuts": 14,
+    "start_entities": 31,
+    "temporal": {
+      "UNKNOWN": 31
+    }
+  },
+  "P17 > P36 > P150": {
+    "administrative_only": true,
+    "answer_entities": 30,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 120
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P17 > P36 > P150 > P131": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 40,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 160
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 40
+    },
+    "shortcuts": 6,
+    "start_entities": 11,
+    "temporal": {
+      "UNKNOWN": 40
+    }
+  },
+  "P17 > P36 > P150 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 13,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 52
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 13
+    },
+    "shortcuts": 0,
+    "start_entities": 13,
+    "temporal": {
+      "UNKNOWN": 13
+    }
+  },
+  "P17 > P36 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 11,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 33
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 11
+    },
+    "shortcuts": 1,
+    "start_entities": 11,
+    "temporal": {
+      "UNKNOWN": 11
+    }
+  },
+  "P17 > P36 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 11,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 33
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 11
+    },
+    "shortcuts": 0,
+    "start_entities": 11,
+    "temporal": {
+      "UNKNOWN": 11
+    }
+  },
+  "P19": {
+    "administrative_only": false,
+    "answer_entities": 2,
+    "chains": 2,
+    "domains": [
+      "history",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 2
+    }
+  },
+  "P19 > P131": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P19 > P150": {
+    "administrative_only": false,
+    "answer_entities": 13,
+    "chains": 13,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 26
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 13
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 13
+    }
+  },
+  "P19 > P17": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 2,
+    "domains": [
+      "geography",
+      "history",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 4
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 2
+    }
+  },
+  "P19 > P36": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P20": {
+    "administrative_only": false,
+    "answer_entities": 2,
+    "chains": 2,
+    "domains": [
+      "history",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 2
+    }
+  },
+  "P20 > P17": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "history"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 2,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 2
+    }
+  },
+  "P36": {
+    "administrative_only": true,
+    "answer_entities": 13,
+    "chains": 13,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 13
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 13
+    },
+    "shortcuts": 0,
+    "start_entities": 13,
+    "temporal": {
+      "UNKNOWN": 13
+    }
+  },
+  "P36 > P150": {
+    "administrative_only": true,
+    "answer_entities": 30,
+    "chains": 30,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 60
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 30
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 30
+    }
+  },
+  "P36 > P30": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P36 > P36": {
+    "administrative_only": true,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P50": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 1
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P50 > P19": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_PLAUSIBLE": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "NOT_REQUIRED": 1
+    }
+  },
+  "P50 > P19 > P131": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 3
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P50 > P19 > P131 > P150": {
+    "administrative_only": false,
+    "answer_entities": 25,
+    "chains": 25,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 100
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 25
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 25
+    }
+  },
+  "P50 > P19 > P131 > P36": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 4
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P50 > P19 > P150": {
+    "administrative_only": false,
+    "answer_entities": 13,
+    "chains": 13,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 39
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 13
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 13
+    }
+  },
+  "P50 > P19 > P17": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 3
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P50 > P19 > P17 > P150": {
+    "administrative_only": false,
+    "answer_entities": 25,
+    "chains": 25,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 100
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 25
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 25
+    }
+  },
+  "P50 > P19 > P17 > P36": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 4
+    },
+    "num_hops": 4,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P50 > P19 > P36": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "geography",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 3
+    },
+    "num_hops": 3,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "UNKNOWN": 1
+    }
+  },
+  "P50 > P20": {
+    "administrative_only": false,
+    "answer_entities": 1,
+    "chains": 1,
+    "domains": [
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 2
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_PLAUSIBLE": 1
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "NOT_REQUIRED": 1
+    }
+  },
+  "P50 > P569": {
+    "administrative_only": false,
+    "answer_entities": 0,
+    "chains": 2,
+    "domains": [
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 4
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "NOT_REQUIRED": 2
+    }
+  },
+  "P50 > P570": {
+    "administrative_only": false,
+    "answer_entities": 0,
+    "chains": 2,
+    "domains": [
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 4
+    },
+    "num_hops": 2,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 2
+    },
+    "shortcuts": 0,
+    "start_entities": 1,
+    "temporal": {
+      "NOT_REQUIRED": 2
+    }
+  },
+  "P569": {
+    "administrative_only": false,
+    "answer_entities": 0,
+    "chains": 3,
+    "domains": [
+      "history",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 3
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 3
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 3
+    }
+  },
+  "P570": {
+    "administrative_only": false,
+    "answer_entities": 0,
+    "chains": 3,
+    "domains": [
+      "history",
+      "literature"
+    ],
+    "evidence": {
+      "unverified": 3
+    },
+    "num_hops": 1,
+    "semantic": {
+      "SEMANTICALLY_AMBIGUOUS": 3
+    },
+    "shortcuts": 0,
+    "start_entities": 2,
+    "temporal": {
+      "UNKNOWN": 3
+    }
+  }
+}

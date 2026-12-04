@@ -1,0 +1,11 @@
+# Phase 03C report
+
+The run indexed 75 distinct facts across 80 selected Phase 03B chains. It reused ten subject-page revisions from the preserved Phase 02D response and fetched other subject pages via the official Vietnamese Wikipedia API using the configured user agent. Every indexed fact has a page revision, timestamp and content hash. Results: one exact recognized infobox relation-field candidate, 68 ambiguous object mentions, six page-only results. A recognized field match is not a verified factual claim.
+
+Chain-level relation candidate coverage: full 1 (a one-hop control), partial 7, none 72. Strict review-ready 2?3 hop pilot size is 0: there are not enough supported relations, known compositions, single observed endpoints and resolved conflicts to satisfy the conservative filter. The output queue does not fake a target of ten chains. There are 0 human-approved facts, 0 approved chains, 0 QA-eligible chains.
+
+Across 80 chains the composition labels are UNKNOWN 62, ADMIN_MULTIANSWER 17 and AUTHOR_LIFE_EVENT 1. Temporal labels are UNKNOWN 79 and NOT_REQUIRED 1. Search through the complete available source graph found multiple observed endpoints for 31 chains, but the source graph is incomplete; uniqueness is not established by a single observed endpoint. Administrative facts often lack enough temporal context. The diagnostic retains individual source qualifiers and does not infer dates.
+
+Reproduce: `python -m pytest -q`; `python -m src.phase03c` performs bounded live Wikipedia requests and refuses to overwrite existing public outputs. Raw API responses and SHA256 input/output fingerprints are in run `data/processed/runs/20261119T163234-03c-65cb849c/`. Live revisions can change; reuse the saved responses for an audit. No guarantee of bitwise replay across future live calls is claimed.
+
+Engineering remains NEEDS_REVISION: exact source passage extraction and property coverage are narrow; prose relation matching, exhaustive endpoint cycle checks, robust reviewer UI/authentication and complete provenance merge checks are not implemented. Current append-only review validation requires callers to pass complete prior history. QA eligibility remains disabled. Research remains REVIEW_PENDING until real reviewers validate facts, sources, temporal context and chain compositions.
