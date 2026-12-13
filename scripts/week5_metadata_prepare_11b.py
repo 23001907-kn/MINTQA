@@ -1,0 +1,12 @@
+﻿import json,pathlib,collections,datetime,hashlib
+P=pathlib.Path('data/week34_vietnam');R=pathlib.Path('data/week5/runs/prompt11b_20261209');S=pathlib.Path('data/week5/runs/prompt11a_20261209/sample.jsonl');rows=[json.loads(x) for x in S.read_text(encoding='utf8').splitlines()];es={};source={}
+for f in sorted((P/'popularity_raw').glob('entities_*.json'))+sorted(R.glob('entities_*.json')):
+ for q,e in json.loads(f.read_text(encoding='utf8')).get('entities',{}).items():es[q]=e;source[q]=str(f)
+ids={x[k] for x in rows for k in ('subject_qid','object_qid')};meta=[]
+for q in sorted(ids):
+ e=es.get(q,{});label=e.get('labels',{}).get('vi',{}).get('value');aliases=[x['value'] for x in e.get('aliases',{}).get('vi',[])];title=e.get('sitelinks',{}).get('viwiki',{}).get('title');types=[]
+ for c in e.get('claims',{}).get('P31',[]):
+  v=c.get('mainsnak',{}).get('datavalue',{}).get('value',{});types.append(v.get('id') if isinstance(v,dict) else None)
+ meta.append({'qid':q,'identity_verified':bool(e.get('id')==q and e.get('type')=='item' and 'missing' not in e),'label_vi':label,'aliases_vi':aliases,'viwiki_sitelink':title,'labels_available':bool(label or aliases or title),'viwiki_sitelink_available':bool(title),'types_P31':[x for x in types if x],'type_status':'recorded' if any(types) else 'unknown','source_cache':source.get(q),'metadata_time':'see source request_*.json' if q in {x['object_qid'] for x in rows if not x['object_independently_checked']} else 'original cache retrieval time unknown','historical_t1':False})
+(R/'entity_metadata.jsonl').write_text(''.join(json.dumps(x,ensure_ascii=False,sort_keys=True)+'\n' for x in meta),encoding='utf8')
+m={x['qid']:x for x in meta};print(json.dumps({'unique_objects':len({x['object_qid'] for x in rows}),'object_independently_verified_facts':sum(m[x['object_qid']]['identity_verified'] for x in rows),'objects_verified':sum(m[q]['identity_verified'] for q in {x['object_qid'] for x in rows}),'metadata_objects_new':len(set(source.get(x['object_qid'],'') for x in rows if 'prompt11b' in source.get(x['object_qid'],''))),'facts_both_names':sum(m[x['subject_qid']]['labels_available'] and m[x['object_qid']]['labels_available'] for x in rows),'no_sitelink_object':sum(not m[x['object_qid']]['viwiki_sitelink_available'] for x in rows),'no_sitelink_but_labels':sum(not m[x['object_qid']]['viwiki_sitelink_available'] and m[x['object_qid']]['labels_available'] for x in rows)},ensure_ascii=False))
