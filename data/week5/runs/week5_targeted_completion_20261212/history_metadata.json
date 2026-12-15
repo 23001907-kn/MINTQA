@@ -1,0 +1,9 @@
+{
+  "url": "https://dumps.wikimedia.org/other/mediawiki_content_history/viwiki/2026-11-01/xml/bzip2/",
+  "sha256sums_url": "https://dumps.wikimedia.org/other/mediawiki_content_history/viwiki/2026-11-01/xml/bzip2/SHA256SUMS",
+  "file_count": 46,
+  "compressed_bytes": 26200633632,
+  "free_bytes_observed": 23705055232,
+  "sum_file_sha256": "4ac858af0597e9afc05678a4dcf82208e533b6b7664fbc5fca8bff79236c0640",
+  "limitations": "History export is not a snapshot at T1; current directory index lists compressed bytes, not extraction/processing resources; deleted/missing revisions require separate evaluation. No download performed."
+}

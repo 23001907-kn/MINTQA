@@ -1,0 +1,137 @@
+{
+  "P131": {
+    "n_facts": 179,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P159": {
+    "n_facts": 53,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P169": {
+    "n_facts": 2,
+    "fallback_if_lt30": "subject type",
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P17": {
+    "n_facts": 67,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P19": {
+    "n_facts": 178,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P20": {
+    "n_facts": 74,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P27": {
+    "n_facts": 67,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P35": {
+    "n_facts": 7,
+    "fallback_if_lt30": "subject type",
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P36": {
+    "n_facts": 6,
+    "fallback_if_lt30": "subject type",
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P39": {
+    "n_facts": 134,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P488": {
+    "n_facts": 1,
+    "fallback_if_lt30": "subject type",
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P495": {
+    "n_facts": 66,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P50": {
+    "n_facts": 22,
+    "fallback_if_lt30": "subject type",
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P57": {
+    "n_facts": 142,
+    "fallback_if_lt30": null,
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  },
+  "P6": {
+    "n_facts": 2,
+    "fallback_if_lt30": "subject type",
+    "historical_valid": 0,
+    "median": null,
+    "zero_fraction": null,
+    "F_R_status": "UNRESOLVED",
+    "reason": "No full near-T1 corpus; median and zero rate not computed."
+  }
+}

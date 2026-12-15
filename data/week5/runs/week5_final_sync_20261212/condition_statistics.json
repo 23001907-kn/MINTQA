@@ -1,0 +1,29 @@
+{
+  "before_unknown": {
+    "C1": 10,
+    "C2": 70,
+    "C3": 4,
+    "C4": 71,
+    "C5": 47
+  },
+  "after_unknown": {
+    "C2": 70,
+    "C5": 47,
+    "C4": 42,
+    "C3": 4,
+    "C1": 10
+  },
+  "previous_verdicts": {
+    "PASS": 3,
+    "FAIL": 0,
+    "UNVERIFIED": 74
+  },
+  "current_verdicts": {
+    "UNVERIFIED": 74,
+    "PASS": 3
+  },
+  "new_wikidata_revisions_checked": 0,
+  "new_fact_identities_checked": 29,
+  "new_updated_fact_observations": 3,
+  "new_f1_date_review": 1
+}

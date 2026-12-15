@@ -1,0 +1,255 @@
+{
+  "input_clause_sha256": "3a9bad47216218ee46990d424ffee8ea72c44a2296f478587e256b2c745eb740",
+  "input_candidates_sha256": "99a29645ea1e8e92fe96915dd06634da2ea23dc47934c9fe7f046f9096d68454",
+  "input_count": 3194,
+  "source_count": 34,
+  "totals": {
+    "PARSER_NO_COVERAGE": 1087,
+    "proposals": 6124,
+    "potential_missing_by_name": 0,
+    "PROPOSAL_REVIEW_REQUIRED": 2105,
+    "SOURCE_CONFLICT": 2
+  },
+  "by_resolution": {
+    "1654": {
+      "clauses": 96,
+      "PARSER_NO_COVERAGE": 24,
+      "clauses_without_id_link": 1,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 72
+    },
+    "1655": {
+      "clauses": 63,
+      "PROPOSAL_REVIEW_REQUIRED": 36,
+      "clauses_without_id_link": 0,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 27
+    },
+    "1656": {
+      "clauses": 126,
+      "PARSER_NO_COVERAGE": 107,
+      "clauses_without_id_link": 88,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 19
+    },
+    "1657": {
+      "clauses": 56,
+      "PARSER_NO_COVERAGE": 20,
+      "clauses_without_id_link": 0,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 36
+    },
+    "1658": {
+      "clauses": 98,
+      "PROPOSAL_REVIEW_REQUIRED": 81,
+      "clauses_without_id_link": 0,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 17
+    },
+    "1659": {
+      "clauses": 92,
+      "PROPOSAL_REVIEW_REQUIRED": 79,
+      "clauses_without_id_link": 1,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 13
+    },
+    "1660": {
+      "clauses": 96,
+      "PROPOSAL_REVIEW_REQUIRED": 69,
+      "clauses_without_id_link": 12,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 27
+    },
+    "1661": {
+      "clauses": 45,
+      "PROPOSAL_REVIEW_REQUIRED": 39,
+      "clauses_without_id_link": 1,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 6
+    },
+    "1662": {
+      "clauses": 88,
+      "PROPOSAL_REVIEW_REQUIRED": 55,
+      "clauses_without_id_link": 0,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 33
+    },
+    "1663": {
+      "clauses": 102,
+      "PARSER_NO_COVERAGE": 41,
+      "clauses_without_id_link": 3,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 61
+    },
+    "1664": {
+      "clauses": 126,
+      "PROPOSAL_REVIEW_REQUIRED": 104,
+      "clauses_without_id_link": 2,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 22
+    },
+    "1665": {
+      "clauses": 67,
+      "PROPOSAL_REVIEW_REQUIRED": 48,
+      "clauses_without_id_link": 2,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 19
+    },
+    "1666": {
+      "clauses": 104,
+      "PROPOSAL_REVIEW_REQUIRED": 73,
+      "clauses_without_id_link": 3,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 31
+    },
+    "1667": {
+      "clauses": 65,
+      "PROPOSAL_REVIEW_REQUIRED": 40,
+      "clauses_without_id_link": 18,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 25
+    },
+    "1668": {
+      "clauses": 95,
+      "PROPOSAL_REVIEW_REQUIRED": 71,
+      "clauses_without_id_link": 4,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 24
+    },
+    "1669": {
+      "clauses": 114,
+      "PARSER_NO_COVERAGE": 88,
+      "clauses_without_id_link": 66,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 26
+    },
+    "1670": {
+      "clauses": 36,
+      "PROPOSAL_REVIEW_REQUIRED": 10,
+      "clauses_without_id_link": 23,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 26
+    },
+    "1671": {
+      "clauses": 120,
+      "PROPOSAL_REVIEW_REQUIRED": 94,
+      "clauses_without_id_link": 2,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 26
+    },
+    "1672": {
+      "clauses": 65,
+      "PARSER_NO_COVERAGE": 14,
+      "clauses_without_id_link": 7,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 51
+    },
+    "1673": {
+      "clauses": 91,
+      "PROPOSAL_REVIEW_REQUIRED": 67,
+      "clauses_without_id_link": 0,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 24
+    },
+    "1674": {
+      "clauses": 129,
+      "PARSER_NO_COVERAGE": 28,
+      "clauses_without_id_link": 8,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 101
+    },
+    "1675": {
+      "clauses": 39,
+      "PROPOSAL_REVIEW_REQUIRED": 25,
+      "clauses_without_id_link": 8,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 14
+    },
+    "1676": {
+      "clauses": 146,
+      "PROPOSAL_REVIEW_REQUIRED": 118,
+      "clauses_without_id_link": 4,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 28
+    },
+    "1677": {
+      "clauses": 91,
+      "PROPOSAL_REVIEW_REQUIRED": 81,
+      "clauses_without_id_link": 1,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 10
+    },
+    "1678": {
+      "clauses": 121,
+      "PROPOSAL_REVIEW_REQUIRED": 99,
+      "clauses_without_id_link": 0,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 22
+    },
+    "1679": {
+      "clauses": 53,
+      "PROPOSAL_REVIEW_REQUIRED": 24,
+      "clauses_without_id_link": 24,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 27,
+      "SOURCE_CONFLICT": 2
+    },
+    "1680": {
+      "clauses": 77,
+      "PROPOSAL_REVIEW_REQUIRED": 43,
+      "clauses_without_id_link": 22,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 34
+    },
+    "1681": {
+      "clauses": 68,
+      "PARSER_NO_COVERAGE": 9,
+      "clauses_without_id_link": 0,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 59
+    },
+    "1682": {
+      "clauses": 96,
+      "PROPOSAL_REVIEW_REQUIRED": 51,
+      "clauses_without_id_link": 22,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 45
+    },
+    "1683": {
+      "clauses": 90,
+      "PROPOSAL_REVIEW_REQUIRED": 69,
+      "clauses_without_id_link": 10,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 21
+    },
+    "1684": {
+      "clauses": 111,
+      "PROPOSAL_REVIEW_REQUIRED": 74,
+      "clauses_without_id_link": 24,
+      "potential_missing_by_name": 0,
+      "PARSER_NO_COVERAGE": 37
+    },
+    "1685": {
+      "clauses": 163,
+      "PARSER_NO_COVERAGE": 106,
+      "clauses_without_id_link": 61,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 57
+    },
+    "1686": {
+      "clauses": 145,
+      "PARSER_NO_COVERAGE": 43,
+      "clauses_without_id_link": 13,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 102
+    },
+    "1687": {
+      "clauses": 120,
+      "PARSER_NO_COVERAGE": 49,
+      "clauses_without_id_link": 14,
+      "potential_missing_by_name": 0,
+      "PROPOSAL_REVIEW_REQUIRED": 71
+    }
+  },
+  "warning": "Parser/text outputs are unverified proposals; candidate name comparison is not identity or semantic dedup. Some existing IDs do not encode clause, so no-ID-link is not proof of missing facts. Known 1679 conflict is quarantined. No universe or samples changed."
+}

@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-12T16:28:01.918696+00:00",
+  "source_run": "historical_verification_20261212",
+  "verdicts": {
+    "PASS": 3,
+    "FAIL": 0,
+    "UNVERIFIED": 74
+  },
+  "c5_pending_teacher_decision": 5,
+  "artifacts": {
+    "bao_cao_tuan5.pdf": {
+      "sha256": "a1b831158c41393fb926e5ecfbfd84240a699474be7c76b1a95b119295009d31",
+      "bytes": 286503
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "sha256": "e3702f474ceed73ae6e2a2911e433357fb468739e986defaf5d121807d9b2de0",
+      "bytes": 10442936
+    },
+    "candidate_facts.jsonl": {
+      "sha256": "ec42ee4f6ee9fda478b1b599290bb02079b451934da6045cd1a1c55503ee071a",
+      "bytes": 68326128
+    },
+    "summary.py": {
+      "sha256": "b8d80699905335599791c40fb13d424fcd8dfafbe64fcce5ebb70ca070cbe53a",
+      "bytes": 9680
+    },
+    "base_summary.py": {
+      "sha256": "a4ce67b8f5139c92d34ae371064cf06f4db5192a12939d603129c76319f41793",
+      "bytes": 4839
+    },
+    "popularity_results.jsonl": {
+      "sha256": "27e3eef4c49031d26d89d4727c34b3de2cfb38a5378746ed4b126c0e3fae6466",
+      "bytes": 2876916
+    },
+    "sample_reviews_updated.jsonl": {
+      "sha256": "22e66c39e3c2c3800a7d99773408f4eea50e1f5922f92127bb32e71be49c89a4",
+      "bytes": 288757
+    },
+    "historical_sources.json": {
+      "sha256": "ab8f176cf4759099fa40afb61b8308af4208de37eed9c4e10d0796acc07a8f5d",
+      "bytes": 953
+    },
+    "pdf_comparison.json": {
+      "sha256": "5783307992cd5b0df83ac04c29182dafcf1643eefbd2f5ddd58634658d463cef",
+      "bytes": 237
+    }
+  }
+}

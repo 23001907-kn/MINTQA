@@ -1,0 +1,50 @@
+{
+  "priority_order": [
+    {
+      "rank": 1,
+      "item": "RQ5/RQ6",
+      "priority": "DEFER_FIRST_IF_NEEDED",
+      "decision": "proposed_defer_only_if_needed",
+      "impact": "optional cross-language and retrieval-decision analyses",
+      "restore_condition": "after mandatory section 9, VI-UPD and earlier-priority obligations are funded and feasible"
+    },
+    {
+      "rank": 2,
+      "item": "DDR",
+      "priority": "DEFER_FIRST_IF_NEEDED",
+      "decision": "proposed_defer_only_if_needed",
+      "impact": "dynamic retrieval comparison",
+      "restore_condition": "after mandatory section 9, VI-UPD and earlier-priority obligations are funded and feasible"
+    },
+    {
+      "rank": 3,
+      "item": "real viwiki corpus",
+      "priority": "DEFER_FIRST_IF_NEEDED",
+      "decision": "proposed_defer_only_if_needed",
+      "impact": "historical corpus research and week-5 T1 fact_pop remain required unless explicitly approved otherwise",
+      "restore_condition": "after mandatory section 9, VI-UPD and earlier-priority obligations are funded and feasible"
+    },
+    {
+      "rank": 4,
+      "item": "4-hop questions",
+      "priority": "DEFER_FIRST_IF_NEEDED",
+      "decision": "proposed_defer_only_if_needed",
+      "impact": "reduced hop coverage",
+      "restore_condition": "after mandatory section 9, VI-UPD and earlier-priority obligations are funded and feasible"
+    },
+    {
+      "rank": 5,
+      "item": "closed models",
+      "priority": "DEFER_FIRST_IF_NEEDED",
+      "decision": "proposed_defer_only_if_needed",
+      "impact": "reduced model coverage and closed-book analyses; protect section 9 closed-book tests",
+      "restore_condition": "after mandatory section 9, VI-UPD and earlier-priority obligations are funded and feasible"
+    }
+  ],
+  "protected": [
+    "Section 9 label definition validation",
+    "VI-UPD"
+  ],
+  "defer_status": "proposals only; no actual exemption or removal",
+  "week5_conflict": "real corpus and section 9 remain required unless supervisor approves a change"
+}

@@ -1,0 +1,11 @@
+{
+  "raw_attributions": 11731,
+  "id_unique_attributions": 11722,
+  "id_unique_facts": 11720,
+  "source1_confirmed_duplicate_pairs_removed": 9,
+  "cross_source_same_id_duplicates": 2,
+  "semantic_dedup": "NOT_COMPLETE",
+  "suspected_duplicates": "NOT_QUANTIFIED",
+  "event_count": "NOT_MEASURABLE",
+  "note": "Counts are provisional available-universe rows. Multiple-source attribution is not additional unique facts."
+}

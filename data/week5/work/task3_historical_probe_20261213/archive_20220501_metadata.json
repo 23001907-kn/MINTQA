@@ -1,0 +1,342 @@
+{
+  "url": "https://archive.org/metadata/viwiki-20220501",
+  "identifier": "viwiki-20220501",
+  "files": [
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index.txt.bz2",
+      "size": "17180514",
+      "sha1": "3b83911c0a7299c5232927f1f99e19d37b9e5741",
+      "md5": "6e418ceab65e3c641f0a0cc82a6d7e22",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index1.txt-p1p832082.bz2",
+      "size": "3166775",
+      "sha1": "e1db0be261089576e729b78660f4eeafa45e1243",
+      "md5": "0acd65e869b2d76595e7290466743a5b",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index2.txt-p832083p1952085.bz2",
+      "size": "4738672",
+      "sha1": "c3239350585135274493922f435e59ff01167b3b",
+      "md5": "a767302644eb92d2e1fc350af0184269",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index3.txt-p1952086p3452085.bz2",
+      "size": "4747584",
+      "sha1": "76a83ed5cfa538c0c3113166898f6cb8b6c51a48",
+      "md5": "39be1a6efd8bd281c052b585e4aa7edf",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index3.txt-p3452086p4565246.bz2",
+      "size": "516006",
+      "sha1": "8596cafe2a8f96674ea56bac5d9a52e1f08a524e",
+      "md5": "bd0d4f052f135c68987469bea89e8339",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index4.txt-p4565247p6065246.bz2",
+      "size": "8764",
+      "sha1": "4cb3b649f54b5c76ad6a8f2fc21e0d7cfcc64b6b",
+      "md5": "d3fb8087bd93d173976fb075ca1fe286",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index4.txt-p6065247p7565246.bz2",
+      "size": "60688",
+      "sha1": "a47e637ddf0e8f297c58cd476eefcfa10ecaf687",
+      "md5": "4b3605642a1486a53e9b97764bae4ec3",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index4.txt-p7565247p8180044.bz2",
+      "size": "49401",
+      "sha1": "a23920a784b0c54bd8cfc5d88472b7318fc88be3",
+      "md5": "bbc6ab0c74064355edc16ecfb7464de3",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index5.txt-p11180045p12443528.bz2",
+      "size": "94729",
+      "sha1": "3f06479568b3095d0e321f1ac5f1f497ad4fa847",
+      "md5": "774ce6d7b5580fafe5f77e9681bb2b18",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index5.txt-p8180045p9680044.bz2",
+      "size": "25995",
+      "sha1": "2f5f8297f4f12edae97eb494a4e45354238d9de3",
+      "md5": "59ec3857407d70c6b11b800263b1234e",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index5.txt-p9680045p11180044.bz2",
+      "size": "38358",
+      "sha1": "bd333a3c73e76e4ebd45314c6259eba8b32c3fe2",
+      "md5": "c6238a7e28212c489db4edfd3abe22eb",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index6.txt-p12443529p13943528.bz2",
+      "size": "517176",
+      "sha1": "58dc633fe9fe4980c86973d699aadbb96d5b966b",
+      "md5": "a62df0d3cf661b770c26fa7cffdbaac3",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index6.txt-p13943529p15443528.bz2",
+      "size": "929339",
+      "sha1": "9682754585e951dd8e8179f11924d12a936fdef7",
+      "md5": "1d4218db96548bf4bd5033578fee223b",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index6.txt-p15443529p16943528.bz2",
+      "size": "152960",
+      "sha1": "0ea64366dfcf58dbae1d0554e44dc851bc65de09",
+      "md5": "f1dd84a35257ee440c8455289bcf18a9",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index6.txt-p16943529p18443528.bz2",
+      "size": "122922",
+      "sha1": "c426d3321c4ce25892317a685d5e7c56fdd46003",
+      "md5": "281daccac319d01f8a0e3e82f62d9c40",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream-index6.txt-p18443529p19723867.bz2",
+      "size": "1992461",
+      "sha1": "5758de991abaf374d4a20eb25b038481db14d9c8",
+      "md5": "a07c600484a068777f6cf5c82a46f36f",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream.xml.bz2",
+      "size": "925402550",
+      "sha1": "8c274c2ca26c3e919c01c51b0d0a0c23db219467",
+      "md5": "1f2cc773695d4d1a4de2e9f8540e68ee",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream1.xml-p1p832082.bz2",
+      "size": "294330357",
+      "sha1": "549a0392b45ee35c0eab1e07a3c73a457bb5e5b3",
+      "md5": "cfdd5c71f478c3898d9f1d964d9d3c98",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream2.xml-p832083p1952085.bz2",
+      "size": "130336757",
+      "sha1": "5a9ffdfa8f32b363a29889d3a80b9da3c2accdb0",
+      "md5": "401c279167e50ba1d8922efa3663d962",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream3.xml-p1952086p3452085.bz2",
+      "size": "169611707",
+      "sha1": "123790ebd07aed6398bb7eb5f04b8108b2bc7a4b",
+      "md5": "6c5da20e9198e559b1f0932170bfb346",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream3.xml-p3452086p4565246.bz2",
+      "size": "37078599",
+      "sha1": "ac62d712fc0e78151fbf98978fb28e7fa3c0e3c1",
+      "md5": "dc85e0bc352f05870c131fd581ff86c6",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream4.xml-p4565247p6065246.bz2",
+      "size": "377671",
+      "sha1": "b39e1330f9c6a57f00a429f82dd65692d74ef657",
+      "md5": "5c57097437b5163c729ace2ec0488c44",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream4.xml-p6065247p7565246.bz2",
+      "size": "4758042",
+      "sha1": "93bbf3ff76b4cf30e7ea23c0ed1f2162dc8c5f95",
+      "md5": "9c723e782fd6a88478faa5b7247f1439",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream4.xml-p7565247p8180044.bz2",
+      "size": "3911305",
+      "sha1": "60710483aa09ab1113c74538bb79b27387e3df02",
+      "md5": "b0f98c3bf0445e2680686f92d3f28cf6",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream5.xml-p11180045p12443528.bz2",
+      "size": "8076574",
+      "sha1": "c1656db3487e72fad45b80ca40ac407e98ded73e",
+      "md5": "2f3da9f9e72793a6c124501dcb91fb17",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream5.xml-p8180045p9680044.bz2",
+      "size": "2251035",
+      "sha1": "3c37f44f841e6aa1aa99128e04113f0a98daa9eb",
+      "md5": "4210fa08c759a280e0e0ca8ff77b8d01",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream5.xml-p9680045p11180044.bz2",
+      "size": "3082667",
+      "sha1": "a81ce3d4fb658762ca6aaa5e4e604a337182507d",
+      "md5": "76b9bdf073a998e3e6a7b1bd10af3ef3",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream6.xml-p12443529p13943528.bz2",
+      "size": "39156726",
+      "sha1": "852aa9cb367e9f6b20cc18e1904b158b19db0ae6",
+      "md5": "291b1beb079fc1b628469cd4d865ece7",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream6.xml-p13943529p15443528.bz2",
+      "size": "73841944",
+      "sha1": "69cd5ebfbe9bb5c5c3374b65fecb7d6f0f6bfdbb",
+      "md5": "310c3349bdf8b883fa1975233e83c448",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream6.xml-p15443529p16943528.bz2",
+      "size": "15178851",
+      "sha1": "084c25e0aaefb76c42462354837dbdeb0d763dfc",
+      "md5": "2eafdf33ba8ffc13b691446bb21093a4",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream6.xml-p16943529p18443528.bz2",
+      "size": "11737365",
+      "sha1": "b33ee0442d69f34b840b286d3f538ffd1fc2e245",
+      "md5": "78ff9d08aef1aed37f7f8cefa33f7569",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles-multistream6.xml-p18443529p19723867.bz2",
+      "size": "131683058",
+      "sha1": "7c49ce570395e941f5d8a359d35ec86ac9777365",
+      "md5": "2ad0e84983f38e821611be7fc457a3c8",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles.xml.bz2",
+      "size": "854187270",
+      "sha1": "0aa4b92bcc0dc3b6d2cea058e75184fcc7a1c6c8",
+      "md5": "1eae9c78bbabc356cfa95d60e3f9bed9",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles1.xml-p1p832082.bz2",
+      "size": "279921495",
+      "sha1": "fb50639723fd82f9c85a0aee2aa3ac1898d25e17",
+      "md5": "d8fa279712b7ec1221a3e9bac2c72f3e",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles2.xml-p832083p1952085.bz2",
+      "size": "111759442",
+      "sha1": "bc7b160238fcb20b930b7e440f08b24945feffae",
+      "md5": "278748be0165351e9d7cc00b15d7543f",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles3.xml-p1952086p3452085.bz2",
+      "size": "151954118",
+      "sha1": "16b46bd7827c2682998e91cfc128661da603bbd5",
+      "md5": "eb3b78239468fc33a66e5aefb67386d2",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles3.xml-p3452086p4565246.bz2",
+      "size": "35082143",
+      "sha1": "631d3bd175920b4a448d5fcd3bde13da8b639409",
+      "md5": "66a73d076fcaed85685ff5b8db9da4ef",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles4.xml-p4565247p6065246.bz2",
+      "size": "350668",
+      "sha1": "dadb3446c9fc0e67a860068910ed4f813b7d27cd",
+      "md5": "c2b4e8b42264ef1aae95194cffb2b2bc",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles4.xml-p6065247p7565246.bz2",
+      "size": "4470155",
+      "sha1": "ef3d775dddfe324a7a6fbf14bf363b5bff72247a",
+      "md5": "194c343cc84c4fae308b77f1d332c47c",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles4.xml-p7565247p8180044.bz2",
+      "size": "3705157",
+      "sha1": "8ad8e08d6713d1cdf70fa98ba1e75269bd7e9b21",
+      "md5": "5ea2c2f91e6f129349a8ac4c84610f09",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles5.xml-p11180045p12443528.bz2",
+      "size": "7665842",
+      "sha1": "63fb1114f641e3fa5f80be94781a74a5a0712793",
+      "md5": "8892a365f5c46c5b5c6e43c8bc6027cd",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles5.xml-p8180045p9680044.bz2",
+      "size": "2150455",
+      "sha1": "be9f214f1e974a0560a1adc5a84a0076b7272bb9",
+      "md5": "5fe2f7624b84420b261d5f99a8af47a8",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles5.xml-p9680045p11180044.bz2",
+      "size": "2922681",
+      "sha1": "5baefc96b9130e7229d1130ae4fcc060f6d58869",
+      "md5": "239197c11b31d9b695acdfcd8f8f729b",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles6.xml-p12443529p13943528.bz2",
+      "size": "36945807",
+      "sha1": "5cbe46ca6a2309c5d2556ac34d6923f34d9a7214",
+      "md5": "e9a28f2ad471ac076f23bbd661f13bc4",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles6.xml-p13943529p15443528.bz2",
+      "size": "69648582",
+      "sha1": "5fb828ea295003b62b0388ca9b51dd39395b8579",
+      "md5": "5187f6df56bab79f5ae817a51bed08f7",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles6.xml-p15443529p16943528.bz2",
+      "size": "14584085",
+      "sha1": "0f03394f7f2cd329d3b60e0860edc1b6c007f9a1",
+      "md5": "f9f443d3d06e3bec816e0e42b04c49ed",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles6.xml-p16943529p18443528.bz2",
+      "size": "11277262",
+      "sha1": "67fc77397ec4fed4040f39ba7ada34548855b8a4",
+      "md5": "e887369c71f81b52f50c6455f467ad87",
+      "format": "BZIP2"
+    },
+    {
+      "name": "viwiki-20220501-pages-articles6.xml-p18443529p19723867.bz2",
+      "size": "122817677",
+      "sha1": "09a8a4e8ed7714fe0f242c3c7aa40f759b66f746",
+      "md5": "f2f45bc9f9b284c6edcdac6a803de462",
+      "format": "BZIP2"
+    }
+  ]
+}

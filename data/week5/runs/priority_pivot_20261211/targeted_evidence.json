@@ -1,0 +1,98 @@
+[
+  {
+    "key": [
+      "Bộ Ngoại giao",
+      "bộ trưởng chính thức"
+    ],
+    "type": "endpoint_context",
+    "url": "https://vanban.chinhphu.vn/thanh-vien-chinh-phu-qua-cac-thoi-ky-68352?governId=3138",
+    "supports": "Cabinet listing through 2025-02-28 names Bùi Thanh Sơn; continuity at T1 still needs endpoint review.",
+    "retrieved_utc": "2026-12-11T01:04:09.495120+00:00",
+    "retrieval_method": "web search and direct official-page fetch",
+    "review_status": "observation; endpoint and identity require independent review",
+    "raw_capture": "official_evidence_0.html",
+    "raw_sha256": "758771643426f83025f1627f15540bd168ce04bedebda9f0e204ce5a7fa21761",
+    "raw_captured_utc": "2026-12-11T01:09:08.451557+00:00"
+  },
+  {
+    "key": [
+      "Bộ Ngoại giao",
+      "bộ trưởng chính thức"
+    ],
+    "type": "endpoint_context",
+    "url": "https://vanban.chinhphu.vn/thanh-vien-chinh-phu-qua-cac-thoi-ky-68352?governId=3614",
+    "supports": "Lists Lê Hoài Trung as official minister from 2025-10-25 and acting from 2025-08-29; corroborates T2 context but appointments and identity still need review.",
+    "retrieved_utc": "2026-12-11T01:04:09.495120+00:00",
+    "retrieval_method": "web search and direct official-page fetch",
+    "review_status": "observation; endpoint and identity require independent review",
+    "raw_capture": "official_evidence_1.html",
+    "raw_sha256": "2d7a817e8a920aff454b53cdcb45c7bea74ca6b0a1904cda034809ea558c6103",
+    "raw_captured_utc": "2026-12-11T01:09:09.844857+00:00"
+  },
+  {
+    "key": [
+      "thành phố Hà Nội",
+      "chủ tịch UBND"
+    ],
+    "type": "t1_context",
+    "url": "https://hanoi.gov.vn/tin-tuc-su-kien-noi-bat/thong-tin-chi-dao-dieu-hanh-cua-ubnd-thanh-pho-chu-tich-ubnd-thanh-pho-ngay-31-12-2024-425010103221465.htm",
+    "supports": "Reports Trần Sỹ Thanh as city chairman in official 31/12/2024 decisions; publication date and exact T1 continuity need review.",
+    "retrieved_utc": "2026-12-11T01:04:09.495120+00:00",
+    "retrieval_method": "web search result, original article URL; raw page not archived",
+    "review_status": "observation; endpoint and identity require independent review"
+  },
+  {
+    "key": [
+      "thành phố Hà Nội",
+      "chủ tịch UBND"
+    ],
+    "type": "t2_context",
+    "url": "https://hanoi.gov.vn/tin-tuc-su-kien-noi-bat/ha-noi-khoa-so-ngan-sach-nam-2025-thu-hon-700000-ty-dong-dung-dau-ca-nuoc-425123120015079.htm",
+    "supports": "31/12/2025 city event identifies Vũ Đại Thắng as chairman.",
+    "retrieved_utc": "2026-12-11T01:04:09.495120+00:00",
+    "retrieval_method": "web search and direct official-page fetch",
+    "review_status": "observation; endpoint and identity require independent review",
+    "raw_capture": "official_evidence_3.html",
+    "raw_sha256": "c3ec996cfb7b874b51de9101106c8823246ece430c915b90750fea2d2e23aea1",
+    "raw_captured_utc": "2026-12-11T01:09:12.479188+00:00"
+  },
+  {
+    "key": [
+      "thành phố Hà Nội",
+      "chủ tịch UBND"
+    ],
+    "type": "appointment_context",
+    "url": "https://www2.en.baochinhphu.vn/phe-chuan-ket-qua-bau-mien-nhiem-chuc-vu-chu-tich-ubnd-thanh-pho-ha-noi-1022512101110054.htm",
+    "supports": "Reports approval decision 2669/QĐ-TTg, signed 09/12/2025; original decision and effective date need review.",
+    "retrieved_utc": "2026-12-11T01:04:09.495120+00:00",
+    "retrieval_method": "web search result, original article URL; raw page not archived",
+    "review_status": "observation; endpoint and identity require independent review"
+  },
+  {
+    "key": [
+      "thành phố Hà Nội",
+      "bí thư tỉnh/thành ủy"
+    ],
+    "type": "t2_context",
+    "url": "https://hanoi.gov.vn/tin-tuc-su-kien-noi-bat/phat-huy-kinh-nghiem-dam-bao-hoan-thanh-giai-phong-mat-bang-cac-du-an-trong-diem-425123116235447.htm",
+    "supports": "City government publication 31/12/2025 19:32 identifies Nguyễn Duy Ngọc as secretary.",
+    "retrieved_utc": "2026-12-11T01:04:09.495120+00:00",
+    "retrieval_method": "web search and direct official-page fetch",
+    "review_status": "observation; endpoint and identity require independent review",
+    "raw_capture": "official_evidence_5.html",
+    "raw_sha256": "f82aec8a10ce2b39d9e2ee9e68bde6a9d842d8e3d1eb292fe40cb3f081acc01d",
+    "raw_captured_utc": "2026-12-11T01:09:14.274724+00:00"
+  },
+  {
+    "key": [
+      "thành phố Hà Nội",
+      "bí thư tỉnh/thành ủy"
+    ],
+    "type": "t1_context",
+    "url": "https://thanglong.baochinhphu.vn/ha-noi-sap-xep-tinh-gon-bo-may-giam-5-so-2-dang-uy-khoi-103241213185514447.htm",
+    "supports": "Government article 13/12/2024 names Bùi Thị Minh Hoài as Hanoi secretary; continuity through T1 needs review.",
+    "retrieved_utc": "2026-12-11T01:04:09.495120+00:00",
+    "retrieval_method": "web search result, original article URL; raw page not archived",
+    "review_status": "observation; endpoint and identity require independent review"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "facts_raw": 10,
+  "source_partial": 10,
+  "source_verified": 0,
+  "identity_pending": 10,
+  "unsupported": 0,
+  "new_facts": 0,
+  "retained_safe_dedup_from_04b": 10,
+  "both_qid_verified": 0,
+  "fact_effective_date_verified": 0,
+  "wikidata_t1_verified": 0,
+  "provisional": 10,
+  "corrupt_quotes": 8,
+  "t2_agencies": 17,
+  "agency_partially_reviewed": 9,
+  "agency_not_researched": 8,
+  "agency_complete": 0,
+  "transfer_review": 6,
+  "transfer_explicit_report": 1,
+  "relation_pending": 6,
+  "updated_provisional": 0,
+  "updated_verified": 0,
+  "input_sha256": {
+    "data\\week5\\runs\\prompt04b_20261208\\new_candidates_cumulative.jsonl": "01989e2754d911a20cb1ad6963616e72682a0d6b90f601efc33c4cdec5567dd4",
+    "data\\week5\\runs\\prompt04b_20261208\\merger_group_review.jsonl": "cd3916762990fccf2823faeeec1f3b33b382ebe1f268ed1cbdb8db26e0238b99",
+    "data\\week5\\runs\\prompt04b_20261208\\transfer_review.jsonl": "9cee6f8407f084c9268179b2515a26e13a190c91ea25a909f3613ee5440acaf2",
+    "data\\week5\\runs\\prompt04b_20261208\\manifest.json": "13cba0a21f3c121245cecde25b8d3340dd1d50c6645988c4f8447a9b4b7c82b3",
+    "data\\week5\\runs\\prompt04a_20261208\\agency_inventory.jsonl": "97f02c6be8d6bb90df489aea94023b7078793836a193e6c5201089bbc0d9ce71",
+    "MINTQA-VI - tuần 5.pdf": "1d861f71c8a04947c01dbf428cd2b825fddbc6bc69b437ae2d6a9e230c1fd7f7",
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262"
+  },
+  "limitation": "No claim of complete coverage or comprehensive legal reading."
+}

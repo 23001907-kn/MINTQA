@@ -1,0 +1,6 @@
+{
+  "query": "tỉnh Kiên Giang",
+  "status": "error",
+  "suggestions": [],
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Ki%C3%AAn+Giang&language=vi&format=json&limit=10"
+}

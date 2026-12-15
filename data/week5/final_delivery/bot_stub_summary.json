@@ -1,0 +1,37 @@
+{
+  "events": {
+    "entities": 8,
+    "false_verified": 0,
+    "rate_true_among_decided": null,
+    "true": 0,
+    "unknown": 8
+  },
+  "organizations": {
+    "entities": 156,
+    "false_verified": 0,
+    "rate_true_among_decided": null,
+    "true": 0,
+    "unknown": 156
+  },
+  "people": {
+    "entities": 219,
+    "false_verified": 0,
+    "rate_true_among_decided": null,
+    "true": 0,
+    "unknown": 219
+  },
+  "places": {
+    "entities": 88,
+    "false_verified": 0,
+    "rate_true_among_decided": null,
+    "true": 0,
+    "unknown": 88
+  },
+  "works": {
+    "entities": 171,
+    "false_verified": 0,
+    "rate_true_among_decided": null,
+    "true": 0,
+    "unknown": 171
+  }
+}

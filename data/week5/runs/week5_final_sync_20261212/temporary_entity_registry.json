@@ -1,0 +1,437 @@
+[
+  {
+    "id": "VN-NEW-990001",
+    "name": "phường Long Tuyền mới 2025, Cần Thơ",
+    "basis": "1668/NQ-UBTVQH15 Điều 1 khoản 7",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1668.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990002",
+    "name": "phường Long Tuyền cũ, Cần Thơ",
+    "basis": "1668/NQ-UBTVQH15 Điều 1 khoản 7, phần còn lại sau khoản 4",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1668.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990003",
+    "name": "phường Lê Ích Mộc mới 2025, Hải Phòng",
+    "basis": "1669/NQ-UBTVQH15 Điều 1 khoản 7",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1669.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990004",
+    "name": "phường Lê Hồng Phong cũ, Hải Phòng",
+    "basis": "1669/NQ-UBTVQH15 Điều 1 khoản 7, phần còn lại sau khoản 2",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1669.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990005",
+    "name": "tỉnh Quảng Ninh cùng thực thể trước và sau 2025",
+    "basis": "202/2025/QH15 Điều 1 khoản 24: không thực hiện sắp xếp",
+    "local_pdf": "data\\week5\\runs\\week5_completion_20261212\\qd_202_2025.pdf",
+    "page": 4,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990006",
+    "name": "Phạm Đức Ấn, Chủ tịch UBND tỉnh Quảng Ninh theo QĐ 1608/QĐ-TTg",
+    "basis": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/1608-ttg.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990007",
+    "name": "Bùi Văn Khắng, Chủ tịch UBND tỉnh Quảng Ninh theo QĐ 2129/QĐ-TTg",
+    "basis": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/2129-ttg.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991001",
+    "name": "Tuyên Quang",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 1,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991003",
+    "name": "Thái Nguyên",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 3,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991004",
+    "name": "Phú Thọ",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 4,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991005",
+    "name": "Bắc Ninh",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 5,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991006",
+    "name": "Hưng Yên",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 6,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991007",
+    "name": "Hải Phòng",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 7,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991008",
+    "name": "Ninh Bình",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 8,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991009",
+    "name": "Quảng Trị",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 9,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991010",
+    "name": "Đà Nẵng",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 10,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991011",
+    "name": "Quảng Ngãi",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 11,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991013",
+    "name": "Khánh Hòa",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 13,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991014",
+    "name": "Lâm Đồng",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 14,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991015",
+    "name": "Đắk Lắk",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 15,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991016",
+    "name": "Hồ Chí Minh",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 16,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991018",
+    "name": "Tây Ninh",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 18,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991019",
+    "name": "Cần Thơ",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 19,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991020",
+    "name": "Vĩnh Long",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 20,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991021",
+    "name": "Đồng Tháp",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 21,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991022",
+    "name": "Cà Mau",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 22,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-991023",
+    "name": "An Giang",
+    "identity_period": "thực thể cấp tỉnh mới 2025",
+    "article": 1,
+    "clause": 23,
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992001",
+    "name": "An Giang",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992002",
+    "name": "Bình Dương",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992003",
+    "name": "Bình Thuận",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992004",
+    "name": "Bắc Giang",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992005",
+    "name": "Bắc Kạn",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992006",
+    "name": "Bắc Ninh",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992007",
+    "name": "Cà Mau",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992008",
+    "name": "Cần Thơ",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992009",
+    "name": "Hà Giang",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992010",
+    "name": "Hà Nam",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992011",
+    "name": "Hòa Bình",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992012",
+    "name": "Hải Dương",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992013",
+    "name": "Hậu Giang",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992014",
+    "name": "Hồ Chí Minh",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992015",
+    "name": "Khánh Hòa",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992016",
+    "name": "Kon Tum",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992017",
+    "name": "Lâm Đồng",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992018",
+    "name": "Nam Định",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992019",
+    "name": "Phú Yên",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992020",
+    "name": "Quảng Nam",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992021",
+    "name": "Quảng Trị",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992022",
+    "name": "Thái Bình",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992023",
+    "name": "Thái Nguyên",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992024",
+    "name": "Tiền Giang",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992025",
+    "name": "Trà Vinh",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992026",
+    "name": "Tuyên Quang",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992027",
+    "name": "Tây Ninh",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992028",
+    "name": "Vĩnh Long",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-992029",
+    "name": "Đà Nẵng",
+    "identity_period": "đơn vị cấp tỉnh trước sắp xếp 2025",
+    "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "is_wikidata_qid": false
+  }
+]

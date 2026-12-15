@@ -1,0 +1,17 @@
+{
+  "source": "data/MINTQA_QUESTION_BANK.xlsx",
+  "sheet": "Kho câu hỏi",
+  "questions_with_text": 24,
+  "quality": {
+    "KEEP_DRAFT": 7,
+    "REVISE": 11,
+    "REJECT": 6
+  },
+  "hop": {
+    "2": 24
+  },
+  "verified_state": {
+    "DRAFT_UNVERIFIED": 24
+  },
+  "limitation": "Workbook is draft question bank; no confirmed mapping to VI-POP, VI-TI or VI-UPD and no proof all facts satisfy the week-5 rules."
+}

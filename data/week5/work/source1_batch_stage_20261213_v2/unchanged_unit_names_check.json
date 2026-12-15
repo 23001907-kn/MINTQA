@@ -1,0 +1,206 @@
+[
+  {
+    "resolution": "1654",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 6,
+    "extracted": 6
+  },
+  {
+    "resolution": "1655",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 1,
+    "extracted": 1
+  },
+  {
+    "resolution": "1656",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1657",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1658",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 1,
+    "extracted": 1
+  },
+  {
+    "resolution": "1659",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 2,
+    "extracted": 2
+  },
+  {
+    "resolution": "1660",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 6,
+    "extracted": 6
+  },
+  {
+    "resolution": "1661",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1662",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 7,
+    "extracted": 7
+  },
+  {
+    "resolution": "1663",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1664",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 9,
+    "extracted": 9
+  },
+  {
+    "resolution": "1665",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 2,
+    "extracted": 2
+  },
+  {
+    "resolution": "1666",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1667",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1668",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 8,
+    "extracted": 8
+  },
+  {
+    "resolution": "1669",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1670",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 2,
+    "extracted": 2
+  },
+  {
+    "resolution": "1671",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 4,
+    "extracted": 4
+  },
+  {
+    "resolution": "1672",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1673",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 8,
+    "extracted": 8
+  },
+  {
+    "resolution": "1674",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1675",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 1,
+    "extracted": 1
+  },
+  {
+    "resolution": "1676",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 2,
+    "extracted": 2
+  },
+  {
+    "resolution": "1677",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 5,
+    "extracted": 5
+  },
+  {
+    "resolution": "1678",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 9,
+    "extracted": 9
+  },
+  {
+    "resolution": "1679",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 1,
+    "extracted": 1
+  },
+  {
+    "resolution": "1680",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 1,
+    "extracted": 1
+  },
+  {
+    "resolution": "1681",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 7,
+    "extracted": 7
+  },
+  {
+    "resolution": "1682",
+    "status": "NO_EXPLICIT_UNCHANGED_LIST_IN_SUMMARY",
+    "declared": null,
+    "extracted": null
+  },
+  {
+    "resolution": "1683",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 2,
+    "extracted": 2
+  },
+  {
+    "resolution": "1684",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 13,
+    "extracted": 13
+  },
+  {
+    "resolution": "1685",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 5,
+    "extracted": 5
+  },
+  {
+    "resolution": "1686",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 21,
+    "extracted": 21
+  },
+  {
+    "resolution": "1687",
+    "status": "COUNT_MATCH_REVIEW",
+    "declared": 4,
+    "extracted": 4
+  }
+]

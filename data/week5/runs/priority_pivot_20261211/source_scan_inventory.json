@@ -1,0 +1,1430 @@
+{
+  "scanned_files": 203,
+  "scanned_bytes": 528476687,
+  "files_with_errors": 0,
+  "distinct_observed_updated_ids_across_versions": 4,
+  "warning": "Repeated runs and unproven triples not consolidated as eligible facts; unlabeled and review-only rows are not captured by this label scan.",
+  "files": [
+    {
+      "path": "data\\week5\\final_delivery\\bot_entity_evidence.jsonl",
+      "rows_scanned": 0,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\final_delivery\\candidate_facts.jsonl",
+      "rows_scanned": 11720,
+      "updated_label_rows": 4,
+      "updated_fact_ids": 4,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\final_delivery\\popularity_results.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\final_review_20261211\\candidate_facts.jsonl",
+      "rows_scanned": 11720,
+      "updated_label_rows": 4,
+      "updated_fact_ids": 4,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\final_review_20261211\\popularity_results.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\final_review_20261211\\sample_reviews.jsonl",
+      "rows_scanned": 77,
+      "updated_label_rows": 5,
+      "updated_fact_ids": 4,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\final_review_20261211\\summary.csv",
+      "rows_scanned": 8,
+      "updated_label_rows": 3,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\recovery_20261211\\candidate_facts.jsonl",
+      "rows_scanned": 11720,
+      "updated_label_rows": 4,
+      "updated_fact_ids": 4,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\recovery_20261211\\change_log.jsonl",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\recovery_20261211\\popularity_results.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt01_20261208_final\\deduplicated.jsonl",
+      "rows_scanned": 11254,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt01_20261208_final\\errors.jsonl",
+      "rows_scanned": 0,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt01_20261208_final\\facts.jsonl",
+      "rows_scanned": 11254,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a1_20261208\\batch50_review.jsonl",
+      "rows_scanned": 50,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a1_20261208\\queue_classification.jsonl",
+      "rows_scanned": 574,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a2_20261208\\batch12_review.jsonl",
+      "rows_scanned": 12,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a2_20261208\\locations48.jsonl",
+      "rows_scanned": 48,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a2_20261208\\new_facts.jsonl",
+      "rows_scanned": 50,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a2_20261208\\possible_duplicates.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a3_20261208\\batch36_review.jsonl",
+      "rows_scanned": 36,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a3_20261208\\blocked_cases.jsonl",
+      "rows_scanned": 4,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a3_20261208\\cumulative_candidates_index.jsonl",
+      "rows_scanned": 11447,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a3_20261208\\new_facts.jsonl",
+      "rows_scanned": 129,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a3_20261208\\suspected_duplicates.jsonl",
+      "rows_scanned": 75,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4_20261208\\automated_candidates.jsonl",
+      "rows_scanned": 26,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4_20261208\\batch60.jsonl",
+      "rows_scanned": 60,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4_20261208\\batch60_pdf_review.jsonl",
+      "rows_scanned": 60,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4_20261208\\new_possible_duplicates.jsonl",
+      "rows_scanned": 4,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4_20261208\\parser_evaluation.jsonl",
+      "rows_scanned": 16,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4_20261208\\queue524.jsonl",
+      "rows_scanned": 524,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4_20261208\\source_checked_candidates.jsonl",
+      "rows_scanned": 60,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4b_20261208\\automated_candidates_after.jsonl",
+      "rows_scanned": 31,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4b_20261208\\batch44_pdf_review.jsonl",
+      "rows_scanned": 44,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4b_20261208\\parser_evaluation.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4b_20261208\\queue524_after.jsonl",
+      "rows_scanned": 524,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4b_20261208\\reference_complete.jsonl",
+      "rows_scanned": 23,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4b_20261208\\source_checked_candidates.jsonl",
+      "rows_scanned": 26,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\additional_facts.jsonl",
+      "rows_scanned": 50,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\additional_references.jsonl",
+      "rows_scanned": 13,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\affected_candidates.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\batch44_final.jsonl",
+      "rows_scanned": 44,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\batch44_review_02a4c.jsonl",
+      "rows_scanned": 44,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\consistency_sample.jsonl",
+      "rows_scanned": 6,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\hanoi_facts.jsonl",
+      "rows_scanned": 54,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\hanoi_references.jsonl",
+      "rows_scanned": 8,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\new_facts.jsonl",
+      "rows_scanned": 44,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\parser_evaluation_58.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\possible_duplicates.jsonl",
+      "rows_scanned": 0,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\reference_complete_added.jsonl",
+      "rows_scanned": 14,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a4c_20261208\\source_conflicts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a_20261208\\clause_review.jsonl",
+      "rows_scanned": 581,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt02a_20261208\\source1_candidates.jsonl",
+      "rows_scanned": 11216,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03a_20261208\\date_decision_queue.jsonl",
+      "rows_scanned": 23,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03a_20261208\\formation_dedup.jsonl",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03a_20261208\\formation_facts.jsonl",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03a_20261208\\province_inventory.jsonl",
+      "rows_scanned": 34,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03a_20261208\\updated_candidates.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 2,
+      "updated_fact_ids": 2,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03a_20261208\\updated_review_queue.jsonl",
+      "rows_scanned": 102,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\date_review.jsonl",
+      "rows_scanned": 23,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\entity_responses.jsonl",
+      "rows_scanned": 12,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\fact_history_final.jsonl",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\fact_history_review.jsonl",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\historical_property_observations.jsonl",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\history_responses.jsonl",
+      "rows_scanned": 56,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\identity_final.jsonl",
+      "rows_scanned": 75,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\identity_review.jsonl",
+      "rows_scanned": 75,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03b_20261208\\search_responses.jsonl",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03c1_20261208\\administrative_centre_review.jsonl",
+      "rows_scanned": 34,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03c1_20261208\\updated_candidates.jsonl",
+      "rows_scanned": 0,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03c2_20261208\\leadership_review.jsonl",
+      "rows_scanned": 68,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03c2_20261208\\updated_candidate_review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 2,
+      "updated_fact_ids": 2,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04a_20261208\\agency_inventory.jsonl",
+      "rows_scanned": 39,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04a_20261208\\new_candidates.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04a_20261208\\new_dedup.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04a_20261208\\organization_review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04b_20261208\\merger_group_review.jsonl",
+      "rows_scanned": 5,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04b_20261208\\new_candidates_cumulative.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04b_20261208\\new_dedup.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04b_20261208\\qid_candidate_review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04b_20261208\\transfer_review.jsonl",
+      "rows_scanned": 5,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04c_20261209\\agency_coverage.jsonl",
+      "rows_scanned": 17,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04c_20261209\\amendments_review.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04c_20261209\\document_review.jsonl",
+      "rows_scanned": 9,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04c_20261209\\fact_assessments.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04c_20261209\\transfer_review.jsonl",
+      "rows_scanned": 6,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04d_20261209\\facts_corrected.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04d_20261209\\other_quote_suspects.jsonl",
+      "rows_scanned": 0,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04d_20261209\\qid_candidate_review_corrected.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04d_20261209\\quote_review.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt04d_20261209\\script_suspects.jsonl",
+      "rows_scanned": 0,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt05a_20261209\\minister_inventory.jsonl",
+      "rows_scanned": 32,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt05a_20261209\\review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt05a_20261209\\timeline.jsonl",
+      "rows_scanned": 6,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt05b_20261209\\facts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt05b_20261209\\inventory.jsonl",
+      "rows_scanned": 32,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt05b_20261209\\timeline.jsonl",
+      "rows_scanned": 7,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06a_20261209\\fact_review.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 3,
+      "updated_fact_ids": 3,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06a_20261209\\inventory.jsonl",
+      "rows_scanned": 22,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06a_20261209\\timeline_events.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06b_20261209\\inherited_facts.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 3,
+      "updated_fact_ids": 3,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06b_20261209\\review.jsonl",
+      "rows_scanned": 18,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06b_20261209\\timeline_observations.jsonl",
+      "rows_scanned": 16,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\sample_1.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\sample_2.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\sample_3.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\sample_4.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\sample_5.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 3,
+      "updated_fact_ids": 3,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\universe_1.jsonl",
+      "rows_scanned": 11660,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\universe_2.jsonl",
+      "rows_scanned": 54,
+      "updated_label_rows": 2,
+      "updated_fact_ids": 2,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\universe_3.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\universe_4.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07a_20261209\\universe_5.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 3,
+      "updated_fact_ids": 3,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\checks_in_progress.jsonl",
+      "rows_scanned": 29,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\duplicate_confirmed.jsonl",
+      "rows_scanned": 9,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\sample_1_v2.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\sample_2.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\sample_3.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\sample_4.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\sample_5.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 3,
+      "updated_fact_ids": 3,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07b_20261209\\universe_1_v2.jsonl",
+      "rows_scanned": 11651,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07c_20261209\\verdicts.jsonl",
+      "rows_scanned": 14,
+      "updated_label_rows": 4,
+      "updated_fact_ids": 4,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07d_20261209\\verdicts.jsonl",
+      "rows_scanned": 10,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07e_20261209\\verdicts.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07f_20261209\\replay_07e\\verdicts.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 1,
+      "updated_fact_ids": 1,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07f_20261209\\source1_verdicts.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt07f_20261209\\source1_verdicts_final.jsonl",
+      "rows_scanned": 30,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\final_v2\\evidence.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\final_v2\\facts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\final_v2\\review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay\\evidence.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay\\facts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay\\review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay_final\\evidence.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay_final\\facts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay_final\\review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay_v2\\evidence.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay_v2\\facts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\replay_v2\\review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\result\\evidence.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\result\\facts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\result\\review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\result_final\\evidence.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\result_final\\facts.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt08a_20261209\\result_final\\review.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\api_fetch\\logs.jsonl",
+      "rows_scanned": 800,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\api_fetch\\requests.jsonl",
+      "rows_scanned": 8,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\page_fetch\\pages.jsonl",
+      "rows_scanned": 636,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\page_fetch\\requests.jsonl",
+      "rows_scanned": 13,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\page_fetch_full\\pages.jsonl",
+      "rows_scanned": 200,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\page_fetch_full\\requests.jsonl",
+      "rows_scanned": 32,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\review_partial\\candidate_review.jsonl",
+      "rows_scanned": 5,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\review_partial\\classification.jsonl",
+      "rows_scanned": 800,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09a_20261209\\review_partial\\facts.jsonl",
+      "rows_scanned": 0,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\fact_status.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\facts.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\replay\\screening.jsonl",
+      "rows_scanned": 800,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\replay\\selected_locked.jsonl",
+      "rows_scanned": 15,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\research.jsonl",
+      "rows_scanned": 15,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\screening.jsonl",
+      "rows_scanned": 800,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\screening_enriched.jsonl",
+      "rows_scanned": 800,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt09b_20261209\\selected_locked.jsonl",
+      "rows_scanned": 15,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\replay\\sample_6.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\replay\\sample_7.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\replay\\selected_corrected.jsonl",
+      "rows_scanned": 15,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\replay\\universe_6.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\replay\\universe_7.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\replay\\verdicts.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\sample_6.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\sample_7.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\selected_corrected.jsonl",
+      "rows_scanned": 15,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\universe_6.jsonl",
+      "rows_scanned": 1,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\universe_7.jsonl",
+      "rows_scanned": 2,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt10a_20261209\\verdicts.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11a_20261209\\fact_pop_status.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11a_20261209\\replay\\fact_pop_status.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11a_20261209\\replay\\sample.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11a_20261209\\sample.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11b_20261209\\entity_metadata.jsonl",
+      "rows_scanned": 1002,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11b_20261209\\fact_pop_results.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11c_20261210\\alias_policy.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11c_20261210\\direct_check\\alias_policy.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11c_20261210\\fact_pop_results.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11c_20261210\\resume_check\\alias_policy.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11c_20261210\\validation_cases.jsonl",
+      "rows_scanned": 8,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11d_20261210\\dual\\lost_evidence.jsonl",
+      "rows_scanned": 46,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11d_20261210\\lost_evidence.jsonl",
+      "rows_scanned": 46,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11d_20261210\\lost_review.jsonl",
+      "rows_scanned": 46,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11d_20261210\\validation_review.jsonl",
+      "rows_scanned": 8,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11e_20261210\\context_flags.jsonl",
+      "rows_scanned": 3,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11e_20261210\\result_annotations.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11e_20261210\\review_46.jsonl",
+      "rows_scanned": 46,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11e_20261210\\review_7.jsonl",
+      "rows_scanned": 7,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\runs\\prompt11h_20261210\\evidence_review.jsonl",
+      "rows_scanned": 4,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\submission_qa_20261211\\candidate_facts.jsonl",
+      "rows_scanned": 11720,
+      "updated_label_rows": 4,
+      "updated_fact_ids": 4,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\submission_qa_20261211\\popularity_results.jsonl",
+      "rows_scanned": 1000,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\submission_qa_20261211\\summary.csv",
+      "rows_scanned": 8,
+      "updated_label_rows": 3,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\work\\source1_clauses.csv",
+      "rows_scanned": 3194,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\work\\source1_origin_candidates.csv",
+      "rows_scanned": 8010,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\work\\source1_origin_unresolved.csv",
+      "rows_scanned": 581,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\work\\source1_parent_candidates.csv",
+      "rows_scanned": 3192,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\work\\source2_mergers.csv",
+      "rows_scanned": 23,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\work\\source2_origin_candidates.csv",
+      "rows_scanned": 52,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    },
+    {
+      "path": "data\\week5\\work\\source2_preliminary_sample.csv",
+      "rows_scanned": 30,
+      "updated_label_rows": 0,
+      "updated_fact_ids": 0,
+      "parse_error": null
+    }
+  ]
+}

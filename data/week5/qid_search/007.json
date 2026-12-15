@@ -1,0 +1,11 @@
+{
+  "query": "tỉnh Bình Dương",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q36866",
+      "label": "Bình Dương",
+      "description": "former province of Vietnam"
+    }
+  ]
+}

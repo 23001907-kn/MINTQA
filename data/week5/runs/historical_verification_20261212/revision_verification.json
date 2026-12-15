@@ -1,0 +1,19 @@
+{
+  "fact_id": "S2-03-part-1",
+  "qid_candidate": "Q26575",
+  "qid_caveat": "Item được dùng cho tỉnh Thái Nguyên; chưa chứng minh đồng nhất pháp lý thực thể mới 2025 và tỉnh cũ.",
+  "revision_id": 2286091713,
+  "timestamp": "2024-12-11T15:33:01Z",
+  "revision_url": "https://www.wikidata.org/w/index.php?oldid=2286091713",
+  "response_sha256": "823160986419b4159695607d4be10c44db53e9e50867b883f6db7311dbf59642",
+  "subject": "tỉnh Thái Nguyên mới 2025",
+  "relation": "hình thành từ",
+  "object": "tỉnh Bắc Kạn cũ",
+  "property_candidate": "P1365",
+  "historical_P1365_statements": [],
+  "qualifiers": "không có statement P1365 trong revision này nên không có qualifier P1365 để kiểm tra",
+  "C2": "UNKNOWN",
+  "reason": "Không thấy P1365 trên item này không chứng minh quan hệ tương đương vắng ở toàn đồ thị; mapping và tái sử dụng QID chưa chốt.",
+  "legal": "Nghị quyết 202/2025/QH15, Điều 1 khoản 3, trang PDF 1",
+  "legal_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf"
+}

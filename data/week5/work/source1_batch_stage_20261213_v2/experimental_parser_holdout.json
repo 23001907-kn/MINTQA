@@ -1,0 +1,119 @@
+{
+  "summary": {
+    "tp": 50,
+    "fp": 1,
+    "fn": 1,
+    "scope_error": 0,
+    "clauses": 10,
+    "gold_rows": 88,
+    "precision": 0.9803921568627451,
+    "recall": 0.9803921568627451
+  },
+  "limitations": "Previously extracted source-check set, independent of 58 development clauses; comparison is name and simplified scope, not legal identity or proof of completeness. No automatic promotion.",
+  "details": [
+    {
+      "resolution": "1655",
+      "clause": 34,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1655",
+      "clause": 63,
+      "tp": 5,
+      "fp": 1,
+      "fn": 1,
+      "scope_error": 0,
+      "extra_names": [
+        "phường 6"
+      ],
+      "missing_names": [
+        "phường 6 (thành phố cà mau)"
+      ]
+    },
+    {
+      "resolution": "1669",
+      "clause": 9,
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1669",
+      "clause": 10,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1669",
+      "clause": 11,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1669",
+      "clause": 13,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1669",
+      "clause": 14,
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1669",
+      "clause": 15,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1669",
+      "clause": 16,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    },
+    {
+      "resolution": "1669",
+      "clause": 18,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "extra_names": [],
+      "missing_names": []
+    }
+  ]
+}

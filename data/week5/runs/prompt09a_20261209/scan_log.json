@@ -1,0 +1,28 @@
+{
+  "sessions": [
+    {
+      "type": "logevents",
+      "start_utc": "2026-12-09T15:28:31.042089+00:00",
+      "end_utc": "2026-12-09T15:28:36.487458+00:00",
+      "wall_seconds": 5.445369,
+      "requests": 8
+    },
+    {
+      "type": "pageprops_extracts_initial",
+      "start_utc": "2026-12-09T15:29:32.501645+00:00",
+      "end_utc": "2026-12-09T15:30:17.794128+00:00",
+      "wall_seconds": 45.292483,
+      "requests": 13
+    },
+    {
+      "type": "pageprops_extracts_retry",
+      "start_utc": "2026-12-09T15:33:26.402073+00:00",
+      "end_utc": "2026-12-09T15:33:59.004001+00:00",
+      "wall_seconds": 32.601928,
+      "requests": 32,
+      "http_429": 22
+    }
+  ],
+  "network_duration_seconds": 83.33978,
+  "note": "Somme des dur\u00e9es de sessions, inclut l'attente r\u00e9seau; exclut lecture/analyse et recherche web. Limite partag\u00e9e de deux jours ouvrables: utilisation ant\u00e9rieure et heures par jour inconnues."
+}

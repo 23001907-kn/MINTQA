@@ -1,0 +1,23 @@
+{
+  "source_id": "4",
+  "status": "PARTIAL",
+  "universe_closed": false,
+  "scope": "existing candidate IDs only; not full verified semantic universe",
+  "candidate_count": 4,
+  "labels": {
+    "Updated": 4
+  },
+  "fact_ids": [
+    "S4-2025-khcn-minister-review",
+    "S4-2025-noi-vu-minister-review",
+    "S4-2025-xay-dung-minister-review",
+    "s4-05b-foreign-001"
+  ],
+  "fact_ids_sha256": "a44066195281916b279ddcb42e82f932412a28a495d63f25f50b13e01bed351f",
+  "raw_fact_count": null,
+  "semantic_unique_count": null,
+  "verified_both_qid_count": null,
+  "verified_exact_date_count": null,
+  "distinct_events": null,
+  "limitations": "Candidate identity, semantic deduplication, temporal dates, completeness and QID verification remain incomplete."
+}

@@ -1,0 +1,11 @@
+{
+  "method": "keyword scan of existing verdict records; overlapping categories; not an adjudicated blocker count",
+  "counts": {
+    "qid": 63,
+    "identity": 36,
+    "history": 77,
+    "effective_date": 69,
+    "old_new": 77,
+    "single_value": 23
+  }
+}

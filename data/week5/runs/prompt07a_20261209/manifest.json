@@ -1,0 +1,22 @@
+{
+  "status": "PARTIAL",
+  "seed": 20261204,
+  "algorithm": "Python random.Random(seed).sample; fresh RNG per source, stable sorted IDs",
+  "input_sha256": {
+    "data\\week5\\runs\\prompt02a_20261208\\source1_candidates.jsonl": "4bf8f0e78f4e026bb1e0403ddc901dfc3d433bfe7d8a92ab65bb6936de810930",
+    "data\\week5\\runs\\prompt02a2_20261208\\new_facts.jsonl": "87994c13b241e5633f2d2389a044d728b10debe010d3691a0afd5939cad3daaa",
+    "data\\week5\\runs\\prompt02a3_20261208\\new_facts.jsonl": "c29d0e50771af578378d673494c709d1c78b4d0db995179c0ae45ad182b26d27",
+    "data\\week5\\runs\\prompt02a4_20261208\\source_checked_candidates.jsonl": "130ce3528538ea50a1c70046a1bcdfb70b4c70d70d7687470da5f1aab7553a83",
+    "data\\week5\\runs\\prompt02a4b_20261208\\automated_candidates_after.jsonl": "2c00fa0248468bdaa52d91ad9ffe21c0bbb68c42f206bf5ee144f980f08a3e47",
+    "data\\week5\\runs\\prompt02a4b_20261208\\source_checked_candidates.jsonl": "cfdcf23805a66b3acf23bf6e50430b79d8c4ad1536e429819acd6dad5d8f1aca",
+    "data\\week5\\runs\\prompt02a4c_20261208\\new_facts.jsonl": "f818604566251c65fc39259084b3c01ac1c7e29279b1106788bc62d6e98a32f1",
+    "data\\week5\\runs\\prompt02a4c_20261208\\hanoi_facts.jsonl": "6f028167894ef36d13f7ae46402a05dd1038e07f878bdef06f0c8ba203341307",
+    "data\\week5\\runs\\prompt02a4c_20261208\\additional_facts.jsonl": "6bf1bce499cfa85b621ac8b3cefc312fa38b7fe60a933d7039d6a9f5b3d5ea65",
+    "data\\week5\\runs\\prompt03a_20261208\\formation_facts.jsonl": "6c959c3d2f0067b76a42a45df49f018d0df51711f80cd638ca5c4aabbe34c131",
+    "data\\week5\\runs\\prompt03c2_20261208\\updated_candidate_review.jsonl": "757f2df8ef2853330b0e134327de6e5fd92fe1c921aa7a9ee88feff566a007fc",
+    "data\\week5\\runs\\prompt04d_20261209\\facts_corrected.jsonl": "e80231dbda208dacbdf535cc93ced3d24f245400b983cc98bdaf1e2684d16142",
+    "data\\week5\\runs\\prompt05b_20261209\\facts.jsonl": "2405e67df871110e83a25e0a84cef95546936b164e99eb68dd9f3c1637a08899",
+    "data\\week5\\runs\\prompt06a_20261209\\fact_review.jsonl": "12e1b7511cf68673c0801351c77b206e109b7170c34cdad4cc07f8b54ae0728f"
+  },
+  "limitations": "ID dedup only; potential semantic duplicates and full scope review unresolved; sample not manually checked."
+}

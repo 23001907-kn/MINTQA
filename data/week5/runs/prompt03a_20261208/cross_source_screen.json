@@ -1,0 +1,6 @@
+{
+  "source1_rows_compared": 11629,
+  "source2_rows_compared": 54,
+  "exact_text_matches": [],
+  "conclusion": "Exact text screening only; unresolved identity and later source 5 remain to review. Not semantic dedup."
+}

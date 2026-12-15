@@ -1,0 +1,20 @@
+﻿import pathlib,json,hashlib,datetime,sys
+P=pathlib.Path('data/week5/final_delivery');R=pathlib.Path('data/week5/runs')
+def sha(p):
+ h=hashlib.sha256()
+ with p.open('rb') as f:
+  for b in iter(lambda:f.read(8*1024*1024),b''):h.update(b)
+ return h.hexdigest()
+inputs=[pathlib.Path('MINTQA-VI - tuần 5.pdf'),pathlib.Path('DINH_HUONG_MINTQA_VI.md'),pathlib.Path('data/MINTQA_QUESTION_BANK.xlsx'),pathlib.Path('data/week34_vietnam/popularity_1000.csv'),pathlib.Path('data/week34_vietnam/BAO_CAO_POPULARITY.md'),R/'prompt07a_20261209/universe_1.jsonl',R/'prompt07b_20261209/universe_1_v2.jsonl',R/'prompt07b_20261209/manifest.json',*[R/f'prompt07a_20261209/universe_{i}.jsonl' for i in range(2,6)],*[R/f'prompt10a_20261209/universe_{i}.jsonl' for i in (6,7)],R/'prompt07f_20261209/source1_verdicts_final.jsonl',R/'prompt07f_20261209/replay_07e/verdicts.jsonl',R/'prompt07c_20261209/verdicts.jsonl',R/'prompt10a_20261209/verdicts.jsonl',R/'prompt11a_20261209/sample.jsonl',R/'prompt11b_20261209/entity_metadata.jsonl',R/'prompt11h_20261210/checkpoint.json',R/'prompt11h_20261210/fact_pop_dump2026_alias_current.json',pathlib.Path('data/week34_vietnam/viwiki-20261101-pages-articles.xml.bz2'),pathlib.Path('scripts/week5_popularity_11e.py'),pathlib.Path('src/week5_popularity_11c.py'),pathlib.Path('src/week5_popularity_11d.py')]
+rows=[json.loads(x) for x in (P/'popularity_results.jsonl').read_text(encoding='utf8').splitlines()]
+for x in rows:
+ for k in ('vi_views_provenance','enwiki_views_provenance','sitelinks_T1_provenance'):
+  z=x.get(k,{})
+  if z.get('file'):inputs.append(pathlib.Path(z['file']))
+  for attempt in z.get('attempted',[]):
+   if attempt.get('file'):inputs.append(pathlib.Path(attempt['file']))
+inputs=sorted(set(inputs),key=str); ih={str(p):sha(p) for p in inputs if p.exists()};oh={str(p):sha(p) for p in sorted(P.glob('*')) if p.is_file() and p.name!='manifest.json'};oh['docs/week5/open_questions.md']=sha(pathlib.Path('docs/week5/open_questions.md'))
+assert ih[str(R/'prompt11h_20261210/checkpoint.json')]=='5401877b2009a152da861323d72ae122243a22fa5430797935faa66adf3e3777'
+assert ih[str(R/'prompt11a_20261209/sample.jsonl')]=='b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521'
+manifest={'created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'gates':{'11H':'PASS','11I':'PARTIAL','12':'PARTIAL','13':'PARTIAL','14':'PARTIAL','15':'PARTIAL','week5_final':'PARTIAL'},'tests':{'pytest tests -q -p no:cacheprovider':{'passed':208,'failed':0,'exit_code':0},'pytest data/week5/final_delivery/test_delivery.py -q -p no:cacheprovider':{'passed':4,'failed':0,'exit_code':0},'11A-11H prior':{'passed':40,'failed':0,'exit_code':0},'pdf_render':{'pages':4,'visual_review':True,'exit_code':0}},'commands':['.venv/Scripts/python.exe data/week5/final_delivery/build_delivery.py','.venv/Scripts/python.exe data/week5/final_delivery/build_delivery.py --summarize','python data/week5/final_delivery/render_report.py','.venv/Scripts/python.exe -m pytest tests -q -p no:cacheprovider','.venv/Scripts/python.exe -m pytest data/week5/final_delivery/test_delivery.py -q -p no:cacheprovider'],'input_sha256':ih,'output_sha256':oh,'limitations':['Historical full corpus not reconstructed; no T1 fact_pop or F/R.','QID-safe dedup is incomplete across sources; 77 validation verdicts UNVERIFIED.','Bot API invalidparammix and 429; all bot labels unknown.','Pageview title and redirect history not fully resolved.','642 subjects repeated across 1000 fact rows; correlations not independent.']}
+(P/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf8');print('inputs',len(ih),'outputs',len(oh));print('outputs:');print(json.dumps({k:v for k,v in oh.items() if k.endswith(('bao_cao_tuan5.pdf','candidate_facts.jsonl','popularity_results.jsonl','build_delivery.py'))},indent=2))

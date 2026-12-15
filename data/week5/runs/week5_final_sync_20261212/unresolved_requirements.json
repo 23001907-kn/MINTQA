@@ -1,0 +1,29 @@
+[
+  {
+    "task": "Việc 1",
+    "issue": "Nguồn 1–5 chưa kiểm kê hết; Updated xã không sắp xếp, QID, ngày và dedup ngữ nghĩa",
+    "missing_evidence": "Từng nghị quyết/điều khoản, identity cũ-mới, parent trực tiếp T1/T2, quyết định nhân sự và ngày",
+    "why_script_cannot_resolve": "Chuỗi tên không chứng minh thực thể hay quan hệ; OCR/text đã có trường hợp mâu thuẫn",
+    "next_source_method": "Đọc bản ký số, chứng cứ địa giới và nguồn nhân sự từng mốc",
+    "teacher_decision_required": "Không cho thu thập fact cơ bản; có thể cần quyết định đối với quan hệ đa trị",
+    "impact": "Không xác nhận đủ tổng nguồn hoặc đủ Updated VI-UPD."
+  },
+  {
+    "task": "Việc 2",
+    "issue": "74 lượt mẫu còn UNVERIFIED",
+    "missing_evidence": "C2 lịch sử statement, C3 thời điểm/hiệu lực, C4 identity, C5 câu hỏi đơn đáp án theo từng fact",
+    "why_script_cannot_resolve": "Thiếu QID hoặc chứng cứ lịch sử; tên và lỗi mạng không chứng minh absence",
+    "next_source_method": "Tìm item tương đương, revision cuối T1 và văn bản gốc; xác minh câu hỏi",
+    "teacher_decision_required": "Cần nếu chưa có quy ước kiểm absence cho VN-NEW hoặc C5 đa đáp án",
+    "impact": "Wilson và projected yield các nguồn còn UNKNOWN giữ NA."
+  },
+  {
+    "task": "Việc 3",
+    "issue": "Chưa có corpus viwiki gần T1, F/R NA, bot unknown, Spearman thiếu",
+    "missing_evidence": "Dump lịch sử đủ phạm vi/checksum; text và quyền bot tại thời điểm lịch sử",
+    "why_script_cannot_resolve": "Không có corpus ở nguồn đã khảo sát; các revision rời rạc không đại diện toàn viwiki",
+    "next_source_method": "Tìm snapshot cũ nhất hợp lệ hoặc dựng corpus lịch sử sau khi kiểm tài nguyên; tra API bot có giới hạn",
+    "teacher_decision_required": "Cần thống nhất snapshot thay thế khi không có snapshot gần T1; median dương và xử lý unknown",
+    "impact": "Không tính fact_pop T1/F/R hoặc tác động bot đầy đủ."
+  }
+]

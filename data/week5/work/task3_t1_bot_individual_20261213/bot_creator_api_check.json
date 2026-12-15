@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&pageids=1463304&rvlimit=1&rvdir=newer&rvprop=ids%7Ctimestamp%7Cuser%7Cuserid",
+    "status": 200,
+    "response": {
+      "continue": {
+        "rvcontinue": "20121209084237|9165028",
+        "continue": "||"
+      },
+      "query": {
+        "pages": [
+          {
+            "pageid": 1463304,
+            "ns": 0,
+            "title": "Phạm Quang Khải",
+            "revisions": [
+              {
+                "revid": 8043347,
+                "parentid": 0,
+                "user": "Cheers!-bot",
+                "userid": 209744,
+                "timestamp": "2012-09-05T10:40:43Z"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&list=logevents&letype=rights&letitle=User%3ACheers%21-bot&leprop=ids%7Ctimestamp%7Cdetails%7Ctitle&lelimit=max",
+    "status": 200,
+    "response": {
+      "batchcomplete": true,
+      "limits": {
+        "logevents": 500
+      },
+      "query": {
+        "logevents": [
+          {
+            "logid": 37777707,
+            "ns": 2,
+            "title": "Thành viên:Cheers!-bot",
+            "pageid": 579596,
+            "logpage": 579596,
+            "params": {
+              "oldgroups": [
+                "bot"
+              ],
+              "newgroups": [],
+              "oldmetadata": [
+                {
+                  "group": "bot",
+                  "expiry": "infinity"
+                }
+              ],
+              "newmetadata": []
+            },
+            "timestamp": "2023-03-19T16:28:31Z"
+          },
+          {
+            "logid": 53524525,
+            "ns": 2,
+            "title": "Thành viên:Cheers!-bot",
+            "pageid": 579596,
+            "logpage": 579596,
+            "params": {
+              "oldgroups": [
+                "bot",
+                "import"
+              ],
+              "newgroups": [
+                "bot"
+              ],
+              "oldmetadata": [
+                {
+                  "group": "bot",
+                  "expiry": "infinity"
+                },
+                {
+                  "group": "import",
+                  "expiry": "infinity"
+                }
+              ],
+              "newmetadata": [
+                {
+                  "group": "bot",
+                  "expiry": "infinity"
+                }
+              ]
+            },
+            "timestamp": "2013-12-30T19:53:47Z"
+          },
+          {
+            "logid": 53524448,
+            "ns": 2,
+            "title": "Thành viên:Cheers!-bot",
+            "pageid": 579596,
+            "logpage": 579596,
+            "params": {
+              "oldgroups": [
+                "bot"
+              ],
+              "newgroups": [
+                "bot",
+                "import"
+              ],
+              "oldmetadata": [
+                {
+                  "group": "bot",
+                  "expiry": "infinity"
+                }
+              ],
+              "newmetadata": [
+                {
+                  "group": "bot",
+                  "expiry": "infinity"
+                },
+                {
+                  "group": "import",
+                  "expiry": "infinity"
+                }
+              ]
+            },
+            "timestamp": "2011-02-19T15:38:21Z"
+          },
+          {
+            "logid": 1656862,
+            "ns": 2,
+            "title": "Thành viên:Cheers!-bot",
+            "pageid": 579596,
+            "logpage": 579596,
+            "params": {
+              "oldgroups": [],
+              "newgroups": [
+                "bot"
+              ],
+              "oldmetadata": [],
+              "newmetadata": [
+                {
+                  "group": "bot",
+                  "expiry": "infinity"
+                }
+              ]
+            },
+            "timestamp": "2011-01-01T01:25:11Z"
+          }
+        ]
+      }
+    }
+  }
+]

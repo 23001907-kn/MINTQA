@@ -1,0 +1,21 @@
+import json,pathlib,hashlib,collections
+W=pathlib.Path('data/week5'); P=W/'work/task2_verdict_closure_20261213'; src=W/'work/task2_c4_20261213/sample_reviews_updated.jsonl'
+rows=[json.loads(x) for x in src.read_text(encoding='utf8').splitlines()]; groups=[json.loads(x) for x in (P/'revision_groups.jsonl').read_text(encoding='utf8').splitlines()]
+byfact={fid:g for g in groups for fid in g['fact_ids']}; changes=[]
+e={'subject_identity':{'temp_id':'VN-NEW-88000001','description':'Tỉnh Cao Bằng không sắp xếp cấp tỉnh năm 2025 theo Điều 1 khoản 24 NQ 202/2025/QH15','url':'https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf'},'old_identity':{'temp_id':'TEMP-PERSON-CAOBANG-HOANGXUANANH-2024','description':'Hoàng Xuân Ánh, Chủ tịch UBND tỉnh Cao Bằng nhiệm kỳ 2021–2026','url':'https://baochinhphu.vn/phe-chuan-chu-tich-pho-chu-tich-ubnd-3-tinh-102296609.htm'},'new_identity':{'temp_id':'TEMP-PERSON-CAOBANG-LEHAIHOA-2025','description':'Lê Hải Hòa, được bầu và phê chuẩn Chủ tịch UBND tỉnh Cao Bằng nhiệm kỳ 2021–2026','url':'https://baochinhphu.vn/cao-bang-cong-bo-chuan-y-hai-pho-bi-thu-tinh-uy-bau-chu-tich-hdnd-va-chu-tich-ubnd-tinh-moi-102250609144650375.htm'},'is_wikidata_qid':False}
+temporal={'t1_value':'Hoàng Xuân Ánh','t1_url':'https://baocaobang.vn/chuong-trinh-nghe-thuat-chao-nam-moi-countdown-cao-bang-2025-3174628.html','t1_observation':'Tham dự sự kiện tối 31/12/2024 với chức danh Chủ tịch UBND tỉnh','t2_value':'Lê Hải Hòa','t2_url':'https://quochoi.vn/pages/tim-kiem.aspx?ItemID=97758','t2_observation':'Quốc hội đưa tin 31/12/2025 về kỳ họp, ghi rõ chức danh','approval_url':'https://xaydungchinhsach.chinhphu.vn/danh-sach-chu-tich-pho-chu-tich-ubnd-cac-tinh-thanh-pho-moi-sau-sap-xep-sap-nhap-11925062507103735.htm','approval_observation':'QĐ 1257 miễn nhiệm Hoàng Xuân Ánh và QĐ 1259 phê chuẩn bầu Lê Hải Hòa cùng hiệu lực 24/06/2025','election_url':'https://baochinhphu.vn/cao-bang-cong-bo-chuan-y-hai-pho-bi-thu-tinh-uy-bau-chu-tich-hdnd-va-chu-tich-ubnd-tinh-moi-102250609144650375.htm','election_observation':'HĐND bầu ngày 09/06 và miễn nhiệm người cũ; văn bản phê chuẩn ký 24/06','intermediate_values':[],'intermediate_note':'Không thấy người giữ chức chính thức trung gian trong các quyết định và nguồn đã kiểm tra; không khẳng định đã tra cứu đầy đủ toàn bộ văn bản.'}
+for r in rows:
+ fid=r['fact_id']
+ if fid in byfact and byfact[fid]['revision_id'] and r['conditions']['C2']['status']=='UNKNOWN':
+  g=byfact[fid]; c=r['conditions']['C2']; ev=c.get('evidence') or {}; ev['batch_history']={'qid_candidate':g['qid_candidate'],'qid_identity_verified':False,'revision_id':g['revision_id'],'timestamp':g['timestamp'],'url':g['revision_url'],'P1365_statements':g.get('property_P1365',[]),'reason':'Không thấy P1365 trên QID ứng viên; chưa xác lập QID tái sử dụng và ánh xạ ngữ nghĩa, không suy kết luận C2.'};c['evidence']=ev
+ if fid=='S2-03A-UPD-CAOBANG-CHUTICH':
+  assert r['verdict']=='UNVERIFIED' and r['conditions']['C1']['status']=='PASS' and r['conditions']['C5']['status']=='PASS'
+  r['conditions']['C3']={'status':'PASS','evidence':temporal};r['conditions']['C4']={'status':'PASS','evidence':e};r['verdict']='PASS';r['missing_evidence']=[];r['fail_reason']=None
+  r['verification_task2_note']='Đối chiếu hai mốc, quyết định phê chuẩn và định danh tạm; chưa kiểm bản ký số QĐ 1257/1259.'
+  changes.append({'source_id':r['source_id'],'fact_id':fid,'before':'UNVERIFIED','after':'PASS','condition_changes':{'C3':'UNKNOWN→PASS','C4':'UNKNOWN→PASS'},'evidence':{'temporal':temporal,'identity':e}})
+assert len(changes)==2 and len(rows)==77
+(P/'sample_reviews_updated.jsonl').write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in rows),encoding='utf8')
+(P/'verdict_change_log.jsonl').write_text(''.join(json.dumps(x,ensure_ascii=False)+'\n' for x in changes),encoding='utf8')
+print('verdicts',dict(collections.Counter(x['verdict'] for x in rows)))
+print('unknown',dict(collections.Counter(k for x in rows for k,v in x['conditions'].items() if v['status']=='UNKNOWN')))
+print('groups',len(groups),'revision',sum(bool(x['revision_id']) for x in groups),'affected',sum(x['fact_id'] in byfact and bool(byfact[x['fact_id']]['revision_id']) for x in rows))

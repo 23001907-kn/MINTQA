@@ -1,0 +1,85 @@
+{
+  "keys": [
+    "fact_pop_near_T1",
+    "vi_views_2024",
+    "vi_inlinks",
+    "sitelinks_T1",
+    "enwiki_views_2024"
+  ],
+  "rho": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": null,
+      "vi_views_2024": null,
+      "vi_inlinks": null,
+      "sitelinks_T1": null,
+      "enwiki_views_2024": null
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": null,
+      "vi_views_2024": 1.0,
+      "vi_inlinks": 0.586911862887719,
+      "sitelinks_T1": 0.4814663718135811,
+      "enwiki_views_2024": 0.5965328242815401
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": null,
+      "vi_views_2024": 0.586911862887719,
+      "vi_inlinks": 1.0,
+      "sitelinks_T1": 0.5563510451595344,
+      "enwiki_views_2024": 0.289611717172116
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": null,
+      "vi_views_2024": 0.4814663718135811,
+      "vi_inlinks": 0.5563510451595344,
+      "sitelinks_T1": 0.9999999999999998,
+      "enwiki_views_2024": 0.6657847127865926
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": null,
+      "vi_views_2024": 0.5965328242815402,
+      "vi_inlinks": 0.2896117171721159,
+      "sitelinks_T1": 0.6657847127865926,
+      "enwiki_views_2024": 1.0
+    }
+  },
+  "n": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": 0,
+      "vi_views_2024": 0,
+      "vi_inlinks": 0,
+      "sitelinks_T1": 0,
+      "enwiki_views_2024": 0
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": 0,
+      "vi_views_2024": 905,
+      "vi_inlinks": 905,
+      "sitelinks_T1": 900,
+      "enwiki_views_2024": 546
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": 0,
+      "vi_views_2024": 905,
+      "vi_inlinks": 905,
+      "sitelinks_T1": 900,
+      "enwiki_views_2024": 546
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": 0,
+      "vi_views_2024": 900,
+      "vi_inlinks": 900,
+      "sitelinks_T1": 900,
+      "enwiki_views_2024": 546
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": 0,
+      "vi_views_2024": 546,
+      "vi_inlinks": 546,
+      "sitelinks_T1": 546,
+      "enwiki_views_2024": 546
+    }
+  },
+  "n_rows": 905,
+  "filter": "vi_views complete; pairwise; fact rows; unknown retained"
+}

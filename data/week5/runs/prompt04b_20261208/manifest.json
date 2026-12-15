@@ -1,0 +1,35 @@
+{
+  "groups_partially_reviewed": 5,
+  "new_04a_existing": 2,
+  "new_04b_added": 8,
+  "new_total_raw": 10,
+  "new_safe_dedup": 10,
+  "new_both_qid_verified": 0,
+  "new_fact_effective_date_verified": 0,
+  "new_wikidata_temporal_verified": 0,
+  "new_provisional": 10,
+  "transfers_review_rows": 5,
+  "updated_provisional": 0,
+  "updated_verified": 0,
+  "relation_pending": 5,
+  "transfer_effective_date_unverified": 5,
+  "dedup": {
+    "input": 10,
+    "retained": 10,
+    "merged_same_source": 0,
+    "merged_cross_source": 0,
+    "identity_or_conflict_unresolved": 10,
+    "source_allocation": "unresolved: merged facts may cite multiple sources"
+  },
+  "input_sha256": {
+    "data\\week5\\runs\\prompt04a_20261208\\new_candidates.jsonl": "15567a5b6d280cda20f11c014dbf9c10c873ce9beae9ee8f57e306cffd1ae568",
+    "data\\week5\\runs\\prompt04a_20261208\\organization_review.jsonl": "9e73c55dad308ef0c5f544d8f0b8e34b7cc8488a40f7cac6b51329bab45f29b2",
+    "data\\week5\\runs\\prompt04a_20261208\\agency_inventory.jsonl": "97f02c6be8d6bb90df489aea94023b7078793836a193e6c5201089bbc0d9ce71",
+    "data\\week5\\runs\\prompt04a_20261208\\manifest.json": "af968df84864fd2071d34460e93ae1e1def40e296760ade9113025a1acfc37b8",
+    "scripts\\week5_source3_04a.py": "6ec981c92afdc7c8b722286852871e62a7291387bf8e05d8d97f4028f6cafc26",
+    "tests\\test_week5_source3_04a.py": "bd4504ae2814645c4d5a0528f628bf716f32d28cfc1b259e9793c0b3d2a35f3a",
+    "MINTQA-VI - tuần 5.pdf": "1d861f71c8a04947c01dbf428cd2b825fddbc6bc69b437ae2d6a9e230c1fd7f7",
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262"
+  },
+  "limitations": "5 groups have source references, not full reading of six legal texts or complete pre/post comparison; 2025 late amendments unreviewed; 5 transfer rows, not full scope."
+}

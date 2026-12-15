@@ -1,0 +1,70 @@
+{
+  "status": "PARTIAL",
+  "input_hashes": {
+    "data/week5/evidence_closure_20261211/sample_reviews.jsonl": "6904c4b695f46f5e3b1de4aa7f6beffb656daa2e387a1c905daa03fa059cd9eb",
+    "data/week5/evidence_closure_20261211/candidate_facts.jsonl": "c964462411a1aab705f9cb9442bfb6df815c8700a296e02c2abc982a2add8dcc",
+    "data/week5/evidence_closure_20261211/sample_audit.json": "eff3229cea993fa8dda6ab4d8966c8aa9839ab9fbcd7b9e03970bbbef8e136a2",
+    "data/week5/recovery_20261211/wikidata_t1_responses.json": "503b23b1d29e65c428ae24decf9433a2455a39fd33e5248da379da41e36512a8",
+    "data/week5/runs/prompt11a_20261209/sample.jsonl": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521"
+  },
+  "outputs": {
+    "checkpoint.json": {
+      "sha256": "f149d366586ee7589fc8591997948375cb1662b3812bcd9b9c5c2cee4bb5e25e",
+      "bytes": 72
+    },
+    "official_document_evidence.jsonl": {
+      "sha256": "a7daec8cab92608b499a2e03f7acd8c245e104b9176b927e97e9142cb6d5095f",
+      "bytes": 64634
+    },
+    "README.md": {
+      "sha256": "2379d8486fe443e3ad11c4df85e3931bc9edcdb46f5e7e34bda3ada053ba6b84",
+      "bytes": 1811
+    },
+    "run_counts.json": {
+      "sha256": "8dc7a27a52a8dc8f32bfc60d86255397d60d664f8071973f1852c5a09e8572be",
+      "bytes": 2550
+    },
+    "sample_verification_final.jsonl": {
+      "sha256": "683e87c3f3d1f8dbe680208633a89e1e3ee76d56afcaf8c856b7c0b200145587",
+      "bytes": 260266
+    },
+    "source_sample_statistics.json": {
+      "sha256": "45aa943aa808cf391a1c7624a0b08814a4b95c956574f0963e1b256643057fa3",
+      "bytes": 2018
+    },
+    "supplement_evidence.py": {
+      "sha256": "fed019af945061241bbd81ddb3e024250319bcadffce105af554e2583dd39428",
+      "bytes": 3596
+    },
+    "test_run.py": {
+      "sha256": "faee0552ca4d54e33dff974a84bb92a11d19e4d1b2c2ebcb07c493d38a92bddf",
+      "bytes": 2144
+    },
+    "unverified_remaining.jsonl": {
+      "sha256": "518146ea7e0ccb65b2061fb2e75ba29422e62eab3ddabaeda3b13ed0d8dc9bde",
+      "bytes": 256952
+    },
+    "verdict_change_log.jsonl": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "verification_execution_log.jsonl": {
+      "sha256": "fd7ad49db16c7ab8b4c23130db296abe9faf2d26ea2be71abd1c5e7564362e00",
+      "bytes": 24085
+    },
+    "verify_sample.py": {
+      "sha256": "f0bfb6509f141a376950a13fa77783a98f8efa08505cb93fadd847096b8be5bf",
+      "bytes": 7254
+    },
+    "wikidata_revision_evidence.jsonl": {
+      "sha256": "9391cc556546a1e3ea5728bfd4a8aea824faf95ab0aab02c950d08f63ca45200",
+      "bytes": 3416
+    }
+  },
+  "tests": {
+    "repository": "220 passed",
+    "run": "10 passed"
+  },
+  "reproducibility": "run verify_sample.py then supplement_evidence.py; timestamps change",
+  "checkpoint_limit": "progress only, rerun from start"
+}

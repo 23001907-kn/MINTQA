@@ -1,0 +1,24 @@
+{
+  "log_count": 800,
+  "unique_log_ids": 800,
+  "reviewed_log_count": 21,
+  "not_reviewed_log_count": 779,
+  "category_counts_reviewed_only": {
+    "không phù hợp": 6,
+    "chuyển hướng hiện tại": 8,
+    "sự kiện": 3,
+    "định hướng": 2,
+    "công trình": 2
+  },
+  "candidates_reviewed_independent": 5,
+  "independent_source_reviewed": 5,
+  "facts_raw": 0,
+  "facts_unique": 0,
+  "new_provisional": 0,
+  "new_verified": 0,
+  "kg_new": 0,
+  "unresolved_candidate": 1,
+  "cross_source_duplicates": "not_applicable_no_facts",
+  "scope_sha256": "7ba65abcd3113a7c7b117b21afe604d1a747b1b49389f722241cf80e8d56b661",
+  "note": "Zeros apply only to the five reviewed candidates, not 779 unreviewed logs. No sample replacement."
+}

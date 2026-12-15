@@ -1,0 +1,25 @@
+import collections,hashlib,json,pathlib
+R=pathlib.Path('data/week5/runs/prompt09a_20261209'); O=R/'review_partial'
+O.mkdir(exist_ok=False)
+D=json.loads(r'''{"review":[{"i":3,"classification":"s\u1ef1 ki\u1ec7n","result":"lo\u1ea1i kh\u1ecfi fact 2025; gi\u1ea3i n\u0103m 1908, kh\u00f4ng k\u1ebft lu\u1eadn KG-new","independent_url":"https://www.figc.it/it/full-html?path=%2Ffederazione%2Fla-federazione%2Fla-storia%2Fi-trofei-assegnati-ai-vincitori-del-campionato-italiano-dal-1898-ad-oggi","source_note":"Li\u00ean \u0111o\u00e0n b\u00f3ng \u0111\u00e1 \u00dd m\u00f4 t\u1ea3 ch\u1ee9c v\u00f4 \u0111\u1ecbch m\u00f9a 1908."},{"i":14,"classification":"c\u00f4ng tr\u00ecnh","result":"lo\u1ea1i kh\u1ecfi fact 2025; c\u00f4ng tr\u00ecnh c\u00f3 t\u1eeb 1959","independent_url":"https://www.thailandtravel.or.jp/krung-thep-bridge/","source_note":"C\u01a1 quan du l\u1ecbch Th\u00e1i Lan n\u00eau c\u1ea7u m\u1edf n\u0103m 1959; c\u1ea7n x\u1eed l\u00fd m\u00e2u thu\u1eabn ng\u00e0y n\u1ebfu nghi\u00ean c\u1ee9u ti\u1ebfp."},{"i":15,"classification":"c\u00f4ng tr\u00ecnh","result":"lo\u1ea1i kh\u1ecfi fact 2025; ho\u00e0n th\u00e0nh 1926; kh\u00f4ng k\u1ebft lu\u1eadn KG-new","independent_url":"https://tourismproduct.tourismthailand.org/api/v1/files/documents/2a657a83-9286-489d-a784-46f0761a73df.pdf","source_note":"T\u00e0i li\u1ec7u c\u01a1 quan du l\u1ecbch Th\u00e1i Lan ghi ho\u00e0n th\u00e0nh 1926."},{"i":16,"classification":"s\u1ef1 ki\u1ec7n","result":"lo\u1ea1i kh\u1ecfi fact 2025; gi\u1ea3i n\u0103m 1909","independent_url":"https://www.figc.it/it/full-html?path=%2Ffederazione%2Fla-federazione%2Fla-storia%2Fi-trofei-assegnati-ai-vincitori-del-campionato-italiano-dal-1898-ad-oggi","source_note":"FIGC m\u00f4 t\u1ea3 gi\u1ea3i v\u00f4 \u0111\u1ecbch n\u0103m 1909."},{"i":20,"classification":"s\u1ef1 ki\u1ec7n","result":"UNRESOLVED; k\u1ef3 thi \u0111\u1ea5u b\u1eaft \u0111\u1ea7u 27/12/2024, ti\u1ebfp t\u1ee5c sang 2025; c\u00e1c quan h\u1ec7 v\u00e0 l\u1ecbch s\u1eed T1 ch\u01b0a x\u00e1c minh","independent_url":"https://www.atptour.com/en/news/poland-united-states-united-cup-2025-final","source_note":"ATP x\u00e1c nh\u1eadn chung k\u1ebft 05/01/2025; th\u1eddi \u0111i\u1ec3m di\u1ec5n ra to\u00e0n b\u1ed9 gi\u1ea3i b\u1eaft \u0111\u1ea7u tr\u01b0\u1edbc T1, ch\u01b0a g\u1ed9p v\u1edbi m\u1ed9t tr\u1eadn hay k\u1ebft lu\u1eadn New."}],"classes":["kh\u00f4ng ph\u00f9 h\u1ee3p","kh\u00f4ng ph\u00f9 h\u1ee3p","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","s\u1ef1 ki\u1ec7n","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","\u0111\u1ecbnh h\u01b0\u1edbng","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","kh\u00f4ng ph\u00f9 h\u1ee3p","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","kh\u00f4ng ph\u00f9 h\u1ee3p","kh\u00f4ng ph\u00f9 h\u1ee3p","\u0111\u1ecbnh h\u01b0\u1edbng","kh\u00f4ng ph\u00f9 h\u1ee3p","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","c\u00f4ng tr\u00ecnh","c\u00f4ng tr\u00ecnh","s\u1ef1 ki\u1ec7n","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","chuy\u1ec3n h\u01b0\u1edbng hi\u1ec7n t\u1ea1i","s\u1ef1 ki\u1ec7n"]}''')
+logs=[json.loads(x) for x in (R/'api_fetch/logs.jsonl').read_text(encoding='utf8').splitlines()]
+pages={x.get('pageid'):x for x in map(json.loads,(R/'page_fetch/pages.jsonl').read_text(encoding='utf8').splitlines())}
+assert len(logs)==800 and len(D['classes'])==21
+sel={x['i']:x for x in D['review']}
+records=[]
+for i,x in enumerate(logs):
+ if i<21:
+  p=pages.get(x['pageid'],{})
+  rec={'logid':x['logid'],'pageid':x['pageid'],'title':x['title'],'timestamp_utc':x['timestamp_utc'],'classification':D['classes'][i],'class_basis':'current Wikipedia article excerpt or current redirect state; snapshot not initial revision','current_wikidata_qid':p.get('pageprops',{}).get('wikibase_item'),'review':sel.get(i)}
+ else: rec={'logid':x['logid'],'pageid':x['pageid'],'title':x['title'],'timestamp_utc':x['timestamp_utc'],'classification':'not_reviewed','review':None}
+ records.append(rec)
+with (O/'classification.jsonl').open('x',encoding='utf8') as f:
+ for x in records:f.write(json.dumps(x,ensure_ascii=False)+'\n')
+with (O/'candidate_review.jsonl').open('x',encoding='utf8') as f:
+ for x in records:
+  if x['review']:f.write(json.dumps(x,ensure_ascii=False)+'\n')
+(O/'facts.jsonl').write_text('',encoding='utf8')
+stats={'log_count':len(logs),'unique_log_ids':len({x['logid'] for x in logs}),'reviewed_log_count':21,'not_reviewed_log_count':779,'category_counts_reviewed_only':dict(collections.Counter(x['classification'] for x in records[:21])),'candidates_reviewed_independent':5,'independent_source_reviewed':5,'facts_raw':0,'facts_unique':0,'new_provisional':0,'new_verified':0,'kg_new':0,'unresolved_candidate':1,'cross_source_duplicates':'not_applicable_no_facts','scope_sha256':hashlib.sha256((R/'scope_locked.json').read_bytes()).hexdigest(),'note':'Zeros apply only to the five reviewed candidates, not 779 unreviewed logs. No sample replacement.'}
+(O/'statistics.json').write_text(json.dumps(stats,ensure_ascii=False,indent=2),encoding='utf8')
+print(json.dumps(stats,ensure_ascii=True))
+

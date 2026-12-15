@@ -1,0 +1,11 @@
+{
+  "status": "PARTIAL",
+  "inputs_sha256": {
+    "data\\week5\\runs\\prompt07b_20261209\\sample_2.jsonl": "db8d4c56794edf3a0424b5b74725e77441c0824832de354920697e4c7eb160a7",
+    "data\\week5\\runs\\prompt07b_20261209\\manifest.json": "f13ebe5249a1c1f6e69de9f807fa0b57073789491b3d2159d6df6ca877afd9cc",
+    "data\\week5\\runs\\prompt03b_20261208\\fact_history_final.jsonl": "e25c139e562ef04aabf4b0da3bec778aefc96c0329ecf2b44846f03c85792467",
+    "data\\week5\\source2\\202_2025_QH15.pdf": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c"
+  },
+  "sampling_changed": false,
+  "note": "NQ 202 does not cover personnel decision; updated source official signed text still missing."
+}

@@ -1,0 +1,49 @@
+{
+  "disk_free_bytes": 24175874048,
+  "probes": [
+    {
+      "url": "https://dumps.wikimedia.your.org/viwiki/20241201/",
+      "resolved_url": "https://dumps.wikimedia.your.org/viwiki/20241201/",
+      "status": 404,
+      "content_length": "146",
+      "content_type": "text/html",
+      "retrieved_utc": "2026-12-11T01:15:56.169195+00:00",
+      "snapshot_date_expected": "20241201",
+      "checksum": null,
+      "note": "directory metadata probe only; no snapshot downloaded"
+    },
+    {
+      "url": "https://dumps.wikimedia.your.org/viwiki/20250101/",
+      "resolved_url": "https://dumps.wikimedia.your.org/viwiki/20250101/",
+      "status": 404,
+      "content_length": "146",
+      "content_type": "text/html",
+      "retrieved_utc": "2026-12-11T01:15:57.493307+00:00",
+      "snapshot_date_expected": "20250101",
+      "checksum": null,
+      "note": "directory metadata probe only; no snapshot downloaded"
+    },
+    {
+      "url": "https://ftp.acc.umu.se/mirror/wikimedia.org/dumps/viwiki/20241201/",
+      "resolved_url": "https://ftp.acc.umu.se/mirror/wikimedia.org/dumps/viwiki/20241201/",
+      "status": 404,
+      "content_length": "370",
+      "content_type": "text/html; charset=iso-8859-1",
+      "retrieved_utc": "2026-12-11T01:15:59.039533+00:00",
+      "snapshot_date_expected": "20241201",
+      "checksum": null,
+      "note": "directory metadata probe only; no snapshot downloaded"
+    },
+    {
+      "url": "https://ftp.acc.umu.se/mirror/wikimedia.org/dumps/viwiki/20250101/",
+      "resolved_url": "https://ftp.acc.umu.se/mirror/wikimedia.org/dumps/viwiki/20250101/",
+      "status": 404,
+      "content_length": "370",
+      "content_type": "text/html; charset=iso-8859-1",
+      "retrieved_utc": "2026-12-11T01:16:00.347241+00:00",
+      "snapshot_date_expected": "20250101",
+      "checksum": null,
+      "note": "directory metadata probe only; no snapshot downloaded"
+    }
+  ]
+}

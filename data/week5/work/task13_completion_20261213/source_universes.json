@@ -1,0 +1,121 @@
+[
+  {
+    "source_id": "1",
+    "candidate_ids": 11993,
+    "candidate_by_label": {
+      "New": 11988,
+      "Updated": 5,
+      "KG-new": 0
+    },
+    "raw": null,
+    "unique_semantic": null,
+    "verified_both_qid": null,
+    "exact_effective_date": null,
+    "distinct_events": null,
+    "status": "PARTIAL",
+    "universe_closed": false,
+    "reason": "Kiểm kê hoặc định danh/ngày chưa được hoàn tất; số ID không chứng minh số fact duy nhất."
+  },
+  {
+    "source_id": "2",
+    "candidate_ids": 54,
+    "candidate_by_label": {
+      "New": 52,
+      "Updated": 2,
+      "KG-new": 0
+    },
+    "raw": null,
+    "unique_semantic": null,
+    "verified_both_qid": null,
+    "exact_effective_date": null,
+    "distinct_events": null,
+    "status": "PARTIAL",
+    "universe_closed": false,
+    "reason": "Kiểm kê hoặc định danh/ngày chưa được hoàn tất; số ID không chứng minh số fact duy nhất."
+  },
+  {
+    "source_id": "3",
+    "candidate_ids": 10,
+    "candidate_by_label": {
+      "New": 10,
+      "Updated": 0,
+      "KG-new": 0
+    },
+    "raw": null,
+    "unique_semantic": null,
+    "verified_both_qid": null,
+    "exact_effective_date": null,
+    "distinct_events": null,
+    "status": "PARTIAL",
+    "universe_closed": false,
+    "reason": "Kiểm kê hoặc định danh/ngày chưa được hoàn tất; số ID không chứng minh số fact duy nhất."
+  },
+  {
+    "source_id": "4",
+    "candidate_ids": 4,
+    "candidate_by_label": {
+      "New": 0,
+      "Updated": 4,
+      "KG-new": 0
+    },
+    "raw": null,
+    "unique_semantic": null,
+    "verified_both_qid": null,
+    "exact_effective_date": null,
+    "distinct_events": null,
+    "status": "PARTIAL",
+    "universe_closed": false,
+    "reason": "Kiểm kê hoặc định danh/ngày chưa được hoàn tất; số ID không chứng minh số fact duy nhất."
+  },
+  {
+    "source_id": "5",
+    "candidate_ids": 5,
+    "candidate_by_label": {
+      "New": 0,
+      "Updated": 5,
+      "KG-new": 0
+    },
+    "raw": null,
+    "unique_semantic": null,
+    "verified_both_qid": null,
+    "exact_effective_date": null,
+    "distinct_events": null,
+    "status": "PARTIAL",
+    "universe_closed": false,
+    "reason": "Kiểm kê hoặc định danh/ngày chưa được hoàn tất; số ID không chứng minh số fact duy nhất."
+  },
+  {
+    "source_id": "6",
+    "candidate_ids": 1,
+    "candidate_by_label": {
+      "New": 1,
+      "Updated": 0,
+      "KG-new": 0
+    },
+    "raw": null,
+    "unique_semantic": null,
+    "verified_both_qid": null,
+    "exact_effective_date": null,
+    "distinct_events": null,
+    "status": "PARTIAL",
+    "universe_closed": false,
+    "reason": "Kiểm kê hoặc định danh/ngày chưa được hoàn tất; số ID không chứng minh số fact duy nhất."
+  },
+  {
+    "source_id": "7",
+    "candidate_ids": 2,
+    "candidate_by_label": {
+      "New": 2,
+      "Updated": 0,
+      "KG-new": 0
+    },
+    "raw": null,
+    "unique_semantic": null,
+    "verified_both_qid": null,
+    "exact_effective_date": null,
+    "distinct_events": null,
+    "status": "PARTIAL",
+    "universe_closed": false,
+    "reason": "Kiểm kê hoặc định danh/ngày chưa được hoàn tất; số ID không chứng minh số fact duy nhất."
+  }
+]

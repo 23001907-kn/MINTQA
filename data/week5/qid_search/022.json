@@ -1,0 +1,6 @@
+{
+  "query": "tỉnh Hải Dương",
+  "status": "error",
+  "suggestions": [],
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+H%E1%BA%A3i+D%C6%B0%C6%A1ng&language=vi&format=json&limit=10"
+}

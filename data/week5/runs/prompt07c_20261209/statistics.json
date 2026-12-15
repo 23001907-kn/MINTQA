@@ -1,0 +1,50 @@
+[
+  {
+    "source_id": "3",
+    "n_sampled": 10,
+    "n_checked": 10,
+    "n_pass": 0,
+    "n_fail": 0,
+    "n_unverified": 10,
+    "n_decided": 0,
+    "decision_coverage": 0.0,
+    "pass_rate_decided": null,
+    "wilson_lower": null,
+    "wilson_upper": null,
+    "projected_yield": null,
+    "lower_descriptive": 0.0,
+    "upper_descriptive": 1.0
+  },
+  {
+    "source_id": "4",
+    "n_sampled": 1,
+    "n_checked": 1,
+    "n_pass": 0,
+    "n_fail": 0,
+    "n_unverified": 1,
+    "n_decided": 0,
+    "decision_coverage": 0.0,
+    "pass_rate_decided": null,
+    "wilson_lower": null,
+    "wilson_upper": null,
+    "projected_yield": null,
+    "lower_descriptive": 0.0,
+    "upper_descriptive": 1.0
+  },
+  {
+    "source_id": "5",
+    "n_sampled": 3,
+    "n_checked": 3,
+    "n_pass": 0,
+    "n_fail": 0,
+    "n_unverified": 3,
+    "n_decided": 0,
+    "decision_coverage": 0.0,
+    "pass_rate_decided": null,
+    "wilson_lower": null,
+    "wilson_upper": null,
+    "projected_yield": null,
+    "lower_descriptive": 0.0,
+    "upper_descriptive": 1.0
+  }
+]

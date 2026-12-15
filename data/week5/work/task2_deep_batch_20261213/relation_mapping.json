@@ -1,0 +1,92 @@
+[
+  {
+    "source_id": "1",
+    "relation": "hình thành từ",
+    "candidate_property": "P1365",
+    "semantic_equivalence": "Replaces thể hiện kế thừa; không tự chứng minh sắp xếp một phần hoặc phần còn lại.",
+    "qualifiers": [
+      "P580",
+      "P582",
+      "P585"
+    ],
+    "mapping_status": "PARTIAL_EQUIVALENCE",
+    "evidence": "https://www.wikidata.org/wiki/Property:P1365",
+    "count": 23,
+    "direction": "subject mới → object cũ",
+    "inverse_candidate": "P1366 (object cũ → subject mới)",
+    "inverse_evidence": "https://www.wikidata.org/wiki/Property:P1366",
+    "limitations": "Cần kiểm tra danh tính pháp lý, chiều quan hệ, phạm vi và thời gian; thiếu statement trên một item không chứng minh vắng toàn đồ thị."
+  },
+  {
+    "source_id": "2",
+    "relation": "hình thành từ",
+    "candidate_property": "P1365",
+    "semantic_equivalence": "Thay thế thực thể không nhất thiết tương đương hình thành từ hợp nhất; cần chứng minh danh tính và QID tái sử dụng.",
+    "qualifiers": [
+      "P580",
+      "P582",
+      "P585"
+    ],
+    "mapping_status": "PARTIAL_EQUIVALENCE",
+    "evidence": "https://www.wikidata.org/wiki/Property:P1365",
+    "count": 29,
+    "direction": "subject mới → object cũ",
+    "inverse_candidate": "P1366 (object cũ → subject mới)",
+    "inverse_evidence": "https://www.wikidata.org/wiki/Property:P1366",
+    "limitations": "Cần kiểm tra danh tính pháp lý, chiều quan hệ, phạm vi và thời gian; thiếu statement trên một item không chứng minh vắng toàn đồ thị."
+  },
+  {
+    "source_id": "3",
+    "relation": "hình thành từ",
+    "candidate_property": "P1365",
+    "semantic_equivalence": "Replaces mô tả kế thừa tổ chức; không mặc định tương đương hợp nhất hoặc liên tục pháp lý.",
+    "qualifiers": [
+      "P580",
+      "P582",
+      "P585"
+    ],
+    "mapping_status": "PARTIAL_EQUIVALENCE",
+    "evidence": "https://www.wikidata.org/wiki/Property:P1365",
+    "count": 10,
+    "direction": "subject mới → object cũ",
+    "inverse_candidate": "P1366 (object cũ → subject mới)",
+    "inverse_evidence": "https://www.wikidata.org/wiki/Property:P1366",
+    "limitations": "Cần kiểm tra danh tính pháp lý, chiều quan hệ, phạm vi và thời gian; thiếu statement trên một item không chứng minh vắng toàn đồ thị."
+  },
+  {
+    "source_id": "1",
+    "relation": "thuộc cấp tỉnh",
+    "candidate_property": "P131",
+    "semantic_equivalence": "P131 biểu thị đơn vị hành chính chứa đối tượng; cần kiểm tra cấp trực tiếp và thời gian P580/P582.",
+    "qualifiers": [
+      "P580",
+      "P582",
+      "P585"
+    ],
+    "mapping_status": "PARTIAL_EQUIVALENCE",
+    "evidence": "https://www.wikidata.org/wiki/Property:P131",
+    "count": 7,
+    "direction": "subject → đơn vị chứa",
+    "inverse_candidate": null,
+    "inverse_evidence": null,
+    "limitations": "Cần kiểm tra danh tính pháp lý, chiều quan hệ, phạm vi và thời gian; thiếu statement trên một item không chứng minh vắng toàn đồ thị."
+  },
+  {
+    "source_id": "7",
+    "relation": "ngày diễn ra cuộc đua",
+    "candidate_property": "P585",
+    "semantic_equivalence": "P585 có thể gắn sự kiện hoặc cuộc đua; P582 ghi thời điểm kết thúc, không tự tương đương ngày đua.",
+    "qualifiers": [
+      "P580",
+      "P582",
+      "P585"
+    ],
+    "mapping_status": "UNRESOLVED",
+    "evidence": "https://www.wikidata.org/wiki/Property:P585",
+    "count": 1,
+    "direction": "sự kiện → thời điểm",
+    "inverse_candidate": null,
+    "inverse_evidence": null,
+    "limitations": "Cần kiểm tra danh tính pháp lý, chiều quan hệ, phạm vi và thời gian; thiếu statement trên một item không chứng minh vắng toàn đồ thị."
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "unique_facts": 11720,
+  "attributions": 11722,
+  "labels": {
+    "New": 11716,
+    "Updated": 4
+  },
+  "verdicts": {
+    "UNVERIFIED": 77
+  },
+  "sample_fact_count": 1000,
+  "cap": 200,
+  "bot_subjects": {
+    "true": 0,
+    "false": 4,
+    "unknown": 638
+  },
+  "bot_fact_rows": {
+    "false": 9,
+    "unknown": 991
+  },
+  "coverage": {
+    "fact_pop_near_T1": 0,
+    "fact_pop_2026": 978,
+    "vi_views_2024": 905,
+    "vi_inlinks": 1000,
+    "sitelinks_T1": 933,
+    "enwiki_views_2024": 557
+  }
+}

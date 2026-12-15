@@ -1,0 +1,37 @@
+{
+  "sample_size": 30,
+  "work_status": {
+    "checked": 30
+  },
+  "verdict": {
+    "UNVERIFIED": 30
+  },
+  "conditions": {
+    "C1": {
+      "PASS": 29,
+      "UNVERIFIED": 1
+    },
+    "C2": {
+      "UNVERIFIED": 29,
+      "N/A": 1
+    },
+    "C3": {
+      "N/A": 29,
+      "UNVERIFIED": 1
+    },
+    "C4": {
+      "UNVERIFIED": 30
+    },
+    "C5": {
+      "PASS": 19,
+      "UNVERIFIED": 11
+    }
+  },
+  "missing_t1_wikidata_new": 29,
+  "missing_verified_identity": 30,
+  "n_decided": 0,
+  "decision_coverage": 0.0,
+  "pass_rate": null,
+  "wilson_95": null,
+  "projected_yield": null
+}

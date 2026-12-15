@@ -1,0 +1,48 @@
+{
+  "source_section_text_verbatim": "\n\nPhần này **bắt buộc**. Đây là thứ làm cho benchmark đáng tin.\n\n| Kiểm tra | Cách làm | Kết quả mong đợi |\n|---|---|---|\n| Độ phổ biến có ý nghĩa | Vẽ accuracy closed-book trên câu 1-hop theo phân vị popularity (cách làm của PopQA) | Accuracy tăng gần như đơn điệu theo popularity |\n| Nhãn New có ý nghĩa | So accuracy giữa Old và New ở câu 1-hop, cho từng mô hình | New thấp hơn rõ rệt |\n| Nhãn Updated có ý nghĩa | Tỷ lệ trả lời theo giá trị cũ ở chế độ closed-book | Cao hơn rõ rệt ở mô hình có cutoff trước ngày hiệu lực |\n| Độ nhạy theo ngưỡng | Chạy lại các kết luận chính chỉ trên những câu có mọi fact nằm ở top/bottom 20% và 30% | Xu hướng không đảo chiều |\n| Độ nhạy theo định nghĩa | So kết quả khi dùng `fact_pop`, `vi_views` và `global_pop` | Chỉ ra kết luận nào đứng vững với mọi định nghĩa |\n| Tương quan giữa các chỉ số | Hệ số Spearman giữa các chỉ số popularity | Chỉ ra chỉ số nào bị bài bot làm nhiễu |\n| Chất lượng câu hỏi | Người kiểm tra (mục 6.6) | κ ≥ 0,6; tỷ lệ câu lỗi < 10% |\n\n---\n\n",
+  "requirements": [
+    {
+      "requirement_verbatim": "| Độ phổ biến có ý nghĩa | Vẽ accuracy closed-book trên câu 1-hop theo phân vị popularity (cách làm của PopQA) | Accuracy tăng gần như đơn điệu theo popularity |",
+      "source": "DINH_HUONG_MINTQA_VI.md section 9",
+      "status": "NOT_COMPLETED",
+      "note": "Research-level validation requires experiment data; Spearman exists only partial with T1 and bot coverage missing."
+    },
+    {
+      "requirement_verbatim": "| Nhãn New có ý nghĩa | So accuracy giữa Old và New ở câu 1-hop, cho từng mô hình | New thấp hơn rõ rệt |",
+      "source": "DINH_HUONG_MINTQA_VI.md section 9",
+      "status": "NOT_COMPLETED",
+      "note": "Research-level validation requires experiment data; Spearman exists only partial with T1 and bot coverage missing."
+    },
+    {
+      "requirement_verbatim": "| Nhãn Updated có ý nghĩa | Tỷ lệ trả lời theo giá trị cũ ở chế độ closed-book | Cao hơn rõ rệt ở mô hình có cutoff trước ngày hiệu lực |",
+      "source": "DINH_HUONG_MINTQA_VI.md section 9",
+      "status": "NOT_COMPLETED",
+      "note": "Research-level validation requires experiment data; Spearman exists only partial with T1 and bot coverage missing."
+    },
+    {
+      "requirement_verbatim": "| Độ nhạy theo ngưỡng | Chạy lại các kết luận chính chỉ trên những câu có mọi fact nằm ở top/bottom 20% và 30% | Xu hướng không đảo chiều |",
+      "source": "DINH_HUONG_MINTQA_VI.md section 9",
+      "status": "NOT_COMPLETED",
+      "note": "Research-level validation requires experiment data; Spearman exists only partial with T1 and bot coverage missing."
+    },
+    {
+      "requirement_verbatim": "| Độ nhạy theo định nghĩa | So kết quả khi dùng `fact_pop`, `vi_views` và `global_pop` | Chỉ ra kết luận nào đứng vững với mọi định nghĩa |",
+      "source": "DINH_HUONG_MINTQA_VI.md section 9",
+      "status": "NOT_COMPLETED",
+      "note": "Research-level validation requires experiment data; Spearman exists only partial with T1 and bot coverage missing."
+    },
+    {
+      "requirement_verbatim": "| Tương quan giữa các chỉ số | Hệ số Spearman giữa các chỉ số popularity | Chỉ ra chỉ số nào bị bài bot làm nhiễu |",
+      "source": "DINH_HUONG_MINTQA_VI.md section 9",
+      "status": "NOT_COMPLETED",
+      "note": "Research-level validation requires experiment data; Spearman exists only partial with T1 and bot coverage missing."
+    },
+    {
+      "requirement_verbatim": "| Chất lượng câu hỏi | Người kiểm tra (mục 6.6) | κ ≥ 0,6; tỷ lệ câu lỗi < 10% |",
+      "source": "DINH_HUONG_MINTQA_VI.md section 9",
+      "status": "NOT_COMPLETED",
+      "note": "Research-level validation requires experiment data; Spearman exists only partial with T1 and bot coverage missing."
+    }
+  ],
+  "human_review_section": "DINH_HUONG_MINTQA_VI.md §6.6: 300 stratified questions, two independent reviewers, kappa >= 0.6, error < 10%; no human ratings created."
+}

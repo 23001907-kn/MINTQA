@@ -1,0 +1,149 @@
+[
+  {
+    "fact_id": "S2-01-part-1",
+    "subject_status": "qid_conflict",
+    "object_status": "qid_candidate",
+    "subject_qid": null,
+    "object_qid": null,
+    "relation_mapping_status": "relation_mapping_unresolved",
+    "current_p1365_candidates": [
+      {
+        "subject_candidate_qid": "Q2332060",
+        "property": "P1365",
+        "object_candidate_qid": "Q36685",
+        "statement_id": "Q2332060$C25BE852-7B1B-4ECD-8EB5-67578E851CBC",
+        "qualifiers": {
+          "P585": [
+            {
+              "snaktype": "value",
+              "property": "P585",
+              "hash": "d413c64b2efa64842750871b9c3d461d390cd358",
+              "datavalue": {
+                "value": {
+                  "time": "+2025-07-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ]
+        },
+        "evidence_status": "current_item_candidate_not_verified_research_equivalence"
+      }
+    ],
+    "historical_revisions": [
+      {
+        "qid": "Q2332060",
+        "status": "revision_retrieved",
+        "revid": 2269795773,
+        "timestamp": "2024-11-04T10:08:13Z",
+        "url": "https://www.wikidata.org/w/index.php?oldid=2269795773"
+      }
+    ],
+    "historical_evidence_limit": "Revision item là bối cảnh; chưa đủ định danh và ánh xạ quan hệ để kết luận statement có/vắng.",
+    "07e_attempt": "Mở oldid 2269795773 qua web trả Internal Error; chỉ kế thừa revision do 03B lưu, chưa xác minh nội dung lịch sử."
+  },
+  {
+    "fact_id": "S2-08-part-1",
+    "subject_status": "qid_conflict",
+    "object_status": "qid_candidate",
+    "subject_qid": null,
+    "object_qid": null,
+    "relation_mapping_status": "relation_mapping_unresolved",
+    "current_p1365_candidates": [
+      {
+        "subject_candidate_qid": "Q36900",
+        "property": "P1365",
+        "object_candidate_qid": "Q36413",
+        "statement_id": "Q36900$F432421C-3D7E-43D2-930C-FF43AFFA93D9",
+        "qualifiers": {
+          "P585": [
+            {
+              "snaktype": "value",
+              "property": "P585",
+              "hash": "d413c64b2efa64842750871b9c3d461d390cd358",
+              "datavalue": {
+                "value": {
+                  "time": "+2025-07-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ]
+        },
+        "evidence_status": "current_item_candidate_not_verified_research_equivalence"
+      }
+    ],
+    "historical_revisions": [
+      {
+        "qid": "Q36900",
+        "status": "revision_retrieved",
+        "revid": 2269796262,
+        "timestamp": "2024-11-04T10:09:23Z",
+        "url": "https://www.wikidata.org/w/index.php?oldid=2269796262"
+      }
+    ],
+    "historical_evidence_limit": "Revision item là bối cảnh; chưa đủ định danh và ánh xạ quan hệ để kết luận statement có/vắng.",
+    "07e_attempt": "Tìm QID Nam Định và Ninh Bình trên Wikidata: kết quả trùng tên có Q33682 và Q33929 là thành phố, không phải tỉnh; không dùng làm QID tỉnh."
+  },
+  {
+    "fact_id": "S2-08-part-2",
+    "subject_status": "qid_conflict",
+    "object_status": "qid_candidate",
+    "subject_qid": null,
+    "object_qid": null,
+    "relation_mapping_status": "relation_mapping_unresolved",
+    "current_p1365_candidates": [
+      {
+        "subject_candidate_qid": "Q36900",
+        "property": "P1365",
+        "object_candidate_qid": "Q36907",
+        "statement_id": "Q36900$81FA9679-C07F-463E-91AD-24B4023BBC33",
+        "qualifiers": {
+          "P585": [
+            {
+              "snaktype": "value",
+              "property": "P585",
+              "hash": "d413c64b2efa64842750871b9c3d461d390cd358",
+              "datavalue": {
+                "value": {
+                  "time": "+2025-07-01T00:00:00Z",
+                  "timezone": 0,
+                  "before": 0,
+                  "after": 0,
+                  "precision": 11,
+                  "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+                },
+                "type": "time"
+              },
+              "datatype": "time"
+            }
+          ]
+        },
+        "evidence_status": "current_item_candidate_not_verified_research_equivalence"
+      }
+    ],
+    "historical_revisions": [
+      {
+        "qid": "Q36900",
+        "status": "revision_retrieved",
+        "revid": 2269796262,
+        "timestamp": "2024-11-04T10:09:23Z",
+        "url": "https://www.wikidata.org/w/index.php?oldid=2269796262"
+      }
+    ],
+    "historical_evidence_limit": "Revision item là bối cảnh; chưa đủ định danh và ánh xạ quan hệ để kết luận statement có/vắng.",
+    "07e_attempt": "Kiểm tra ứng viên và revision được lưu ở 03B; chưa xác minh nội dung lịch sử tại T1 qua công cụ web."
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "positions": 22,
+  "provinces": 11,
+  "t1_verified": 0,
+  "t2_verified": 0,
+  "both_verified": 0,
+  "confirmed_changes": 0,
+  "unchanged_verified": 0,
+  "positions_pending": 22,
+  "post_october_observed_changes": 2,
+  "acting_or_in_charge_observed": 0,
+  "exact_effective_dates_candidates": 2,
+  "updated_candidates": 3,
+  "source_verified_facts": 0,
+  "benchmark_verified": 0,
+  "facts_missing_qid": 3,
+  "wikidata_unverified": 3,
+  "source2_duplicates": 2,
+  "unique_after_dedup_with_prior": 3,
+  "teacher_decisions": "unknown",
+  "warning": "Zero means none verified in this run; timeline, endpoint verification and cross-source checks incomplete."
+}

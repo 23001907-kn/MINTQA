@@ -1,0 +1,117 @@
+{
+  "question_bank": {
+    "source": "data/MINTQA_QUESTION_BANK.xlsx",
+    "sheet": "Kho câu hỏi",
+    "questions_with_text": 24,
+    "quality": {
+      "KEEP_DRAFT": 7,
+      "REVISE": 11,
+      "REJECT": 6
+    },
+    "hop": {
+      "2": 24
+    },
+    "verified_state": {
+      "DRAFT_UNVERIFIED": 24
+    },
+    "limitation": "Workbook is draft question bank; no confirmed mapping to VI-POP, VI-TI or VI-UPD and no proof all facts satisfy the week-5 rules."
+  },
+  "criteria": [
+    {
+      "criterion": "VI-POP questions",
+      "requirement": "target ~800, minimum 600",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "24 draft questions not mapped and verified as VI-POP"
+    },
+    {
+      "criterion": "VI-POP P17/P27/P495",
+      "requirement": "<=20% of benchmark facts",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "research sample 200/1000 is not benchmark"
+    },
+    {
+      "criterion": "VI-POP bot_stub per type",
+      "requirement": "<=10% entities per type",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "all bot_stub labels unknown"
+    },
+    {
+      "criterion": "VI-TI questions",
+      "requirement": "target ~500, minimum 300",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "draft questions not mapped to VI-TI"
+    },
+    {
+      "criterion": "VI-TI one N hop",
+      "requirement": ">=50% questions",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "benchmark question hop labels unavailable"
+    },
+    {
+      "criterion": "VI-TI verified New",
+      "requirement": ">=150 distinct verified New facts",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "0 PASS among 77 sampled; full universe not validated"
+    },
+    {
+      "criterion": "VI-TI administrative share",
+      "requirement": "<=60% New facts",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "benchmark fact set and verification not established"
+    },
+    {
+      "criterion": "VI-UPD questions",
+      "requirement": "target ~300, minimum 200",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "draft questions not mapped to VI-UPD"
+    },
+    {
+      "criterion": "VI-UPD exactly one U hop",
+      "requirement": "every question",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "benchmark question hop labels unavailable"
+    },
+    {
+      "criterion": "VI-UPD distinct Updated",
+      "requirement": ">=150 distinct verified Updated facts",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "4 provisional unique Updated candidates; validation incomplete"
+    },
+    {
+      "criterion": "VI-UPD administrative",
+      "requirement": ">=30%",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "verified benchmark facts unavailable"
+    },
+    {
+      "criterion": "VI-UPD personnel",
+      "requirement": ">=30%",
+      "actual": null,
+      "status": "NOT_MEASURABLE",
+      "gap": null,
+      "reason": "verified benchmark facts unavailable"
+    }
+  ]
+}

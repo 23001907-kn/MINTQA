@@ -1,0 +1,31 @@
+{
+  "source2_counts": {
+    "New": {
+      "formation_rows": 52,
+      "safe_dedup_retained": 52,
+      "two_verified_qids": 0,
+      "fact_effective_date_known": 0,
+      "t1_t2_unverified": 52,
+      "identity_unresolved": 52,
+      "date_fact_value_pending": 23
+    },
+    "Updated": {
+      "provisional_rows": 2,
+      "safe_dedup_retained": 2,
+      "two_verified_qids": 0,
+      "fact_effective_date_known": 0,
+      "t1_t2_unverified": 2,
+      "identity_unresolved": 2,
+      "review_slots_not_facts": 102
+    }
+  },
+  "formation_original_rows_matching": 52,
+  "cross_source_exact_text_matches": 0,
+  "source1_rows_screened": 11629,
+  "updated_not_exhaustive": true,
+  "date_pending_not_facts": true,
+  "input_hash_files_checked": 79,
+  "input_hash_mismatches": [],
+  "tests": "23 passed",
+  "gate": "PARTIAL"
+}

@@ -1,0 +1,6 @@
+{
+  "query": "tỉnh Đắk Nông",
+  "status": "error",
+  "suggestions": [],
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+%C4%90%E1%BA%AFk+N%C3%B4ng&language=vi&format=json&limit=10"
+}

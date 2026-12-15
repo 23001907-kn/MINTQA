@@ -1,0 +1,21 @@
+{
+  "works": {
+    "false": 4,
+    "unknown": 167
+  },
+  "places": {
+    "unknown": 86,
+    "false": 2
+  },
+  "people": {
+    "false": 6,
+    "unknown": 213
+  },
+  "organizations": {
+    "unknown": 155,
+    "false": 1
+  },
+  "events": {
+    "unknown": 8
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-12-10T23:45:43.654310+00:00",
+  "status": "PARTIAL",
+  "output_sha256": {
+    "data\\week5\\recovery_20261211\\audit.json": "cbff19a1bbf0e234651d5b35eb7b0e5e760d263c577017f4ff4d20c003e236ed",
+    "data\\week5\\recovery_20261211\\bao_cao_tuan5.pdf": "e958696de926d3b36ad6bf98de2f8b683d2b6c64d2e866859a6656bb83e98c7f",
+    "data\\week5\\recovery_20261211\\bot_probe.json": "15ced8c7c6c603e5ade82b2cc3211bfe1127c3deca6f6801c54eacd477b026fd",
+    "data\\week5\\recovery_20261211\\bot_probe.py": "7aa5f9017070372e97fd862ed04ed3417db3fabf1eef9ec8b98e20b837c9ff11",
+    "data\\week5\\recovery_20261211\\bot_summary.json": "16542efe9d6d591750cef81548d6fd2edcdac5d64c2cd3bc66ef4b15c3693f22",
+    "data\\week5\\recovery_20261211\\candidate_facts.jsonl": "1d108909a856a5e072e86c184292d44df0f3ca179b6472cfe62f859040931456",
+    "data\\week5\\recovery_20261211\\change_log.jsonl": "ba684484a3f17d9b40d5e8bdd19700df2ddb76bd727f2706ee5618e43789862e",
+    "data\\week5\\recovery_20261211\\finalize.py": "31b83abf27d6bf1114daa85292a905d5912adb841093a1435302a37dbe312339",
+    "data\\week5\\recovery_20261211\\label_summary.json": "349c5cdcee1d7c4477fd6a331cf0c093249928b67014533ff140928d740468d1",
+    "data\\week5\\recovery_20261211\\popularity_results.jsonl": "1bb16a02c0cd5fea23929cc8d4f98cc9d56a24face8dc66e66664c16dd4b011d",
+    "data\\week5\\recovery_20261211\\preview_page_1.png": "3c1bdeee79e7365b7d20504417841f2a94d9d4d838b33569bd3deeace5c38a3d",
+    "data\\week5\\recovery_20261211\\preview_page_2.png": "634a6caa26b5d312264ebca53c4b0e115fd3dbaa679e29b8784196c469ecb655",
+    "data\\week5\\recovery_20261211\\preview_page_3.png": "775dd951fafc501802d3719c55e03179e8258309f67c099209715ae728b0e53d",
+    "data\\week5\\recovery_20261211\\preview_page_4.png": "dfbbcc77c54aa4d0a1f892c6e1df2ea61b71fba057e2efcbaf5a1063c0103872",
+    "data\\week5\\recovery_20261211\\recover.py": "ef0cf6bc381664c62358c355fe14aa053e0c9f686e214e2ba37a45b74bb98b67",
+    "data\\week5\\recovery_20261211\\render_report.py": "6b85ca09593542a39eb5a8ca689f7d3f59978d4339279de734c6b7e198e68d19",
+    "data\\week5\\recovery_20261211\\report_source.txt": "d583a3585f2e0035191407453353e2cacec93f70401460551c34ffd89f2a098f",
+    "data\\week5\\recovery_20261211\\source_summary.json": "511593c21fc3c95b0fc5ab60ed824fa578689b9bfcc778e28c88e31f1ee170ac",
+    "data\\week5\\recovery_20261211\\spearman_after.json": "53dddf0d5e51b809519cd3c0625dc004281b466a3bc881b6b5dfc3f5b7489573",
+    "data\\week5\\recovery_20261211\\spearman_before.json": "53dddf0d5e51b809519cd3c0625dc004281b466a3bc881b6b5dfc3f5b7489573",
+    "data\\week5\\recovery_20261211\\statistics.json": "bbfda5fdec3a91d6bf5b1161ebc088cd64d1593b761d1236f4e88e7c13353450",
+    "data\\week5\\recovery_20261211\\test_recovery.py": "e98725662a2893af29d4b4d8a1d801c547ade7683c4124373800362704d7d11a",
+    "data\\week5\\recovery_20261211\\verify_delivery.py": "ecbe78ead1f8cc0fc49018ccca94f057d10015472e0f2a94848bf92b175cf476",
+    "data\\week5\\recovery_20261211\\wikidata_t1_responses.json": "503b23b1d29e65c428ae24decf9433a2455a39fd33e5248da379da41e36512a8"
+  },
+  "old_manifest_outputs_checked": 32,
+  "old_manifest_output_mismatches": 0,
+  "tests": {
+    "repository": "208 passed",
+    "previous_delivery": "4 passed",
+    "recovery": "4 passed",
+    "exit_code": 0
+  },
+  "sample_sha256": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+  "limitations": [
+    "Fact labels and identity remain provisional.",
+    "T1 full corpus unavailable; fact_pop and F/R missing.",
+    "Bot probe incomplete; 638 subjects unknown.",
+    "Source1 and source3 effective dates need fact-level proof.",
+    "Semantic dedup incomplete."
+  ]
+}

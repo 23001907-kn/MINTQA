@@ -1,0 +1,32 @@
+[
+  {
+    "source_id": "1",
+    "relation": "thuộc cấp tỉnh",
+    "raw_candidate_rows": 3192,
+    "dedup_identity_count": null,
+    "both_qids": 0,
+    "day_precision_recorded": 3192,
+    "verified_pass": 0,
+    "note": "partial source; label unverified; date is resolution effective date, not necessarily fact effective date; no cross-source deduplication"
+  },
+  {
+    "source_id": "1",
+    "relation": "hình thành từ",
+    "raw_candidate_rows": 8010,
+    "dedup_identity_count": null,
+    "both_qids": 0,
+    "day_precision_recorded": 8010,
+    "verified_pass": 0,
+    "note": "partial source; label unverified; date is resolution effective date, not necessarily fact effective date; no cross-source deduplication"
+  },
+  {
+    "source_id": "2",
+    "relation": "hình thành từ",
+    "raw_candidate_rows": 52,
+    "dedup_identity_count": null,
+    "both_qids": 0,
+    "day_precision_recorded": 52,
+    "verified_pass": 0,
+    "note": "partial source; label unverified; date is resolution effective date, not necessarily fact effective date; no cross-source deduplication"
+  }
+]

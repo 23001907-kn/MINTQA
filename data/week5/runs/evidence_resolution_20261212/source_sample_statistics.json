@@ -1,0 +1,82 @@
+[
+  {
+    "source_id": "1",
+    "N": 11651,
+    "n": 30,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 30,
+    "pass_rate": null,
+    "wilson95": null,
+    "projected_yield": null
+  },
+  {
+    "source_id": "2",
+    "N": 54,
+    "n": 30,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 30,
+    "pass_rate": null,
+    "wilson95": null,
+    "projected_yield": null
+  },
+  {
+    "source_id": "3",
+    "N": 10,
+    "n": 10,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 10,
+    "pass_rate": null,
+    "wilson95": null,
+    "projected_yield": null
+  },
+  {
+    "source_id": "4",
+    "N": 1,
+    "n": 1,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 1,
+    "pass_rate": null,
+    "wilson95": null,
+    "projected_yield": null
+  },
+  {
+    "source_id": "5",
+    "N": 3,
+    "n": 3,
+    "PASS": 1,
+    "FAIL": 0,
+    "UNVERIFIED": 2,
+    "pass_rate": null,
+    "wilson95": null,
+    "projected_yield": null
+  },
+  {
+    "source_id": "6",
+    "N": 1,
+    "n": 1,
+    "PASS": 1,
+    "FAIL": 0,
+    "UNVERIFIED": 0,
+    "pass_rate": 1.0,
+    "wilson95": [
+      0.20654931437723745,
+      1.0
+    ],
+    "projected_yield": 1.0
+  },
+  {
+    "source_id": "7",
+    "N": 2,
+    "n": 2,
+    "PASS": 1,
+    "FAIL": 0,
+    "UNVERIFIED": 1,
+    "pass_rate": null,
+    "wilson95": null,
+    "projected_yield": null
+  }
+]

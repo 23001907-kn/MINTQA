@@ -1,0 +1,83 @@
+{
+  "seed": 20261204,
+  "sample_order": [
+    "S2-01-part-1",
+    "S2-01-part-2",
+    "S2-03-part-1",
+    "S2-03-part-2",
+    "S2-03A-UPD-CAOBANG-CHUTICH",
+    "S2-04-part-2",
+    "S2-05-part-1",
+    "S2-05-part-2",
+    "S2-06-part-1",
+    "S2-07-part-2",
+    "S2-08-part-1",
+    "S2-08-part-2",
+    "S2-09-part-2",
+    "S2-10-part-1",
+    "S2-10-part-2",
+    "S2-11-part-1",
+    "S2-13-part-2",
+    "S2-14-part-2",
+    "S2-14-part-3",
+    "S2-15-part-1",
+    "S2-16-part-1",
+    "S2-16-part-3",
+    "S2-18-part-2",
+    "S2-19-part-1",
+    "S2-19-part-3",
+    "S2-20-part-2",
+    "S2-20-part-3",
+    "S2-21-part-1",
+    "S2-22-part-2",
+    "S2-23-part-2"
+  ],
+  "input_sha256": {
+    "data/week5/runs/prompt07b_20261209/sample_2.jsonl": "db8d4c56794edf3a0424b5b74725e77441c0824832de354920697e4c7eb160a7",
+    "data/week5/runs/prompt07d_20261209/verdicts.jsonl": "379b8b5c88ee0e5e92fa3be929ac2c65bac728204df33fa242df8d37f8c7adc7",
+    "data/week5/runs/prompt03b_20261208/fact_history_final.jsonl": "e25c139e562ef04aabf4b0da3bec778aefc96c0329ecf2b44846f03c85792467",
+    "data/week5/runs/prompt07b_20261209/manifest.json": "f13ebe5249a1c1f6e69de9f807fa0b57073789491b3d2159d6df6ca877afd9cc",
+    "data/week5/source2/202_2025_QH15.pdf": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c",
+    "data/week5/runs/prompt07d_20261209/nq202_page2.png": "45ab4880ddbc1f4b2606630ece73b3708c2443b6fef2c70fb2d664cbf231a674",
+    "data/week5/runs/prompt07d_20261209/nq202_page3.png": "96b49eb742c68536d3db636ce3ea855422e4c17ae53e37e5561171605fe24741",
+    "data/week5/runs/prompt07d_20261209/nq202_page4.png": "e582408c927cf4527ce5b1defe10c98f2315e3e111784a053ccd7ce71be7d494"
+  },
+  "universe_hash_note": "Xem manifest 07A cho universe nguồn 2; không thay universe 07B.",
+  "statistics": {
+    "sample_size": 30,
+    "work_status": {
+      "checked": 30
+    },
+    "verdict": {
+      "UNVERIFIED": 30
+    },
+    "conditions": {
+      "C1": {
+        "PASS": 29,
+        "UNVERIFIED": 1
+      },
+      "C2": {
+        "UNVERIFIED": 29,
+        "N/A": 1
+      },
+      "C3": {
+        "N/A": 29,
+        "UNVERIFIED": 1
+      },
+      "C4": {
+        "UNVERIFIED": 30
+      },
+      "C5": {
+        "PASS": 19,
+        "UNVERIFIED": 11
+      }
+    },
+    "missing_t1_wikidata_new": 29,
+    "missing_verified_identity": 30,
+    "n_decided": 0,
+    "decision_coverage": 0.0,
+    "pass_rate": null,
+    "wilson_95": null,
+    "projected_yield": null
+  }
+}

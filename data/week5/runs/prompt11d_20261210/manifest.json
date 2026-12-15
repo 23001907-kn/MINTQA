@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-12-09T17:23:22.685002+00:00",
+  "inputs_sha256": {
+    "data\\week5\\runs\\prompt11a_20261209\\sample.jsonl": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+    "data\\week5\\runs\\prompt11b_20261209\\pilot_scan.json": "f926df974f59fd56c40919c69c05a65da333391c1e87eaafaabdc2a8f1c26099",
+    "data\\week5\\runs\\prompt11b_20261209\\entity_metadata.jsonl": "f31699d6bcb237b8a207d854d31681de1bb5447c053fb5b35fac813fcc5b06dd",
+    "data\\week5\\runs\\prompt11c_20261210\\checkpoint.json": "f665b9d597c4c8c142bc410662e06ad8b468229a417502cd52bf80135bd040a8",
+    "data\\week5\\runs\\prompt11c_20261210\\alias_policy.jsonl": "2585b0958ff660e4a1cf4af7d3709922bb6eaa39d862cb62c43a2218e13992ce",
+    "data\\week5\\runs\\prompt11c_20261210\\validation_cases.jsonl": "04ba9bedc87aa966dc3cf77707e2008bd447a81049a19e743bb763abf9192593",
+    "data\\week5\\runs\\prompt11c_20261210\\actual_wikitext_cases.json": "b3dfe56708fb21a8bf3ce983f5fd4078327cde8da9f115fa466a101d7efdfbab"
+  },
+  "outputs_sha256": {
+    "data\\week5\\runs\\prompt11d_20261210\\benchmark.json": "2de0275f01ce07b72794e09bad38aa07a6a51c3579f6b32bbb5e5cd3947d744a",
+    "data\\week5\\runs\\prompt11d_20261210\\dual\\benchmark.json": "542f28ac9486d6c9591df00063af9ee3188d57e0d1c1bfc01aae5675bc573593",
+    "data\\week5\\runs\\prompt11d_20261210\\statistics.json": "3dea80dc7b095c52440857fa03d845becced12c5b1e1665e94636c27f58c20bb",
+    "data\\week5\\runs\\prompt11d_20261210\\lost_review.jsonl": "9b064bdb0144f39c2107d60205aa418abe5d8b7c48a0d83bd1d2c85e7fae00f4",
+    "data\\week5\\runs\\prompt11d_20261210\\validation_review.jsonl": "17ca80ad132fe287783813256a0b1a0b85bf3e0b297d465f8adfa41a93b2111f"
+  },
+  "sample_hash_verified": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+  "dump_sha256": "5df7ad2f3d57c30f7990bebeb573d94722a181e87d7f373083bd85c8e7c82c9f",
+  "dump_hash_rechecked_this_run": false,
+  "dump_provenance": "verified 11B, unchanged asserted not independently verified",
+  "alias_policy_pending": true,
+  "snapshot_2026_full_scan": false,
+  "checkpoint_for_11d_dual": "not implemented; legacy and strict need same-input hash-validated resumable pipeline before full run",
+  "available_memory_bytes": 1203216384,
+  "free_disk_bytes": 24572821504,
+  "limitations": [
+    "Evidence locator heuristic, first match only, classifications candidate not final",
+    "3/8 cases unresolved due reference ambiguity",
+    "Comparison reference matching on sentences with >1 QID; no subject==object triples in sample",
+    "Measured speed is combined legacy+strict+reference+evidence not isolated production throughput",
+    "No 20k scan because quality gate unresolved"
+  ]
+}

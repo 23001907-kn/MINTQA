@@ -1,0 +1,12 @@
+{
+  "source_hashes": {
+    "data\\week5\\runs\\prompt09a_20261209\\scope_locked.json": "7ba65abcd3113a7c7b117b21afe604d1a747b1b49389f722241cf80e8d56b661",
+    "data\\week5\\runs\\prompt09a_20261209\\api_fetch\\logs.jsonl": "0f9207b686f2f182cb4819cd81f2a2d94ab17cd1b164b6e7cd491d6a750955fc",
+    "data\\week5\\runs\\prompt09a_20261209\\page_fetch\\pages.jsonl": "d1869b24aae6c970ce57926a3e40b8eee796fd6b293b5749d38a82289a4d1886",
+    "data\\week5\\runs\\prompt09a_20261209\\page_fetch_full\\pages.jsonl": "51d20b845d68dea7a864acef228020704286d0e44576daceff64b2dd1b3cb9df",
+    "data\\week5\\runs\\prompt09a_20261209\\review_partial\\classification.jsonl": "e1f35229369216c2cfe5dc4314626236aaf74a644abaabeacc08082ddb83f1f8"
+  },
+  "selection_rule": "Fixed before independent research: round robin event, construction, organization, award; 2025 in title first within group, then timestamp and log ID; first log per page ID; exclude 5 prior researched and current redirects; stop at 15. Title is a screening clue, not proof.",
+  "old_09a_scope_policy_note": "User 09B explicitly requests 2025 priority and group diversification; this replaces 09A selection-order proposal for 15 new candidates only.",
+  "selected_count": 15
+}

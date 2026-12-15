@@ -1,0 +1,11 @@
+{
+  "query": "tỉnh Bình Định",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q36693",
+      "label": "Bình Định",
+      "description": "former province of Vietnam"
+    }
+  ]
+}

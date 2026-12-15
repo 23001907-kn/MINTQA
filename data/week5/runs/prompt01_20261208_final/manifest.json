@@ -1,0 +1,43 @@
+{
+  "inputs": {
+    "source1_parent": {
+      "input_rows_read": 3192,
+      "parsed": 3192,
+      "row_errors": 0,
+      "file_errors": 0,
+      "needs_review": 3192,
+      "sha256": "fda71322c3f277e163d32c9da386640e6f26db12cf503abbac855eba2f347b9a",
+      "complete_read": true
+    },
+    "source1_origin": {
+      "input_rows_read": 8010,
+      "parsed": 8010,
+      "row_errors": 0,
+      "file_errors": 0,
+      "needs_review": 8010,
+      "sha256": "df78580bb7f8b9c3945d7a2ae0739e19f7a374b1d6415259d0f93c691a437cff",
+      "complete_read": true
+    },
+    "source2_origin": {
+      "input_rows_read": 52,
+      "parsed": 52,
+      "row_errors": 0,
+      "file_errors": 0,
+      "needs_review": 52,
+      "sha256": "4362a0ac565b17a36f34b72f80529766718434de37c3e68059a9df9edd91f990",
+      "complete_read": true
+    }
+  },
+  "dedup": {
+    "input": 11254,
+    "retained": 11254,
+    "merged_same_source": 0,
+    "merged_cross_source": 0,
+    "identity_or_conflict_unresolved": 11254,
+    "source_allocation": "unresolved: merged facts may cite multiple sources"
+  },
+  "parse_errors": 0,
+  "label_unverified": 11254,
+  "research_validity": "unverified candidates; not benchmark-eligible",
+  "complete_read": true
+}

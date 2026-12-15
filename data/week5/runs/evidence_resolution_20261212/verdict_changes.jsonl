@@ -1,0 +1,2 @@
+{"fact_id": "S2-03A-UPD-QUANGNINH-CHUTICH", "source_id": "5", "old_verdict": "UNVERIFIED", "new_verdict": "PASS", "condition_changes": [{"condition": "C3", "old": "UNKNOWN", "new": "PASS"}, {"condition": "C4", "old": "UNKNOWN", "new": "PASS"}, {"condition": "C5", "old": "UNKNOWN", "new": "PASS"}]}
+{"fact_id": "S7-09B-F1-JPN2025-VENUE", "source_id": "7", "old_verdict": "UNVERIFIED", "new_verdict": "PASS", "condition_changes": [{"condition": "C2", "old": "UNKNOWN", "new": "PASS"}]}

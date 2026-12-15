@@ -1,0 +1,26 @@
+[
+  {
+    "fact_id": "S3-04B-01-01",
+    "url": "https://xaydungchinhsach.chinhphu.vn/cong-bo-nghi-dinh-ve-chuc-nang-nhiem-vu-quyen-han-co-cau-to-chuc-cua-bo-tai-chinh-sau-hop-nhat-119250303191943458.htm",
+    "status": "UNKNOWN",
+    "reason": "Nguồn nêu hợp nhất/giữ tên; triple hiện dùng cùng tên cho bộ cũ và bộ sau sắp xếp. Chưa đủ chứng minh danh tính pháp lý subject/object và ngữ nghĩa hình thành từ; không suy C1 PASS."
+  },
+  {
+    "fact_id": "S3-04B-02-01",
+    "url": "https://xaydungchinhsach.chinhphu.vn/bo-nhiem-nhan-su-lanh-dao-cac-don-vi-thuoc-truc-thuoc-bo-xay-dung-119250304075451606.htm",
+    "status": "UNKNOWN",
+    "reason": "Nguồn nêu hợp nhất/giữ tên; triple hiện dùng cùng tên cho bộ cũ và bộ sau sắp xếp. Chưa đủ chứng minh danh tính pháp lý subject/object và ngữ nghĩa hình thành từ; không suy C1 PASS."
+  },
+  {
+    "fact_id": "S3-04B-04-01",
+    "url": "https://xaydungchinhsach.chinhphu.vn/phuong-an-sap-xep-bo-may-cac-bo-tong-cuc-tap-doan-tong-cong-ty-119250112182044853.htm",
+    "status": "UNKNOWN",
+    "reason": "Nguồn nêu hợp nhất/giữ tên; triple hiện dùng cùng tên cho bộ cũ và bộ sau sắp xếp. Chưa đủ chứng minh danh tính pháp lý subject/object và ngữ nghĩa hình thành từ; không suy C1 PASS."
+  },
+  {
+    "fact_id": "S3-04B-05-01",
+    "url": "https://xaydungchinhsach.chinhphu.vn/phuong-an-sap-xep-bo-may-cac-bo-tong-cuc-tap-doan-tong-cong-ty-119250112182044853.htm",
+    "status": "UNKNOWN",
+    "reason": "Nguồn nêu hợp nhất/giữ tên; triple hiện dùng cùng tên cho bộ cũ và bộ sau sắp xếp. Chưa đủ chứng minh danh tính pháp lý subject/object và ngữ nghĩa hình thành từ; không suy C1 PASS."
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "algorithm": "stratified round-robin by property after shuffling sorted triples with Python random.Random",
+  "created_utc": "2026-12-09T16:38:19.710247+00:00",
+  "dump_2026": {
+    "bytes": 1165020800,
+    "method": "existing downloaded compressed dump; not rescanned for this new sample",
+    "mtime_local": "2026-12-03T16:15:08.477317",
+    "path": "data\\week34_vietnam\\viwiki-20261101-pages-articles.xml.bz2",
+    "sha256": "5df7ad2f3d57c30f7990bebeb573d94722a181e87d7f373083bd85c8e7c82c9f",
+    "source_url": "https://dumps.wikimedia.org/viwiki/20261101/viwiki-20261101-pages-articles.xml.bz2"
+  },
+  "free_disk_bytes": 24613376000,
+  "input_sha256": {
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262",
+    "data\\week34_vietnam\\fact_pairs_candidate.csv": "b7c430dafbd6c88da626d187311d1aa0c77ac05280d7b38493bc51f9855a9724",
+    "data\\week34_vietnam\\fact_pop_20261101.csv": "3c584fbda9db31ff42eb50e9276eeada2cbfba6a667cc0765cd8276010a48219",
+    "data\\week34_vietnam\\fact_pop_metadata.json": "939de0cacac067877eba58dfdbad49b5a92fe9317641510f877c4c9305de80c0",
+    "data\\week34_vietnam\\popularity_raw\\entities_00.json": "027411c9ba7c3a7fd0c3a0340d1607c0f9ebc2514cf74954d5664219c7b2bd29",
+    "data\\week34_vietnam\\popularity_raw\\entities_01.json": "289dfa2374a1e9e3a23d557fb7abd0140d77b46242dd302feef132bcf4d57183",
+    "data\\week34_vietnam\\popularity_raw\\entities_02.json": "9c5a70537ff6bcc3d75baa6c5c5f0e35d33df1fbdd9a5d331a62315663a4e0ec",
+    "data\\week34_vietnam\\popularity_raw\\entities_03.json": "3f648d1cafecf3cf01b0acb2a64723a9e40a9f65b888ed57cb745cea0c1687c4",
+    "data\\week34_vietnam\\popularity_raw\\entities_04.json": "71442086dbed0c84c9a5bc557a5cf884809c7c814fe1cb49e726e477eb7c940d",
+    "data\\week34_vietnam\\popularity_raw\\entities_05.json": "a12e219da37820458f2932252c6e8385eee4fb6e68d42004cf074c902ae974de",
+    "data\\week34_vietnam\\popularity_raw\\entities_06.json": "3e2d8177db70564bcbf9ee4d331fffaf5415089e127986f3ba75b02629d7c788",
+    "data\\week34_vietnam\\popularity_raw\\entities_07.json": "61e5c18368219007f6fb5caea9fcd769f0a5f62929c0f19095fe840e9ae94b56",
+    "data\\week34_vietnam\\popularity_raw\\entities_08.json": "45fe6383ecc6274b5d21582d2a28092eb3498c88f08f7992e4006f2dc1b4475c",
+    "data\\week34_vietnam\\popularity_raw\\entities_09.json": "1dbcd1af5777bf893b470161332265324828ad83c62f9508909d3aba4fff0940",
+    "data\\week34_vietnam\\popularity_raw\\entities_10.json": "9fad88e014d1769f4b09269c77b06accd8943e9bb4832e8d45afb30d616ab9b5",
+    "data\\week34_vietnam\\popularity_raw\\entities_11.json": "3c8de1a93f4d28fbdfb31c07aa5281ea285fd0bd915014ab19878ab30c5960e7",
+    "data\\week34_vietnam\\popularity_raw\\entities_12.json": "b93d315bb2b156d229edef2e90c2fe7a4cb2b722a0c151063da3488c55552824",
+    "data\\week34_vietnam\\popularity_raw\\entities_13.json": "c6964d7290e7349d7764a0e782ecffe77df2cfef983283710c278687aa905174",
+    "data\\week34_vietnam\\popularity_raw\\entities_14.json": "028d6cbb6d9f1df73d5fcfde80fff98996a248f64ab30121860bc91ae8feda28",
+    "data\\week34_vietnam\\popularity_raw\\entities_15.json": "8995a046605f836aa3ecc04cc201854696c324d7f4c78aa028aa987c0645ef95",
+    "data\\week34_vietnam\\popularity_raw\\entities_16.json": "c7b8c46e54739835ff4e50d167dc28d5d7c7fd852dbf5bd6fb62de8f5041aeb2",
+    "data\\week34_vietnam\\popularity_raw\\entities_17.json": "176730a814c55f9923c22520066d608af3013622c041242d5f51234fd11a68de",
+    "data\\week34_vietnam\\popularity_raw\\entities_18.json": "cb55dee06b659b759d949bbd4bd2a6b85a3fa30ed74eaf305b5a47f35cb4f465",
+    "data\\week34_vietnam\\popularity_raw\\entities_19.json": "40036647552040bf2bb9c3d98fcda4a0ed4d2efb18bf04e9cb9c49ae44b2a703",
+    "data\\week34_vietnam\\sample_1000.csv": "e9b8a61a3dfbb29470055d676500f7cc81da78b217746753c620102c42b7b174",
+    "data\\week5\\runs\\prompt11a_20261209\\selection_policy_locked.json": "e26f55a5854eaf7a9f1cd4939ec67b15e58046d07a80689d7f400f0600e27899",
+    "scripts\\week34_vietnam_fact_pop.py": "0df18760f7498e4245e06a1b799f692225738e77d1c210b1fed47743bf471c7a"
+  },
+  "limits": [
+    "Subject records cached but exact query timestamp not recorded; file modification time is not source snapshot timestamp",
+    "Most object IDs have not been independently checked",
+    "Old count algorithm uses approximations and is not safely transferable to new sample",
+    "No complete historical corpus available locally",
+    "Qualifiers retained but statement semantic equivalence not verified"
+  ],
+  "sample_sha256": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+  "seed": 20261204,
+  "snapshot_t1": {
+    "exact_time_utc": "2024-12-31T16:59:59Z",
+    "result": "December and January directory web requests returned Internal Error; not proof unavailable; alternative history listing accessible but no usable corpus identified",
+    "source_url_attempts": [
+      "https://dumps.wikimedia.org/viwiki/20241220/",
+      "https://dumps.wikimedia.org/viwiki/20250101/",
+      "https://dumps.wikimedia.org/other/mediawiki_content_history/"
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+import datetime,json,pathlib
+P=pathlib.Path('data/week5/final_three_tasks_20261211');q='S7-09B-F1-JPN2025-DATE';z=next(x for x in json.loads(pathlib.Path('data/week5/recovery_20261211/wikidata_t1_responses.json').read_text(encoding='utf8')) if x['qid']=='Q128426003');v=z['response']['query']['pages'][0]['revisions'][0];item=json.loads(v['slots']['main']['content'])
+e={'qid':'Q128426003','revision_id':v['revid'],'revision_timestamp':v['timestamp'],'url':'https://www.wikidata.org/w/index.php?oldid='+str(v['revid']),'P585_absent':'P585' not in item['claims'],'P580':item['claims'].get('P580',[]),'P582':item['claims'].get('P582',[]),'reason':'T1 revision already gives 2025-04-04 to 2025-04-06 as event start/end. Whether end date is semantically equivalent to actual race date, as opposed to the announced event weekend, requires adjudication; P585 absence alone is not proof the knowledge was absent.','status':'UNVERIFIED'}
+f=P/'sample_reviews.jsonl';rows=[json.loads(x) for x in f.open(encoding='utf8')];x=next(x for x in rows if x['fact_id']==q);x['additional_t1_semantic_evidence']=e;x['checked_at_utc']=datetime.datetime.now(datetime.timezone.utc).isoformat();x['next_actions']['C2']='Adjudicate whether P582 event-end date is semantically equivalent to the actual race date and whether schedule fact predates T1; do not treat P585 absence alone as absence.'
+with f.open('w',encoding='utf8') as h:
+ for x in rows:h.write(json.dumps(x,ensure_ascii=False,sort_keys=True)+'\n')
+f=P/'candidate_facts.jsonl';rows=[json.loads(x) for x in f.open(encoding='utf8')];x=next(x for x in rows if x['fact_id']==q);x['checks_by_source']['7']['additional_t1_semantic_evidence']=e
+with f.open('w',encoding='utf8') as h:
+ for x in rows:h.write(json.dumps(x,ensure_ascii=False,sort_keys=True)+'\n')
+(P/'f1_t1_semantic_review.json').write_text(json.dumps(e,ensure_ascii=False,indent=2)+'\n',encoding='utf8');print('Q128426003',v['revid'],'P580/P582 present; status UNVERIFIED')

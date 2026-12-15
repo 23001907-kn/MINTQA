@@ -1,0 +1,1957 @@
+{
+  "sample_sha256": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+  "pages_scanned": 3000,
+  "sentences_scanned": 454851,
+  "elapsed_seconds": 134.06319509999594,
+  "pages_per_second": 22.37750635259991,
+  "complete": false,
+  "limit": 3000,
+  "examples": {
+    "wikidata_f032d854824c1622aabd390bf280f5441f836b6fae508b6dbb87c8c397d20adb": {
+      "title": "Tiếng Việt",
+      "sentence": "Trong thời kỳ Chiến tranh Việt Nam (1954–1975), sự chuẩn hóa tiếng Việt diễn ra có phần khác nhau ở các lãnh thổ nằm dưới sự kiểm soát của một bên là Việt Nam Dân chủ Cộng hòa và Cộng hòa miền Nam Việt Nam, một bên là Việt Nam Cộng hòa"
+    },
+    "wikidata_50c2bc070dbb2c181dc19c0f2274afe1c1b8088677618de0e94a732dc53ec8fd": {
+      "title": "Tiếng Việt",
+      "sentence": " Hiện nay, cách đọc chuẩn ở Việt Nam dựa vào giọng Hà Nội"
+    },
+    "wikidata_59833f5f547ec8da810f1e08bfba576c1272d199ea51610b9a6d2cc9c1c35494": {
+      "title": "Thành phố Hồ Chí Minh",
+      "sentence": "Sau khi Việt Nam Cộng hòa sụp đổ trong sự kiện 30 tháng 4 năm 1975, Cộng hòa Miền Nam Việt Nam tiếp quản chính quyền và quyết định hợp nhất Đô thành Sài Gòn và tỉnh Gia Định thành Thành phố Sài Gòn – Gia Định"
+    },
+    "wikidata_87bc28003da62d03f7068948b372a9881e82f945519ac31631152a20ac9f1217": {
+      "title": "Thành phố Hồ Chí Minh",
+      "sentence": " ĐẠI HỌC QUỐC GIA HÀ NỘI - Đại học Khoa học xã hội & nhân văn, 2012"
+    },
+    "wikidata_a11bf061c62537f37adc75ee21424b18dca04c179c6a024b0a74590d4ddd2ba1": {
+      "title": "Thành phố Hồ Chí Minh",
+      "sentence": " Trong bối cảnh quan hệ Hà Nội – Bắc Kinh chuyển biến xấu, tâm lý bài Hoa lan rộng khắp miền Bắc Việt Nam"
+    },
+    "wikidata_1837938c97ca715d2d7c554993e794056b8a36981da907d22be20566d150dd3c": {
+      "title": "Thành phố Hồ Chí Minh",
+      "sentence": "nhỏ|Đại học Quốc gia Thành phố Hồ Chí Minh"
+    },
+    "wikidata_16acd3fe11275a81d1c994ed6a84a33bd3bbffd688d63ba3f2755b5554b8395f": {
+      "title": "Thành phố Hồ Chí Minh",
+      "sentence": " Tuyến Sài Gòn - Mỹ Tho khánh thành năm 1881 là tuyến xe lửa đầu tiên của Việt Nam và Đông Dương"
+    },
+    "wikidata_6deb31b9084887e0c6cc57442b618e8dfc925a154066319f43148f24778aa945": {
+      "title": "Lào Cai",
+      "sentence": "Về giáo dục đại học và nghề nghiệp, tỉnh có 24 cơ sở giáo dục nghề nghiệp – giáo dục thường xuyên, cùng 3 cơ sở giáo dục đại học và chuyên nghiệp gồm Phân hiệu Đại học Thái Nguyên và hai trường cao đẳng tại Lào Cai và Yên Bái"
+    },
+    "wikidata_badf8f6ec89a7d56be696ec5811c49d7c355c9b1528a6f910f8fa8df1423f736": {
+      "title": "Lào",
+      "sentence": "Lào, quốc hiệu là Cộng hòa Dân chủ Nhân dân Lào (, sǎːtʰáːlanalat pásáːtʰipátàj pásáːsón láːw), là một quốc gia nội lục tại bán đảo Đông Dương thuộc khu vực Đông Nam Á, giáp với Myanmar và Trung Quốc ở phía Tây Bắc, Việt Nam ở phía Đông, Campuchia ở phía Đông Nam và Thái Lan ở phía Tây và Tây Nam"
+    },
+    "wikidata_92f30859c5f8aea31933c7349d373bd7024d58f84ecad587fe75d9f444b2b917": {
+      "title": "Cao Bằng",
+      "sentence": " Trong cuốn Đất nước Việt Nam qua các đời, Đào Duy Anh viếtː \"Phủ Cao Bằngː Nhất thống chí (Cao Bằng) chép rằng đời Lê Quang Thuận là phủ Bắc Bình; đời Hồng Đức mới đổi làm Cao Bình, tức Cao Bằng"
+    },
+    "wikidata_65f0a9967ea0e11fe621002a0c5b21a3243bd13c769491526bb5e3dcea34c317": {
+      "title": "Hà Nội",
+      "sentence": " Tên gọi \"Hà Nội\" bắt đầu được dùng làm địa danh ở Việt Nam từ năm Minh Mạng thứ 12 (1831) khi có 1 tỉnh có tên là tỉnh Hà Nội được thành lập ở Bắc Thành"
+    },
+    "wikidata_6d9c6abdcc7237062909bfe2ad3461ee81e373f705941366fedb5a948362058c": {
+      "title": "Hà Nội",
+      "sentence": "Phía đông giáp thành phố Bắc Ninh và tỉnh Hưng Yên"
+    },
+    "wikidata_b938509803d158434866705d022450806558e018b833aeb3f086128f618db3f5": {
+      "title": "Hà Nội",
+      "sentence": " Thế kỷ X, sau chiến thắng của Ngô Quyền trước quân Nam Hán, Cổ Loa 1 lần nữa trở thành kinh đô của nước Việt"
+    },
+    "wikidata_f3983888c70c812f514dcd5b945b00628bc7e7e8ba5e6e2505843bf722894f42": {
+      "title": "Hà Nội",
+      "sentence": "nhỏ|Bản đồ kinh thành Thăng Long thời Hồng Đức"
+    },
+    "wikidata_2b3c088509b18bee34aec85260c87808303584ef7e0c3b81832460780db9231e": {
+      "title": "Hà Nội",
+      "sentence": " Tuy nhiên một số nhà nghiên cứu cho rằng Tràng An là để chỉ vùng đất của Ninh Bình chứ không phải Thăng Long"
+    },
+    "wikidata_ae542d3b81471c3fc5457eacd559300502d9e0d8acf69127bd71a21d3d65356b": {
+      "title": "Hà Nội",
+      "sentence": "Năm 1835, vì cho rằng thành Hà Nội cao hơn kinh thành Huế là không đúng lễ chế, Minh Mạng cho xén bớt 1 thước 8 tấc, thành Hà Nội chỉ còn cao chừng 5 mét"
+    },
+    "wikidata_f2e68b58c45541cc15d1cf1828360d69855f673b8810f35c264421443596a807": {
+      "title": "Hà Nội",
+      "sentence": " Mặc dù triều đình nhà Nguyễn chủ hòa, nhưng dân chúng Hà Nội vẫn tiếp tục chống lại người Pháp dưới sự chỉ huy của Nguyễn Tri Phương và Hoàng Diệu"
+    },
+    "wikidata_f67e4211187d2f96972140832d1cb7dc078406c4f388837e07c07542bfb9485e": {
+      "title": "Hà Nội",
+      "sentence": " Đầu năm 2015, Hà Nội khánh thành hàng loạt công trình trọng điểm quốc gia gồm cầu Nhật Tân (cầu dây văng lớn nhất Việt Nam), đường Võ Nguyên Giáp và Nhà ga hành khách T2 Nội Bài"
+    },
+    "wikidata_67aa6b00aabc529353324a78ed4db2cc713695d58f9dd548229b965afad1d10c": {
+      "title": "Hà Nội",
+      "sentence": " Đầu năm 2015, Hà Nội khánh thành hàng loạt công trình trọng điểm quốc gia gồm cầu Nhật Tân (cầu dây văng lớn nhất Việt Nam), đường Võ Nguyên Giáp và Nhà ga hành khách T2 Nội Bài"
+    },
+    "wikidata_fde6ced4268ffe3c0821ca2ed93ef7ad2d12428325e8e74d8b64edbdc3236cbb": {
+      "title": "Hà Nội",
+      "sentence": " Hà Nội cũng là địa điểm của ba trường trung học đặc biệt, trực thuộc các trường đại học, là Trường THPT chuyên Ngoại ngữ thuộc Trường Đại học Ngoại ngữ, Đại học Quốc gia Hà Nội, Trường THPT chuyên Khoa học Tự nhiên thuộc Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội và Trường THPT chuyên Đại học Sư phạm Hà Nội thuộc Trường Đại học Sư phạm Hà Nội"
+    },
+    "wikidata_515c587ef1eab42f8ef6d14c0fa4e384ad6c9efc83d16e1d314e398e452c2805": {
+      "title": "Hà Nội",
+      "sentence": " Hà Nội cũng là địa điểm của ba trường trung học đặc biệt, trực thuộc các trường đại học, là Trường THPT chuyên Ngoại ngữ thuộc Trường Đại học Ngoại ngữ, Đại học Quốc gia Hà Nội, Trường THPT chuyên Khoa học Tự nhiên thuộc Trường Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội và Trường THPT chuyên Đại học Sư phạm Hà Nội thuộc Trường Đại học Sư phạm Hà Nội"
+    },
+    "wikidata_d4b190dfc2b80d50c0e77a35f0e92d6863be2bd9fd845bc2f3e683edec935557": {
+      "title": "Hà Nội",
+      "sentence": " Nhiều trường đại học ở đây như Đại học Quốc gia Hà Nội, Đại học Y Hà Nội, Đại học Bách khoa Hà Nội, Học viện An ninh nhân dân, Học viện Kỹ thuật Quân sự, Đại học Kinh tế Quốc dân, Đại học Ngoại thương, Đại học Sư phạm Hà Nội, Học viện Nông nghiệp Việt Nam là những trường đào tạo đa ngành và chuyên ngành hàng đầu của Việt Nam"
+    },
+    "wikidata_44001b13f52646008e0dafc64616a74f0694b48bc060bfe89b8587f68d88829e": {
+      "title": "Hà Nội",
+      "sentence": " Nhiều trường đại học ở đây như Đại học Quốc gia Hà Nội, Đại học Y Hà Nội, Đại học Bách khoa Hà Nội, Học viện An ninh nhân dân, Học viện Kỹ thuật Quân sự, Đại học Kinh tế Quốc dân, Đại học Ngoại thương, Đại học Sư phạm Hà Nội, Học viện Nông nghiệp Việt Nam là những trường đào tạo đa ngành và chuyên ngành hàng đầu của Việt Nam"
+    },
+    "wikidata_d1c27997a0a78e7f954b5b17b72aa0a2c6ddaf1b71c1e9df76d7515ab21a2fa7": {
+      "title": "Hà Nội",
+      "sentence": " Nhiều trường đại học ở đây như Đại học Quốc gia Hà Nội, Đại học Y Hà Nội, Đại học Bách khoa Hà Nội, Học viện An ninh nhân dân, Học viện Kỹ thuật Quân sự, Đại học Kinh tế Quốc dân, Đại học Ngoại thương, Đại học Sư phạm Hà Nội, Học viện Nông nghiệp Việt Nam là những trường đào tạo đa ngành và chuyên ngành hàng đầu của Việt Nam"
+    },
+    "wikidata_2780ad94e9e19c61893dccc79c5baaaae9781d017c1333b946c99a6fc8d6c7a7": {
+      "title": "Hà Nội",
+      "sentence": " Nhiều trường đại học ở đây như Đại học Quốc gia Hà Nội, Đại học Y Hà Nội, Đại học Bách khoa Hà Nội, Học viện An ninh nhân dân, Học viện Kỹ thuật Quân sự, Đại học Kinh tế Quốc dân, Đại học Ngoại thương, Đại học Sư phạm Hà Nội, Học viện Nông nghiệp Việt Nam là những trường đào tạo đa ngành và chuyên ngành hàng đầu của Việt Nam"
+    },
+    "wikidata_063a460454ee5a561198104dec07acca57ed9964e5ba2af5a5958bce8f47761f": {
+      "title": "Hà Nội",
+      "sentence": " Vào thế kỷ XV, dân các trấn về Thăng Long quá đông khiến vua Lê Thánh Tông có ý định buộc tất cả phải về nguyên quán"
+    },
+    "wikidata_19aab8d4ddfb3ca706a6a84bd505492f3c90f5782447122adce9a33c1a3ff311": {
+      "title": "Hà Nội",
+      "sentence": "nhỏ|Lễ hội Bình Đà, một di sản văn hóa phi vật thể quốc gia, tại Đền Nội Bình Đà, xã Bình Minh, huyện Thanh Oai, Hà Nội"
+    },
+    "wikidata_95cc3a8c28409a31fff1b2afa0f912f680415ee905a022a7c0d0a8a48919118f": {
+      "title": "Hà Nội",
+      "sentence": " Ba nhà văn thường được nhắc đến khi nói về đề tài Hà Nội trong văn học là Nguyễn Tuân, Vũ Bằng và Thạch Lam"
+    },
+    "wikidata_e73b52b8376795001786a0f33628bfd024ee3ebf383dd7e82c5c8fc6f58be196": {
+      "title": "Hà Nội",
+      "sentence": " Bóng dáng Hà Nội trong tác phẩm của Nguyễn Tuân là những thú chơi của các bậc tao nhân mặc khách trong Vang bóng một thời như thưởng trà, thả thơ, đánh thơ, hát ca trù"
+    },
+    "wikidata_f3187cb3d8fda52dee54828c4dd00b94efd48136790da5de125fc464f991aabf": {
+      "title": "Hà Nội",
+      "sentence": " Bảo Ninh trong Nỗi buồn chiến tranh cũng dành nhiều trang viết về Hà Nội"
+    },
+    "wikidata_0f24a0083df752e11f6c2373aa633fbfe800c54a069e7adb1ad9e4de3bc631dc": {
+      "title": "Hà Nội",
+      "sentence": " Em bé Hà Nội, tác phẩm của đạo diễn Hải Ninh, khắc họa cuộc sống của Hà Nội trong thời gian quân đội Hoa Kỳ ném bom miền Bắc đã giành Bông sen vàng tại Liên hoan phim Việt Nam năm 1975 và giải đặc biệt của ban giám khảo Liên hoan phim Moskva cùng năm đó"
+    },
+    "wikidata_9a2760de9896d6690e636d25bf6528a48afe3478b796baa076c1392b6e4f907b": {
+      "title": "Hà Nội",
+      "sentence": " Giao thông đường không, ngoài sân bay quốc tế Nội Bài cách trung tâm khoảng 35 km, thành phố còn có sân bay Gia Lâm ở phía Đông, thuộc phường Long Biên, từng là sân bay chính của Hà Nội những năm 1970, hiện sân bay Gia Lâm chỉ phục vụ cho các chuyến bay dịch vụ của trực thăng, gồm cả dịch vụ du lịch"
+    },
+    "wikidata_5af3fbf2f92add61c5b3d1a2d1883b5587f0caf57e7662026388d8bb1a09ce8e": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": " Việc Thượng tọa Thích Quảng Đức tự thiêu giữa đường phố Sài Gòn cùng những phát biểu của bà Ngô Đình Nhu (tức Dân biểu Trần Lệ Xuân) làm chế độ Ngô Đình Diệm bị báo chí phương Tây đả kích kịch liệt và mất hết mọi sự ủng hộ từ phương Tây"
+    },
+    "wikidata_dfac6f1d1900f1cafe0dd9ec2b164be96393737d5a6c0374511ddf6bdf2de30e": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": "Tháng 6 năm 1969, trong vùng kiểm soát của Mặt trận Dân tộc Giải phóng miền Nam Việt Nam đã diễn ra Đại hội đại biểu quốc dân và thành lập ra Chính phủ Cách mạng Lâm thời Cộng hòa Miền Nam Việt Nam, do Huỳnh Tấn Phát làm chủ tịch và Hội đồng Cố vấn do Nguyễn Hữu Thọ làm Chủ tịch"
+    },
+    "wikidata_31a28006a266e1f4c7b26b90d03b6a6458a1f6a5c9649566ffd82ab13c416a0a": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": " Như vậy, toàn bộ lãnh thổ Việt Nam Cộng hòa lúc này có 35 tỉnh: Quảng Trị, Thừa Thiên, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận, Bình Thuận, Kon Tum, Pleiku, Darlac, Đồng Nai Thượng, Phước Long (tên cũ: Bà Rá), Bình Long (tên cũ: Hớn Quản), Long Khánh (tên cũ: Xuân Lộc), Biên Hòa, Bình Tuy, Phước Tuy (tên cũ: Bà Rịa – Vũng Tàu), Bình Dương (tên cũ: Thủ Dầu Một), Tây Ninh, Gia Định, Long An (gộp Chợ Lớn và Tân An), Kiến Tường (tên cũ: Mộc Hóa), Kiến Phong (tên cũ: Phong T"
+    },
+    "wikidata_5d61fe07444230be47e9cf6973b11dd8c521ae90e3835a045003eaadc4b55c62": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": " Như vậy, toàn bộ lãnh thổ Việt Nam Cộng hòa lúc này có 35 tỉnh: Quảng Trị, Thừa Thiên, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận, Bình Thuận, Kon Tum, Pleiku, Darlac, Đồng Nai Thượng, Phước Long (tên cũ: Bà Rá), Bình Long (tên cũ: Hớn Quản), Long Khánh (tên cũ: Xuân Lộc), Biên Hòa, Bình Tuy, Phước Tuy (tên cũ: Bà Rịa – Vũng Tàu), Bình Dương (tên cũ: Thủ Dầu Một), Tây Ninh, Gia Định, Long An (gộp Chợ Lớn và Tân An), Kiến Tường (tên cũ: Mộc Hóa), Kiến Phong (tên cũ: Phong T"
+    },
+    "wikidata_2931f29c115e833e1e4e68bfc1b73980075c5e066b80485a4f70b2ec78b74107": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": " Như vậy, toàn bộ lãnh thổ Việt Nam Cộng hòa lúc này có 35 tỉnh: Quảng Trị, Thừa Thiên, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận, Bình Thuận, Kon Tum, Pleiku, Darlac, Đồng Nai Thượng, Phước Long (tên cũ: Bà Rá), Bình Long (tên cũ: Hớn Quản), Long Khánh (tên cũ: Xuân Lộc), Biên Hòa, Bình Tuy, Phước Tuy (tên cũ: Bà Rịa – Vũng Tàu), Bình Dương (tên cũ: Thủ Dầu Một), Tây Ninh, Gia Định, Long An (gộp Chợ Lớn và Tân An), Kiến Tường (tên cũ: Mộc Hóa), Kiến Phong (tên cũ: Phong T"
+    },
+    "wikidata_a7c7e0456b2bf9e1c26b55677509882ec19ab1dd27dca199de29693b3ae21421": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": " Như vậy, toàn bộ lãnh thổ Việt Nam Cộng hòa lúc này có 35 tỉnh: Quảng Trị, Thừa Thiên, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận, Bình Thuận, Kon Tum, Pleiku, Darlac, Đồng Nai Thượng, Phước Long (tên cũ: Bà Rá), Bình Long (tên cũ: Hớn Quản), Long Khánh (tên cũ: Xuân Lộc), Biên Hòa, Bình Tuy, Phước Tuy (tên cũ: Bà Rịa – Vũng Tàu), Bình Dương (tên cũ: Thủ Dầu Một), Tây Ninh, Gia Định, Long An (gộp Chợ Lớn và Tân An), Kiến Tường (tên cũ: Mộc Hóa), Kiến Phong (tên cũ: Phong T"
+    },
+    "wikidata_28ecb70e96b3303a80d6110fe41bcd79d8756de7cc94f4a9165f1a5c80b1ac44": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": " Như vậy, toàn bộ lãnh thổ Việt Nam Cộng hòa lúc này có 35 tỉnh: Quảng Trị, Thừa Thiên, Quảng Nam, Quảng Ngãi, Bình Định, Phú Yên, Khánh Hòa, Ninh Thuận, Bình Thuận, Kon Tum, Pleiku, Darlac, Đồng Nai Thượng, Phước Long (tên cũ: Bà Rá), Bình Long (tên cũ: Hớn Quản), Long Khánh (tên cũ: Xuân Lộc), Biên Hòa, Bình Tuy, Phước Tuy (tên cũ: Bà Rịa – Vũng Tàu), Bình Dương (tên cũ: Thủ Dầu Một), Tây Ninh, Gia Định, Long An (gộp Chợ Lớn và Tân An), Kiến Tường (tên cũ: Mộc Hóa), Kiến Phong (tên cũ: Phong T"
+    },
+    "wikidata_74fd1dae068c79bb1651944ab3c56dcde87ef6851219e782f609fbc4a4247324": {
+      "title": "Việt Nam Cộng hòa",
+      "sentence": "Ngoài Viện Đại học Sài Gòn, Việt Nam Cộng hòa còn có các viện đại học khác như Viện Đại học Huế, Viện Đại học Đà Lạt, Viện Đại học Cần Thơ, Viện Đại học Vạn Hạnh, Viện Đại học Minh Đức, Viện Đại học Hòa Hảo, Viện Đại học Cao Đài, v"
+    },
+    "wikidata_f6079eaa11c25c3a87e874e0856d6bc421dfed06d40c63732b70d601889c9741": {
+      "title": "Lý Thường Kiệt",
+      "sentence": "Trần Trọng Kim - Việt Nam sử lược"
+    },
+    "wikidata_28db86f053cb94e15e2d7f1cd9b04af9cfa11afa74b70502ff14e16d641827f6": {
+      "title": "Lý Thường Kiệt",
+      "sentence": "Trần Trọng Kim - Việt Nam sử lược"
+    },
+    "wikidata_9ad2d91abc13075cad5fedabbc8e02fbe1c72a217ce0e1040e89df355861d336": {
+      "title": "Quang Trung",
+      "sentence": "Nhà sử học Phan Huy Lê đã đánh giá \"Quang Trung không chỉ là một nhà quân sự lỗi lạc mà còn là một nhà chính trị có biệt tài\"Phan Huy Lê, Tìm hiểu thêm về phong trào nông dân Tây Sơn, Nhà xuất bản giáo dục, Hà Nội, 1961, trang 104 Với nhãn quan tiến bộ, chỉ trong 3 năm, ông đã liên tiếp đề ra nhiều kế hoạch cải cách tiến bộ trong kinh tế, văn hóa, giáo dục, quân sự,"
+    },
+    "wikidata_9cc9e1c6e6a67af29e96f892e9bf30ffd8360987e499c861d4b6a32c63077e44": {
+      "title": "Quang Trung",
+      "sentence": " Đến tận mãi sau này (1822), Hoa kiều từng sống ở Huế dưới thời Tây Sơn vẫn còn hoài niệm về sự cai trị của Nguyễn Huệ, họ nhận xét với thương gia người Anh cho rằng Quang Trung cai trị ôn hòa và công bằng hơn các vua nhà Nguyễn (Gia Long và Minh Mạng)Viện Sử học, sách đã dẫn, tập 4, tr 464 (xem chi tiết tại những cải cách tiến bộ của vua Quang Trung)"
+    },
+    "wikidata_ffe0353df21189e357cee2b367c58c7a6bfb1933bc1c466b0df0aa739db5708d": {
+      "title": "Quang Trung",
+      "sentence": " Đến tận mãi sau này (1822), Hoa kiều từng sống ở Huế dưới thời Tây Sơn vẫn còn hoài niệm về sự cai trị của Nguyễn Huệ, họ nhận xét với thương gia người Anh cho rằng Quang Trung cai trị ôn hòa và công bằng hơn các vua nhà Nguyễn (Gia Long và Minh Mạng)Viện Sử học, sách đã dẫn, tập 4, tr 464 (xem chi tiết tại những cải cách tiến bộ của vua Quang Trung)"
+    },
+    "wikidata_3a57d3d64bfe135c6d71a5e079f9c514ebd1606070ac701983b7e67af9fc3acd": {
+      "title": "Quang Trung",
+      "sentence": " Vũ vương lập di chiếu lập người con thứ hai tên Nguyễn Phúc Luân lên nối nghiệp chúa, nhưng viên quan phụ chính, cậu ruột của Vũ vương là Trương Phúc Loan có ý chuyên quyền, bèn đổi tờ di chiếu mà lập người con thứ 16 mới 12 tuổi lên ngôi, tức Chúa Nguyễn thứ 9, Định vương Nguyễn Phúc Thuần"
+    },
+    "wikidata_4121d05277153348415f10451847d47da9dbb798ebb9938bb71720f947e54939": {
+      "title": "Quang Trung",
+      "sentence": " Những người hợp tác đầu tiên với Nhà Tây Sơn có Nguyễn Thung, Bùi Thị Xuân, Võ Văn Dũng, Võ Đình Tú, Trần Quang Diệu, Trương Mỹ Ngọc, Võ Xuân Hoài"
+    },
+    "wikidata_7a96dc91c55ccc55493885d74515e1aac913fa85692da9d657b43a1e971a0cdf": {
+      "title": "Quang Trung",
+      "sentence": "Sau khi chiến thắng quân Thanh, Quang Trung trở thành lãnh đạo chung của Nhà Tây Sơn và là vị Hoàng đế duy nhất tại Việt Nam (vua Lê Chiêu Thống đã chạy sang Trung Quốc, còn Nguyễn Ánh khi đó cai quản lãnh thổ còn nhỏ hẹp và chưa xưng đế)"
+    },
+    "wikidata_f02931e75e52d0c11d8ab6ef6cfe30e405fe58fe39966f061a2c193a0759d9aa": {
+      "title": "Hồ Biểu Chánh",
+      "sentence": " Hồ Văn Vân Anh (con gái; sinh năm 1916 tại làng Bình Đức, tỉnh Long Xuyên, mất năm 2010 tại quận Gò Vấp, Thành phố Hồ Chí Minh)"
+    },
+    "wikidata_b382af0886e150781fe697f195ea646377aedc1853b8f271d5a963d224f676e1": {
+      "title": "2003",
+      "sentence": "31 tháng 1: Gặp nhau cuối năm - Táo Quân do VFC công chiếu lần đầu tiên phát sóng truyền hình VTV, và từ đó trở thành món ăn tinh thần của nhân dân Việt Nam vào đêm 30 Tết"
+    },
+    "wikidata_a4460b49612f231df6ffd9b9808468c8f516826ca736564762a751c2edd13ae6": {
+      "title": "Thăng Long",
+      "sentence": "Tả Nghiêm: gồm 23 thôn, phường: (Vũ Thạch Tiểu, Vũ Thạch Hạ) (phường Vũ Thạch cổ nay thuộc khoảng đầu các phố Quang Trung và Bà Triệu, kéo đến phố Lý Thường Kiệt), (Hồi Thuần, Thuần Mỹ) (sau nhập thành Hồi Mỹ, nay khoảng phố Lý Thường Kiệt-Trần Hưng Đạo-xóm Hà Hồi-phố Trần Quốc Toản), Đổi Mã (tức Hòa Mã), Giáo Phường (nay khoảng giữa phố Huế), Hàng Bài, (Vệ Hồ Giao (tức Long Hồ), Hậu Phong Vân) (nay là Vân Hồ), Thịnh Xương (sau nhập với Yên Ninh thành Thịnh Yên), Sài Tân (nay khoảng phố Trần Cao"
+    },
+    "wikidata_abcdb141576d8a373a970a07fda6de158abc892c913ee05257a85c0116906c35": {
+      "title": "Tiến quân ca",
+      "sentence": ", bbc, 21 tháng 8 năm 2015 Ngày 15 tháng 8, trong chương trình Hát mãi khúc quân hành tại Nhà hát Tuổi trẻ và chương trình Tự hào tổ quốc tôi ngày 17 tháng 8, Trung tâm Bảo vệ quyền tác giả âm nhạc Việt Nam đã thu tiền bản quyền tác phẩm Tiến quân ca"
+    },
+    "wikidata_0fd08996160bee5ee7267987b1eb128521ff0385b6b54d0da5e3e2b2250f8cac": {
+      "title": "Chiến tranh Việt Nam",
+      "sentence": " 324 ISBN 0-19-924959-8 Theo ông Trần Trọng Kim (nguyên là Cựu Thủ tướng Đế quốc Việt Nam được Nhật Bản bảo hộ) thì có nơi người dân bị cưỡng bách bầu cho Việt Minh"
+    },
+    "wikidata_702db3715029b71ba154ef44376520f7a1a253d7b9f2eaee6eb4258a5c39521e": {
+      "title": "Chiến tranh Việt Nam",
+      "sentence": "Ngày 28 tháng 1 năm 1967, Bộ trưởng Bộ Ngoại giao Việt Nam Nguyễn Duy Trinh tuyên bố lập trường và điều kiện cho việc đối thoại Việt – Mỹ là:<ref>Viện sử học, Việt Nam những sự kiện lịch sử 1945-1975, Nhà xuất bản Giáo dục, 2006, trang 317"
+    },
+    "wikidata_249af0c8d719f13e772dfdfc7fe061aeeece8b7afefb71674d10d52882d32f15": {
+      "title": "Chiến tranh Việt Nam",
+      "sentence": " Các nhà lãnh đạo chiến tranh của Mặt Trận Giải Phóng nhận định ra quân đội Cộng hòa đã không còn chiến đấu có tổ chức chặt chẽ được nữa; họ liền tiến hành phương án thời cơ tung ngay quân đoàn 2 (hay Binh đoàn Hương Giang được thành lập từ các đơn vị của quân khu Trị – Thiên và khu 5) nhanh chóng tiến công giành quyền kiểm soát cố đô Huế và thành phố lớn thứ hai của Việt Nam Cộng hòa, Đà Nẵng"
+    },
+    "wikidata_bce1f5a04e3e0a4c30a83fe9890be4505b5fcfef80338cd7aa06e24db5b3f4db": {
+      "title": "Chiến tranh Việt Nam",
+      "sentence": "Ngay sau khi Quân Giải phóng miền Nam Việt Nam làm chủ thành phố và giải phóng hoàn toàn miền Nam, Thượng tướng Trần Văn Trà, Tư lệnh quân quản Sài Gòn, đã nói với Tổng thống Việt Nam Cộng hòa Dương Văn Minh \"giữa chúng ta không có kẻ thua người thắng, mà dân tộc Việt Nam chúng ta thắng đế quốc Mỹ\""
+    },
+    "wikidata_114cff0e3898799ce34f1c72918b14acbe02fb179837abf2aeb6a38999d65c25": {
+      "title": "Chiến tranh Việt Nam",
+      "sentence": "000 đại diện từ nhiều tổ chức đã tập trung tại ký túc xá của Đại học Minh Mạng ở Sài Gòn để thành lập Mặt trận Nhân dân tranh thủ hòa bình, với mục đích \"quy tụ mọi tầng lớp nhân dân, không phân biệt dân tộc, nền tảng xã hội, chính trị hay tôn giáo, cùng nhau đem lại hòa bình cho đất nước\""
+    },
+    "wikidata_a20b09dfae5f7cff90e9b82b98fdb0767e94d3787e97027739caad8db242c81c": {
+      "title": "1954",
+      "sentence": "20 tháng 7 - Nguyễn Xuân Phúc, nguyên Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam, nguyên Thủ tướng Chính phủ Việt Nam"
+    },
+    "wikidata_c775b1e3673cf054ed817514c04eac31a4502353666b2f3aa6a22be403099ebe": {
+      "title": "1954",
+      "sentence": "20 tháng 7 - Nguyễn Xuân Phúc, nguyên Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam, nguyên Thủ tướng Chính phủ Việt Nam"
+    },
+    "wikidata_c580cb9e5660532bc1cce1705c20347b9d9de8a15a13aab1eaa4507710d147e6": {
+      "title": "Trần Đức Lương",
+      "sentence": "Từ tháng 9 năm 1966, ông học ở Trường Đại học Mỏ – Địa chất Hà Nội, hệ chuyên tu đến tháng 1 năm 1970, ông cũng là Đảng ủy viên, Bí thư Đoàn trường vào năm 1969"
+    },
+    "wikidata_fa3327dd7678c21a295660ec830b3d9216e6b68848b730060975b0fec42b618f": {
+      "title": "Võ Nguyên Giáp",
+      "sentence": " Trong hai cuộc họp này, Nguyễn Hải Thần đại diện Việt Cách và Nguyễn Tường Tam đại diện Việt Nam Quốc dân Đảng đề nghị Hồ Chí Minh đồng ý hợp nhất Việt Minh với Việt Cách và Việt Nam Quốc dân Đảng"
+    },
+    "wikidata_496712146b6d16d22b0fb8c1ec7d1c941ef428af3658a9fccc1dc1a74f83a62c": {
+      "title": "Võ Nguyên Giáp",
+      "sentence": "Từ năm 1954 đến năm 1976, Võ Nguyên Giáp tiếp tục giữ cương vị Ủy viên Bộ Chính trị - Bí thư Quân ủy Trung ương, Tổng tư lệnh Quân đội nhân dân Việt Nam, Bộ trưởng Bộ Quốc phòng"
+    },
+    "wikidata_8a79b4dd88455ed6f97afbd558cb093e2b4e23f80a7955c7326c6ddf6f084308": {
+      "title": "Võ Nguyên Giáp",
+      "sentence": "Từ năm 1954 đến năm 1976, Võ Nguyên Giáp tiếp tục giữ cương vị Ủy viên Bộ Chính trị - Bí thư Quân ủy Trung ương, Tổng tư lệnh Quân đội nhân dân Việt Nam, Bộ trưởng Bộ Quốc phòng"
+    },
+    "wikidata_97544e7fdb80780ccd636101afb3741888a2fe7904a12d9d25efac21359deb08": {
+      "title": "Võ Nguyên Giáp",
+      "sentence": "Năm 1965, chia lửa với Nam Bộ, Hoàng Minh Thảo, người từng là học trò của Võ Nguyên Giáp ở trường Thăng Long được cử vào Mặt trận Tây Nguyên làm Phó Tư lệnh rồi Tư lệnh Mặt trận B3 thay Chu Huy Mân chuyển sang chỉ huy Mặt trận duyên hải Nam Trung Bộ đến khi chiến tranh kết thúc"
+    },
+    "wikidata_c44ebf367f25c7781b3ec28141b749410cf184c960a962f046e25a430a960c2c": {
+      "title": "20 tháng 3",
+      "sentence": "2024 – Võ Văn Thưởng đã được Trung ương Đảng đồng ý cho thôi các chức vụ trong Đảng và Nhà nước, bao gồm chức Chủ tịch nước cộng hòa xã hội chủ nghĩa Việt Nam"
+    },
+    "wikidata_4d66f97bf44035fe3834dde8db030d346ba117b263314132d5728a9346beb07a": {
+      "title": "24 tháng 3",
+      "sentence": "1570 – Trịnh Kiểm, Chúa Trịnh đầu tiên trong lịch sử Việt Nam (s"
+    },
+    "wikidata_b7eac409a231924a6a25c51b0e187106ad3f69ae702003dbe34a76472493a979": {
+      "title": "3 tháng 4",
+      "sentence": "1975 - Chiến tranh Việt Nam: giải phóng thành phố Đà Lạt, Lâm Đồng"
+    },
+    "wikidata_3b8759ceafec1e1751361a7c8fdf3b1af616fb7b22984f06e51621fbf0914727": {
+      "title": "5 tháng 4",
+      "sentence": "Phạm Minh Chính được bầu làm Thủ tướng Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam"
+    },
+    "wikidata_e7e575431ce3f7c15275331794d121f703532a1bb18f5c5dc0df97c011a3b4ad": {
+      "title": "14 tháng 4",
+      "sentence": " 1944 – Nguyễn Phú Trọng, Tổng Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam (m"
+    },
+    "wikidata_b536e90c30d735d193f38a6df8b6fe0dd0eda17d9ff0202679238c02d28688a9": {
+      "title": "Ngô Đình Diệm",
+      "sentence": " Năm 1933, ông vào Sài Gòn cùng với Nguyễn Phan Long, Lê Văn Kim,"
+    },
+    "wikidata_fa50596cd0f176e13558be36c596f7fdf11bb54e63d66f91d7968377de385262": {
+      "title": "Ngô Đình Diệm",
+      "sentence": " Năm 1933, ông vào Sài Gòn cùng với Nguyễn Phan Long, Lê Văn Kim,"
+    },
+    "wikidata_b399f62db46fb2e693f3af897a184842270206342ddfbe8040e0f05771c50ef7": {
+      "title": "Ngô Đình Diệm",
+      "sentence": " Trong lúc Phật tử tụ tập trước đài phát thanh Huế chờ nghe bài diễn văn của Thượng tọa Thích Trí Quang đã xảy ra vụ nổ giết chết 9 thường dân không vũ trang"
+    },
+    "wikidata_23f25899790dc557f8728a36ae07d189a156d1d4b304039855fef3caebcdc67c": {
+      "title": "Đà Nẵng",
+      "sentence": " Trong tương lai, với sự hình thành của trường Đại học Y Dược trực thuộc Đại học Đà Nẵng, thành phố Đà Nẵng tiếp tục xây dựng, phát triển thêm các bệnh viện như: Bệnh viện Đà Nẵng cơ sở 2, bệnh viện quốc tế, Bệnh viện Phụ sản - Nhi giai đoạn 2, Bệnh viện Nhi Trung ương"
+    },
+    "wikidata_c63cb0d5bf2e40ea2f5402a295bd5224bd14840d62d10791fc734dcd4e163bb0": {
+      "title": "Đà Nẵng",
+      "sentence": " Sân bay Quốc tế Đà Nẵng là một trong ba sân bay quốc tế lớn nhất, quan trọng nhất Việt Nam (sau Nội Bài và Tân Sơn Nhất)"
+    },
+    "wikidata_fcd0b8b6222998503d19be9275101489f8d3870386a3907ed1f54a0a46f1f667": {
+      "title": "Đà Nẵng",
+      "sentence": "nhỏ|300x300px|Ga Đà Nẵng|thế="
+    },
+    "wikidata_6bb9e81d38bec1287da9422b03dc5442191ea59ab0ac580079e5d6fd6405be34": {
+      "title": "Nguyễn Du",
+      "sentence": "Cha của Nguyễn Du là Nguyễn Nghiễm (1708 – 1775), sinh ở làng Tiên Điền, huyện Nghi Xuân, Hà Tĩnh, tên tự Hy Tư, hiệu Nghị Hiên, biệt hiệu là Hồng Ngự cư sĩ, đậu Nhị giáp tiến sĩ, làm quan đến chức Đại Tư đồ (Tể tướng), tước Xuân Quận công"
+    },
+    "wikidata_00b750b861f854faf14293beb6a7f5d18d08fa78c83535c4ccba5d8a16a85ebf": {
+      "title": "Cần Thơ",
+      "sentence": "Vào năm Mậu Tý 1708, ông Mạc Cửu dâng đất Hà Tiên cho chúa Nguyễn Phúc Chu"
+    },
+    "wikidata_18303128765bd3d9770df6099c3b4549f90e7afff488737ceff4b433f50afa9a": {
+      "title": "Cần Thơ",
+      "sentence": "opmart Cần Thơ), Lotte Mart, WinMart (WinMart Cần Thơ), Best Caring, Siêu thị Điện máy Sài Gòn Chợ Lớn, Siêu thị điện máy Nguyễn Kim Cần Thơ, Khu mua sắm Đệ Nhất Phan Khang, Khu Thương mại Tây Đô, Trung tâm thương mại Cái Khế"
+    },
+    "wikidata_60fc569e921a70f79df9290a22a4f1b48c620e2b5f394fe4879e14797638b6f6": {
+      "title": "Cần Thơ",
+      "sentence": "+ Danh sách Đại học, các trường Đại học, Học viện, Phân hiệu, Trường họcSTTTênĐịa chỉ trụ sở chính, trụ sở phân hiệu  1 Đại học Cần Thơ Khu 2, đường 3 tháng 2, phường Ninh Kiều 2 Trường Đại học Y Dược Cần Thơ 179 Nguyễn Văn Cừ, phường Tân An 3 Trường Đại học Nam Cần Thơ 168 Nguyễn Văn Cừ nối dài, phường An Bình 4 Trường Đại học Tây Đô 68 Trần Chiên, phường Cái Răng 5 Trường Đại học Võ Trường Toản Quốc lộ 1, xã Thạnh Xuân 6 Trường Đại học Kỹ thuật - Công nghệ Cần Thơ 256 Nguyễn Văn Cừ, phường Cái"
+    },
+    "wikidata_4e42aadd3c40a83c6a466006e5e7f201197f33875dd44e9a808c981b22341eab": {
+      "title": "Cần Thơ",
+      "sentence": "Thành phố Cần Thơ còn có Sân bay quốc tế Cần Thơ là sân bay lớn nhất khu vực đồng bằng sông Cửu Long, đã chính thức đi vào hoạt động khai thác thương mại các tuyến quốc nội từ ngày 3 tháng 1 năm 2009 và mở các tuyến bay quốc tế vào cuối năm 2010"
+    },
+    "wikidata_8b93d7ca308012880a85973eaeaf75b8007652f5b9bce8e82136a1223fdd546a": {
+      "title": "Việt Minh",
+      "sentence": " Đoàn Phụ nữ Cứu quốc: thành lập ngày 16/6/1941, nay là Hội Liên hiệp Phụ nữ Việt Nam"
+    },
+    "wikidata_fc8366ef633af67064386e9492e6e7102869cdb2b2e6dfe1d6d73abb8eba5c42": {
+      "title": "Việt Minh",
+      "sentence": " Ủy ban Hành chính Lâm thời Nam Bộ thành lập ngày 25/8/1945 có 6 thành viên Việt Minh (4 là thành viên Đảng Cộng sản, gồm Trần Văn Giàu, Nguyễn Văn Tạo, Dương Bạch Mai, Nguyễn Văn Tây, 2 thành viên Việt Minh không công khai là đảng viên cộng sản Phạm Ngọc Thạch, Hoàng Đôn Văn), 1 thành viên Đảng Dân chủ Việt Nam (Huỳnh Văn Tiểng), 2 thành viên không đảng phái (Phạm Văn Bạch, Huỳnh Thị Oanh), 1 thành viên Đảng Độc lập Dân tộc (Ngô Tấn Nhơn) (sau cải tổ đưa Huỳnh Phú Sổ - Hòa Hảo, Trần Văn Thạch -"
+    },
+    "wikidata_604b2844a841210829043e9cff7bc53e3dcf8029b9c07c0101da5f9f6dc03804": {
+      "title": "Văn Tiến Dũng",
+      "sentence": "Văn Tiến Dũng sinh ngày 2 tháng 5 năm 1917 tại xã Cổ Nhuế, huyện Từ Liêm (nay là phường Nghĩa Đô), thành phố Hà Nội trong một gia đình nghèo khó, không ruộng đất"
+    },
+    "wikidata_f31a0e85555665a0c28abc323150927f6a69a110e2986678c92daa0ec1283bde": {
+      "title": "Văn Tiến Dũng",
+      "sentence": "Văn Tiến Dũng sinh ngày 2 tháng 5 năm 1917 tại xã Cổ Nhuế, huyện Từ Liêm (nay là phường Nghĩa Đô), thành phố Hà Nội trong một gia đình nghèo khó, không ruộng đất"
+    },
+    "wikidata_3be09c68918f2ad5df57e3a4ab069f47c2ebec7bf1fe7b4933a1afe813ca4aee": {
+      "title": "Đồng Nai",
+      "sentence": " Họ biến Cù Lao Phố trên sông Đồng Nai trở thành một thương cảng sầm uất và phát triển"
+    },
+    "wikidata_15697b394419b623c525f1ec04d559e76c473df89ff105a2c17d68976f1564d9": {
+      "title": "Đồng Nai",
+      "sentence": "Đồng Nai có nhiều di tích lịch sử, văn hoá và các điểm du lịch có tiềm năng: Văn miếu Trấn Biên (phường Trấn Biên), đền thờ Nguyễn Hữu Cảnh, khu du lịch Bửu Long, khu du lịch ven sông Đồng Nai, Vườn quốc gia Nam Cát Tiên, làng bưởi Tân Triều, khu du lịch sinh thái Thác Mai – hồ nước nóng, Đảo Ó, chiến khu Đ, mộ cổ Hàng Gòn, đàn đá Bình Đa, khu du lịch thác Giang Điền, khu du lịch Long Châu Viên (phường Hàng Gòn), khu du lịch Vườn Xoài, khu di tích cấp quốc gia núi Chứa Chan (núi Gia Lào), Hồ Núi"
+    },
+    "wikidata_9d344ae0c75713dcf02531f1405e3c7073d6bbf8af3ca5fa053ea91518e8e8c2": {
+      "title": "Quân đội nhân dân Việt Nam",
+      "sentence": " Hát mãi khúc quân hành, nhạc và lời Diệp Minh Tuyền;"
+    },
+    "wikidata_aa925b6305fe03457712afd60facf2c4350e9be4e7e74735455dc37d5054d003": {
+      "title": "Chiến tranh Đông Dương",
+      "sentence": "Trong tháng 9 và tháng 10 năm 1945, các tổ chức khác nhau của Việt Nam Dân chủ Cộng hòa và Việt Minh có thể đã thủ tiêu hoặc bắt giữ hàng trăm đảng viên và những người có liên quan đến Đại Việt Quốc dân Đảng, Đại Việt Duy dân Cách mệnh Đảng tại các tỉnh Ninh Bình, Tuyên Quang, Thái Bình, Phú Thọ, Hưng Yên"
+    },
+    "wikidata_e8a73b6988031f7a768b9277ba536c28fde85a181e7580e60f430c03341e6fae": {
+      "title": "Chiến tranh Đông Dương",
+      "sentence": " Đất rừng phương Nam (Tác giả: Đoàn Giỏi)"
+    },
+    "wikidata_74176adf1e5bab886838de2d14e9fec31aaa333f1dfa21ececc493e8ea9c8f70": {
+      "title": "Phạm Văn Đồng",
+      "sentence": "Hiện nay ở thủ đô Hà Nội, tên Phạm Văn Đồng được đặt cho đoạn đường nối từ ngã tư Xuân Thủy – Phạm Hùng – Hồ Tùng Mậu đến cầu Thăng Long mở đầu cho tuyến đường dẫn từ nội thành Hà Nội tới sân bay quốc tế Nội Bài"
+    },
+    "wikidata_bf102e77eee564a897f4d18f318042863d44ad539834faf7c9d85443ea492b60": {
+      "title": "Phạm Văn Đồng",
+      "sentence": "Hiện nay ở thủ đô Hà Nội, tên Phạm Văn Đồng được đặt cho đoạn đường nối từ ngã tư Xuân Thủy – Phạm Hùng – Hồ Tùng Mậu đến cầu Thăng Long mở đầu cho tuyến đường dẫn từ nội thành Hà Nội tới sân bay quốc tế Nội Bài"
+    },
+    "wikidata_f99dbfe97221e29308f84477bfe659a4d98a0557051b19a8b8634167bd989519": {
+      "title": "Liên bang Đông Dương",
+      "sentence": "Từ cuối năm 1884, phe chủ chiến ở Huế do Tôn Thất Thuyết đứng đầu đã nhân danh vua Hàm Nghi phản đối việc 300 quân Pháp kéo vào Huế lập căn cứ Mang Cá ngay trong Hoàng thành"
+    },
+    "wikidata_8f771212d4934e0ce1566c8f8c412fd6ab90b7a8d9d93c9d0b74177c86a29d80": {
+      "title": "Nguyễn Văn Thiệu",
+      "sentence": "Nguyễn Văn Thiệu sinh ngày 5 tháng 4 năm 1923 tại Phan Rang trong một gia đình khá giả thuộc tầng lớp trung lưu, quê gốc tại làng Tri Thủy, xã Tân Hải, quận Thanh Hải, tỉnh Ninh Thuận (nay là xã Xuân Hải, tỉnh Khánh Hòa)"
+    },
+    "wikidata_7e823af6ca909e91c97be5893ed4ae76da5935defc2d25f5dfbf43b3b89d88a5": {
+      "title": "Nguyễn Văn Thiệu",
+      "sentence": " Quân đoàn I khi đó nằm dưới sự chỉ huy của Trung tướng Ngô Quang Trưởng, người được đánh giá là vị tướng tài ba nhất của miền Nam"
+    },
+    "wikidata_dacf7f9f67fe35e3809c8e7f3ac2f16eecef3e5a5993b2af5d3dc0d65e71e03f": {
+      "title": "Ngô Quyền",
+      "sentence": " Lý giải cho việc Ngô Quyền không chọn Đại La sầm uất và có truyền thống nhiều thế kỷ là trung tâm chính trị trước đó, các sử gia cho rằng có 2 nguyên nhân: tâm lý tự tôn dân tộc và ý thức bảo vệ độc lập chủ quyền của đất nước từ kinh nghiệm cũ để lại:"
+    },
+    "wikidata_e753ba3f2053b910b3fca8f711f5a24317738233e1ae754b3d745b5daa2ee8d3": {
+      "title": "Quần đảo Hoàng Sa",
+      "sentence": " Các tài liệu khác nói về chủ quyền của Việt Nam tại Hoàng Sa và Trường Sa là bộ Hoàng Việt Địa Dư Chí được ấn hành vào năm Minh Mạng thứ 16 tức là năm 1834 và Lịch Triều Hiến Chương Loại Chí của Phan Huy Chú (1782-1840)"
+    },
+    "wikidata_c04d4033980122f9f59e12c026bd8a44d90c0eb9e3ef5a8a18a4ece6bd9529c5": {
+      "title": "Vovinam",
+      "sentence": "Liên đoàn Vovinam Quốc tế GS-TS Nguyễn Danh Thái - Thứ trưởng thường trực Bộ Văn hóa, Thể thao và Du lịch Việt Nam kiêm Chủ tịch Ủy ban Olympic Việt Nam được đại hội tín nhiệm bầu vào vị trí chủ tịch"
+    },
+    "wikidata_4d8604eee0676b48fc1d1431a713799a48cd8e5cd176ac2bfb61a881312a31ce": {
+      "title": "Nha Trang (thành phố)",
+      "sentence": "nhỏ|Một góc khuôn viên Đại học Nha Trang "
+    },
+    "wikidata_8c9b352de8dad1e8036bcc61ac386f429ebcf90693b1325d7e1f0b1b083a499f": {
+      "title": "Nha Trang (thành phố)",
+      "sentence": " Sau ngày thống nhất đất nước, Trường Đại học Thủy sản Nha Trang, được chuyển từ Hải Phòng vào cùng với một số trường quân sự như Trường Sĩ quan không quân từ Cát Bi và Trường Sĩ quan Hải quân II (tiền thân của Học viện Hải quân chuyển vào từ Quảng Ninh"
+    },
+    "wikidata_8ffa92290cb75bef894191abe49efc25862f1f159a6a4b04663e8b96defe6811": {
+      "title": "Nha Trang (thành phố)",
+      "sentence": "+ Danh sách các trường Đại học, Cao đẳng và Cơ sở nghiên cứu khoa học tại Khánh Hòa Đại học Cao đẳng Viện Nghiên cứu Trường Đại học Nha Trang Trường Cao đẳng Nghề Việt Mỹ Viện Pasteur Nha Trang Trường Đại học Thái Bình Dương Trường Cao đẳng Nghề Quốc tế Nam Việt Viện Hải dương học Trường Đại học Tôn Đức Thắng (cơ sở Nha Trang) Trường Cao đẳng Y tế Khánh Hòa Viện Vắc-xin và Sinh phẩm Y tế (IVAC)Trường Đại học Thông tin liên lạc Trường Cao đẳng Sư phạm trung ương Nha Trang Viện Nghiên cứu và Ứng d"
+    },
+    "wikidata_ac012d6bcd484fc6063c3979eb67d7f6d59f70ed91b44118c779db4cc57a8998": {
+      "title": "Nha Trang (thành phố)",
+      "sentence": "+ Danh sách các trường Đại học, Cao đẳng và Cơ sở nghiên cứu khoa học tại Khánh Hòa Đại học Cao đẳng Viện Nghiên cứu Trường Đại học Nha Trang Trường Cao đẳng Nghề Việt Mỹ Viện Pasteur Nha Trang Trường Đại học Thái Bình Dương Trường Cao đẳng Nghề Quốc tế Nam Việt Viện Hải dương học Trường Đại học Tôn Đức Thắng (cơ sở Nha Trang) Trường Cao đẳng Y tế Khánh Hòa Viện Vắc-xin và Sinh phẩm Y tế (IVAC)Trường Đại học Thông tin liên lạc Trường Cao đẳng Sư phạm trung ương Nha Trang Viện Nghiên cứu và Ứng d"
+    },
+    "wikidata_07173dbb9434b9cd74544ddc0b5fd1cf82aa3bd569f824b1562dbafb682da008": {
+      "title": "Nha Trang (thành phố)",
+      "sentence": "+ Danh sách các trường Đại học, Cao đẳng và Cơ sở nghiên cứu khoa học tại Khánh Hòa Đại học Cao đẳng Viện Nghiên cứu Trường Đại học Nha Trang Trường Cao đẳng Nghề Việt Mỹ Viện Pasteur Nha Trang Trường Đại học Thái Bình Dương Trường Cao đẳng Nghề Quốc tế Nam Việt Viện Hải dương học Trường Đại học Tôn Đức Thắng (cơ sở Nha Trang) Trường Cao đẳng Y tế Khánh Hòa Viện Vắc-xin và Sinh phẩm Y tế (IVAC)Trường Đại học Thông tin liên lạc Trường Cao đẳng Sư phạm trung ương Nha Trang Viện Nghiên cứu và Ứng d"
+    },
+    "wikidata_9db76ce9c71edacae79a8b3c5ccc248cd2ba31ec4e9af02e579b188a6cbc610b": {
+      "title": "Nha Trang (thành phố)",
+      "sentence": "+ Danh sách các trường Đại học, Cao đẳng và Cơ sở nghiên cứu khoa học tại Khánh Hòa Đại học Cao đẳng Viện Nghiên cứu Trường Đại học Nha Trang Trường Cao đẳng Nghề Việt Mỹ Viện Pasteur Nha Trang Trường Đại học Thái Bình Dương Trường Cao đẳng Nghề Quốc tế Nam Việt Viện Hải dương học Trường Đại học Tôn Đức Thắng (cơ sở Nha Trang) Trường Cao đẳng Y tế Khánh Hòa Viện Vắc-xin và Sinh phẩm Y tế (IVAC)Trường Đại học Thông tin liên lạc Trường Cao đẳng Sư phạm trung ương Nha Trang Viện Nghiên cứu và Ứng d"
+    },
+    "wikidata_88cd41e4d79ffcd348992ab966eed0998ddd896a17360695831d654e3062c2f1": {
+      "title": "Nguyễn Trãi",
+      "sentence": "Thời hiện đại, một số nhà làm sử ở Việt Nam như Doãn Chính, Phan Huy Lê, Nguyễn Khắc Thuần"
+    },
+    "wikidata_a21e0fd6cc5aeef718fdc54300505738f43f959d00d81c65cef447b068913a1a": {
+      "title": "Nguyễn Trãi",
+      "sentence": " Thiên mệnh anh hùng (phim dựa theo tiểu thuyết Nguyễn Trãi - quyển 2, Bức huyết thư - đạo diễn Victor Vũ)"
+    },
+    "wikidata_15d5ac422cdca91ceba7ae7a1931ac9034a122ed2602ec35f5bc7ed39a4fef59": {
+      "title": "Nam quốc sơn hà",
+      "sentence": "Nam quốc sơn hà (chữ Hán: 南國山河) là một bài thơ thất ngôn tứ tuyệt viết bằng văn ngôn không rõ tác giả (mặc dù 1 số nguồn cho rằng Lý Thường Kiệt là người viết ra)"
+    },
+    "wikidata_84d7fb0876cc954e75bb7dc8e137b6ca791af3dde85b77beaf3194d0e91531fa": {
+      "title": "Hoàng đế",
+      "sentence": "Vua ở Việt Nam mỗi khi giành được độc lập từ Trung Quốc cũng tự xưng Hoàng đế để không kém vua Trung Quốc về mặt danh xưng, như các vua Lý Nam Đế, Hậu Lý Nam Đế, Mai Hắc Đế đều xưng đế và tới thời nhà Đinh, nhà Tiền Lê, nhà Lý, nhà Trần, nhà Hậu Lê, nhà Mạc, nhà Tây Sơn và nhà Nguyễn đều xưng Hoàng đế"
+    },
+    "wikidata_e873ad14162afba30ea8a30bae8128c6bce46a0989e8895ee122bac84a2f7f19": {
+      "title": "Hoàng đế",
+      "sentence": " Khi gọi các hoàng đế thường dùng họ và miếu hiệu (ví dụ Trần Nhân Tông, Lê Hiến Tông,"
+    },
+    "wikidata_28055978323b2dc9510aed8925cf1eaef3f4c624fa3960d938e86762e1a61833": {
+      "title": "Lịch sử Việt Nam",
+      "sentence": "Cuộc nội chiến kéo dài giữa nhà Lê – Trịnh và nhà Mạc khép lại vào năm 1592 khi đại quân của Trịnh Tùng đánh chiếm Hà Nội và hành quyết vua Mạc Mậu Hợp"
+    },
+    "wikidata_9a324b48c3a8a62267ab0292130c02911102b638e9ba23b4f38c66ff71a7436b": {
+      "title": "Lịch sử Việt Nam",
+      "sentence": " Vua Minh Mạng, cùng với các vị vua nối nghiệp là Thiệu Trị và Tự Đức, đã thi hành chính sách đàn áp Công giáo gay gắt và thực thi đường lối bế quan tỏa cảng nghiêm ngặt do coi người phương Tây là mối đe dọa an ninh, đặc biệt là sau các biến cố như cuộc Khởi nghĩa Lê Văn Khôi khi giáo sĩ người Pháp Joseph Marchand (Cố Du) bị cáo buộc đã kích động các tín hữu Công giáo địa phương nổi dậy nhằm mưu lập một hoàng đế theo đạo công giáo"
+    },
+    "wikidata_a4b986e24e73762a054b4761518985af2e6940c2f256118dd0540e67c1808115": {
+      "title": "Lịch sử Việt Nam",
+      "sentence": " Đến tháng 1 năm 2026, tại Đại hội Đảng toàn quốc, ông Tô Lâm đã tái đắc cử giữ chức vụ Tổng Bí thư Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam cho nhiệm kỳ 5 năm tiếp theo"
+    },
+    "wikidata_b04d0ae039c84a713f01ccee855a551e5659fc1b9ab95793612ab9bb9bddff52": {
+      "title": "30 tháng 4",
+      "sentence": "1956 – Nguyễn Quang Lập, nhà văn, nhà biên kịch người Việt Nam"
+    },
+    "wikidata_3b88629244248f1c775fe758c6f6891ab23fed38fcaec1dcc6817d5ba2f7f5f4": {
+      "title": "Hải Dương (tỉnh)",
+      "sentence": "Đình Mộ Trạch ở xã Tân Hồng, huyện Bình Giang"
+    },
+    "wikidata_f8c919f6eb78ca21870622b216593fc7aac1edb74247dbded210b55f1443854b": {
+      "title": "Hải Dương (tỉnh)",
+      "sentence": " Đại học Sư phạm Kỹ thuật Hưng Yên - Cơ sở 3 Hải Dương"
+    },
+    "wikidata_375ae421915d214e9656d5087154f38754856d612e04f5c8aeda9bd8e6f6e99f": {
+      "title": "Hải Dương (tỉnh)",
+      "sentence": "Hải Dương và các Học viện, Câu lạc bộ bóng đá Việt Nam: Hải Dương từng là nơi phát hiện và đóng góp khá nhiều cầu thủ tài năng như các cầu thủ như Lê Văn Sơn, Nguyễn Văn Toàn, Vũ Văn Thanh, Triệu Việt Hưng cho Học viện Bóng đá Hoàng Anh Gia Lai, Phạm Đức Huy cho Câu lạc bộ Hà Nội T&T, Nguyễn Trọng Đại, Nguyễn Hoàng Đức cho Trung tâm thể thao Viettel, Nguyễn Tiến Linh cho CLB B"
+    },
+    "wikidata_4dbc8665395e7365201ee5422c3926a15d5bc053d8c3976bf6d427e0bf09e698": {
+      "title": "Hải Dương (tỉnh)",
+      "sentence": "Ba anh em nhà văn nhóm Tự Lực Văn đoàn là Thạch Lam, Nhất Linh, Hoàng Đạo quê ở huyện Cẩm Giàng"
+    },
+    "wikidata_7a4c8b4293edee170d7b97dff502b6ee540d03b39100fa294297c75f144a844c": {
+      "title": "Hải Dương (tỉnh)",
+      "sentence": " Hương Giang : Hoa hậu Hải Dương 2006, Top 16 Hoa hậu Thế giới 2009"
+    },
+    "wikidata_fe476329b033dc51cf6e5efc8ec6901bd9a81aa3e8d6f34a4edf49702baa77de": {
+      "title": "Hải Dương (tỉnh)",
+      "sentence": "Phạm Thế Duyệt: Ông từng là Ủy viên Ban Chấp hành Trung ương Đảng các khóa V đến VIII, Bí thư Trung ương Đảng khóa VI, Ủy viên Bộ Chính trị Ban Chấp hành Trung ương Đảng Cộng sản Việt Nam các khóa VII và VIII, ủy viên Thường vụ-Thường trực Bộ chính trị (1997-2001), từng là Bí thư Thành ủy Hà Nội, Tổng Thư ký Tổng Công đoàn Việt Nam (nay là Tổng Liên đoàn Lao động Việt Nam) khóa V, Chủ tịch Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam khóa V, đại biểu Quốc hội từ khóa đến khóa XI"
+    },
+    "wikidata_916ebd15ec3989461ca6132fd0b03889e38734c58690a1974ebb099e2f85810c": {
+      "title": "Nguyễn Hoàng",
+      "sentence": " Năm 1569, Nguyễn Hoàng ra Thanh Hóa yết kiến Lê Anh Tông, nộp quân lương giúp Nam triều đánh nhà Mạc, rồi đến phủ Thượng tướng lạy mừng Trịnh Kiểm"
+    },
+    "wikidata_7f686c1fea9727d1797cdf92e2667461a2293dd3e00744ccc4a711b4798e7fc1": {
+      "title": "Phù Nam",
+      "sentence": " Cho tới nay, trên sườn núi Ba Thê và cánh đồng Óc Eo đã có trên 50 địa điểm có giá trị khảo cổ học đã được ghi nhận và nghiên cứu"
+    },
+    "wikidata_0089a5f000253f9421d0886878a9e1942e1c18173db75b7235908156e7c5858c": {
+      "title": "Dương Văn Minh",
+      "sentence": "Dương Văn Minh sinh ngày 16 tháng 2 năm 1916 tại tỉnh Mỹ Tho (nay là tỉnh Đồng Tháp), vùng Đồng bằng sông Cửu Long, trong một gia đình trung nông khá giả"
+    },
+    "wikidata_20d6a175583e00347ff93b4a5f2078b65d2ef1464785579585bc93734d6b4439": {
+      "title": "Đại Việt sử ký toàn thư",
+      "sentence": " Khoảng niên hiệu Cảnh Trị (1663 - 1671) đời vua Lê Huyền Tông, chúa Trịnh Tạc hạ lệnh cho một nhóm văn quan, đứng đầu là Tham tụng Phạm Công Trứ, sửa chữa bộ quốc sử của Ngô Sĩ Liên, đồng thời sai biên soạn tiếp lịch sử Việt Nam từ năm 1428 đời vua Lê Thái Tổ đến năm 1662 đời vua Lê Thần Tông nhà Hậu Lê"
+    },
+    "wikidata_97204dfef91778824891e32a833a4c6fffa214f7a707a9005b1deeada7653b9a": {
+      "title": "Đại Việt sử ký toàn thư",
+      "sentence": " Tập 3: gồm phần dịch và chú giải Bản kỷ quyển 14-19 do nhà nghiên cứu Hán Nôm Hoàng Văn Lâu dịch, Giáo sư Hà Văn Tấn hiệu đính và phần Phụ lục với bản dịch Đại Việt sử ký tục biên quyển 20-21 (bản Nguyễn Văn Huyên) của Phạm Công Trứ do Ngô Thế Long thực hiện và Sách dẫn để tra cứu do bộ môn Phương pháp luận sử học thuộc khoa Sử trường Đại học Tổng hợp Hà Nội thực hiện"
+    },
+    "wikidata_e4aa6284ad58f39c02b50bc2eabbc725f8f334fcb2ea71bbe5d923cfd332e0d5": {
+      "title": "Khánh Hòa",
+      "sentence": "Vĩnh Hải)Ninh HòaQuảng PhướcPhước KhiêmXã Phước Đức, xã Nội Mỹ, xã Phú Văn, xã Phước Sơn, xã Quan Đông, xã Văn Định, xã Phú Nghĩa, xã Phước Đa, xã Vạn Thiện, thôn Vĩnh Phú, thôn Ngọc Sơn, thôn Sơn LộcBờ Bắc Sông Dinh, P Ninh HòaPhước ThiệnXã Vĩnh Thạnh, xã Thạch Định, xã Phú Sơn, xã Quảng Hương, xã Mông Phú, thôn Bình Thái, thôn Cung Hòa, thôn Phú Gia, thôn Ninh Phú, thôn Ninh Cư, thôn Ninh ÍchXã Hòa TríPhước Tường xã Quảng Hội, xã Tiên Sơn, xã Bình Trung, xã Phú Cang, xã Quảng Tân, xã Hiền Lươn"
+    },
+    "wikidata_6776e0716cfe855f8f50d40baf94b527669bc87efa0380effe45aaaf28cefe5a": {
+      "title": "Khánh Hòa",
+      "sentence": " Ngoài ra có các phân hiệu như Phân hiệu Trường Đại học Tôn Đức Thắng tại Nha Trang và Phân hiệu Trường Đại học Nông Lâm Thành phố Hồ Chí Minh tại Ninh Thuận cũ"
+    },
+    "wikidata_4c5ad44940dfe62810c6ccf7c9ad43894e8115b6b271ea0a56b8607e29b8b435": {
+      "title": "Khánh Hòa",
+      "sentence": " Ngoài ra có các phân hiệu như Phân hiệu Trường Đại học Tôn Đức Thắng tại Nha Trang và Phân hiệu Trường Đại học Nông Lâm Thành phố Hồ Chí Minh tại Ninh Thuận cũ"
+    },
+    "wikidata_d4cfdce95e63d1fa37bad6449cb153212a5ccb32510033228a76e50b738fa535": {
+      "title": "Nguyễn Vũ Bình",
+      "sentence": "Thể loại:Hội Nhà báo độc lập Việt Nam"
+    },
+    "wikidata_9e0d6abb903ba1bee80fbe2ed7b0a065a8bedbeb492cd9c3240c10e80be2a830": {
+      "title": "Trịnh Công Sơn",
+      "sentence": "Thị xã trong tầm tay (1983) của đạo diễn Đặng Nhật Minh, bài hát nền, phổ thơ Hoàng Phủ Ngọc Tường"
+    },
+    "wikidata_f69b1940ac40e7c4de0f3436074c375803406bba71b66bfac95ce2d4e314755e": {
+      "title": "Trịnh Công Sơn",
+      "sentence": "Cô gái trên sông (1987) của đạo diễn Đặng Nhật Minh, cùng Phạm Trọng Cầu"
+    },
+    "wikidata_7eaee8dda6f27d5b4b3bbcd6e14197ba2fdabf928b093d53520a53ac63b4b93e": {
+      "title": "Trịnh Công Sơn",
+      "sentence": "Áo lụa Hà Đông (2006) của Phước Sang Film, đạo diễn Lưu Huỳnh: \"Bài ca dành cho những xác người\""
+    },
+    "wikidata_f84e8c9a3c3fc9d50a909cf2e5d61984d3586f18a051fb0102d2a0d392f661da": {
+      "title": "Trịnh Công Sơn",
+      "sentence": "Em còn nhớ hay em đã quên (1992) của đạo diễn Nguyễn Hữu Phần và Phi Tiến Sơn, với sự tham gia của cố diễn viên Lê Công Tuấn Anh vai Quang Sơn (Trịnh Công Sơn thời trẻ)"
+    },
+    "wikidata_eced83719a2a45093363fb952b5ddc087b2fee6df1abc239edb1eafd6c5708f9": {
+      "title": "Trịnh Công Sơn",
+      "sentence": "Em và Trịnh (2022) của đạo diễn Phan Gia Nhật Linh"
+    },
+    "wikidata_d994b9df2e8d940f4525de06f54266737e565631f7d3769efe811051b3c231a5": {
+      "title": "Đảng Cộng sản Việt Nam",
+      "sentence": "\"HIẾN PHÁP NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA Việt Nam NĂM 1980 , QUỐC HỘI Việt Nam Đảng cộng sản Việt Nam quyết định nhân sự mọi chức vụ cấp cao trong bộ máy chính quyền, trong quân đội cũng như trong các cơ quan truyền thông, các tổ chức quần chúng, các cơ quan học thuật như Bộ chính trị Đảng Cộng sản Việt Nam quyết định bổ nhiệm nhân sự các chức vụ: Phó Chủ tịch nước, Phó Chủ tịch Quốc hội, Phó Thủ tướng Chính phủ; Ủy viên Hội đồng Quốc phòng - An ninh, Ủy viên Hội đồng Bầu cử quốc gia, Ủy viên Ủ"
+    },
+    "wikidata_bd94cb87ffd15d6143042cb7c645844cad1b4698a45161b65a5b4bbe36691d93": {
+      "title": "Đảng Cộng sản Việt Nam",
+      "sentence": "\"HIẾN PHÁP NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA Việt Nam NĂM 1980 , QUỐC HỘI Việt Nam Đảng cộng sản Việt Nam quyết định nhân sự mọi chức vụ cấp cao trong bộ máy chính quyền, trong quân đội cũng như trong các cơ quan truyền thông, các tổ chức quần chúng, các cơ quan học thuật như Bộ chính trị Đảng Cộng sản Việt Nam quyết định bổ nhiệm nhân sự các chức vụ: Phó Chủ tịch nước, Phó Chủ tịch Quốc hội, Phó Thủ tướng Chính phủ; Ủy viên Hội đồng Quốc phòng - An ninh, Ủy viên Hội đồng Bầu cử quốc gia, Ủy viên Ủ"
+    },
+    "wikidata_292600e714439f96fdb02ea35de93cf8420c78d430e330f1ad44e3b314e7157b": {
+      "title": "Đảng Cộng sản Việt Nam",
+      "sentence": " Học viện Chính trị Quốc gia Hồ Chí Minh (tiếp nhận Học viện Hành chính và Quản trị công)"
+    },
+    "wikidata_9cca918a210f0ac89caf3a7bae7879ff831860d2cd175e08b006dc3ea9219d4d": {
+      "title": "Lê (họ)",
+      "sentence": " Lê Hải Bình, Phó Giám đốc Học viện Chính trị Quốc gia Hồ Chí Minh, Thứ trưởng Bộ Văn hóa - Thể thao, Du lịch, Tổng Biên tập Tạp Chí Cộng sản, Vụ trưởng Vụ Thông tin báo chí, Người phát ngôn Bộ Ngoại giao Việt Nam"
+    },
+    "wikidata_33222b9f6466fd5177b49547527ef0606814e296f68b5a0effca8875230a642e": {
+      "title": "Phú Thọ",
+      "sentence": "Trường Đại học Kiến trúc Hà Nội (cơ sở tại thành phố Phúc Yên)"
+    },
+    "wikidata_c9e229758c834f14bcf497aa70d0bb475b4953823b499f5f1da724f28ac7ada1": {
+      "title": "Phú Thọ",
+      "sentence": "Ngô Văn Dụ (Hai Dụ), nguyên Ủy viên Bộ Chính trị khóa XI, nguyên Bí thư Trung ương Đảng, nguyên Chủ nhiệm Ủy ban Kiểm tra Trung ương, nguyên Chánh Văn phòng Trung ương Đảng, Đại biểu Quốc hội Việt Nam khóa XII"
+    },
+    "wikidata_f8456de3e0d117a8358f446db905edde409f6e218a75f4658b24f5acf606c56f": {
+      "title": "An Giang",
+      "sentence": " Bên cạnh chế biến nông sản, tỉnh còn phát triển mạnh ngành sản xuất giày dép (đạt khoảng 124 triệu đôi, chủ yếu xuất sang thị trường EU), sản xuất xi măng (đạt hơn 5,1 triệu tấn, tập trung tại khu vực Kiên Lương, Hòn Chông), cùng các sản phẩm quan trọng khác như gỗ MDF và may mặc"
+    },
+    "wikidata_06b4b9179cd79583bd86a8a67d707bfab8ff34fc5ea6c5fa60369ae6914b037a": {
+      "title": "An Giang",
+      "sentence": "nhỏ|350px|Khu mới của Trường Đại học An Giang ở Long Xuyên"
+    },
+    "wikidata_a7567d0b6c4ab110fe5d2f5e8b272428fb47becd900f73f8d59e8e2495a66317": {
+      "title": "An Giang",
+      "sentence": "Sau sáp nhập tỉnh thành, tỉnh An Giang thừa hưởng mạng lưới đường hàng không từ tỉnh Kiên Giang cũ với 2 sân bay, bao gồm Sân bay Rạch Giá và Sân bay quốc tế Phú Quốc"
+    },
+    "wikidata_dedc76899dd8821a9998d82b0d83248ff1f9f205b114ec70a635cf464ad9e1af": {
+      "title": "An Giang",
+      "sentence": "Sau sáp nhập tỉnh thành, tỉnh An Giang thừa hưởng mạng lưới đường hàng không từ tỉnh Kiên Giang cũ với 2 sân bay, bao gồm Sân bay Rạch Giá và Sân bay quốc tế Phú Quốc"
+    },
+    "wikidata_fe598125ead4c23febdb39d6e3cc07dabc9388536d2bb2798585a5d56076d2e8": {
+      "title": "An Giang",
+      "sentence": "Võ Thị Ánh Xuân, Ủy viên Ban Chấp hành Trung ương Đảng khóa XIII, XIV, Bí thư Trung ương Đảng khóa XIV, Phó Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam"
+    },
+    "wikidata_b2c88d24f985fd8436c9e893ab1511234cadbcdeff2d70699c12872ac9562c0c": {
+      "title": "Đơn vị hành chính cấp tỉnh (Việt Nam)",
+      "sentence": " Cộng hòa miền Nam Việt Nam có 21 đơn vị hành chính cấp tỉnh gồm thành phố Sài Gòn – Gia Định và 20 tỉnh: An Giang, Bến Tre, Bình Trị Thiên, Cửu Long, Đắk Lắk, Đồng Nai, Đồng Tháp, Gia Lai – Kon Tum, Hậu Giang, Kiên Giang, Lâm Đồng, Long An, Minh Hải, Nghĩa Bình, Phú Khánh, Quảng Nam – Đà Nẵng, Sông Bé, Tây Ninh, Thuận Hải, Tiền Giang"
+    },
+    "wikidata_c41b43e01f4a517b9d1fa717accfad31ec9bdc5cf50e232331291e3805fe7a57": {
+      "title": "Đồng bằng sông Hồng",
+      "sentence": "Tuyến đường sắt Bắc – Nam và toả đi các thành phố khác; các sân bay quốc tế Nội Bài, Sân bay quốc tế Cát Bi (Hải Phòng), sân bay quốc tế Gia Bình (Bắc Ninh);"
+    },
+    "wikidata_f54be72390b7f92b4fa5a0bb01e273fbd50553c85077792edbdad3ce2846d46b": {
+      "title": "Đồng bằng sông Hồng",
+      "sentence": "Tuyến đường sắt Bắc – Nam và toả đi các thành phố khác; các sân bay quốc tế Nội Bài, Sân bay quốc tế Cát Bi (Hải Phòng), sân bay quốc tế Gia Bình (Bắc Ninh);"
+    },
+    "wikidata_cec9d0f926053231d24045c964da9ce6380d1c915e6d2a878fc0cd5e634387a4": {
+      "title": "Bắc Trung Bộ",
+      "sentence": " Có hệ thống sân bay (sân bay Thọ Xuân, sân bay Vinh, sân bay Đồng Hới, sân bay Phú Bài và các bến cảng (Nghi Sơn, Cửa Lò, Cửa Hội, Sơn Dương - Vũng Áng, Nhật Lệ, Hòn La, Chân Mây"
+    },
+    "wikidata_5c1c4eb1a8372fa7c8950cd5e810160a4b5f0ecef170bfe1f281f6855443e5bf": {
+      "title": "Duyên hải Nam Trung Bộ và Tây Nguyên",
+      "sentence": " Bên cạnh đó, sân bay Phù Cát ở Bình Định cũng tăng trưởng liên tục về lượng khách thông quan trong nhiều năm qua, hiện đang đúng thứ 3 về lưu lượng khai thác"
+    },
+    "wikidata_33ba9c65a85207c14d2496a57ce4408fc4da8de4d930f5513e6532b5179ec8dd": {
+      "title": "Đông Nam Bộ",
+      "sentence": " Núi Bà Đen - 986m (Tây Ninh)"
+    },
+    "wikidata_3a2572d16b211328f1e51335bf1f56863295166a13df3db000edbde9d3803205": {
+      "title": "Đông Nam Bộ",
+      "sentence": " Núi Dinh - 505m (Thành phố Hồ Chí Minh (khu vực Bà Rịa - Vũng Tàu cũ))"
+    },
+    "wikidata_672d544219d76d4cdda10b8423c797c4235cadc59fd42eab408edf6b5cc0030d": {
+      "title": "Miền Nam (Việt Nam)",
+      "sentence": " Vị Tổng trấn nổi tiếng nhất của Gia Định Thành là Lê Văn Duyệt"
+    },
+    "wikidata_8f7acd32a74abc0d33f336cb636e3d19952b8b208451bcd04ac46ca40ee8b181": {
+      "title": "Vĩnh Phúc (tỉnh)",
+      "sentence": " Đây là tỉnh nằm trong quy hoạch vùng thủ đô Hà Nội, vùng kinh tế trọng điểm Bắc Bộ và là một trong những tỉnh có nền kinh tế phát triển nhất miền Bắc"
+    },
+    "wikidata_a5eaf2c77f752f8078da2f958b19014771c8331a93cf2c3a751b1982b0fbb576": {
+      "title": "Vịnh Hạ Long",
+      "sentence": "Bên cạnh thương cảng Vân Đồn, tại vùng vịnh Hạ Long còn có Núi Bài Thơ lịch sử, nơi lưu lại bài thơ chữ Hán của Lê Thánh Tông hoàng đế khắc trên đá từ năm 1468, nhân chuyến tuần du vùng biển phía Đông; và bút tích của chúa Trịnh Cương năm 1729"
+    },
+    "wikidata_fd42c2c1bd81f44df7f559673028473f32ba49c58fa297978ccff33a177c4665": {
+      "title": "Vịnh Hạ Long",
+      "sentence": " Trần Mạnh Thường, Những di sản nổi tiếng thế giới, Nhà xuất bản Văn hóa - Thông tin, Hà Nội 2000"
+    },
+    "wikidata_09196d84b21b60c8a9eace87e5ce5bae9e71d7ffb9b18f1e21d497ce335f89f9": {
+      "title": "Đà Lạt",
+      "sentence": " Khuôn viên nhà ga Đà Lạt, một trong những biểu tượng nổi tiếng của thành phố, trở thành bãi tập kết gốm sứ, cây cảnh và vườn rau bắp cải của người dân"
+    },
+    "wikidata_36bf8af3c4dafb8cecd905876aa10349a04ff74581ec624f77179cf767a77882": {
+      "title": "Đà Lạt",
+      "sentence": "Giao thông hàng không của Đà Lạt được thực hiện qua sân bay Liên Khương và sân bay Cam Ly"
+    },
+    "wikidata_68c7fd3d340eccfb38c9dcb3b2bd9ae3b82964ea6ea459328c9de7b1692cad15": {
+      "title": "Phú Quốc",
+      "sentence": "org/2016/06/01/koh-tral-phu-quoc-giac-mo-tuyet-vong-campuchia/ Năm 1671, một người Hoa tên Mạc Cửu (Mạc Kính Cửu), quê ở Lôi Châu tỉnh Quảng Đông, mang cả gia đình, binh sĩ và một số sĩ phu khoảng 400 người lên thuyền rời khỏi Phúc Kiến"
+    },
+    "wikidata_cf7047ac8a4d09148cfe708ac8418270a3ddaf5c3bc8716971d4ed1b7c871fd2": {
+      "title": "Côn Đảo",
+      "sentence": "Sân bay Côn Đảo| thumb| right| 250px"
+    },
+    "wikidata_728bd565df18dec1492615e159883cea27faaf8771279d36ae415b4449db3fba": {
+      "title": "Thanh Xuân (quận)",
+      "sentence": "Đường Nguyễn Trãi: tập trung một số trường đại học (như Trường Đại học Khoa học Tự nhiên, Trường Đại học Khoa học Xã hội và Nhân văn, Trường Đại học Giáo dục (các trường thành viên của ĐHQGHN), Trường Đại học Hà Nội (trước là Trường Đại học Ngoại ngữ Hà Nội), Trường Đại học Sư phạm Nghệ thuật TW"
+    },
+    "wikidata_d492965b994d6640718058065e77644449ba0e78f9206e2f03eec030fc5dad96": {
+      "title": "Thanh Xuân (quận)",
+      "sentence": " Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Hà Nội"
+    },
+    "wikidata_3bffaf36ee65aa1b9e4749564068aa1876f7a0c0677510f71ab75fe6177215f0": {
+      "title": "Hưng Yên",
+      "sentence": "nhỏ|220px|Tiểu thuyết Số đỏ có ảnh hưởng lớn đến đời sống xã hội Việt Nam"
+    },
+    "wikidata_5cde533f72a72f7315893919fbcf3d5ba408d5c84eefa9de32fe0d7f2c4d81a9": {
+      "title": "Hưng Yên",
+      "sentence": "Bước sang thế kỷ XIX và XX, Hưng Yên tiếp tục đóng góp những nhà văn, nhà thơ danh tiếng, nổi bật như Chu Mạnh Trinh với phong cách thơ lãng mạn, giàu tình yêu thiên nhiên, đất nước; Nguyễn Công Hoan – chủ tịch đầu tiên của Hội Nhà văn Việt Nam, là cây bút xuất sắc với dòng văn phản ánh hiện thực xã hội; và bậc thầy trào phúng, \"ông vua phóng sự đất Bắc\" - Vũ Trọng Phụng với nhiều tác phẩm tiểu biểu như: Số đỏ, Làm đĩ, Giông tố"
+    },
+    "wikidata_69aeeab9e3a0216fc0f6afdcee0902018fec9bc74c190e6bbc03ff79a8460c64": {
+      "title": "Thái Bình (tỉnh)",
+      "sentence": "Nguyễn Thùy Lâm (tên thật: Nguyễn Thùy Trang) (sinh năm 1987): Ca sĩ, diễn viên, Hoa hậu Hoàn vũ Việt Nam 2008, Top 15 Hoa hậu Hoàn vũ 2008"
+    },
+    "wikidata_fa732cd3ec86c63b25a75044f3dbf1909e589ea0424017946ee2cb88f2248c6d": {
+      "title": "Ninh Bình",
+      "sentence": "000 sinh viên Khu Đại học Nam Cao góp phần điều chỉnh mạng lưới trường đại học cho vùng Thủ đô Hà Nội và việc di dời một số trường đại học như: Trường Đại học Xây dựng Hà Nội, Đại học Kinh tế Quốc dân, Học viện Ngân hàng (Việt Nam), Trường Đại học Giao thông Vận tải,"
+    },
+    "wikidata_448e338a4fdf4f069f245e06866ee23f1df44e6567262313f407bf8beb44bcc3": {
+      "title": "Ninh Bình",
+      "sentence": "000 sinh viên Khu Đại học Nam Cao góp phần điều chỉnh mạng lưới trường đại học cho vùng Thủ đô Hà Nội và việc di dời một số trường đại học như: Trường Đại học Xây dựng Hà Nội, Đại học Kinh tế Quốc dân, Học viện Ngân hàng (Việt Nam), Trường Đại học Giao thông Vận tải,"
+    },
+    "wikidata_2c9499ed61beeecfe517b159e50173beb16eae507ac42259a35d2233e8357ec9": {
+      "title": "Ninh Bình",
+      "sentence": "Đào tạo đại học trên địa bàn có: Trường Đại học Hoa Lư, Trường Đại học Điều dưỡng Nam Định, Trường Đại học Lương Thế Vinh, Trường Đại học Sư phạm Kỹ thuật Nam Định; Cơ sở của các trường: Trường Đại học Công nghiệp Hà Nội, Trường Đại học Thương mại, Trường Đại học Sư phạm Hà Nội và 12 trường cao đẳng: Trường Cao đẳng Cơ điện Nông nghiệp và Môi trường, Trường Cao đẳng nghề LILAMA-1, Trường Cao đẳng Y tế Ninh Bình, Trường Cao đẳng Nghề số 13, Trường Cao đẳng nghề Cơ điện Xây dựng Tam Điệp, Trường C"
+    },
+    "wikidata_505911985fac8a190b5fea8116d8c6cbe340fce022ca7671d16e6f0764cf2552": {
+      "title": "Hà Nội (định hướng)",
+      "sentence": " Hà Nội, Hà Nội phim của đạo diễn Bùi Tuấn Dũng và Lý Vỹ công chiếu 2007 và 2008"
+    },
+    "wikidata_77531f68d1bd05278292686f378b5a1064635a782937d8fe92cfc75cb45524f2": {
+      "title": "Quảng Ninh",
+      "sentence": "06Đông Triều – Hòn GaiCổng chào tỉnh Quảng Ninh – Bến xe Đông Triều – Cầu Cầm – Cầu Thôn Mai – Trạm thu phí Mạo Khê – Đại học Công nghiệp Quảng Ninh – Trại giam Hang Son – Dốc đỏ TP"
+    },
+    "wikidata_c6f68f7b863c4e866ffd17f2e97adcf9c8555002bd304e65772973cde681737b": {
+      "title": "Chiến dịch Hồ Chí Minh",
+      "sentence": " Các tướng Lê Minh Đảo và Lê Văn Hưng cũng đặt nhiều hy vọng vào kế hoạch này khi từ chối lời mời của tướng Nguyễn Hữu Hạnh đề nghị các ông này quay về Sài Gòn hợp tác với tướng Dương Văn Minh"
+    },
+    "wikidata_607c29423e9c09055a7450e23dbd2648e177e4538724eda56cee94725e397d23": {
+      "title": "Nạn đói năm Ất Dậu, 1944–1945",
+      "sentence": "CHUYỂN BIẾN CỦA NÔNG NGHIỆP VÀ XÃ HỘI NÔNG THÔN BẮC TRUNG KỲ THỜI THUỘC PHÁP , Trần Vũ Tài, Khoa Lịch sử - Đại học Vinh"
+    },
+    "wikidata_484ba18be44620dcdacf06a323aa8ffd8f69a4a0d70c85f51c0abcc0aabf976a": {
+      "title": "Tân Bình (quận)",
+      "sentence": "Quận Tân Bình nổi tiếng vì có sân bay quốc tế Tân Sơn Nhất là sân bay lớn nhất Việt Nam, ngoài ra còn có Chùa Phổ Quang, Chùa Viên Giác, Công viên Hoàng Văn Thụ"
+    },
+    "wikidata_dd1eee41a586455ca9bc22310df89c965a667b89e2c5e9bd0eecc473cbe8085f": {
+      "title": "Duy Xuyên (huyện)",
+      "sentence": "Phó Chủ tịch nước Việt Nam Đặng Thị Ngọc Thịnh"
+    },
+    "wikidata_29b55791aa51b21e34ca5b053569b642294ba2d1976d4067e823bf662e8c4077": {
+      "title": "Phật giáo Việt Nam",
+      "sentence": "Trải qua hơn ngàn năm gắn bó với dân tộc và lịch sử Việt Nam, Phật giáo đã có cả một hệ thống danh lam thắng cảnh với nhiều ngọn núi và chùa nổi tiếng, nếu tìm chọn 4 ngọn núi lớn ở bốn phía Đông Tây Nam Bắc tạm coi là Tứ Đại Danh Sơn của Phật giáo Việt Nam thì đó có lẽ là:"
+    },
+    "wikidata_87d665b61f6718e0eb2b043287f1710ba83686a5ae2cb6c5b6c3fb90f3e86851": {
+      "title": "Quảng Trị",
+      "sentence": "Lê Đăng Dũng - Thiếu tướng Quân đội nhân dân Việt Nam, Chủ tịch HĐQT, tổng giám đốc Viettel"
+    },
+    "wikidata_282eb10191d765e9f10d0ee0b89ac33fb4a9894dd999451f0803d03500246865": {
+      "title": "Quảng Trị",
+      "sentence": "Đa Minh Maria Hồ Ngọc Cẩn (1876–1948) là một giám mục Công giáo người Việt Nam, với khẩu hiệu giám mục là \"In omni patientia et doctrina\" (Hết tình nhẫn nhục và tận tâm giáo huấn)"
+    },
+    "wikidata_18adc3b38cb111b9a2290045d22dc56ba1fabeab9877a6f1bff4173693b5dd2b": {
+      "title": "Bán đảo Đông Dương",
+      "sentence": "Sau khi Đại chiến thế giới lần thứ hai kết thúc vào năm 1945, sự độc lập của các thuộc địa thuộc Anh ở bán đảo Đông Dương khá là hoà bình, năm 1948 Myanmar độc lập, năm 1956 Malaysia bán đảo tự trị, năm 1957 Liên bang Malaya độc lập, năm 1963 Malaysia thành lập, năm 1965 Singapore thoát li độc lập từ Malaysia"
+    },
+    "wikidata_0e49b3ba91e40c5cbdc23be1ffbea7daea42e7d6be0cafcb1c9f8bfeb4a5948f": {
+      "title": "Vạn Kiếp tông bí truyền thư",
+      "sentence": "Vạn Kiếp tông bí truyền thư (), còn gọi là Vạn Kiếp binh thư, là một tác phẩm của Trần Hưng Đạo về nghệ thuật quân sự, có lẽ chủ yếu là bày binh bố trận, nhưng đến nay đã bị thất lạc"
+    },
+    "wikidata_6d2cf3a89a6be019e17de2bfa3357a58762b23555a8237ce3e3d19eb3062bf7a": {
+      "title": "Đại Việt sử ký",
+      "sentence": " Một ví dụ khác cho thấy Lê Văn Hưu quan tâm đến sự bình đẳng giữa Việt Nam và Trung Quốc là lời bình luận của ông về sự kiện Đinh Tiên Hoàng lên ngôi Hoàng đế năm 968, trong đó Lê Văn Hưu coi Đinh Tiên Hoàng là \"bực thánh triết tiếp nối chính thống của Triệu Vương\", tức là coi Đinh Tiên Hoàng là người kế thừa Triệu Đà trong công cuộc giành lại độc lập cho Việt Nam trong khi thực sự người đó là Ngô Quyền với chiến thắng Bạch Đằng năm 938 đánh dấu chấm dứt nền thống trị của các triều đại phương b"
+    },
+    "wikidata_fc3acea5778a0f45ea2db098eb33b7ad18720f7ee9ce4e624d17f381981d322e": {
+      "title": "Chiến dịch Điện Biên Phủ",
+      "sentence": " Đại đoàn Trung đoàn Tiểu đoàn Ghi chú Đại đoàn Bộ binh 304 (thiếu) Danh hiệu: Vinh Quang Mật danh: Nam Định Tư lệnh: Đại tá Hoàng Minh Thảo Chính ủy: Lê Chưởng Tham mưu trưởng: Nam Long Trung đoàn Bộ binh 9 Chỉ huy: Trần Thanh Từ Tiểu đoàn 353, Tiểu đoàn 375, Tiểu đoàn 400 Tham gia từ đợt 3 Trung đoàn Bộ binh 57 Chỉ huy: Nguyễn Cận Tiểu đoàn 265, Tiểu đoàn 346, Tiểu đoàn 418 Đại đoàn Bộ binh 308 Danh hiệu: Quân Tiên Phong Mật danh: Việt Bắc Tư lệnh: Đại tá Vương Thừa Vũ Chính ủy: Song Hào Tham "
+    },
+    "wikidata_a6450019e131164f6cd9a2005f6ee952b961f830be11d96df9d00dfc923fdfe0": {
+      "title": "Bảo Ninh",
+      "sentence": "Tại Việt Nam, năm 2016 từng rộ lên tin đồn rằng Bảo Ninh và tác phẩm Nỗi buồn chiến tranh sẽ được trao Giải thưởng Nhà nước về Văn học Nghệ thuật, giải thưởng cao nhất trong nước dành cho văn nghệ sĩ"
+    },
+    "wikidata_672a06994f4054c558461ed8e73a6f2e8b44878f1eb3ac4b968e8f4e116dab15": {
+      "title": "Quân Giải phóng miền Nam Việt Nam",
+      "sentence": " Chỉ huy trực tiếp các lực lượng vũ trang cách mạng trên địa bàn này là Bộ Tư lệnh các lực lượng vũ trang nhân dân giải phóng miền Nam Việt Nam, (gọi tắt là Bộ Chỉ huy Miền), từ 18-3-1971 được gọi là Bộ Tư lệnh MiềnBộ Tư lệnh Miền gồm: Phạm Hùng (Bí thư Trung ương Cục, Bí thư Quân uỷ Miền, Chính uỷ); Hoàng Văn Thái (Tư lệnh), Trần Văn Trà, Lê Đức Anh, Đồng Văn Cống, Nguyễn Thị Định, Nguyễn Hữu Xuyến và Hoàng Cầm (Phó Tư lệnh); Trần Độ và Lê Văn Tưởng (Phó Chính ủy); Nguyễn Minh Châu (Tham mưu tr"
+    },
+    "wikidata_9523890ba7f469ddc5b66a44d2bb896ebbc175c555612d4c89e444a3a7a51a3c": {
+      "title": "Mặt trận Dân tộc Giải phóng miền Nam Việt Nam",
+      "sentence": "Các tổ chức Mặt trận tổ chức tại cấp dưới theo vùng: Tây Nam Bộ, Trung Nam Bộ, Đông Nam Bộ, Nam Trung Bộ, Sài Gòn - Gia Định (Huỳnh Tấn Phát đứng đầu), Trung Trung Bộ, Tây Nguyên, tỉnh Tây Ninh"
+    },
+    "wikidata_04885387eed8bfbace26bf9d8d8bd01d00530f5b7022d2d57349a81f65215739": {
+      "title": "Quận 5",
+      "sentence": " Hồ Chí Minh)153 Nguyễn Chí Thanh, Phường 9Trường THPT chuyên Lê Hồng Phong235 Nguyễn Văn Cừ, Phường 4Trường THPT Hùng Vương124 Hồng Bàng, Phường 12Trường THPT Trần Hữu Trang276 Trần Hưng Đạo B, Phường 11Trường THPT Trần Khai Nguyên225 Nguyễn Tri Phương, Phường 9 Trường Trung học Thực hành (Trường Đại học Sài Gòn)220 Trần Bình Trọng, Phường 4Trường Trung học Thực hành (Trường Đại học Sư phạm TP"
+    },
+    "wikidata_baed98c2612626879c99e56e33364bf546c5a1bd93024799ba7da66ed2342fdb": {
+      "title": "Quận 5",
+      "sentence": " Hồ Chí Minh)153 Nguyễn Chí Thanh, Phường 9Trường THPT chuyên Lê Hồng Phong235 Nguyễn Văn Cừ, Phường 4Trường THPT Hùng Vương124 Hồng Bàng, Phường 12Trường THPT Trần Hữu Trang276 Trần Hưng Đạo B, Phường 11Trường THPT Trần Khai Nguyên225 Nguyễn Tri Phương, Phường 9 Trường Trung học Thực hành (Trường Đại học Sài Gòn)220 Trần Bình Trọng, Phường 4Trường Trung học Thực hành (Trường Đại học Sư phạm TP"
+    },
+    "wikidata_a9c72ca1d665f8c3f8f55e84cd5eea4f32497dc44b937f5d4bb8fe87e42446f4": {
+      "title": "Sơn La",
+      "sentence": "Từ đó, tỉnh Sơn La có 1 thành phố Sơn La (tỉnh lị), 1 thị xã Mộc Châu và 10 huyện: Bắc Yên, Mai Sơn, Mường La, Phù Yên, Quỳnh Nhai, Sông Mã, Sốp Cộp, Thuận Châu, Vân Hồ, Yên Châu"
+    },
+    "wikidata_eb0adc6bd3a2b0bad31ef94c5e551023e2f9203ffdea34584a162827799c1bc0": {
+      "title": "Quốc kỳ Việt Nam",
+      "sentence": " Giáo sư Nguyễn Ngọc Huy, từng nắm nhiều chức vụ giáo dục và chính trị quan trọng thời VNCH, khẳng định thông tin này là giả mạo, vì trước Đệ Nhị Thế Chiến thì Việt Nam không có quốc kỳ, và lá cờ vàng 3 sọc chỉ xuất hiện kể từ năm 1948"
+    },
+    "wikidata_31f3c6f594fe0f4a94ad9681e533daf302976a59d12f2d4c00739fb928a90a94": {
+      "title": "Nhật ký Đặng Thùy Trâm",
+      "sentence": "Đặng Thuỳ Trâm sinh ngày 26 tháng 11 năm 1942 tại Huế trong một gia đình trí thức"
+    },
+    "wikidata_b9dc7754f1805531a24127db471bc1c4b20336c386b4e8d9da10e64c4b63c86f": {
+      "title": "Nhật ký Đặng Thùy Trâm",
+      "sentence": " Mẹ cô là dược sĩ, giảng viên trường Đại học Dược Hà Nội Doãn Ngọc Trâm; bố là bác sĩ ngoại khoa Đặng Ngọc Khuê;"
+    },
+    "wikidata_2630015af688b7a2e89163b0edb00342a1a675d7fe7eadcd9a55d721a3ff6308": {
+      "title": "Nhật ký Đặng Thùy Trâm",
+      "sentence": "Đặng Thùy Trâm tốt nghiệp trường Đại học Y khoa Hà Nội năm 1966, cô tham gia Quân đội Nhân dân Việt Nam với tư cách là một bác sĩ quân y và được điều vào công tác ở Đức Phổ, chiến trường Quảng Ngãi trong chiến tranh Việt Nam"
+    },
+    "wikidata_2c1947543f96f9f961e1f6f7ff62a6b67c41e7e9678f2e8d9a5bbd9206673451": {
+      "title": "Nhật ký Đặng Thùy Trâm",
+      "sentence": " Ông đã giữ lại quyển nhật ký mà không đốt đi, vì theo lời của thông dịch viên, thượng sĩ Quân lực Việt Nam Cộng Hòa Nguyễn Trung Hiếu, trong cùng đơn vị: \"Đừng đốt, trong đó đã có lửa\""
+    },
+    "wikidata_2798bdf243ec7300fd8eb25ddaab268ac227c7560a279e65b031db7c8509df01": {
+      "title": "Nhật ký Đặng Thùy Trâm",
+      "sentence": " Câu nói này cũng là tiêu đề của bộ phim Đừng đốt của đạo diễn Đặng Nhật Minh về cuộc đời của Đặng Thùy Trâm"
+    },
+    "wikidata_f07ebb96f16d1e54e0e7878a296269786b307dd7b7637d8fa2438e18956051b5": {
+      "title": "Đinh Đức Thiện",
+      "sentence": "Ông quyết định lấy Vũng Tàu làm nơi xây dựng hạ tầng ban đầu, đặc biệt làm cảng dầu khí cho Xí nghiệp Liên doanh Vietsovpetro"
+    },
+    "wikidata_06c0a2857a3cfacb558d857e5c9c053693e755b0a3a3748dbc5532a2f27d17d7": {
+      "title": "Thái Nguyên",
+      "sentence": " Những nghệ sĩ nổi tiếng người Thái Nguyên là Trần Phương với Vợ chồng A Phủ, Minh Châu với Lầm lỗi, Cô gái trên sông (1987), Ma Cường là quay phim và đạo diễn của nhiều phim tài liệu như Lũy thép Vĩnh Linh (1970), Hà Lệ Diễm là đạo diễn phim tài liệu Những đứa trẻ trong sương (2022)"
+    },
+    "wikidata_e552da9ede353102d2e84d76cfaf631befb5ba63605f82cca1a37e1fb26bc9f9": {
+      "title": "Thái Nguyên",
+      "sentence": " Vũ Thị Hương từng có biệt danh \"nữ hoàng tốc độ\" của thể thao Việt Nam"
+    },
+    "wikidata_90875822aa0bf2c6744472edeb420d749d763914b48e58a94744e9b7a4c3964e": {
+      "title": "Bắc Giang (tỉnh)",
+      "sentence": "Bắc Giang là vùng đất cổ giàu truyền thống văn hóa với hơn 500 lễ hội truyền thống được tổ chức hàng năm, trong đó có những lễ hội được công nhận là di sản phi vật thể Quốc gia như lễ hội Thổ Hà, lễ hội Yên Thế, lễ hội chùa Vĩnh Nghiêm"
+    },
+    "wikidata_60c85082d05ced52f0421f9928ec9f2c944ce3802fda75900378d1bbce0e5a52": {
+      "title": "Gia Lai",
+      "sentence": " Ngoài ra, Sân bay Pleiku và Sân bay Phù Cát của Gia Lai, có đường bay nối Pleiku, Phù Cát với các thành phố lớn là Đà Nẵng (ngưng hoạt động), Hà Nội, Thành phố Hồ Chí Minh, Hải Phòng (ngưng hoạt động)"
+    },
+    "wikidata_660be74cdb030e4e7db928f6135c7b379de40a3dfa015ec9e42a383bdfe46261": {
+      "title": "Gia Lai",
+      "sentence": " Trường Đại học Quang Trung, phân hiệu Trường Đại học Nông Lâm Thành phố Hồ Chí Minh, phân hiệu Trường Đại học Lâm nghiệp, phân hiệu Trường Đại học Sư phạm Thành phố Hồ Chí Minh (được chuyển đổi từ Trường Cao đẳng Sư phạm Gia Lai vào năm 2023), phân hiệu Trường Đại học Đông Á, Trường Cao đẳng Gia Lai , Trường Cao đẳng số 21 (trực thuộc Bộ Quốc phòng),Trường Cao đẳng Kỹ thuật Công nghệ Quy Nhơn và Trường Cao đẳng Cơ điện - Xây dựng và Nông lâm Trung Bộ"
+    },
+    "wikidata_eccc8406be579cf66de4c2ca4b223bef15a4723298e270b153f86000c47f9067": {
+      "title": "Đức Mẹ La Vang",
+      "sentence": "Sau đây là kinh cầu Đức Mẹ La Vang được phổ biến từ Năm Toàn Xá Đức Mẹ La Vang (1998-1999) tại La Vang ngày 8 tháng 12 năm 1997, do Tổng Giám mục Têphanô Nguyễn Như Thể, Giám quản tông tòa Huế:"
+    },
+    "wikidata_161f3b8c18dc7aab8c7b58773d6eff2ad072f1435bfaca0ce3da5de91cf3b7ee": {
+      "title": "Bình Phước (tỉnh)",
+      "sentence": "Di tích lịch sử cách mạng ở Núi Bà Rá: Thị xã Phước Long"
+    },
+    "wikidata_6454b0f2606f11c14145616d0df949dd19965211b8b0a2837afb68ba3691d6cf": {
+      "title": "Cà Mau",
+      "sentence": "Trường Đại học Bạc Liêu"
+    },
+    "wikidata_96bd1425e9c466f4430eafd62176580507b1255724cc64e752fd179899c87765": {
+      "title": "Đắk Lắk",
+      "sentence": "Trên địa bàn tỉnh hiện có nhiều cơ sở y tế nòng cốt giữ vai trò trung tâm trong công tác khám, chữa bệnh như: Bệnh viện Đa khoa vùng Tây Nguyên; Bệnh viện Đa khoa Buôn Ma Thuột; Bệnh viện Đa khoa Phú Yên; Bệnh viện Đa khoa Buôn Hồ; Bệnh viện đa khoa Thiện Hạnh; Bệnh viện Trường Đại học Tây Nguyên; Bệnh viện Đại học Y Dược Buôn Ma Thuột;"
+    },
+    "wikidata_a1f4edb41fc675cc77a981289311461472a0f780c01d52b1990e9a86c198985c": {
+      "title": "Đồng Tháp",
+      "sentence": "nhỏ|phải|320px||Trường Đại học Đồng Tháp ở phường Cao Lãnh"
+    },
+    "wikidata_d3533bee1d44cc0a5fc9ae7f65f019d670f7d2f9b845d3f784b13b9ef8f46424": {
+      "title": "Đồng Tháp",
+      "sentence": "nhỏ|phải|320px||Trường Đại học Đồng Tháp ở phường Cao Lãnh"
+    },
+    "wikidata_843cd0e1050060c2a558164d5656ed51eae03e2786434f822a57c26e9f9b5e7b": {
+      "title": "Vĩnh Long",
+      "sentence": " Đại học Kinh tế Thành phố Hồ Chí Minh phân hiệu Vĩnh Long"
+    },
+    "wikidata_c065d0cb8e803a0920049764cd6178784d5b31e38a6d240969d1d205ae227f68": {
+      "title": "Vĩnh Long",
+      "sentence": " Đại học Trà Vinh"
+    },
+    "wikidata_e783de9f4da7b8f8e06f5c805bc27e65ce4695b4065968e374db2d9518012058": {
+      "title": "Vĩnh Long",
+      "sentence": " Đại học Trà Vinh"
+    },
+    "wikidata_cabfbe4ba495eca1b594edce7d501db6ad195625c3576ea91bb577bf0136798f": {
+      "title": "Huế",
+      "sentence": "nhỏ|phải|Ga Huế"
+    },
+    "wikidata_2e231b223f92fa5eb381ffa7397a6f6e839f93aee119f1949dd352c04e6f5944": {
+      "title": "Quảng Ngãi",
+      "sentence": " Trường Đại học Công nghiệp Thành phố Hồ Chí Minh phân hiệu Quảng Ngãi (thuộc Bộ Công Thương)"
+    },
+    "wikidata_ae23e6e037f25e4f3c3ec5ca996abc60d9ca05ef2460d8b202887fdd29f28062": {
+      "title": "Quảng Ngãi",
+      "sentence": " Quảng Ngãi là quê hương của Tả Tướng Lê Văn Duyệt, người đã 2 lần làm Tổng Trấn Thành - Gia Định; Anh hùng Dân tộc Trương Định, Trương Đăng Quế, Bạch Văn Vĩnh, Lê Trung Đình; nhiều nhà trí thức, nhà văn, nhà thơ, nhạc sĩ, nghệ sĩ tên tuổi: Nguyễn Vĩ, Bích Khê,Thanh Thảo, Tế Hanh, Trà Giang, Trương Quang Lục, Thế Bảo, Nhất Sinh; Thủ tướng Chính phủ Phạm Văn Đồng; các vị tướng trong Quân đội Nhân dân Việt Nam như: Trung tướng Phạm Kiệt, Thượng tướng Trần Văn Trà, Nguyễn Chánh, Thiếu tướng Võ Bẩm,"
+    },
+    "wikidata_eaec5b7283accb9e5969c8a3a727f4971198200bf9bdfb797d1e1a60df0d42ba": {
+      "title": "Quảng Ngãi",
+      "sentence": " Núi Thiên Ấn: Ngọn núi linh thiêng với chùa Thiên Ấn cổ kính, từ đây có thể ngắm nhìn toàn cảnh thành phố Quảng Ngãi"
+    },
+    "wikidata_1ee69f4ebaa23466a90937a63c251466440693fd7223fec1823ab5c0e37f4814": {
+      "title": "Quảng Bình (tỉnh)",
+      "sentence": "Phân hiệu Trường Đại học Luật Thành phố Hồ Chí Minh tại Quảng Trị"
+    },
+    "wikidata_1b54a180f8dc92d107f8c39e497d8ac681f5dae39928932229b2ffd9d0a27991": {
+      "title": "Quảng Bình (tỉnh)",
+      "sentence": " - Cấp quốc gia: Vườn Quốc gia Phong Nha Kẻ Bàng, Khu Danh thắng Đá Nhảy - Lý Hòa (Bố Trạch), Khu thắng cảnh Cửa biển Nhật Lệ' (Đồng Hới)"
+    },
+    "wikidata_bc4c42c3acf38e80643106ca566cdfb26b832093731175c3e7ff85857055bf15": {
+      "title": "Quảng Bình (tỉnh)",
+      "sentence": " Giao thông đường hàng không có Sân bay Đồng Hới, cùng với Sân bay quốc tế Phú Bài, Sân bay Vinh và Sân bay Thọ Xuân là một trong bốn sân bay chính của Vùng Bắc Trung Bộ, với tuyến bay nối Sân bay quốc tế Nội Bài (Hà Nội), và Sân bay quốc tế Tân Sơn Nhất (Thành phố Hồ Chí Minh, sân bay Cát Bi (Hải Phòng), sân bay quốc tế Chiang Mai (Chiang Mai) của các hãng hàng không: Vietnam Airlines, VietJet Air, Jetstar Pacific Airlines, Bamboo Airways"
+    },
+    "wikidata_dcdf52c37e098387fc3c3c78526585cab79e5a899b238510251dbd62ce876c02": {
+      "title": "Tuổi Trẻ (báo)",
+      "sentence": "Năm 2018, chỉ vài tuần sau khi các cuộc biểu tình phản đối Luật đặc khu kinh tế và An ninh mạng diễn ra trên khắp Việt Nam, báo điện tử Tuổi Trẻ Online đã bị Cục Báo chí yêu cầu phải cải chính, nộp phạt 220 triệu đồng, đồng thời đình bản ba tháng vì hành vi xuất bản \"thông tin sai sự thật gây ảnh hưởng rất nghiêm trọng\" trong một bản tin loan báo Chủ tịch Trần Đại Quang tán thành ý tưởng về luật biểu tình, cùng với phần bình luận dưới bài viết hơn một năm trước về phát triển đường cao tốc đã làm"
+    },
+    "wikidata_8638aa67687b99d1f561a0ca9a9cf82e84845fe394cbb2a8470cd727c7c3ee74": {
+      "title": "Trận Hà Nội 1946",
+      "sentence": " Phim Hà Nội mùa đông năm 46 của đạo diễn Đặng Nhật Minh và biên kịch gia Hoàng Nhuận Cầm"
+    },
+    "wikidata_afd1dd79554f4ae88c617cb159a0decbc3eedf6af3383cb3d5d1fbad7fa0b2ff": {
+      "title": "Trận Hà Nội 1946",
+      "sentence": " Phim Đào, phở và piano của đạo diễn Phi Tiến Sơn"
+    },
+    "wikidata_f97ae9b5f8f93b4b82e2b8fba33d7270e8e52bf09405ef6d10215f5da973225c": {
+      "title": "Bát đế (định hướng)",
+      "sentence": " Từ để chỉ tám vị vua, thường được sử dụng nhiều nhất để chỉ tám vị vua của nhà Lý (từ Lý Thái Tổ tới Lý Huệ Tông) ở Việt Nam, hiện nay được thờ cúng tại đền Lý Bát Đế, phường Từ Sơn, thành phố Bắc Ninh"
+    },
+    "wikidata_b8af7cf6ba5982dd5a524ca75e545eb67a6cdc79d3bcf517dc58eeac689c3db0": {
+      "title": "Thiếu tướng Việt Nam Cộng hòa",
+      "sentence": "|<center> Lê Minh Đảo(B)(G)(H)(H) Một trong 3 Chuẩn tướng của QLViệt Nam Cộng hòa được thăng cấp Thiếu tướng vào tháng 4 năm 1975, thời điểm cuối cùng sau khi Việt Nam Cộng hòa đã để mất Quân khu 1 (Quân đoàn I) và Quân khu 2 (Quân đoàn II)"
+    },
+    "wikidata_e8d94348c455b44114bc446673f27d2e876df05ffb155582f76f84a047e8bcf3": {
+      "title": "Tranh lụa",
+      "sentence": "Ở Việt Nam ngày nay còn lưu lại một vài bức chân dung Nguyễn Trãi, Phùng Khắc Khoan, Trịnh Đình Kiên, Phan Huy Cẩn, Phan Huy Ích, Phan Huy Thực, Phan Huy Vịnh từ thời Hậu Lê và thời Nguyễn"
+    },
+    "wikidata_12245a36329feb0fc7abbda4e8daa5c81021eec0d1931e0c6053db158afa4a6c": {
+      "title": "Tranh lụa",
+      "sentence": "Mai Trung Thứ, Lê Phổ, Lê Thị Lựu là những người sống ở Paris, trung tâm hội họa thế giới với đủ trường phái tân kỳ, nhưng họ vẫn vẽ tranh lụa, góp phần cất lên một tiếng nói nghệ thuật độc đáo của Việt Nam"
+    },
+    "wikidata_07e5794605044e65fb3e143057cfaf846f891d2c89d27e520c7d4615f3b59dee": {
+      "title": "Trường Trung học phổ thông chuyên Khoa học Tự nhiên, Đại học Quốc gia Hà Nội",
+      "sentence": " Ngày 14 tháng 9 năm 1965, tại khu sơ tán của Trường Đại học Tổng hợp Hà Nội ở huyện Đại Từ, tỉnh Thái Nguyên, một lớp chuyên Toán đặc biệt đầu tiên đã được thành lập theo sáng kiến của các nhà toán học hàng đầu như Giáo sư Hoàng Tụy, Giáo sư Nguyễn Cảnh Toàn"
+    },
+    "wikidata_41c997ba204a4b2a2dee08239ad5e2fef6e71cf8cc885e33307928389acfc654": {
+      "title": "Đạo giáo",
+      "sentence": "Di tích Tây Hồ, trang 336, Nhà xuất bản Hà Nội, 2016 Đến thời Trần Hiến Tông vẫn có đạo sĩ tu luyện tại đây"
+    },
+    "wikidata_fa178a0a31ad9eeddeabc257eba660b879b29362355bfeec9b22cec9ad961eec": {
+      "title": "Bắc Giang (thành phố)",
+      "sentence": "Trước khi ngừng hoạt động vào ngày 1 tháng 7 năm 2025, thành phố Bắc Giang có 31 đơn vị hành chính cấp xã trực thuộc, bao gồm 21 phường: Cảnh Thụy, Dĩnh Kế, Dĩnh Trì, Đa Mai, Đồng Sơn, Hoàng Văn Thụ, Hương Gián, Mỹ Độ, Ngô Quyền, Nham Biền, Nội Hoàng, Song Khê, Song Mai, Tân An, Tân Liễu, Tân Mỹ, Tân Tiến, Thọ Xương, Tiền Phong, Trần Phú, Xương Giang và 10 xã: Đồng Phúc, Đồng Việt, Đức Giang, Lãng Sơn, Quỳnh Sơn, Tiến Dũng, Trí Yên, Tư Mại, Xuân Phú, Yên Lư"
+    },
+    "wikidata_823504cd8245f462d82b73dc3c6052966d85d63644362f8a7ba916dfe8f565c2": {
+      "title": "Chiến tranh biên giới Việt – Trung 1979",
+      "sentence": " Với câu chuyện về chuyến đi của một phóng viên lên Lạng Sơn tìm người yêu trong thời gian chiến tranh biên giới nổ ra, Thị xã trong tầm tay – tác phẩm đầu tay của đạo diễn Đặng Nhật Minh đ ã giành giải Bông sen vàng tại Liên hoan phim Việt Nam lần thứ 6, và nằm trong cụm tác phẩm của ông được trao Giải thưởng Hồ Chí Minh đợt III năm 2005"
+    },
+    "wikidata_b83ff5912d89ef8ebb1bfceb854ac1153b7e0ce914d967d5a7f3d91c34738b98": {
+      "title": "Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh",
+      "sentence": "Trường Đại học Mỹ thuật Thành phố Hồ Chí Minh là một trường đại học chuyên ngành về đào tạo nhóm ngành mỹ thuật tại Việt Nam"
+    }
+  },
+  "ambiguous_qids": [
+    "Q105076326",
+    "Q10742477",
+    "Q10800374",
+    "Q11839563",
+    "Q130391",
+    "Q1320413",
+    "Q134889318",
+    "Q16480070",
+    "Q1854",
+    "Q1858",
+    "Q206219",
+    "Q20969067",
+    "Q26575",
+    "Q26581",
+    "Q33351",
+    "Q33381",
+    "Q33408",
+    "Q33425",
+    "Q33682",
+    "Q33996",
+    "Q36136",
+    "Q36175",
+    "Q36235",
+    "Q36367",
+    "Q36485",
+    "Q36497",
+    "Q36512",
+    "Q36579",
+    "Q36608",
+    "Q36615",
+    "Q36681",
+    "Q36736",
+    "Q36907",
+    "Q54335890",
+    "Q622778",
+    "Q6867039",
+    "Q699904",
+    "Q7330070"
+  ],
+  "alias_keys": 2083,
+  "method": "mwparserfromhell strip_code before direct whole-word alias matching, NFD tone order preserving, regex sentence splitting; redirect pages excluded; page scan partial; aliases as available in metadata circa 2026, not exhaustive",
+  "ram_available_end": 1215766528,
+  "partial_match_counts_unverified": [
+    0,
+    8,
+    0,
+    0,
+    13,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    11,
+    2,
+    1,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    10,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    5,
+    1,
+    0,
+    0,
+    0,
+    17,
+    0,
+    0,
+    0,
+    1,
+    21,
+    1,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    56,
+    31,
+    9,
+    73,
+    0,
+    1,
+    0,
+    0,
+    12,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    55,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    9,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    10,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    3,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    3,
+    9,
+    0,
+    0,
+    1,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    389,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    30,
+    0,
+    0,
+    3,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    3,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    39,
+    1,
+    0,
+    0,
+    1,
+    12,
+    0,
+    3,
+    13,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    512,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    2,
+    0,
+    8,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    32,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    6,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    47,
+    7,
+    2,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    8,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    12,
+    0,
+    0,
+    1,
+    0,
+    0,
+    4,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    3,
+    16,
+    0,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    15,
+    3,
+    0,
+    2,
+    0,
+    0,
+    0,
+    5,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    45,
+    0,
+    0,
+    0,
+    0,
+    1,
+    3,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    29,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    18,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    15,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    0,
+    0,
+    4,
+    1,
+    0,
+    4,
+    0,
+    1,
+    0,
+    0,
+    0,
+    35,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    11,
+    0,
+    3,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    2,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    3,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    0,
+    0,
+    0,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    4,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    17,
+    0,
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    4,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    5,
+    4,
+    2,
+    0,
+    0,
+    7,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    7,
+    0,
+    268,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    9,
+    0,
+    0,
+    5,
+    5,
+    0,
+    0,
+    0,
+    11,
+    0,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    34,
+    16,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    0,
+    4,
+    0,
+    1,
+    6,
+    0,
+    0,
+    3,
+    10,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    0,
+    4,
+    5,
+    0,
+    1,
+    0,
+    1,
+    2,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    15
+  ],
+  "caution": "Counts are provisional and may include false positives from ambiguous aliases and citation text; not mathematical lower bounds and not final fact_pop."
+}

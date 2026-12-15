@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://quangninh.gov.vn/chuyen-de/hotroDNNVV/Trang/ChiTietTinTuc.aspx?nid=149006",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:16.433306+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\qn_chair_t1.html",
+    "sha256": "afd43704a2d6a16d31524bd2fbe8eed81f08fb1569b91653978832b9ac10d7f0",
+    "size": 116508
+  },
+  {
+    "url": "https://quangninh.gov.vn/chuyen-de/mttqvoicutri/Trang/ChiTietTinTuc.aspx?nid=161659",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:18.114124+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\qn_chair_t2.html",
+    "sha256": "3fc996767a0254e1bae6d06441ecde5d0006eddc171d083758910a497f5e4e00",
+    "size": 124118
+  },
+  {
+    "url": "https://www.quangninh.gov.vn/Trang/ChiTietTinTuc.aspx?nid=161673",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:35.258988+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\qn_secretary_t2.html",
+    "sha256": "485d153b25557636a808c1afef030cf99576b8330deb0b60ed243eedb87610fb",
+    "size": 170655
+  },
+  {
+    "url": "https://quochoi.vn/pages/tim-kiem.aspx?ItemID=97758",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:36.922042+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\cb_chair_t2.html",
+    "sha256": "01856caa20664ffebf0a9a3ac676e40231306c8407a5e77c90379c834411dc84",
+    "size": 177
+  },
+  {
+    "url": "https://mofahcm.gov.vn/tin-tuc/hoat-dong-doi-ngoai-cua-viet-nam/pho-thu-tuong-bo-truong-ngoai-giao-bui-thanh-son-vieng-va-ghi-so-tang-chia-buon-tai-dai-su-quan-han-quoc",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:39.094776+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\foreign_t1.html",
+    "sha256": "8537ef32b7c38d61dea717481bece646d6049f5bdab345084b71f5ef1309c6d9",
+    "size": 37537
+  },
+  {
+    "url": "https://xaydungchinhsach.chinhphu.vn/thu-tuong-trao-quyet-dinh-bo-nhiem-2-pho-thu-tuong-3-bo-truong-119251025121401334.htm",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:40.840431+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\foreign_appointment.html",
+    "sha256": "567919ff3fa15cdceb0829df03e844166ff26c2c5d41b52373fc5fc6dc11a448",
+    "size": 556606
+  },
+  {
+    "url": "https://xaydungchinhsach.chinhphu.vn/danh-sach-chu-tich-pho-chu-tich-ubnd-cac-tinh-thanh-pho-moi-sau-sap-xep-sap-nhap-11925062507103735.htm",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:41.864950+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\cb_decisions.html",
+    "sha256": "0df15d3a121a66b53036fd35149e057ccb366552bab74dd68a02fdc4583bee84",
+    "size": 603605
+  },
+  {
+    "url": "https://www.formula1.com/en/results/2025/races/1256/japan/race-result",
+    "status": 200,
+    "time_utc": "2026-12-12T08:07:43.781243+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\evidence_resolution_20261212\\f1_results.html",
+    "sha256": "0b82d62e390575084cabd858593dbbb63fb0e34cad08ba9da4e7c257388e4672",
+    "size": 438736
+  }
+]

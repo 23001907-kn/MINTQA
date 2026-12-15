@@ -1,0 +1,126 @@
+{
+  "reviewed": 77,
+  "unverified": 76,
+  "distinct_official_text_files_opened": 19,
+  "official_clauses_found": 59,
+  "official_clauses_not_found": 0,
+  "api_requests_in_script": 0,
+  "cache_reused": "data\\week5\\recovery_20261211\\wikidata_t1_responses.json",
+  "source_sample_counts": [
+    {
+      "source_id": "1",
+      "universe": 11651,
+      "sample": 30,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 30,
+      "resolved": 0,
+      "rate": null,
+      "wilson95": null,
+      "projected_valid": null,
+      "sample_logical_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "source_id": "2",
+      "universe": 54,
+      "sample": 30,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 30,
+      "resolved": 0,
+      "rate": null,
+      "wilson95": null,
+      "projected_valid": null,
+      "sample_logical_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "source_id": "3",
+      "universe": 10,
+      "sample": 10,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 10,
+      "resolved": 0,
+      "rate": null,
+      "wilson95": null,
+      "projected_valid": null,
+      "sample_logical_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "source_id": "4",
+      "universe": 1,
+      "sample": 1,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 1,
+      "resolved": 0,
+      "rate": null,
+      "wilson95": null,
+      "projected_valid": null,
+      "sample_logical_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "source_id": "5",
+      "universe": 3,
+      "sample": 3,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 3,
+      "resolved": 0,
+      "rate": null,
+      "wilson95": null,
+      "projected_valid": null,
+      "sample_logical_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "source_id": "6",
+      "universe": 1,
+      "sample": 1,
+      "PASS": 1,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "resolved": 1,
+      "rate": 1.0,
+      "wilson95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "projected_valid": 1.0,
+      "sample_logical_bounds": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "source_id": "7",
+      "universe": 2,
+      "sample": 2,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 2,
+      "resolved": 0,
+      "rate": null,
+      "wilson95": null,
+      "projected_valid": null,
+      "sample_logical_bounds": [
+        0.0,
+        1.0
+      ]
+    }
+  ]
+}

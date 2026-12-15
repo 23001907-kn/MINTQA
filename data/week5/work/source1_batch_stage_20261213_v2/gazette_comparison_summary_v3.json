@@ -1,0 +1,207 @@
+{
+  "documents": 34,
+  "gazette_clause_counts": {
+    "1654": 97,
+    "1655": 64,
+    "1656": 127,
+    "1657": 57,
+    "1658": 99,
+    "1659": 93,
+    "1660": 97,
+    "1661": 46,
+    "1662": 89,
+    "1663": 103,
+    "1664": 127,
+    "1665": 68,
+    "1666": 105,
+    "1667": 66,
+    "1668": 96,
+    "1669": 115,
+    "1670": 37,
+    "1671": 121,
+    "1672": 66,
+    "1673": 92,
+    "1674": 130,
+    "1675": 40,
+    "1676": 147,
+    "1677": 92,
+    "1678": 122,
+    "1679": 54,
+    "1680": 78,
+    "1681": 69,
+    "1682": 97,
+    "1683": 91,
+    "1684": 112,
+    "1685": 164,
+    "1686": 146,
+    "1687": 121
+  },
+  "old_count": 3194,
+  "status": {
+    "TEXT_MATCH_EXACT": 2922,
+    "TEXT_SIMILAR_REVIEW": 270,
+    "KNOWN_SOURCE_CONFLICT": 2,
+    "EXTRA_OFFICIAL_CLAUSE": 34
+  },
+  "by_resolution": {
+    "1654": {
+      "TEXT_MATCH_EXACT": 96,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1655": {
+      "TEXT_MATCH_EXACT": 60,
+      "TEXT_SIMILAR_REVIEW": 3,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1656": {
+      "TEXT_MATCH_EXACT": 123,
+      "TEXT_SIMILAR_REVIEW": 3,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1657": {
+      "TEXT_SIMILAR_REVIEW": 12,
+      "TEXT_MATCH_EXACT": 44,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1658": {
+      "TEXT_MATCH_EXACT": 97,
+      "TEXT_SIMILAR_REVIEW": 1,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1659": {
+      "TEXT_MATCH_EXACT": 91,
+      "TEXT_SIMILAR_REVIEW": 1,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1660": {
+      "TEXT_MATCH_EXACT": 96,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1661": {
+      "TEXT_MATCH_EXACT": 42,
+      "TEXT_SIMILAR_REVIEW": 3,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1662": {
+      "TEXT_MATCH_EXACT": 88,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1663": {
+      "TEXT_MATCH_EXACT": 102,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1664": {
+      "TEXT_MATCH_EXACT": 126,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1665": {
+      "TEXT_MATCH_EXACT": 58,
+      "TEXT_SIMILAR_REVIEW": 9,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1666": {
+      "TEXT_MATCH_EXACT": 104,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1667": {
+      "TEXT_MATCH_EXACT": 53,
+      "TEXT_SIMILAR_REVIEW": 12,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1668": {
+      "TEXT_MATCH_EXACT": 95,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1669": {
+      "TEXT_MATCH_EXACT": 50,
+      "TEXT_SIMILAR_REVIEW": 64,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1670": {
+      "TEXT_MATCH_EXACT": 11,
+      "TEXT_SIMILAR_REVIEW": 25,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1671": {
+      "TEXT_MATCH_EXACT": 120,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1672": {
+      "TEXT_MATCH_EXACT": 55,
+      "TEXT_SIMILAR_REVIEW": 10,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1673": {
+      "TEXT_MATCH_EXACT": 90,
+      "TEXT_SIMILAR_REVIEW": 1,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1674": {
+      "TEXT_MATCH_EXACT": 126,
+      "TEXT_SIMILAR_REVIEW": 3,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1675": {
+      "TEXT_MATCH_EXACT": 28,
+      "TEXT_SIMILAR_REVIEW": 11,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1676": {
+      "TEXT_MATCH_EXACT": 146,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1677": {
+      "TEXT_MATCH_EXACT": 91,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1678": {
+      "TEXT_MATCH_EXACT": 120,
+      "TEXT_SIMILAR_REVIEW": 1,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1679": {
+      "TEXT_MATCH_EXACT": 36,
+      "KNOWN_SOURCE_CONFLICT": 2,
+      "TEXT_SIMILAR_REVIEW": 15,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1680": {
+      "TEXT_MATCH_EXACT": 49,
+      "TEXT_SIMILAR_REVIEW": 28,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1681": {
+      "TEXT_MATCH_EXACT": 68,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1682": {
+      "TEXT_MATCH_EXACT": 96,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1683": {
+      "TEXT_MATCH_EXACT": 77,
+      "TEXT_SIMILAR_REVIEW": 13,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1684": {
+      "TEXT_MATCH_EXACT": 82,
+      "TEXT_SIMILAR_REVIEW": 29,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1685": {
+      "TEXT_MATCH_EXACT": 163,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1686": {
+      "TEXT_MATCH_EXACT": 142,
+      "TEXT_SIMILAR_REVIEW": 3,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    },
+    "1687": {
+      "TEXT_MATCH_EXACT": 97,
+      "TEXT_SIMILAR_REVIEW": 23,
+      "EXTRA_OFFICIAL_CLAUSE": 1
+    }
+  },
+  "limitations": "Automatic string comparison only; false positives and false negatives possible; summary and administrative adjustments included; no fact, identity, effective date, or legal-version decision."
+}

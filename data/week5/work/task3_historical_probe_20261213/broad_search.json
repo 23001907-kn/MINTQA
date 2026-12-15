@@ -1,0 +1,71 @@
+[
+  {
+    "q": "identifier:viwiki* AND year:2025",
+    "status": 200,
+    "body": {
+      "responseHeader": {
+        "status": 0,
+        "QTime": 172,
+        "params": {
+          "query": "identifier:viwiki* AND year:2025",
+          "qin": "identifier:viwiki* AND year:2025",
+          "fields": "identifier,title,date",
+          "wt": "json",
+          "rows": 50,
+          "start": 0
+        }
+      },
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "docs": []
+      }
+    }
+  },
+  {
+    "q": "title:(viwiki) AND year:2025",
+    "status": 200,
+    "body": {
+      "responseHeader": {
+        "status": 0,
+        "QTime": 67,
+        "params": {
+          "query": "title:viwiki AND year:2025",
+          "qin": "title:(viwiki) AND year:2025",
+          "fields": "identifier,title,date",
+          "wt": "json",
+          "rows": 50,
+          "start": 0
+        }
+      },
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "docs": []
+      }
+    }
+  },
+  {
+    "q": "identifier:viwiki* AND year:2024",
+    "status": 200,
+    "body": {
+      "responseHeader": {
+        "status": 0,
+        "QTime": 66,
+        "params": {
+          "query": "identifier:viwiki* AND year:2024",
+          "qin": "identifier:viwiki* AND year:2024",
+          "fields": "identifier,title,date",
+          "wt": "json",
+          "rows": 50,
+          "start": 0
+        }
+      },
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "docs": []
+      }
+    }
+  }
+]

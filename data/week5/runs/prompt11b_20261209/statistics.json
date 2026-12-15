@@ -1,0 +1,23 @@
+{
+  "sample_facts": 1000,
+  "unique_objects": 371,
+  "new_metadata_objects": 360,
+  "identity_verified_objects": 371,
+  "fact_both_names_available": 978,
+  "facts_missing_names": 22,
+  "facts_ambiguous_alias": 246,
+  "computed_2026": 0,
+  "positive_verified": 0,
+  "zero_verified": 0,
+  "na_2026": 1000,
+  "pages_scanned": 3000,
+  "sentences_scanned": 454851,
+  "elapsed_seconds": 134.06319509999594,
+  "pages_per_second": 22.37750635259991,
+  "estimated_seconds_extrapolating_1305528_pages": 58341.08499083583,
+  "complete": false,
+  "sample_sha256": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+  "dump_sha256_expected_from_11a": "5df7ad2f3d57c30f7990bebeb573d94722a181e87d7f373083bd85c8e7c82c9f",
+  "disk_free_bytes": 24582422528,
+  "memory_available_bytes": 898945024
+}

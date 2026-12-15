@@ -1,0 +1,84 @@
+[
+  {
+    "name": "wikimedia_202501",
+    "url": "https://dumps.wikimedia.org/viwiki/20250101/viwiki-20250101-pages-articles.xml.bz2",
+    "status": 404,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": null,
+      "Content-Range": null,
+      "Retry-After": null
+    }
+  },
+  {
+    "name": "wikimedia_202412",
+    "url": "https://dumps.wikimedia.org/viwiki/20241201/viwiki-20241201-pages-articles.xml.bz2",
+    "status": 404,
+    "headers": {
+      "Content-Type": "text/html; charset=utf-8",
+      "Content-Length": null,
+      "Content-Range": null,
+      "Retry-After": null
+    }
+  },
+  {
+    "name": "ia_january",
+    "url": "https://archive.org/advancedsearch.php?q=viwiki-20250101&output=json&rows=20",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Content-Length": null,
+      "Content-Range": null,
+      "Retry-After": null
+    },
+    "body": {
+      "responseHeader": {
+        "status": 0,
+        "QTime": 327,
+        "params": {
+          "query": "text:viwiki-20250101 OR text:viwiki-20250101 OR text__reviews:viwiki-20250101",
+          "qin": "viwiki-20250101",
+          "fields": "_default_",
+          "wt": "json",
+          "rows": 20,
+          "start": 0
+        }
+      },
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "docs": []
+      }
+    }
+  },
+  {
+    "name": "ia_december",
+    "url": "https://archive.org/advancedsearch.php?q=viwiki-20241201&output=json&rows=20",
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json",
+      "Content-Length": null,
+      "Content-Range": null,
+      "Retry-After": null
+    },
+    "body": {
+      "responseHeader": {
+        "status": 0,
+        "QTime": 274,
+        "params": {
+          "query": "text:viwiki-20241201 OR text:viwiki-20241201 OR text__reviews:viwiki-20241201",
+          "qin": "viwiki-20241201",
+          "fields": "_default_",
+          "wt": "json",
+          "rows": 20,
+          "start": 0
+        }
+      },
+      "response": {
+        "numFound": 0,
+        "start": 0,
+        "docs": []
+      }
+    }
+  }
+]

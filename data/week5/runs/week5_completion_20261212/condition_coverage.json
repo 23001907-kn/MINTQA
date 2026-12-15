@@ -1,0 +1,21 @@
+{
+  "before_unknown": {
+    "C1": 15,
+    "C2": 71,
+    "C3": 5,
+    "C4": 74,
+    "C5": 48
+  },
+  "after_unknown": {
+    "C2": 71,
+    "C4": 74,
+    "C5": 48,
+    "C1": 13,
+    "C3": 5
+  },
+  "sample": 77,
+  "verdicts": {
+    "UNVERIFIED": 76,
+    "PASS": 1
+  }
+}

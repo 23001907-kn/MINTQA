@@ -1,0 +1,27 @@
+{
+  "slots": 68,
+  "merged_slots": 46,
+  "unmerged_slots": 22,
+  "t2_verified": 0,
+  "t1_same_subject_verified": 0,
+  "both_verified": 0,
+  "changed_verified": 0,
+  "unchanged_verified": 0,
+  "updated_verified": 0,
+  "updated_provisional_existing_not_new": 2,
+  "evidence_pending": 68,
+  "temporary_officeholder_confirmed": 0,
+  "source5_possible_overlap_slots": 68,
+  "source5_dedup_checked": false,
+  "facts_exact_effective_date_provisional": 2,
+  "qid_conflict_roles_03b": 46,
+  "input_sha256": {
+    "data\\week5\\runs\\prompt03a_20261208\\province_inventory.jsonl": "5c11ddaf8ad49b067d39816d7e61fae0f2a58d85dd1f3f89b9dab47a21649366",
+    "data\\week5\\runs\\prompt03a_20261208\\updated_candidates.jsonl": "9a25d17fcb5864abf50f0857fbcbc6163b1d276cb03c8aa8966310819a8af38c",
+    "data\\week5\\runs\\prompt03b_20261208\\identity_final.jsonl": "51815adaa346de112198359b4b76145e3771be9a71894c81df44fb4b92e841f8",
+    "data\\week5\\runs\\prompt03c1_20261208\\administrative_centre_review.jsonl": "0fb866c559040e673eb8cac4419f135cac5825f2cb1377d70ac0bab781367df7",
+    "MINTQA-VI - tuần 5.pdf": "1d861f71c8a04947c01dbf428cd2b825fddbc6bc69b437ae2d6a9e230c1fd7f7",
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262"
+  },
+  "note": "Observations and known legal decisions do not prove endpoint; do not count existing candidates twice."
+}

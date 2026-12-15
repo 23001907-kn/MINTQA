@@ -19,4 +19,4 @@ def test_fact_date_and_resolution_date_remain_separate():
 
 def test_all_legacy_flags_have_a_nonfinal_reconciliation_status():
  rows=read('legacy_1622_reconciled_current.jsonl');assert len(rows)==1622
- assert collections.Counter(x['status'] for x in rows)=={'TEXT_MATCH_IN_CURRENT_CLAUSE_IDENTITY_PENDING':265,'QUALIFIER_DIFFERENCE_IDENTITY_PENDING':2,'NO_MATCH_IN_LINKED_CLAUSE_REVIEW':1354,'JOINED_FLAG_ALREADY_SPLIT_IDENTITY_PENDING':1}
+ assert collections.Counter(x['status'] for x in rows)=={'TEXT_MATCH_IN_CURRENT_CLAUSE_IDENTITY_PENDING':265,'LOCALITY_CORROBORATED_OFFICIAL':2,'NO_MATCH_IN_LINKED_CLAUSE_REVIEW':1354,'JOINED_FLAG_ALREADY_SPLIT_IDENTITY_PENDING':1}

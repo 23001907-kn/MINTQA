@@ -1,0 +1,156 @@
+[
+  {
+    "source": 1,
+    "N": 11651,
+    "n": 30,
+    "universe_sha256": "e616329197c49219ea8432af32c2b956c851ccca50b492fbd3ccd0e9835cf625",
+    "sample_sha256": "d935b7946c2db6c30ede4575d694306caed4c6312180ad3a4c754d6ff94c552f",
+    "algorithm_match": true,
+    "sample_duplicates": 0,
+    "candidate_ids": [
+      "1668-1-007-manual02a4-02",
+      "1669-1-007-manual02a4-02",
+      "S1-1654-023-origin-2",
+      "S1-1657-024-parent",
+      "S1-1657-052-origin-4",
+      "S1-1658-066-origin-1",
+      "S1-1662-045-origin-1",
+      "S1-1662-061-origin-1",
+      "S1-1662-082-parent",
+      "S1-1663-061-origin-1",
+      "S1-1663-093-origin-3",
+      "S1-1663-095-origin-2",
+      "S1-1671-028-origin-3",
+      "S1-1671-106-origin-3",
+      "S1-1673-008-origin-1",
+      "S1-1673-009-origin-3",
+      "S1-1673-028-origin-3",
+      "S1-1674-021-origin-4",
+      "S1-1676-139-origin-1",
+      "S1-1677-086-parent",
+      "S1-1678-033-parent",
+      "S1-1679-032-parent",
+      "S1-1681-017-origin-2",
+      "S1-1681-019-origin-1",
+      "S1-1681-054-origin-2",
+      "S1-1683-036-parent",
+      "S1-1683-051-origin-1",
+      "S1-1685-034-origin-2",
+      "S1-1685-130-parent",
+      "S1-1687-029-origin-3"
+    ]
+  },
+  {
+    "source": 2,
+    "N": 54,
+    "n": 30,
+    "universe_sha256": "4a77e278c2be3a743f0195f307bfdd94b71f9e4a390e256c415bdb387398fd29",
+    "sample_sha256": "f66583d395192428a8aa48c9af8a861bd5aeacaca1e8e395b07fcb842eafdf95",
+    "algorithm_match": true,
+    "sample_duplicates": 0,
+    "candidate_ids": [
+      "S2-01-part-1",
+      "S2-01-part-2",
+      "S2-03-part-1",
+      "S2-03-part-2",
+      "S2-03A-UPD-CAOBANG-CHUTICH",
+      "S2-04-part-2",
+      "S2-05-part-1",
+      "S2-05-part-2",
+      "S2-06-part-1",
+      "S2-07-part-2",
+      "S2-08-part-1",
+      "S2-08-part-2",
+      "S2-09-part-2",
+      "S2-10-part-1",
+      "S2-10-part-2",
+      "S2-11-part-1",
+      "S2-13-part-2",
+      "S2-14-part-2",
+      "S2-14-part-3",
+      "S2-15-part-1",
+      "S2-16-part-1",
+      "S2-16-part-3",
+      "S2-18-part-2",
+      "S2-19-part-1",
+      "S2-19-part-3",
+      "S2-20-part-2",
+      "S2-20-part-3",
+      "S2-21-part-1",
+      "S2-22-part-2",
+      "S2-23-part-2"
+    ]
+  },
+  {
+    "source": 3,
+    "N": 10,
+    "n": 10,
+    "universe_sha256": "b176fa5efb418dbb335c139781565d813d957787730826daffab506298589464",
+    "sample_sha256": "e56855340a6f705490cd1338d3f9821daacb4b87d87cc4752b611180aa86508d",
+    "algorithm_match": true,
+    "sample_duplicates": 0,
+    "candidate_ids": [
+      "S3-04A-NNMT-01",
+      "S3-04A-NNMT-02",
+      "S3-04B-01-01",
+      "S3-04B-01-02",
+      "S3-04B-02-01",
+      "S3-04B-02-02",
+      "S3-04B-04-01",
+      "S3-04B-04-02",
+      "S3-04B-05-01",
+      "S3-04B-05-02"
+    ]
+  },
+  {
+    "source": 4,
+    "N": 1,
+    "n": 1,
+    "universe_sha256": "bf69bace32cd90a46a427488708909374d6db67db776d00f2ef344cee9e0daab",
+    "sample_sha256": "cfa57d1ab08650a48790ae154d3585f80f4f9b5c849fe7d568b73c54262b589e",
+    "algorithm_match": true,
+    "sample_duplicates": 0,
+    "candidate_ids": [
+      "s4-05b-foreign-001"
+    ]
+  },
+  {
+    "source": 5,
+    "N": 3,
+    "n": 3,
+    "universe_sha256": "8451a588849551082fe8afa6f1cb41583b795bd57ec1b1b835853eaf3cc75e3b",
+    "sample_sha256": "a396ffa3e86c3f23b8348952ffc95e3b2eea41c23ec4e25eb0381f33268e395b",
+    "algorithm_match": true,
+    "sample_duplicates": 0,
+    "candidate_ids": [
+      "S2-03A-UPD-CAOBANG-CHUTICH",
+      "S2-03A-UPD-QUANGNINH-CHUTICH",
+      "S5-06A-UPD-QUANGNINH-BITHU"
+    ]
+  },
+  {
+    "source": 6,
+    "N": 1,
+    "n": 1,
+    "universe_sha256": "435a1fef719b59cc38bb58dd1b8742c47b7d5eeadf5f1a4a913da1a0c9a3dabd",
+    "sample_sha256": "435a1fef719b59cc38bb58dd1b8742c47b7d5eeadf5f1a4a913da1a0c9a3dabd",
+    "algorithm_match": true,
+    "sample_duplicates": 0,
+    "candidate_ids": [
+      "S6-B-VLEAGUE1-202425-CHAMPION"
+    ]
+  },
+  {
+    "source": 7,
+    "N": 2,
+    "n": 2,
+    "universe_sha256": "c415586dc9ec14889e8d55c95671f9ad76070232d1a9be5b19e86a68be955aa1",
+    "sample_sha256": "c415586dc9ec14889e8d55c95671f9ad76070232d1a9be5b19e86a68be955aa1",
+    "algorithm_match": true,
+    "sample_duplicates": 0,
+    "candidate_ids": [
+      "S7-09B-F1-JPN2025-DATE",
+      "S7-09B-F1-JPN2025-VENUE"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "lost_count": 46,
+  "lost_classification_candidates": {
+    "ambiguous_alias_candidate": 18,
+    "unresolved": 19,
+    "reference_or_markup_candidate": 2,
+    "lost_valid_or_sentence_boundary_unresolved": 7
+  },
+  "lost_evidence_found": 46,
+  "legacy_strict_different_fact_count": 69,
+  "among_ambiguous_246_different": 52,
+  "ambiguous_facts": 246,
+  "ambiguous_with_unique_alias": 239,
+  "no_unique_alias": 7,
+  "legacy_positive": 208,
+  "strict_positive": 179,
+  "alias_policy_pending": true,
+  "sample_size": 1000,
+  "official_fact_pop_computed": 0,
+  "official_zero_verified": 0,
+  "official_na": 1000,
+  "limitations": "Classification uses only stored first match and approximate line locator; candidate labels are not verified conclusions. No official values before complete scan and policy decision."
+}

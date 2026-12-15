@@ -1,0 +1,19 @@
+{
+  "source2": {
+    "resolution": "202/2025/QH15",
+    "passed": "2025-06-12",
+    "legal_effective": "2025-06-12",
+    "government_operations": "2025-07-01",
+    "url": "https://vanban.chinhphu.vn/?classid=1&docid=213930&orggroupid=1&pageid=27160",
+    "retained_date_scope": "legal effective date retained in effective_date_basis; 52 relation effective_date values cleared"
+  },
+  "source3": {
+    "resolution": "176/2025/QH15",
+    "passed": "2025-02-18",
+    "legal_effective": "2025-02-18",
+    "government_operations": "2025-03-01",
+    "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-176-2025-qh15-44163-54857?format=pdf",
+    "scope": "resolution specifies organizational structure and effective/operation dates; does not alone prove the effective date of each particular merger relation",
+    "fact_dates_assigned": 0
+  }
+}

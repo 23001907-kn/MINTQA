@@ -1,0 +1,39 @@
+{
+  "conditions_unknown": {
+    "C2": 70,
+    "C5": 42,
+    "C4": 42,
+    "C3": 4,
+    "C1": 10
+  },
+  "verdicts": {
+    "UNVERIFIED": 74,
+    "PASS": 3
+  },
+  "by_source": {
+    "1": {
+      "UNVERIFIED": 30
+    },
+    "2": {
+      "UNVERIFIED": 30
+    },
+    "3": {
+      "UNVERIFIED": 10
+    },
+    "4": {
+      "UNVERIFIED": 1
+    },
+    "5": {
+      "UNVERIFIED": 2,
+      "PASS": 1
+    },
+    "6": {
+      "PASS": 1
+    },
+    "7": {
+      "UNVERIFIED": 1,
+      "PASS": 1
+    }
+  },
+  "changes": 5
+}

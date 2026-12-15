@@ -1,0 +1,58 @@
+[
+  {
+    "qid": "Q20882297",
+    "pageid": 19793530,
+    "records": [
+      {
+        "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&pageids=19793530&rvdir=newer&rvlimit=1&rvprop=ids%7Ctimestamp%7Cuser",
+        "status": 200,
+        "retry_after": null,
+        "retrieved_utc": "2026-12-11T01:13:22.701485+00:00",
+        "response_text": "{\"continue\":{\"rvcontinue\":\"20230321115745|69801384\",\"continue\":\"||\"},\"query\":{\"pages\":[{\"pageid\":19793530,\"ns\":0,\"title\":\"Thầu Chín ở Xiêm\",\"revisions\":[{\"revid\":69801381,\"parentid\":0,\"user\":\"171.254.143.82\",\"anon\":true,\"timestamp\":\"2023-03-21T11:55:24Z\"}]}]}}"
+      },
+      {
+        "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&list=users&ususers=171.254.143.82&usprop=groups",
+        "status": 200,
+        "retry_after": null,
+        "retrieved_utc": "2026-12-11T01:13:24.703293+00:00",
+        "response_text": "{\"batchcomplete\":true,\"query\":{\"users\":[{\"name\":\"171.254.143.82\",\"invalid\":true}]}}"
+      },
+      {
+        "url": "https://meta.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&meta=globaluserinfo&guiuser=171.254.143.82&guiprop=groups",
+        "status": 200,
+        "retry_after": null,
+        "retrieved_utc": "2026-12-11T01:13:26.890962+00:00",
+        "response_text": "{\"error\":{\"code\":\"baduser\",\"info\":\"Invalid value \\\"171.254.143.82\\\" for user parameter \\\"guiuser\\\".\",\"docref\":\"See https://meta.wikimedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes.\"},\"servedby\":\"mw-api-ext.eqiad.migration-5cff9d677-77bcf\"}"
+      }
+    ],
+    "limitation": "Current group membership does not establish historical membership; username is not proof."
+  },
+  {
+    "qid": "Q7400087",
+    "pageid": 108981,
+    "records": [
+      {
+        "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&pageids=108981&rvdir=newer&rvlimit=1&rvprop=ids%7Ctimestamp%7Cuser",
+        "status": 200,
+        "retry_after": null,
+        "retrieved_utc": "2026-12-11T01:13:28.413752+00:00",
+        "response_text": "{\"continue\":{\"rvcontinue\":\"20070918143906|750967\",\"continue\":\"||\"},\"query\":{\"pages\":[{\"pageid\":108981,\"ns\":0,\"title\":\"Trường Đại học Công nghệ Sài Gòn\",\"revisions\":[{\"revid\":692469,\"parentid\":0,\"user\":\"Genghiskhan\",\"timestamp\":\"2007-08-15T04:32:17Z\"}]}]}}"
+      },
+      {
+        "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&list=users&ususers=Genghiskhan&usprop=groups",
+        "status": 200,
+        "retry_after": null,
+        "retrieved_utc": "2026-12-11T01:13:29.940563+00:00",
+        "response_text": "{\"batchcomplete\":true,\"query\":{\"users\":[{\"userid\":13500,\"name\":\"Genghiskhan\",\"groups\":[\"*\",\"user\",\"autoconfirmed\"]}]}}"
+      },
+      {
+        "url": "https://meta.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&meta=globaluserinfo&guiuser=Genghiskhan&guiprop=groups",
+        "status": 200,
+        "retry_after": null,
+        "retrieved_utc": "2026-12-11T01:13:31.454723+00:00",
+        "response_text": "{\"batchcomplete\":true,\"query\":{\"globaluserinfo\":{\"home\":\"viwiki\",\"id\":7461,\"registration\":\"2008-05-31T13:07:59Z\",\"name\":\"Genghiskhan\",\"groups\":[]}}}"
+      }
+    ],
+    "limitation": "Current group membership does not establish historical membership; username is not proof."
+  }
+]

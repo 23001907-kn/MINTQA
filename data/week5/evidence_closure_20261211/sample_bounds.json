@@ -1,0 +1,93 @@
+[
+  {
+    "source_id": "1",
+    "N": 11651,
+    "n": 30,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 30,
+    "sample_pass_fraction_bounds": [
+      0.0,
+      1.0
+    ],
+    "meaning": "Giới hạn logic chỉ trên mẫu; không phải khoảng tin cậy hoặc giới hạn tổng thể."
+  },
+  {
+    "source_id": "2",
+    "N": 54,
+    "n": 30,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 30,
+    "sample_pass_fraction_bounds": [
+      0.0,
+      1.0
+    ],
+    "meaning": "Giới hạn logic chỉ trên mẫu; không phải khoảng tin cậy hoặc giới hạn tổng thể."
+  },
+  {
+    "source_id": "3",
+    "N": 10,
+    "n": 10,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 10,
+    "sample_pass_fraction_bounds": [
+      0.0,
+      1.0
+    ],
+    "meaning": "Giới hạn logic chỉ trên mẫu; không phải khoảng tin cậy hoặc giới hạn tổng thể."
+  },
+  {
+    "source_id": "4",
+    "N": 1,
+    "n": 1,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 1,
+    "sample_pass_fraction_bounds": [
+      0.0,
+      1.0
+    ],
+    "meaning": "Giới hạn logic chỉ trên mẫu; không phải khoảng tin cậy hoặc giới hạn tổng thể."
+  },
+  {
+    "source_id": "5",
+    "N": 3,
+    "n": 3,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 3,
+    "sample_pass_fraction_bounds": [
+      0.0,
+      1.0
+    ],
+    "meaning": "Giới hạn logic chỉ trên mẫu; không phải khoảng tin cậy hoặc giới hạn tổng thể."
+  },
+  {
+    "source_id": "6",
+    "N": 1,
+    "n": 1,
+    "PASS": 1,
+    "FAIL": 0,
+    "UNVERIFIED": 0,
+    "sample_pass_fraction_bounds": [
+      1.0,
+      1.0
+    ],
+    "meaning": "Giới hạn logic chỉ trên mẫu; không phải khoảng tin cậy hoặc giới hạn tổng thể."
+  },
+  {
+    "source_id": "7",
+    "N": 2,
+    "n": 2,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 2,
+    "sample_pass_fraction_bounds": [
+      0.0,
+      1.0
+    ],
+    "meaning": "Giới hạn logic chỉ trên mẫu; không phải khoảng tin cậy hoặc giới hạn tổng thể."
+  }
+]

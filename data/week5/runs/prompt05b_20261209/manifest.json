@@ -1,0 +1,9 @@
+{
+  "inputs_sha256": {
+    "data\\week5\\runs\\prompt05a_20261209\\minister_inventory.jsonl": "b024819c345f1ee7ff0640adfe916164a8ffb144237fb9ca5aac8586d965597e",
+    "data\\week5\\runs\\prompt05a_20261209\\timeline.jsonl": "fed26e91b30ad2b8f671d8d93ada10a6840f208d9d3cc33410fd9b256983cd1a",
+    "data\\week5\\runs\\prompt05a_20261209\\manifest.json": "7488fc475b722422c67ad2ff17dab4a9dade5bac38734946ddb9997dc2c5b484",
+    "data\\week5\\runs\\prompt04d_20261209\\facts_corrected.jsonl": "e80231dbda208dacbdf535cc93ced3d24f245400b983cc98bdaf1e2684d16142"
+  },
+  "status": "PARTIAL"
+}

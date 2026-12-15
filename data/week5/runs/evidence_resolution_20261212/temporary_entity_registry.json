@@ -1,0 +1,54 @@
+[
+  {
+    "id": "VN-NEW-990001",
+    "name": "phường Long Tuyền mới 2025, Cần Thơ",
+    "basis": "1668/NQ-UBTVQH15 Điều 1 khoản 7",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1668.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990002",
+    "name": "phường Long Tuyền cũ, Cần Thơ",
+    "basis": "1668/NQ-UBTVQH15 Điều 1 khoản 7, phần còn lại sau khoản 4",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1668.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990003",
+    "name": "phường Lê Ích Mộc mới 2025, Hải Phòng",
+    "basis": "1669/NQ-UBTVQH15 Điều 1 khoản 7",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1669.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990004",
+    "name": "phường Lê Hồng Phong cũ, Hải Phòng",
+    "basis": "1669/NQ-UBTVQH15 Điều 1 khoản 7, phần còn lại sau khoản 2",
+    "local_pdf": "data/week5/runs/prompt02a_20261208/signed_resolutions/1669.pdf",
+    "page": 2,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990005",
+    "name": "tỉnh Quảng Ninh cùng thực thể trước và sau 2025",
+    "basis": "202/2025/QH15 Điều 1 khoản 24: không thực hiện sắp xếp",
+    "local_pdf": "data\\week5\\runs\\week5_completion_20261212\\qd_202_2025.pdf",
+    "page": 4,
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990006",
+    "name": "Phạm Đức Ấn, Chủ tịch UBND tỉnh Quảng Ninh theo QĐ 1608/QĐ-TTg",
+    "basis": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/1608-ttg.signed.pdf",
+    "is_wikidata_qid": false
+  },
+  {
+    "id": "VN-NEW-990007",
+    "name": "Bùi Văn Khắng, Chủ tịch UBND tỉnh Quảng Ninh theo QĐ 2129/QĐ-TTg",
+    "basis": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/2129-ttg.signed.pdf",
+    "is_wikidata_qid": false
+  }
+]

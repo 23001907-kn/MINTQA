@@ -1,0 +1,66 @@
+[
+  {
+    "question": "Corpus gần T1",
+    "affected": "fact_pop T1, F/R, Spearman",
+    "evidence": "Chưa có corpus đầy đủ đã kiểm checksum",
+    "options": "Dùng snapshot cũ nhất tải được và ghi ngày; hoặc dựng từ lịch sử đủ segment",
+    "proposal": "Ưu tiên snapshot cũ nhất hợp lệ theo PDF",
+    "impact": "Mọi giá trị T1 và F/R vẫn NA."
+  },
+  {
+    "question": "Statement vắng với thực thể thiếu QID",
+    "affected": "C2 New",
+    "evidence": "VN-NEW không chứng minh absence",
+    "options": "Tra lịch sử các item tương đương; hoặc xây quy trình thẩm định absence được duyệt",
+    "proposal": "Tìm item tương đương và lưu bằng chứng trước khi kết luận",
+    "impact": "Chưa kết luận nhiều mẫu New."
+  },
+  {
+    "question": "F/R khi median dương",
+    "affected": "F/R",
+    "evidence": "Chưa thấy quy tắc cho đúng bằng median",
+    "options": "Gán bằng median vào F; hoặc vào R",
+    "proposal": "Xin quyết định quy tắc gốc",
+    "impact": "Không tự gán nhãn."
+  },
+  {
+    "question": "Hợp nhất nhiều bộ",
+    "affected": "Updated tổ chức",
+    "evidence": "Updated chỉ một giá trị tại mỗi mốc",
+    "options": "Chọn quan hệ một giá trị có căn cứ; hoặc xem như các fact New đa trị",
+    "proposal": "Xác minh ngữ nghĩa quan hệ trước khi phân loại",
+    "impact": "Thiếu fact Updated tổ chức."
+  },
+  {
+    "question": "Ngày pháp lý và hoạt động",
+    "affected": "Nguồn 1–3",
+    "evidence": "Văn bản có hiệu lực và đơn vị hoạt động ở hai mốc",
+    "options": "Ghi ngày hiệu lực văn bản làm effective_date và ngày hoạt động riêng; hoặc dùng ngày sự kiện ở trường khác",
+    "proposal": "Theo PDF: effective_date là ngày văn bản có hiệu lực, lưu hoạt động riêng",
+    "impact": "Cần phân biệt khi diễn giải sự kiện."
+  },
+  {
+    "question": "Câu nhiều đáp án",
+    "affected": "C5",
+    "evidence": "Một chủ thể có thể có nhiều đơn vị tiền thân",
+    "options": "Thêm ngữ cảnh hợp lệ; hoặc loại câu không đơn đáp án",
+    "proposal": "Chỉ chấp nhận khi ngữ cảnh dẫn đến một đáp án",
+    "impact": "Giảm số câu có thể dùng."
+  },
+  {
+    "question": "Thiếu Updated VI-UPD",
+    "affected": "VI-UPD",
+    "evidence": "Chưa đủ fact Updated đã kiểm chứng",
+    "options": "Mở thêm nguồn chính thức; hoặc xin điều chỉnh lịch",
+    "proposal": "Mở nguồn và kiểm chứng, không cắt tập",
+    "impact": "Chưa đo đạt ngưỡng 150 fact."
+  },
+  {
+    "question": "Bot unknown",
+    "affected": "bot_stub và Spearman",
+    "evidence": "Thiếu lịch sử người tạo/quyền hoặc text T1",
+    "options": "Tiếp tục tra cứu; hoặc báo bounds/phân tích độ nhạy",
+    "proposal": "Giữ unknown, không coi false",
+    "impact": "Không kết luận ảnh hưởng bot bằng 0."
+  }
+]

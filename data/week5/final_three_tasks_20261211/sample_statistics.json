@@ -1,0 +1,124 @@
+[
+  {
+    "source_id": "1",
+    "universe_N": 11651,
+    "sample_size": 30,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 30,
+    "decided": 0,
+    "pass_fraction": null,
+    "wilson95": null,
+    "projected_valid_facts": null,
+    "descriptive_bounds": [
+      0.0,
+      1.0
+    ],
+    "reason": "unresolved random-sample items prevent representative Wilson or projected yield"
+  },
+  {
+    "source_id": "2",
+    "universe_N": 54,
+    "sample_size": 30,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 30,
+    "decided": 0,
+    "pass_fraction": null,
+    "wilson95": null,
+    "projected_valid_facts": null,
+    "descriptive_bounds": [
+      0.0,
+      1.0
+    ],
+    "reason": "unresolved random-sample items prevent representative Wilson or projected yield"
+  },
+  {
+    "source_id": "3",
+    "universe_N": 10,
+    "sample_size": 10,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 10,
+    "decided": 0,
+    "pass_fraction": null,
+    "wilson95": null,
+    "projected_valid_facts": null,
+    "descriptive_bounds": [
+      0.0,
+      1.0
+    ],
+    "reason": "unresolved random-sample items prevent representative Wilson or projected yield"
+  },
+  {
+    "source_id": "4",
+    "universe_N": 1,
+    "sample_size": 1,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 1,
+    "decided": 0,
+    "pass_fraction": null,
+    "wilson95": null,
+    "projected_valid_facts": null,
+    "descriptive_bounds": [
+      0.0,
+      1.0
+    ],
+    "reason": "unresolved random-sample items prevent representative Wilson or projected yield"
+  },
+  {
+    "source_id": "5",
+    "universe_N": 3,
+    "sample_size": 3,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 3,
+    "decided": 0,
+    "pass_fraction": null,
+    "wilson95": null,
+    "projected_valid_facts": null,
+    "descriptive_bounds": [
+      0.0,
+      1.0
+    ],
+    "reason": "unresolved random-sample items prevent representative Wilson or projected yield"
+  },
+  {
+    "source_id": "6",
+    "universe_N": 1,
+    "sample_size": 1,
+    "PASS": 1,
+    "FAIL": 0,
+    "UNVERIFIED": 0,
+    "decided": 1,
+    "pass_fraction": 1.0,
+    "wilson95": [
+      0.20654931437723745,
+      1.0
+    ],
+    "projected_valid_facts": 1.0,
+    "descriptive_bounds": [
+      1.0,
+      1.0
+    ],
+    "reason": null
+  },
+  {
+    "source_id": "7",
+    "universe_N": 2,
+    "sample_size": 2,
+    "PASS": 0,
+    "FAIL": 0,
+    "UNVERIFIED": 2,
+    "decided": 0,
+    "pass_fraction": null,
+    "wilson95": null,
+    "projected_valid_facts": null,
+    "descriptive_bounds": [
+      0.0,
+      1.0
+    ],
+    "reason": "unresolved random-sample items prevent representative Wilson or projected yield"
+  }
+]

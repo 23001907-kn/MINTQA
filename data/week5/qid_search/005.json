@@ -1,0 +1,11 @@
+{
+  "query": "tỉnh An Giang",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q36592",
+      "label": "An Giang",
+      "description": "province of Vietnam"
+    }
+  ]
+}

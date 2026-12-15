@@ -1,0 +1,62 @@
+[
+  {
+    "fact_id": "S6-B-VLEAGUE1-202425-CHAMPION",
+    "old_effective_date": null,
+    "new_effective_date": "2025-06-15",
+    "old_verdict": "UNVERIFIED",
+    "new_verdict": "PASS",
+    "evidence": {
+      "C1": {
+        "status": "PASS",
+        "evidence": {
+          "url": "https://vpf.vn/tin-tuc/tin-vleague/vong-25-lpbank-v-league-1-2024-25-thep-xanh-nam-dinh-bao-ve-thanh-cong-chuc-vo-dich/",
+          "raw_file": "vpf_evidence_0.html",
+          "reason": "VPF identifies Nam Dinh as champion of 2024/25 V.League 1."
+        }
+      },
+      "C2": {
+        "status": "PASS",
+        "evidence": {
+          "qid": "Q125704528",
+          "object_qid": "Q341892",
+          "property": "P1346",
+          "revision_id": 2273583037,
+          "revision_timestamp": "2024-11-12T09:19:51Z",
+          "historical_status": "property_absent_in_complete_item_revision",
+          "revision_url": "https://www.wikidata.org/w/index.php?oldid=2273583037",
+          "response_file": "data/week5/recovery_20261211/wikidata_t1_responses.json",
+          "effective_date": "2025-06-15",
+          "date_kind": "championship secured in round 25, not award ceremony",
+          "vpf_result_url": "https://vpf.vn/match/quang-nam-vs-thep-xanh-nam-dinh-2/",
+          "vpf_champion_url": "https://vpf.vn/tin-tuc/tin-vleague/vong-25-lpbank-v-league-1-2024-25-thep-xanh-nam-dinh-bao-ve-thanh-cong-chuc-vo-dich/"
+        }
+      },
+      "C3": {
+        "status": "N/A",
+        "evidence": {
+          "reason": "New fact, Updated condition is not applicable."
+        }
+      },
+      "C4": {
+        "status": "PASS",
+        "evidence": {
+          "subject_qid": "Q125704528",
+          "subject_url": "https://www.wikidata.org/wiki/Q125704528",
+          "object_qid": "Q341892",
+          "object_url": "https://www.wikidata.org/wiki/Q341892",
+          "relation_property": "P1346",
+          "reason": "Season and football club identities checked against Wikidata and VPF."
+        }
+      },
+      "C5": {
+        "status": "PASS",
+        "evidence": {
+          "question": "Đội nào vô địch V.League 1 mùa giải 2024–25?",
+          "answer": "Câu lạc bộ bóng đá Thép Xanh Nam Định",
+          "url": "https://vpf.vn/tin-tuc/tin-vleague/vong-25-lpbank-v-league-1-2024-25-thep-xanh-nam-dinh-bao-ve-thanh-cong-chuc-vo-dich/",
+          "reason": "Question specifies competition and season; VPF identifies one champion."
+        }
+      }
+    }
+  }
+]

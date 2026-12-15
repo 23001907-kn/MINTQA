@@ -1,0 +1,131 @@
+{
+  "created_utc": "2026-12-10T17:47:54.674491+00:00",
+  "subjects": 642,
+  "pageids_resolved": 642,
+  "page_records": 0,
+  "creator_users": 0,
+  "local_users_checked": 0,
+  "global_users_checked": 0,
+  "t1_content_fetched": 0,
+  "local_current_bot": 0,
+  "errors": [
+    {
+      "tag": "creation_000",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:51.344459+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=198437%7C108794%7C41080%7C232770%7C184136%7C136255%7C234964%7C234970%7C42519%7C85594%7C100472%7C91907%7C19534999%7C19509865%7C574291%7C41832%7C19534189%7C33986%7C15644101%7C44074%7C413828%7C1645290%7C285496%7C299634%7C186086%7C334456%7C1243242%7C1265761%7C51793%7C17854%7C647722%7C62280%7C67629%7C87655%7C57274&rvlimit=1&rvdir=newer&rvprop=ids%7Ctimestamp%7Cuser&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "t1_000",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:51.660807+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=198437%7C108794%7C41080%7C232770%7C184136%7C136255%7C234964%7C234970%7C42519%7C85594%7C100472%7C91907%7C19534999%7C19509865%7C574291%7C41832%7C19534189%7C33986%7C15644101%7C44074%7C413828%7C1645290%7C285496%7C299634%7C186086%7C334456%7C1243242%7C1265761%7C51793%7C17854%7C647722%7C62280%7C67629%7C87655%7C57274&rvlimit=1&rvstart=2024-12-31T16%3A59%3A59Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "creation_001",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:51.981716+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=657896%7C131452%7C36564%7C1464885%7C1463320%7C1462975%7C375098%7C122648%7C59242%7C503021%7C213220%7C1463530%7C1463391%7C67253%7C291194%7C59548%7C495324%7C1464936%7C1465091%7C96865%7C573576%7C56232%7C647419%7C470262%7C562820%7C234866%7C832250%7C643797%7C143101%7C1309892%7C364838%7C1377967%7C1464776%7C1463065%7C194877&rvlimit=1&rvdir=newer&rvprop=ids%7Ctimestamp%7Cuser&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "t1_001",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:52.324351+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=657896%7C131452%7C36564%7C1464885%7C1463320%7C1462975%7C375098%7C122648%7C59242%7C503021%7C213220%7C1463530%7C1463391%7C67253%7C291194%7C59548%7C495324%7C1464936%7C1465091%7C96865%7C573576%7C56232%7C647419%7C470262%7C562820%7C234866%7C832250%7C643797%7C143101%7C1309892%7C364838%7C1377967%7C1464776%7C1463065%7C194877&rvlimit=1&rvstart=2024-12-31T16%3A59%3A59Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "creation_002",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:52.659963+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=1463100%7C288895%7C336139%7C69015%7C478373%7C1462882%7C163292%7C1463275%7C1463242%7C1463356%7C592361%7C3227539%7C1465085%7C1465067%7C1463548%7C1462852%7C349047%7C803323%7C1463175%7C1746531%7C113537%7C91715%7C1250904%7C249196%7C499422%7C40779%7C91923%7C94333%7C1464984%7C112379%7C319060%7C142815%7C1463304%7C521999%7C1463092&rvlimit=1&rvdir=newer&rvprop=ids%7Ctimestamp%7Cuser&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "t1_002",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:52.976000+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=1463100%7C288895%7C336139%7C69015%7C478373%7C1462882%7C163292%7C1463275%7C1463242%7C1463356%7C592361%7C3227539%7C1465085%7C1465067%7C1463548%7C1462852%7C349047%7C803323%7C1463175%7C1746531%7C113537%7C91715%7C1250904%7C249196%7C499422%7C40779%7C91923%7C94333%7C1464984%7C112379%7C319060%7C142815%7C1463304%7C521999%7C1463092&rvlimit=1&rvstart=2024-12-31T16%3A59%3A59Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "creation_003",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:53.294339+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=1464952%7C281685%7C786084%7C182735%7C1464973%7C1463246%7C808137%7C1464989%7C47706%7C1463235%7C1463258%7C1462903%7C377215%7C1464870%7C1463474%7C1464820%7C63989%7C831660%7C1112949%7C19744300%7C1107547%7C143479%7C436178%7C3387600%7C98715%7C260054%7C264466%7C1377834%7C31397%7C213419%7C71972%7C93063%7C509736%7C369248%7C649324&rvlimit=1&rvdir=newer&rvprop=ids%7Ctimestamp%7Cuser&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "t1_003",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:53.619374+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=1464952%7C281685%7C786084%7C182735%7C1464973%7C1463246%7C808137%7C1464989%7C47706%7C1463235%7C1463258%7C1462903%7C377215%7C1464870%7C1463474%7C1464820%7C63989%7C831660%7C1112949%7C19744300%7C1107547%7C143479%7C436178%7C3387600%7C98715%7C260054%7C264466%7C1377834%7C31397%7C213419%7C71972%7C93063%7C509736%7C369248%7C649324&rvlimit=1&rvstart=2024-12-31T16%3A59%3A59Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "creation_004",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:53.938742+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=93062%7C87410%7C1746373%7C864057%7C109482%7C99882%7C253972%7C434896%7C258280%7C815493%7C369453%7C270358%7C260067%7C579624%7C251861%7C260922%7C257716%7C451410%7C19521727%7C1253993%7C6696%7C646309%7C82828%7C782036%7C502898%7C19688292%7C19525373%7C19526680%7C15307253%7C19533995%7C19546725%7C19661745%7C213110%7C8508%7C19717637&rvlimit=1&rvdir=newer&rvprop=ids%7Ctimestamp%7Cuser&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "t1_004",
+      "status": 200,
+      "time_utc": "2026-12-10T17:47:54.262392+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=93062%7C87410%7C1746373%7C864057%7C109482%7C99882%7C253972%7C434896%7C258280%7C815493%7C369453%7C270358%7C260067%7C579624%7C251861%7C260922%7C257716%7C451410%7C19521727%7C1253993%7C6696%7C646309%7C82828%7C782036%7C502898%7C19688292%7C19525373%7C19526680%7C15307253%7C19533995%7C19546725%7C19661745%7C213110%7C8508%7C19717637&rvlimit=1&rvstart=2024-12-31T16%3A59%3A59Z&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&format=json&formatversion=2",
+      "error": {
+        "code": "invalidparammix",
+        "info": "\"titles\", \"pageids\" or a generator was used to supply multiple pages, but the \"rvlimit\", \"rvstartid\", \"rvendid\", \"rvdir=newer\", \"rvuser\", \"rvexcludeuser\", \"rvstart\", and \"rvend\" parameters may only be used on a single page.",
+        "docref": "See https://vi.wikipedia.org/w/api.php for API usage. Subscribe to the mediawiki-api-announce mailing list at &lt;https://lists.wikimedia.org/postorius/lists/mediawiki-api-announce.lists.wikimedia.org/&gt; for notice of API deprecations and breaking changes."
+      }
+    },
+    {
+      "tag": "creation_005",
+      "status": 429,
+      "time_utc": "2026-12-10T17:47:54.553621+00:00",
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&pageids=19697695%7C19740464%7C42319%7C19713426%7C1737190%7C19761401%7C19765299%7C41141%7C101442%7C446795%7C219153%7C19773433%7C90244%7C19774692%7C19787744%7C19713387%7C19790534%7C19791446%7C12458%7C370494%7C19792560%7C19792638%7C19793680%7C19796375%7C19796954%7C19798711%7C19684306%7C19805767%7C93651%7C19809262%7C19810417%7C19640438%7C3158727%7C3171991%7C282907&rvlimit=1&rvdir=newer&rvprop=ids%7Ctimestamp%7Cuser&format=json&formatversion=2",
+      "retry_after": "7"
+    }
+  ],
+  "interpretation": "No historical bot-group membership verification or exact plain-text length; no confirmed labels assigned."
+}

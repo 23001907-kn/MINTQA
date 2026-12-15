@@ -1,0 +1,6 @@
+{
+  "query": "tỉnh Tuyên Quang",
+  "status": "error",
+  "suggestions": [],
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Tuy%C3%AAn+Quang&language=vi&format=json&limit=10"
+}

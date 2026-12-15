@@ -1,0 +1,18 @@
+{
+  "status": "PARTIAL",
+  "n_original": 11660,
+  "duplicate_pairs": 9,
+  "n_new": 11651,
+  "universe_1_v2_sha256": "e616329197c49219ea8432af32c2b956c851ccca50b492fbd3ccd0e9835cf625",
+  "seed": 20261204,
+  "input_sha256": {
+    "data\\week5\\runs\\prompt07a_20261209\\universe_1.jsonl": "55c779b060ed36f4959dbcd1b1188b923fcdb0dc739a4ed462b96c8b6845fa01",
+    "data\\week5\\runs\\prompt07a_20261209\\manifest.json": "637f5c2dc5b8b06bfdae299eba94f07a3b52e813b2f0436d2a8422f94d48f942",
+    "data\\week5\\runs\\prompt07a_20261209\\sample_1.jsonl": "d00fa0134c07cdf6fa8adab8bff11ba72212cace29bfbbc240a9934cfaf1c466",
+    "data\\week5\\runs\\prompt07a_20261209\\sample_2.jsonl": "f66583d395192428a8aa48c9af8a861bd5aeacaca1e8e395b07fcb842eafdf95",
+    "data\\week5\\runs\\prompt07a_20261209\\sample_3.jsonl": "e56855340a6f705490cd1338d3f9821daacb4b87d87cc4752b611180aa86508d",
+    "data\\week5\\runs\\prompt07a_20261209\\sample_4.jsonl": "cfa57d1ab08650a48790ae154d3585f80f4f9b5c849fe7d568b73c54262b589e",
+    "data\\week5\\runs\\prompt07a_20261209\\sample_5.jsonl": "a396ffa3e86c3f23b8348952ffc95e3b2eea41c23ec4e25eb0381f33268e395b"
+  },
+  "limitations": "Other unresolved possible duplicate pairs not exhaustively reviewed."
+}

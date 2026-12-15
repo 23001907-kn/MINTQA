@@ -1,0 +1,181 @@
+[
+  {
+    "subject": {
+      "qid": "Q10829025",
+      "title": "Trường Đại học Công nghiệp Quảng Ninh",
+      "wd_t1_revision": 2002256801
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+C%C3%B4ng+nghi%E1%BB%87p+Qu%E1%BA%A3ng+Ninh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829025.json",
+    "result": "UNKNOWN",
+    "pageid": 264466,
+    "revision_id": 71840564,
+    "timestamp": "2024-10-05T12:24:57Z",
+    "conservative_characters": 2467
+  },
+  {
+    "subject": {
+      "qid": "Q10829032",
+      "title": "Trường Đại học Công nghệ Đồng Nai",
+      "wd_t1_revision": 1431270630
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+C%C3%B4ng+ngh%E1%BB%87+%C4%90%E1%BB%93ng+Nai&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829032.json",
+    "result": "UNKNOWN",
+    "pageid": 1377834,
+    "revision_id": 72052017,
+    "timestamp": "2024-12-27T16:18:16Z",
+    "conservative_characters": 1180
+  },
+  {
+    "subject": {
+      "qid": "Q10829035",
+      "title": "Trường Đại học Quản lý và Công nghệ Hải Phòng",
+      "wd_t1_revision": 2249468929
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Qu%E1%BA%A3n+l%C3%BD+v%C3%A0+C%C3%B4ng+ngh%E1%BB%87+H%E1%BA%A3i+Ph%C3%B2ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829035.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 31397,
+    "revision_id": 71514455,
+    "timestamp": "2024-07-10T11:05:07Z",
+    "conservative_characters": 3719
+  },
+  {
+    "subject": {
+      "qid": "Q10829041",
+      "title": "Trường Đại học Giao thông Vận tải",
+      "wd_t1_revision": 2271730229
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Giao+th%C3%B4ng+V%E1%BA%ADn+t%E1%BA%A3i&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829041.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 213419,
+    "revision_id": 71972133,
+    "timestamp": "2024-11-28T15:01:38Z",
+    "conservative_characters": 6913
+  },
+  {
+    "subject": {
+      "qid": "Q10829049",
+      "title": "Trường Đại học Hà Nội",
+      "wd_t1_revision": 2271730513
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+H%C3%A0+N%E1%BB%99i&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829049.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 71972,
+    "revision_id": 71573846,
+    "timestamp": "2024-08-02T02:29:47Z",
+    "conservative_characters": 18657
+  },
+  {
+    "subject": {
+      "qid": "Q10829051",
+      "title": "Trường Đại học Hà Tĩnh",
+      "wd_t1_revision": 2078268292
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+H%C3%A0+T%C4%A9nh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829051.json",
+    "result": "UNKNOWN",
+    "pageid": 93063,
+    "revision_id": 69814252,
+    "timestamp": "2023-03-25T12:46:54Z",
+    "conservative_characters": 2489
+  },
+  {
+    "subject": {
+      "qid": "Q10829057",
+      "title": "Trường Đại học Khoa học, Đại học Thái Nguyên",
+      "wd_t1_revision": 1857934553
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Khoa+h%E1%BB%8Dc%2C+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Th%C3%A1i+Nguy%C3%AAn&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829057.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 509736,
+    "revision_id": 72054528,
+    "timestamp": "2024-12-29T01:25:21Z",
+    "conservative_characters": 4073
+  },
+  {
+    "subject": {
+      "qid": "Q10829064",
+      "title": "Trường Đại học Khoa học Xã hội và Nhân văn, Đại học Quốc gia Hà Nội",
+      "wd_t1_revision": 2141321564
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Khoa+h%E1%BB%8Dc+X%C3%A3+h%E1%BB%99i+v%C3%A0+Nh%C3%A2n+v%C4%83n%2C+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Qu%E1%BB%91c+gia+H%C3%A0+N%E1%BB%99i&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829064.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 369248,
+    "revision_id": 71412567,
+    "timestamp": "2024-05-30T12:42:11Z",
+    "conservative_characters": 16455
+  },
+  {
+    "subject": {
+      "qid": "Q10829086",
+      "title": "Trường Đại học Lao động - Xã hội cơ sở 2, Thành phố Hồ Chí Minh",
+      "wd_t1_revision": 2041532428
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Lao+%C4%91%E1%BB%99ng+-+X%C3%A3+h%E1%BB%99i+c%C6%A1+s%E1%BB%9F+2%2C+Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829086.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 649324,
+    "revision_id": 70842351,
+    "timestamp": "2023-10-30T21:02:31Z",
+    "conservative_characters": 3955
+  },
+  {
+    "subject": {
+      "qid": "Q10829092",
+      "title": "Trường Đại học Lạc Hồng",
+      "wd_t1_revision": 2271730345
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+L%E1%BA%A1c+H%E1%BB%93ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829092.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 93062,
+    "revision_id": 71602000,
+    "timestamp": "2024-08-13T00:38:59Z",
+    "conservative_characters": 19744
+  },
+  {
+    "subject": {
+      "qid": "Q10829093",
+      "title": "Trường Đại học Mỏ – Địa chất",
+      "wd_t1_revision": 2268601602
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+M%E1%BB%8F+%E2%80%93+%C4%90%E1%BB%8Ba+ch%E1%BA%A5t&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829093.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 87410,
+    "revision_id": 71776665,
+    "timestamp": "2024-09-19T07:20:34Z",
+    "conservative_characters": 22126
+  },
+  {
+    "subject": {
+      "qid": "Q10829104",
+      "title": "Trường Đại học Nguyễn Tất Thành",
+      "wd_t1_revision": 2253609990
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Nguy%E1%BB%85n+T%E1%BA%A5t+Th%C3%A0nh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829104.json",
+    "result": "UNKNOWN",
+    "pageid": 1746373,
+    "revision_id": 71844975,
+    "timestamp": "2024-10-07T04:59:34Z",
+    "conservative_characters": 1715
+  },
+  {
+    "subject": {
+      "qid": "Q10829106",
+      "title": "Trường Đại học Nông Lâm, Đại học Thái Nguyên",
+      "wd_t1_revision": 2242653543
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Tr%C6%B0%E1%BB%9Dng+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+N%C3%B4ng+L%C3%A2m%2C+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Th%C3%A1i+Nguy%C3%AAn&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\task3_bot_closure_20261214\\Q10829106.json",
+    "result": "UNKNOWN",
+    "reason": "AssertionError()"
+  }
+]

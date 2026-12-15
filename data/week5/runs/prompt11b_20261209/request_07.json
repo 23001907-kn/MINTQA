@@ -1,0 +1,6 @@
+{
+  "time_utc": "2026-12-09T16:49:40.514866+00:00",
+  "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q934092%7CQ948657%7CQ956%7CQ962%7CQ96949810%7CQ96951201%7CQ96953492%7CQ97660328%7CQ98556458%7CQ99214421&props=labels%7Caliases%7Csitelinks%7Cclaims&languages=vi&format=json&formatversion=2",
+  "http_status": 200,
+  "retry_after": null
+}

@@ -1,0 +1,8 @@
+{
+  "status": "PARTIAL",
+  "inputs_sha256": {
+    "data\\week5\\runs\\prompt06a_20261209\\inventory.jsonl": "4a8768eb73328e11a5d9f8eccebc8217bed1f00f6e45dca45626f0f418a01e7c",
+    "data\\week5\\runs\\prompt06a_20261209\\fact_review.jsonl": "12e1b7511cf68673c0801351c77b206e109b7170c34cdad4cc07f8b54ae0728f",
+    "data\\week5\\runs\\prompt06a_20261209\\manifest.json": "4747ff27c07be3715fc99365f802c06ad5d65b1a575c005f077afe756a92c8de"
+  }
+}

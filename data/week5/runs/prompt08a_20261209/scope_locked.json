@@ -1,0 +1,28 @@
+{
+  "locked_at_utc": "2026-12-09 15:16:10 UTC",
+  "shared_budget": "T\u1ed5ng th\u1eddi gian th\u1ef1c t\u1ebf qu\u00e9t ngu\u1ed3n 6 v\u00e0 7 t\u1ed1i \u0111a hai ng\u00e0y l\u00e0m vi\u1ec7c; ch\u01b0a quy \u0111\u1ed5i gi\u1edd/ng\u00e0y khi thi\u1ebfu quy \u01b0\u1edbc.",
+  "scope": {
+    "A": {
+      "input": "https://cucdienanh.gov.vn/phat-hanh---pho-bien-phim_cn19.html",
+      "rule": "Ch\u1ec9 trang danh m\u1ee5c \u0111\u1ea7u ti\u00ean t\u1ea1i th\u1eddi \u0111i\u1ec3m truy c\u1eadp; duy\u1ec7t t\u1ed1i \u0111a 10 m\u1ee5c theo th\u1ee9 t\u1ef1 hi\u1ec3n th\u1ecb, ch\u1ec9 x\u00e9t ph\u00e1t h\u00e0nh c\u00f4ng khai 2025, lo\u1ea1i gi\u1ea5y ph\u00e9p kh\u00f4ng ch\u1ee9ng minh ng\u00e0y ra r\u1ea1p.",
+      "limit": 10
+    },
+    "B": {
+      "input": "https://vpf.vn/tin-tuc/tin-vleague/vong-25-lpbank-v-league-1-2024-25-thep-xanh-nam-dinh-bao-ve-thanh-cong-chuc-vo-dich/",
+      "rule": "M\u1ed9t m\u00f9a LPBank V.League 1 2024/25; \u0111\u1ecdc b\u00e0i n\u00eau trong \u0111\u1ec1 v\u00e0 ngu\u1ed3n ch\u00ednh th\u1ee9c k\u00e8m theo.",
+      "limit": 1
+    },
+    "C": {
+      "input": "https://vpf.vn/tin-tuc/tin-vleague/thong-bao-so-09-giai-vdqg-lpbank-2025-26/",
+      "rule": "Hai th\u00f4ng b\u00e1o s\u1ed1 09 m\u00f9a 2025/26 v\u00e0 s\u1ed1 13 m\u00f9a 2024/25 nh\u01b0 \u0111\u1ec1; t\u1ed1i \u0111a 5 CLB \u0111\u1ea7u ti\u00ean c\u00f3 \u0111\u1ec1 c\u1eadp HLV trong th\u00f4ng b\u00e1o 09 theo th\u1ee9 t\u1ef1 xu\u1ea5t hi\u1ec7n; \u0111\u1ed1i chi\u1ebfu m\u1ed1c v\u00e0 th\u00f4ng b\u00e1o b\u1ed5 sung.",
+      "limit": 5
+    },
+    "D": {
+      "input": "https://www.hsx.vn/",
+      "rule": "M\u1ed9t doanh nghi\u1ec7p ni\u00eam y\u1ebft HOSE m\u00e3 VNM; duy\u1ec7t c\u00f4ng b\u1ed1 c\u1ee7a doanh nghi\u1ec7p v\u00e0 s\u1edf li\u00ean quan CEO trong 2025; kh\u00f4ng suy t\u1eeb Ch\u1ee7 t\u1ecbch H\u0110QT.",
+      "limit": 1
+    }
+  },
+  "dedup": "\u0110\u1ed1i chi\u1ebfu \u0111\u1ecbnh danh v\u00e0 quan h\u1ec7 theo m\u00f9a/m\u00e3 doanh nghi\u1ec7p; gi\u1eef provenance; so kh\u1edbp xuy\u00ean ngu\u1ed3n 1\u20135 khi \u0111\u1ee7 danh t\u00ednh, kh\u00f4ng suy tr\u00f9ng t\u00ean.",
+  "uncovered": "Ngo\u00e0i c\u00e1c danh m\u1ee5c, trang v\u00e0 bi\u1ec3u ghi n\u00eau tr\u00ean."
+}

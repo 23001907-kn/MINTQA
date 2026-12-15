@@ -1,0 +1,11 @@
+{
+  "query": "tỉnh Bình Phước",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q36672",
+      "label": "Bình Phước",
+      "description": "former province of Vietnam"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "n": 10,
+  "conditions": {
+    "C1": {
+      "PASS": 9,
+      "UNVERIFIED": 1
+    },
+    "C2": {
+      "UNVERIFIED": 9,
+      "N/A": 1
+    },
+    "C3": {
+      "N/A": 9,
+      "UNVERIFIED": 1
+    },
+    "C4": {
+      "UNVERIFIED": 10
+    },
+    "C5": {
+      "PASS": 9,
+      "UNVERIFIED": 1
+    }
+  },
+  "verdicts": {
+    "UNVERIFIED": 10
+  },
+  "checked": 9,
+  "in_progress": 1,
+  "source2_wilson": null
+}

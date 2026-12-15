@@ -1,0 +1,3199 @@
+{
+  "summary": {
+    "dataset": "58 manually reviewed clauses",
+    "tp": 214,
+    "fp": 0,
+    "fn": 20,
+    "scope_errors_on_matched": 0,
+    "precision": 1.0,
+    "recall": 0.9145299145299145,
+    "limitations": "Object name comparison only, scope simplified; not evidence of overall correctness or identity. No automatic promotion."
+  },
+  "detail": [
+    {
+      "clause_id": "1668-1-007",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 2,
+      "pred_n": 2,
+      "predicted": [
+        {
+          "object": "phường Long Hòa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Long Tuyền",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Long Hòa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Long Tuyền",
+          "scope": "phần còn lại sau khoản 4"
+        }
+      ]
+    },
+    {
+      "clause_id": "1669-1-006",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "phường Trần Hưng Đạo (thành phố Thủy Nguyên)",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Lưu Kiếm",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Liên Xuân",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Quang Trung (thành phố Thủy Nguyên)",
+          "scope": "partial",
+          "scope_basis": "area_only",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Trần Hưng Đạo (thành phố Thủy Nguyên)",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Lưu Kiếm",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Liên Xuân",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Quang Trung (thành phố Thủy Nguyên)",
+          "scope": "một phần diện tích tự nhiên"
+        }
+      ]
+    },
+    {
+      "clause_id": "1669-1-007",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "phường Quảng Thanh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Lê Hồng Phong",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Quang Trung (thành phố Thủy Nguyên)",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Quảng Thanh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Lê Hồng Phong",
+          "scope": "phần còn lại sau khoản 2"
+        },
+        {
+          "object": "xã Quang Trung (thành phố Thủy Nguyên)",
+          "scope": "phần còn lại sau khoản 6"
+        }
+      ]
+    },
+    {
+      "clause_id": "1685-1-004",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "phường Nguyễn Cư Trinh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Cầu Kho",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Cô Giang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Cầu Ông Lãnh",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Nguyễn Cư Trinh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Cầu Kho",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Cô Giang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Cầu Ông Lãnh",
+          "scope": "phần còn lại sau khoản 3"
+        }
+      ]
+    },
+    {
+      "clause_id": "1685-1-005",
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 5,
+      "pred_n": 5,
+      "predicted": [
+        {
+          "object": "phường 1",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường 2",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường 3",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường 5",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường 4 (Quận 3)",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "Phường 1",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "Phường 2",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "Phường 3",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "Phường 5",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "Phường 4 (Quận 3)",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1655-1-032",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "xã Tân Hưng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đông Hưng",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đông Thới",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Mỹ",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Tân Hưng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đông Hưng",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đông Thới",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Mỹ",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1655-1-033",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Hưng Mỹ",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Tân Hưng Đông",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Mỹ",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Hưng Mỹ",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Tân Hưng Đông",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Mỹ",
+          "scope": "phần còn lại sau khoản 30 và 32"
+        }
+      ]
+    },
+    {
+      "clause_id": "1668-1-002",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "phường An Hòa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Cái Khế",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Bùi Hữu Nghĩa",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường An Hòa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Cái Khế",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Bùi Hữu Nghĩa",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1664-1-030",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "thị trấn Vân Canh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Canh Thuận",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Canh Hòa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Canh Hiệp",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Vân Canh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Canh Thuận",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Canh Hòa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Canh Hiệp",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1664-1-031",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "xã Canh Vinh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Canh Hiển",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Canh Liên",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Canh Hiệp",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Canh Vinh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Canh Hiển",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Canh Liên",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Canh Hiệp",
+          "scope": "phần còn lại sau khoản 30"
+        }
+      ]
+    },
+    {
+      "clause_id": "1665-1-059",
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 9,
+      "pred_n": 9,
+      "predicted": [
+        {
+          "object": "phường Bắc Hà",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Thạch Quý",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Tân Giang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Thạch Hưng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Nam Hà",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Trần Phú",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Hà Huy Tập",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Văn Yên",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Đại Nài",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Bắc Hà",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thạch Quý",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Tân Giang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thạch Hưng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Nam Hà",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Trần Phú",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Hà Huy Tập",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Văn Yên",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Đại Nài",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1665-1-061",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Tân Lâm Hương",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Thạch Đài",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Đại Nài",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Tân Lâm Hương",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Thạch Đài",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Đại Nài",
+          "scope": "phần còn lại sau khoản 59"
+        }
+      ]
+    },
+    {
+      "clause_id": "1659-1-009",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "phường Hòa Hiệp Bắc",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Hòa Hiệp Nam",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Bắc",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Liên",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Hòa Hiệp Bắc",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Hòa Hiệp Nam",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Bắc",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Liên",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1659-1-010",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 2,
+      "pred_n": 2,
+      "predicted": [
+        {
+          "object": "phường Hòa Khánh Bắc",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Liên",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Hòa Khánh Bắc",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Liên",
+          "scope": "phần còn lại sau khoản 9"
+        }
+      ]
+    },
+    {
+      "clause_id": "1662-1-021",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Xuân Tây",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Xuân Đông",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Xuân Tâm",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Xuân Tây",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Xuân Đông",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Xuân Tâm",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1662-1-025",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Xuân Hưng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Xuân Hòa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Xuân Tâm",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Xuân Hưng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Xuân Hòa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Xuân Tâm",
+          "scope": "phần còn lại sau khoản 21"
+        }
+      ]
+    },
+    {
+      "clause_id": "1676-1-070",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 2,
+      "pred_n": 2,
+      "predicted": [
+        {
+          "object": "xã Yên Dương",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đạo Trù",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Yên Dương",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đạo Trù",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1676-1-116",
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 6,
+      "pred_n": 6,
+      "predicted": [
+        {
+          "object": "thị trấn Lương Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Lâm Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Nhuận Trạch",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Tân Vinh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Cao Sơn (huyện Lương Sơn)",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Lương Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Lâm Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Nhuận Trạch",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Tân Vinh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Cao Sơn (huyện Lương Sơn)",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1666-1-011",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "xã Song Mai",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hùng An",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hiệp Cường",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Ngọc Thanh",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Song Mai",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hùng An",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hiệp Cường",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Ngọc Thanh",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1666-1-027",
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 5,
+      "pred_n": 5,
+      "predicted": [
+        {
+          "object": "thị trấn Như Quỳnh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Tân Quang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Lạc Hồng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Trưng Trắc",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đình Dù",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Như Quỳnh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Tân Quang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Lạc Hồng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Trưng Trắc",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đình Dù",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1671-1-019",
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "scope_error": 0,
+      "gold_n": 2,
+      "pred_n": 0,
+      "predicted": [],
+      "gold": [
+        {
+          "object": "xã Đạ Rsal",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đạ M’Rông",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1671-1-044",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "thị trấn Phan Rí Cửa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Chí Công",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Minh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Phong Phú",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Phan Rí Cửa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Chí Công",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Minh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Phong Phú",
+          "scope": "phần còn lại sau khoản 43"
+        }
+      ]
+    },
+    {
+      "clause_id": "1677-1-031",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Hương Trà",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Trà Tây",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Trà Bùi",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Hương Trà",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Trà Tây",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Trà Bùi",
+          "scope": "phần còn lại sau khoản 30"
+        }
+      ]
+    },
+    {
+      "clause_id": "1674-1-001",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Bình Nghĩa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Tràng An",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đồng Du",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Bình Nghĩa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Tràng An",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đồng Du",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1684-1-003",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Phúc Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hồng Quang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Minh Quang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Phúc Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hồng Quang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Minh Quang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1684-1-004",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 2,
+      "pred_n": 2,
+      "predicted": [
+        {
+          "object": "xã Thổ Bình",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Bình An",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Thổ Bình",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Bình An",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1670-1-003",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "thị trấn Than Uyên",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Mường Than",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hua Nà",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Mường Cang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Than Uyên",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Mường Than",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hua Nà",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Mường Cang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1670-1-006",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 2,
+      "pred_n": 2,
+      "predicted": [
+        {
+          "object": "xã Tà Mít",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Nậm Sỏ",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Tà Mít",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Nậm Sỏ",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1680-1-003",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 2,
+      "pred_n": 2,
+      "predicted": [
+        {
+          "object": "xã Trọng Hóa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Dân Hóa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Trọng Hóa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Dân Hóa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1680-1-006",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "thị trấn Quy Đạt",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Xuân Hóa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Yên Hóa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hồng Hóa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Quy Đạt",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Xuân Hóa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Yên Hóa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hồng Hóa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1667-1-007",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Vạn Thạnh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Vạn Thọ",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đại Lãnh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Vạn Thạnh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Vạn Thọ",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đại Lãnh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1667-1-014",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Diên Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Diên Phú",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Diên Điền",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Diên Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Diên Phú",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Diên Điền",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1686-1-003",
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 5,
+      "pred_n": 5,
+      "predicted": [
+        {
+          "object": "xã Hà Đông",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hà Ngọc",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Yến Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "thị trấn Hà Trung",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hà Bình",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Hà Đông",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hà Ngọc",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Yến Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "thị trấn Hà Trung",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hà Bình",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1686-1-006",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "xã Yên Dương",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hoạt Giang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "thị trấn Hà Trung",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hà Bình",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Yên Dương",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hoạt Giang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "thị trấn Hà Trung",
+          "scope": "phần còn lại sau khoản 3"
+        },
+        {
+          "object": "xã Hà Bình",
+          "scope": "phần còn lại sau khoản 3"
+        }
+      ]
+    },
+    {
+      "clause_id": "1687-1-006",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "thị trấn Long Hồ",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Long An",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Long Phước",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Long Hồ",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Long An",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Long Phước",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1687-1-013",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Hiếu Thuận",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Trung An",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hiếu Phụng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Hiếu Thuận",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Trung An",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hiếu Phụng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1674-1-002",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "thị trấn Bình Mỹ",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đồn Xá",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã La Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Bình Mỹ",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đồn Xá",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã La Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1679-1-002",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "xã Vũ Oai",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Bình",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Thống Nhất",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đồng Lâm",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Vũ Oai",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Bình",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Thống Nhất",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đồng Lâm",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1682-1-005",
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 5,
+      "pred_n": 5,
+      "predicted": [
+        {
+          "object": "xã Tuyên Bình",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Tuyên Bình Tây",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Vĩnh Bình",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Vĩnh Thuận",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Thái Bình Trung",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Tuyên Bình",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Tuyên Bình Tây",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Vĩnh Bình",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Vĩnh Thuận",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Thái Bình Trung",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1682-1-006",
+      "tp": 0,
+      "fp": 0,
+      "fn": 7,
+      "scope_error": 0,
+      "gold_n": 7,
+      "pred_n": 0,
+      "predicted": [],
+      "gold": [
+        {
+          "object": "thị trấn Vĩnh Hưng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Vĩnh Trị",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Thái Trị",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Khánh Hưng",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Thái Bình Trung",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Vĩnh Thuận",
+          "scope": "phần còn lại sau khoản 5"
+        },
+        {
+          "object": "xã Vĩnh Bình",
+          "scope": "phần còn lại sau khoản 5"
+        }
+      ]
+    },
+    {
+      "clause_id": "1660-1-050",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Hòa Hiệp",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Dray Bhăng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Ea Bhốk",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Hòa Hiệp",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Dray Bhăng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Ea Bhốk",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1660-1-051",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Ea Tiêu",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Ea Ktur",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Ea Bhốk",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Ea Tiêu",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Ea Ktur",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Ea Bhốk",
+          "scope": "phần còn lại sau khoản 50"
+        }
+      ]
+    },
+    {
+      "clause_id": "1683-1-004",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "thị trấn Chợ Chu",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Phúc Chu",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Bảo Linh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Đồng Thịnh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Chợ Chu",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Phúc Chu",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Bảo Linh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Đồng Thịnh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1683-1-037",
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 6,
+      "pred_n": 6,
+      "predicted": [
+        {
+          "object": "thị trấn Hương Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Xuân Phương",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Úc Kỳ",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Nhã Lộng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Bảo Lý",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Thượng Đình",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "thị trấn Hương Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Xuân Phương",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Úc Kỳ",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Nhã Lộng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Bảo Lý",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Thượng Đình",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1675-1-002",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "phường Phong An",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Phong Hiền",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Phong Sơn",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Phong An",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Phong Hiền",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Phong Sơn",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1675-1-018",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "phường Thủy Dương",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Thủy Phương",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Thủy Thanh",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Thủy Dương",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thủy Phương",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Thủy Thanh",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1672-1-008",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Hoàng Văn Thụ (huyện Bình Gia)",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Mông Ân",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "thị trấn Bình Gia",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Hoàng Văn Thụ (huyện Bình Gia)",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Mông Ân",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "thị trấn Bình Gia",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1672-1-022",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Hòa Bình (huyện Văn Quan)",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Tú Xuyên",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "thị trấn Văn Quan",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Hòa Bình (huyện Văn Quan)",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Tú Xuyên",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "thị trấn Văn Quan",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1663-1-007",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Long Thuận",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Phú Thuận A",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Phú Thuận B",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Long Thuận",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Phú Thuận A",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Phú Thuận B",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1663-1-012",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "xã Phú Cường (huyện Tam Nông)",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Hòa Bình",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "xã Gáo Giồng",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "xã Phú Cường (huyện Tam Nông)",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Hòa Bình",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "xã Gáo Giồng",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-005",
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 7,
+      "pred_n": 7,
+      "predicted": [
+        {
+          "object": "phường Giảng Võ",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Cát Linh",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Láng Hạ",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Ngọc Khánh",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Thành Công",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Cống Vị",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Kim Mã",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Giảng Võ",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Cát Linh",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Láng Hạ",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Ngọc Khánh",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thành Công",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Cống Vị",
+          "scope": "phần còn lại sau khoản 4"
+        },
+        {
+          "object": "phường Kim Mã",
+          "scope": "phần còn lại sau khoản 3, khoản 4"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-006",
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 7,
+      "pred_n": 7,
+      "predicted": [
+        {
+          "object": "phường Đồng Nhân",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Phố Huế",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Bạch Đằng",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Lê Đại Hành",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Nguyễn Du",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Thanh Nhàn",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Phạm Đình Hổ",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Đồng Nhân",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Phố Huế",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Bạch Đằng",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Lê Đại Hành",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Nguyễn Du",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thanh Nhàn",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Phạm Đình Hổ",
+          "scope": "phần còn lại sau khoản 2"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-007",
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 4,
+      "pred_n": 4,
+      "predicted": [
+        {
+          "object": "phường Mai Động",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Thanh Lương",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Vĩnh Hưng",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Vĩnh Tuy",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Mai Động",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thanh Lương",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Vĩnh Hưng",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Vĩnh Tuy",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-008",
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 9,
+      "pred_n": 9,
+      "predicted": [
+        {
+          "object": "phường Bạch Mai",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Bách Khoa",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Quỳnh Mai",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Minh Khai (quận Hai Bà Trưng)",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Đồng Tâm",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Lê Đại Hành",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Phương Mai",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Trương Định",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Thanh Nhàn",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Bạch Mai",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Bách Khoa",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Quỳnh Mai",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Minh Khai (quận Hai Bà Trưng)",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Đồng Tâm",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Lê Đại Hành",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Phương Mai",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Trương Định",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thanh Nhàn",
+          "scope": "phần còn lại sau khoản 6"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-009",
+      "tp": 6,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 6,
+      "pred_n": 6,
+      "predicted": [
+        {
+          "object": "phường Thịnh Quang",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Quang Trung (quận Đống Đa)",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Láng Hạ",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Nam Đồng",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Ô Chợ Dừa",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Trung Liệt",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Thịnh Quang",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Quang Trung (quận Đống Đa)",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Láng Hạ",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Nam Đồng",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Ô Chợ Dừa",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Trung Liệt",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-010",
+      "tp": 7,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 7,
+      "pred_n": 7,
+      "predicted": [
+        {
+          "object": "phường Kim Liên",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Khương Thượng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Nam Đồng",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Phương Liên - Trung Tự",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Trung Liệt",
+          "scope": "partial",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Phương Mai",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Quang Trung (quận Đống Đa)",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Kim Liên",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Khương Thượng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Nam Đồng",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Phương Liên - Trung Tự",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Trung Liệt",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Phương Mai",
+          "scope": "phần còn lại sau khoản 8"
+        },
+        {
+          "object": "phường Quang Trung (quận Đống Đa)",
+          "scope": "phần còn lại sau khoản 9"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-011",
+      "tp": 0,
+      "fp": 0,
+      "fn": 11,
+      "scope_error": 0,
+      "gold_n": 11,
+      "pred_n": 0,
+      "predicted": [],
+      "gold": [
+        {
+          "object": "phường Khâm Thiên",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Thổ Quan",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Văn Chương",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Điện Biên",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Hàng Bột",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Văn Miếu - Quốc Tử Giám",
+          "scope": "một phần diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Cửa Nam",
+          "scope": "phần còn lại sau khoản 1, 2, 3"
+        },
+        {
+          "object": "phường Lê Đại Hành",
+          "scope": "phần còn lại sau khoản 6, khoản 8"
+        },
+        {
+          "object": "phường Nam Đồng",
+          "scope": "phần còn lại sau khoản 9, khoản 10"
+        },
+        {
+          "object": "phường Nguyễn Du",
+          "scope": "phần còn lại sau khoản 2, khoản 6"
+        },
+        {
+          "object": "phường Phương Liên - Trung Tự",
+          "scope": "phần còn lại sau khoản 10"
+        }
+      ]
+    },
+    {
+      "clause_id": "1656-1-012",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "scope_error": 0,
+      "gold_n": 3,
+      "pred_n": 3,
+      "predicted": [
+        {
+          "object": "phường Láng Thượng",
+          "scope": "whole",
+          "scope_basis": "area_and_population",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Láng Hạ",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        },
+        {
+          "object": "phường Ngọc Khánh",
+          "scope": "remainder",
+          "scope_basis": "unspecified_remainder",
+          "explicit_locality_qualifier": false,
+          "identity_status": "requires_independent_identification"
+        }
+      ],
+      "gold": [
+        {
+          "object": "phường Láng Thượng",
+          "scope": "toàn bộ diện tích tự nhiên và quy mô dân số"
+        },
+        {
+          "object": "phường Láng Hạ",
+          "scope": "phần còn lại sau khoản 5, khoản 9"
+        },
+        {
+          "object": "phường Ngọc Khánh",
+          "scope": "phần còn lại sau khoản 4, khoản 5"
+        }
+      ]
+    }
+  ]
+}

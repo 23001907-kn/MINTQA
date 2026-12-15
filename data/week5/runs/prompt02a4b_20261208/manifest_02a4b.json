@@ -1,0 +1,23 @@
+{
+  "input_hashes_checked": 95,
+  "bad_hashes": [],
+  "pending44": {
+    "review_pending": 35,
+    "source_conflict_scope_review": 1,
+    "reference_complete": 7,
+    "scope_review": 1
+  },
+  "new_facts": 26,
+  "before_queue": {
+    "review_required": 511,
+    "automated_candidate": 13
+  },
+  "after_queue": {
+    "review_required": 509,
+    "automated_candidate": 15
+  },
+  "before_proposals": 26,
+  "after_proposals": 31,
+  "references": 23,
+  "limitations": "Tập phát triển; chưa hoàn thành đối chiếu 44 khoản; chưa loại trùng; chưa kiểm chứng T1/T2."
+}

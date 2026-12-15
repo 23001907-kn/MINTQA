@@ -1,0 +1,12 @@
+{
+  "snapshot": "2022-05-01",
+  "xml_namespace": "{http://www.mediawiki.org/xml/export-0.10/}",
+  "parser": "scripts.week5_popularity_11e cleaner+legacy matcher",
+  "valid_articles": 100,
+  "sentences": 19229,
+  "compressed_bytes_read": 1441792,
+  "facts_with_match": 69,
+  "eof": false,
+  "fact_pop_historical_official": null,
+  "note": "Chỉ là phép thử trên file tải chưa hoàn chỉnh, không suy zero hoặc fact_pop toàn corpus."
+}

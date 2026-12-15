@@ -1,0 +1,23 @@
+{
+  "count_by_property": {
+    "P131": 9,
+    "P36": 0,
+    "P6": 0,
+    "P488": 0,
+    "P169": 0,
+    "P286": 0,
+    "P35": 0,
+    "P39": 0,
+    "P57": 3,
+    "P50": 2,
+    "P159": 0,
+    "P19": 9,
+    "P20": 4,
+    "P17": 500,
+    "P27": 222,
+    "P495": 151
+  },
+  "non_restricted": 27,
+  "subjects_without_snapshot": 74,
+  "note": "Current cached Vietnamese label for object; candidates not independently verified; duplicates and temporal qualifiers not filtered."
+}

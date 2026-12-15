@@ -1,0 +1,6 @@
+{"clause_id": "1679-1-003", "result": "material_conflict", "pdf_page": 1, "details": "PDF ghi điều chỉnh phần diện tích; HTML nói thành lập xã mới."}
+{"clause_id": "1679-1-007", "result": "material_conflict", "pdf_page": 2, "details": "PDF: một phần diện tích đã điều chỉnh theo khoản 3; HTML: phần còn lại."}
+{"clause_id": "1674-1-001", "result": "semantic_match_manual", "pdf_page": 1, "details": "3 xã toàn bộ; số khoản, tên và xã Bình Lục mới khớp."}
+{"clause_id": "1686-1-003", "result": "semantic_match_manual", "pdf_page": 1, "details": "3 xã toàn bộ; thị trấn Hà Trung và xã Hà Bình một phần."}
+{"clause_id": "1686-1-006", "result": "semantic_match_manual", "pdf_page": 1, "details": "2 xã toàn bộ; phần còn lại của 2 đơn vị theo khoản 3."}
+{"clause_id": "1656-1-011", "result": "semantic_match_manual", "pdf_page": [2, 3], "details": "Kiểm tên đơn vị toàn bộ, một phần, phần còn lại và tham chiếu các khoản; không gộp đơn vị cùng tên."}

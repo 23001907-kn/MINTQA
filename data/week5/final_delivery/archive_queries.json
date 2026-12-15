@@ -1,0 +1,38 @@
+[
+  {
+    "query": "viwiki 20241201 pages articles",
+    "status": 200,
+    "response": {
+      "numFound": 0,
+      "start": 0,
+      "docs": []
+    }
+  },
+  {
+    "query": "viwiki 20250101 wikipedia dump",
+    "status": 200,
+    "response": {
+      "numFound": 0,
+      "start": 0,
+      "docs": []
+    }
+  },
+  {
+    "query": "identifier:viwiki*202412*",
+    "status": 200,
+    "response": {
+      "numFound": 0,
+      "start": 0,
+      "docs": []
+    }
+  },
+  {
+    "query": "identifier:viwiki*202501*",
+    "status": 200,
+    "response": {
+      "numFound": 0,
+      "start": 0,
+      "docs": []
+    }
+  }
+]

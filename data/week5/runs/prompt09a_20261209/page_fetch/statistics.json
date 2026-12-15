@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-09T15:29:32.501645+00:00",
+  "ended_utc": "2026-12-09T15:30:17.794128+00:00",
+  "wall_seconds": 45.292483,
+  "requests": 13,
+  "pages_requested": 636,
+  "pages_received": 636,
+  "failed_requests": 0,
+  "note": "Extracts are current article metadata, not independent event evidence or T1 revisions."
+}

@@ -1,0 +1,6 @@
+{
+  "query": "tỉnh Lâm Đồng",
+  "status": "error",
+  "suggestions": [],
+  "error": "429 Client Error: Too Many Requests for url: https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+L%C3%A2m+%C4%90%E1%BB%93ng&language=vi&format=json&limit=10"
+}

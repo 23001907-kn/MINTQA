@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/12/1608-ttg.signed.pdf",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-12T07:48:16.659666+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\week5_completion_20261212\\qd_1608_2024.pdf",
+    "sha256": "040f651b68c84e8ecbc649b5d21883a58bbeff618d387a17103c286ae42f360c",
+    "bytes": 143713
+  },
+  {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/9/2129-ttg.signed.pdf",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-12T07:48:17.884537+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\week5_completion_20261212\\qd_2129_2025.pdf",
+    "sha256": "ae67786624f176c8f52919d1c61bf127c3a6ca84ff3fc0a7c54caecd87871e25",
+    "bytes": 144790
+  },
+  {
+    "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/202qh.signed.pdf",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-12T07:48:20.516586+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\week5_completion_20261212\\qd_202_2025.pdf",
+    "sha256": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c",
+    "bytes": 328681
+  },
+  {
+    "url": "https://xaydungchinhsach.chinhphu.vn/bo-chinh-tri-chi-dinh-dieu-dong-tan-bi-thu-tinh-uy-11924102612583555.htm",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-12T07:48:22.515595+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\week5_completion_20261212\\quangninh_secretary_2024.html",
+    "sha256": "00b0b1dce311f482f36772184aa5948d29fc206a314d72fd433e4ee0d4178878",
+    "bytes": 515204
+  },
+  {
+    "url": "https://xaydungchinhsach.chinhphu.vn/dong-chi-quan-minh-cuong-giu-chuc-vu-bi-thu-tinh-uy-quang-ninh-11925120310041018.htm",
+    "http_status": 200,
+    "retrieved_utc": "2026-12-12T07:48:23.651209+00:00",
+    "retry_after": null,
+    "file": "data\\week5\\runs\\week5_completion_20261212\\quangninh_secretary_2025.html",
+    "sha256": "8df8b72c30744b1ff3e7c5212c8eae54f1145cb760d22c45e7fc7922bae8db44",
+    "bytes": 526812
+  }
+]

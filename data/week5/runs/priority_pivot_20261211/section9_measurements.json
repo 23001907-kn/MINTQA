@@ -1,0 +1,249 @@
+{
+  "inputs": {
+    "evaluation_rows": 0,
+    "review_rows": 0,
+    "popularity_fact_rows_after_12_month_filter": 905
+  },
+  "popularity_accuracy": [],
+  "old_new_accuracy": [],
+  "updated_old_answer_rate": [],
+  "threshold_and_definition_sensitivity": [],
+  "spearman_before": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_inlinks": {
+        "n": 0,
+        "rho": null
+      },
+      "sitelinks_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "enwiki_views_2024": {
+        "n": 0,
+        "rho": null
+      }
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 905,
+        "rho": 1.0
+      },
+      "vi_inlinks": {
+        "n": 905,
+        "rho": 0.586911862887719
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.4814663718135811
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815401
+      }
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 905,
+        "rho": 0.586911862887719
+      },
+      "vi_inlinks": {
+        "n": 905,
+        "rho": 1.0
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.5563510451595344
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.289611717172116
+      }
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 900,
+        "rho": 0.4814663718135811
+      },
+      "vi_inlinks": {
+        "n": 900,
+        "rho": 0.5563510451595344
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.9999999999999998
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      }
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815402
+      },
+      "vi_inlinks": {
+        "n": 546,
+        "rho": 0.2896117171721159
+      },
+      "sitelinks_T1": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 1.0
+      }
+    }
+  },
+  "spearman_after_confirmed_bot_true_excluded": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_inlinks": {
+        "n": 0,
+        "rho": null
+      },
+      "sitelinks_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "enwiki_views_2024": {
+        "n": 0,
+        "rho": null
+      }
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 905,
+        "rho": 1.0
+      },
+      "vi_inlinks": {
+        "n": 905,
+        "rho": 0.586911862887719
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.4814663718135811
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815401
+      }
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 905,
+        "rho": 0.586911862887719
+      },
+      "vi_inlinks": {
+        "n": 905,
+        "rho": 1.0
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.5563510451595344
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.289611717172116
+      }
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 900,
+        "rho": 0.4814663718135811
+      },
+      "vi_inlinks": {
+        "n": 900,
+        "rho": 0.5563510451595344
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.9999999999999998
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      }
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 0,
+        "rho": null
+      },
+      "vi_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815402
+      },
+      "vi_inlinks": {
+        "n": 546,
+        "rho": 0.2896117171721159
+      },
+      "sitelinks_T1": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 1.0
+      }
+    }
+  },
+  "human_review": {
+    "n_pairs": 0,
+    "kappa": null,
+    "error_rate": null,
+    "invalid_question_ids": [],
+    "section_6_6_gate": "NOT_MEASURABLE"
+  },
+  "limitations": [
+    "Descriptive estimates, not significance tests or claims of monotonicity.",
+    "Bot unknown retained; absence of identified bot effect is not established.",
+    "Fact rows may share subjects.",
+    "Extreme-group membership must be supplied from correct historical data, not invented.",
+    "Section 9 still requires benchmark/model outputs and independently sampled human reviews."
+  ]
+}

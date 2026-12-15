@@ -1,0 +1,76 @@
+[
+  {
+    "source_id": "1",
+    "scope": "34 resolutions of local commune reorganization; candidate relations new parent and formation; unchanged commune updated incomplete",
+    "resolutions_in_official_register": 34,
+    "signed_pdfs_present": 34,
+    "completeness": "PARTIAL",
+    "limitations": [
+      "identity old/new unresolved",
+      "legal clause versus fact effective date unresolved",
+      "unchanged-unit Updated not completely enumerated",
+      "prior source-text/PDF conflicts"
+    ]
+  },
+  {
+    "source_id": "2",
+    "scope": "Resolution 202, provincial formation and unchanged-province leadership / administrative centre",
+    "formation_new_candidates": 52,
+    "completeness": "PARTIAL",
+    "limitations": [
+      "provincial identities unresolved",
+      "legal effective date is not automatically relation date",
+      "centre and leadership Updated incomplete"
+    ]
+  },
+  {
+    "source_id": "3",
+    "scope": "2025 ministries formed by mergers and retained-ministry one-valued updates",
+    "completeness": "PARTIAL",
+    "limitations": [
+      "merger identity and fact dates unresolved",
+      "transfers can be multi-valued",
+      "coverage not exhaustive"
+    ]
+  },
+  {
+    "source_id": "4",
+    "scope": "official ministers at T1 and T2",
+    "source_inventory": "data/week5/runs/prompt05b_20261209/statistics.json",
+    "completeness": "PARTIAL",
+    "limitations": [
+      "acting and interim holders must not be final answer",
+      "official appointments and endpoint continuity pending"
+    ]
+  },
+  {
+    "source_id": "5",
+    "scope": "34 province-level units and two office types, subject identity preserved",
+    "source_inventory": "data/week5/runs/prompt03c2_20261208/manifest.json",
+    "further_review": "data/week5/runs/priority_pivot_20261211/upd_candidates.jsonl",
+    "completeness": "PARTIAL",
+    "limitations": [
+      "68 slots inventoried, endpoint verification incomplete",
+      "16 additional observed pairs are review candidates, not fact-universe rows",
+      "source2 and source5 same ID counted once globally"
+    ]
+  },
+  {
+    "source_id": "6",
+    "scope_file": "data/week5/runs/prompt08a_20261209/scope_locked.json",
+    "completeness": "PARTIAL",
+    "limitations": [
+      "bounded film list, one V.League season, bounded club notices and VNM CEO check",
+      "shared two-working-day budget across 6 and 7 not fully reconstructed"
+    ]
+  },
+  {
+    "source_id": "7",
+    "scope_file": "data/week5/runs/prompt09a_20261209",
+    "completeness": "PARTIAL",
+    "limitations": [
+      "viwiki creation logs do not establish real-world inception",
+      "independent evidence, T1 statement and screening completeness pending"
+    ]
+  }
+]

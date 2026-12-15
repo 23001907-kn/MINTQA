@@ -1,0 +1,28 @@
+{
+  "records": 34,
+  "merged": 23,
+  "unmerged": 11,
+  "t1_old_role_documented": 3,
+  "t1_subject_verified": 0,
+  "t2_verified": 0,
+  "both_endpoints_verified": 0,
+  "true_changes_verified": 0,
+  "unchanged_verified": 0,
+  "identity_pending": 23,
+  "relation_pending": 34,
+  "evidence_pending": 34,
+  "source_conflict": 0,
+  "updated_candidates": 0,
+  "updated_eligible": 0,
+  "both_verified_qids": 0,
+  "precise_change_date": 0,
+  "need_review": 34,
+  "status_counts_overlap": true,
+  "input_sha256": {
+    "data\\week5\\runs\\prompt03a_20261208\\province_inventory.jsonl": "5c11ddaf8ad49b067d39816d7e61fae0f2a58d85dd1f3f89b9dab47a21649366",
+    "data\\week5\\runs\\prompt03b_20261208\\identity_final.jsonl": "51815adaa346de112198359b4b76145e3771be9a71894c81df44fb4b92e841f8",
+    "data\\week5\\source2\\202_2025_QH15.pdf": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c",
+    "MINTQA-VI - tuần 5.pdf": "1d861f71c8a04947c01dbf428cd2b825fddbc6bc69b437ae2d6a9e230c1fd7f7",
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262"
+  }
+}

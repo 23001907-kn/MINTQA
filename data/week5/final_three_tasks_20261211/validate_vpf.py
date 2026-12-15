@@ -1,0 +1,20 @@
+import datetime,hashlib,json,pathlib
+P=pathlib.Path('data/week5/final_three_tasks_20261211'); Q='S6-B-VLEAGUE1-202425-CHAMPION';now=datetime.datetime.now(datetime.timezone.utc).isoformat()
+h=json.loads(pathlib.Path('data/week5/recovery_20261211/wikidata_t1_responses.json').read_text(encoding='utf8'))
+r=next(x for x in h if x['qid']=='Q125704528');rev=r['response']['query']['pages'][0]['revisions'][0];item=json.loads(rev['slots']['main']['content']);assert rev['timestamp']<='2024-12-31T16:59:59Z' and 'P1346' not in item['claims']
+manifest=json.loads((P/'vpf_evidence_manifest.json').read_text(encoding='utf8'));assert len(manifest)==2 and all(x.get('status')==200 for x in manifest)
+conds={
+ 'C1':{'status':'PASS','evidence':{'url':manifest[0]['url'],'raw_file':manifest[0]['file'],'reason':'VPF identifies Nam Dinh as champion of 2024/25 V.League 1.'}},
+ 'C2':{'status':'PASS','evidence':{'qid':'Q125704528','object_qid':'Q341892','property':'P1346','revision_id':rev['revid'],'revision_timestamp':rev['timestamp'],'historical_status':'property_absent_in_complete_item_revision','revision_url':'https://www.wikidata.org/w/index.php?oldid='+str(rev['revid']),'response_file':'data/week5/recovery_20261211/wikidata_t1_responses.json','effective_date':'2025-06-15','date_kind':'championship secured in round 25, not award ceremony','vpf_result_url':manifest[1]['url'],'vpf_champion_url':manifest[0]['url']}},
+ 'C3':{'status':'N/A','evidence':{'reason':'New fact, Updated condition is not applicable.'}},
+ 'C4':{'status':'PASS','evidence':{'subject_qid':'Q125704528','subject_url':'https://www.wikidata.org/wiki/Q125704528','object_qid':'Q341892','object_url':'https://www.wikidata.org/wiki/Q341892','relation_property':'P1346','reason':'Season and football club identities checked against Wikidata and VPF.'}},
+ 'C5':{'status':'PASS','evidence':{'question':'Đội nào vô địch V.League 1 mùa giải 2024–25?','answer':'Câu lạc bộ bóng đá Thép Xanh Nam Định','url':manifest[0]['url'],'reason':'Question specifies competition and season; VPF identifies one champion.'}}}
+f=P/'sample_reviews.jsonl';rows=[json.loads(x) for x in f.open(encoding='utf8')];s=next(x for x in rows if x['fact_id']==Q and x['source_id']=='6');s['prior_verdict']=s['verdict'];s['verdict']='PASS';s['conditions']=conds;s['missing_conditions']=[];s['next_actions']={};s['checked_at_utc']=now;s['check_method']='Read VPF championship report and match result; check full saved T1 Wikidata revision, item/property identity and unique question.'
+with f.open('w',encoding='utf8') as z:
+ for x in rows:z.write(json.dumps(x,ensure_ascii=False,sort_keys=True)+'\n')
+f=P/'candidate_facts.jsonl';rows=[json.loads(x) for x in f.open(encoding='utf8')];x=next(x for x in rows if x['fact_id']==Q);prior={'effective_date':x['effective_date'],'check_result':x['check_result'],'check_by_source':x['checks_by_source'].get('6')}
+x['effective_date']='2025-06-15';x['effective_date_basis']={'kind':'championship_secured_in_round_25','source_urls':[v['url'] for v in manifest],'explanation':'VPF confirms championship clinched in round 25; official match result places round on 15 June 2025. This is clinch date, not ceremony.'};x['check_result']='PASS';x['fail_reason']=None
+x['checks_by_source']['6']={'fact_id':Q,'source_id':'6','label':'New','conditions':{k:v['status'] for k,v in conds.items()},'condition_evidence':{k:v['evidence'] for k,v in conds.items()},'verdict':'PASS','checked_at_utc':now,'review_method':s['check_method'],'prior_verdict_record':prior['check_by_source']}
+with f.open('w',encoding='utf8') as z:
+ for row in rows:z.write(json.dumps(row,ensure_ascii=False,sort_keys=True)+'\n')
+(P/'fact_change_log.json').write_text(json.dumps([{'fact_id':Q,'old_effective_date':prior['effective_date'],'new_effective_date':x['effective_date'],'old_verdict':prior['check_result'],'new_verdict':'PASS','evidence':conds}],ensure_ascii=False,indent=2)+'\n',encoding='utf8');print(Q,'PASS date',x['effective_date'],'revision',rev['revid'])

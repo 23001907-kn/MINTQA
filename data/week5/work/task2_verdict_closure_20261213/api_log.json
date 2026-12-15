@@ -1,0 +1,137 @@
+[
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Tuy%C3%AAn+Quang&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "ae51adf775097acaf2c3804c7a2a6b24ff096152c0176b27ec297d7e1e696fd0"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q2332060&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "1adf9e3125ba8fd494878d3e78999f8caa01de4b58478bc9ce86520abf9140ab"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Th%C3%A1i+Nguy%C3%AAn&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "929ec0f552042b48e0e60b1a381dc9c17d7473967f78ed7c33934b7ac87fc21b"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q26575&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "322374b8ebb1c069b7edf543c117c8788b8c7fb3dda7b851616e9d89edecb2f2"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Ph%C3%BA+Th%E1%BB%8D&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "2dad9344530f5520602f47560a2049c988474d5dec36ca366b22e0cf84de2910"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q36610&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "47e13683f8ea4932d16cd04ac56af05839de47881e3b3d5c2aba7054fba0f9da"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+B%E1%BA%AFc+Ninh&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "5453f3d0c682446b8d77a2775cdad49f87ea5d4143d2c0f0b26ba7d0f9ac89f1"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+H%C6%B0ng+Y%C3%AAn&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "0d728a610910943fcffe24b0f55d229504a5e797a075f5c66265dcc60bc7201e"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q36235&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "53a8c265ae84d3cc525b943628ab5304dcc5e3124fb54b4e93573394e18bc75d"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=th%C3%A0nh+ph%E1%BB%91+H%E1%BA%A3i+Ph%C3%B2ng&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "4ed5c27c3ddb69a9f840517dbc73d6023c9059734d83de1d4ddba3ab5c486756"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q72818&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "1bd4f5e6d9c1f0cc49347c075a1fdd42d4ed16bd2eb128b9bcb223dd718c21d4"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Ninh+B%C3%ACnh&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "f569815683dcceea9e800e9942ec1e3eccbeddfe4333aff4f5c4d1c60cea830f"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q36900&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "4c706d144c7e0c17ef91d17f48306c9dd93839f9382003989237f8cebe3a3859"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Qu%E1%BA%A3ng+Tr%E1%BB%8B&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "d0ed7144d9288a33f1fcaaaef94ee138654437d931a5fbb1a2f34e2beaa2faa3"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q36579&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "fb57cad4d95bc18ec0346cddbd278c5ed64a034a035fdb89161b8bb5df557237"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=th%C3%A0nh+ph%E1%BB%91+%C4%90%C3%A0+N%E1%BA%B5ng&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "01b8b60c1300d71322a163f90746be9217f21b94ed46b93d1a4cab6cf552734d"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q25282&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "690414de89727198f5d55fd8f0ba5dfa6ad1c84c453d9f0658af73ebc4b4eb3e"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Qu%E1%BA%A3ng+Ng%C3%A3i&language=vi&format=json&limit=5",
+    "status_code": 200,
+    "sha256": "16b0931bd64a5b473c89b3719446a90732f9638f6d50927713d1d0afec978a8a"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=query&prop=revisions&titles=Q33304&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status_code": 200,
+    "sha256": "b9630de8024c7171855edd66ae730bd9e4f6943897e5df8a359b70912c072a44"
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+Kh%C3%A1nh+H%C3%B2a&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+L%C3%A2m+%C4%90%E1%BB%93ng&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+%C4%90%E1%BA%AFk+L%E1%BA%AFk&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=Th%C3%A0nh+ph%E1%BB%91+H%E1%BB%93+Ch%C3%AD+Minh&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+T%C3%A2y+Ninh&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=th%C3%A0nh+ph%E1%BB%91+C%E1%BA%A7n+Th%C6%A1&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+V%C4%A9nh+Long&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+%C4%90%E1%BB%93ng+Th%C3%A1p&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+C%C3%A0+Mau&language=vi&format=json&limit=5",
+    "status_code": 429
+  },
+  {
+    "request_url": "https://www.wikidata.org/w/api.php?action=wbsearchentities&search=t%E1%BB%89nh+An+Giang&language=vi&format=json&limit=5",
+    "status_code": 429
+  }
+]

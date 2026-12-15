@@ -1,0 +1,8 @@
+{
+  "pdf": "data\\week5\\submission_qa_20261211\\bao_cao_tuan5.pdf",
+  "rows_expected": 8,
+  "rows_matched": 8,
+  "missing_rows": [],
+  "match": true,
+  "scope": "all source-label count rows on PDF page 1"
+}

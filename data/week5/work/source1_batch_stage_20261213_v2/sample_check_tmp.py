@@ -1,0 +1,2 @@
+import json,collections
+p='data/week5/work/source1_batch_stage_20261213_v2/working_candidate_facts.jsonl';r=[json.loads(x) for x in open(p,encoding='utf8') if json.loads(x).get('in_sample')];print(len(r),collections.Counter((x['source_id'],x['check_result']) for x in r));print(json.dumps(r[0],ensure_ascii=False)[:1200])

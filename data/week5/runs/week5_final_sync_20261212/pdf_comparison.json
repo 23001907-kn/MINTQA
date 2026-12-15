@@ -1,0 +1,7 @@
+{
+  "page_count": 4,
+  "lines_checked": 102,
+  "lines_missing": [],
+  "match": true,
+  "method": "Compare every canonical line generated from report data to extracted PDF pages; semantic correctness still needs evidence review"
+}

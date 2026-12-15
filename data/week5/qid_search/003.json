@@ -1,0 +1,16 @@
+{
+  "query": "thành phố Hải Phòng",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q72818",
+      "label": "Haiphong",
+      "description": "Centrally-governed city in Vietnam"
+    },
+    {
+      "qid": "Q32250514",
+      "label": "Thành Phố Hải Phòng",
+      "description": ""
+    }
+  ]
+}

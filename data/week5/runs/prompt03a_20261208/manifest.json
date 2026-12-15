@@ -1,0 +1,36 @@
+{
+  "input_sha256": {
+    "data\\week5\\work\\source2_mergers.csv": "80552460b38fc11019b3bf0a3ad42c53ab0a28f5c67a39f72a75782566b4d01f",
+    "data\\week5\\work\\source2_origin_candidates.csv": "4362a0ac565b17a36f34b72f80529766718434de37c3e68059a9df9edd91f990",
+    "data\\week5\\source2\\202_2025_QH15.pdf": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c",
+    "data\\week5\\source2\\202_2025_QH15.txt": "e29c6085370317d3c57d7440b92ad73e7960bbceb18f33a2ac5ba356d5ee2b7f",
+    "data\\week5\\runs\\prompt01_20261208_final\\facts.jsonl": "383a8333329d6696b6c28da7ce77baeb7a611baf164010651c7e7b9bd14fb0b7",
+    "data\\week5\\runs\\prompt02a4c_20261208\\manifest_02a4c.json": "2b21f9d833f2533a33b4f077a759a91501dba501d7fa68f370bab8e6c6b4e50e"
+  },
+  "inventory": {
+    "merged": 23,
+    "unchanged": 11,
+    "total": 34
+  },
+  "formation_events": 23,
+  "formation_facts": 52,
+  "old_52_exact_id_and_role_matches": 52,
+  "new_formation_facts_missing": 0,
+  "old_formation_facts_contradicted": 0,
+  "formation_label_unverified": 52,
+  "two_verified_qids": 0,
+  "formation_fact_effective_date_known": 0,
+  "date_value_pending": 23,
+  "updated_review_slots_not_facts": 102,
+  "updated_verified_facts": 0,
+  "temp_ids": 75,
+  "dedup": {
+    "input": 52,
+    "retained": 52,
+    "merged_same_source": 0,
+    "merged_cross_source": 0,
+    "identity_or_conflict_unresolved": 52,
+    "source_allocation": "unresolved: merged facts may cite multiple sources"
+  },
+  "limitations": "Candidate extraction only; 52 exact source-row matches are not semantic identity dedup; no T1 revision or systematic QID mapping. Updated queue is not a fact count."
+}

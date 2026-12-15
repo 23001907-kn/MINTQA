@@ -1,0 +1,86 @@
+{
+  "filter": "vi_views 12 months; pairwise complete, fact rows not independent subjects",
+  "keys": [
+    "fact_pop_near_T1",
+    "vi_views_2024",
+    "vi_inlinks",
+    "sitelinks_T1",
+    "enwiki_views_2024"
+  ],
+  "n": {
+    "enwiki_views_2024": {
+      "enwiki_views_2024": 546,
+      "fact_pop_near_T1": 0,
+      "sitelinks_T1": 546,
+      "vi_inlinks": 546,
+      "vi_views_2024": 546
+    },
+    "fact_pop_near_T1": {
+      "enwiki_views_2024": 0,
+      "fact_pop_near_T1": 0,
+      "sitelinks_T1": 0,
+      "vi_inlinks": 0,
+      "vi_views_2024": 0
+    },
+    "sitelinks_T1": {
+      "enwiki_views_2024": 546,
+      "fact_pop_near_T1": 0,
+      "sitelinks_T1": 900,
+      "vi_inlinks": 900,
+      "vi_views_2024": 900
+    },
+    "vi_inlinks": {
+      "enwiki_views_2024": 546,
+      "fact_pop_near_T1": 0,
+      "sitelinks_T1": 900,
+      "vi_inlinks": 905,
+      "vi_views_2024": 905
+    },
+    "vi_views_2024": {
+      "enwiki_views_2024": 546,
+      "fact_pop_near_T1": 0,
+      "sitelinks_T1": 900,
+      "vi_inlinks": 905,
+      "vi_views_2024": 905
+    }
+  },
+  "n_rows": 905,
+  "rho": {
+    "enwiki_views_2024": {
+      "enwiki_views_2024": 1.0,
+      "fact_pop_near_T1": null,
+      "sitelinks_T1": 0.6657847127865926,
+      "vi_inlinks": 0.2896117171721159,
+      "vi_views_2024": 0.5965328242815402
+    },
+    "fact_pop_near_T1": {
+      "enwiki_views_2024": null,
+      "fact_pop_near_T1": null,
+      "sitelinks_T1": null,
+      "vi_inlinks": null,
+      "vi_views_2024": null
+    },
+    "sitelinks_T1": {
+      "enwiki_views_2024": 0.6657847127865926,
+      "fact_pop_near_T1": null,
+      "sitelinks_T1": 0.9999999999999998,
+      "vi_inlinks": 0.5563510451595344,
+      "vi_views_2024": 0.4814663718135811
+    },
+    "vi_inlinks": {
+      "enwiki_views_2024": 0.289611717172116,
+      "fact_pop_near_T1": null,
+      "sitelinks_T1": 0.5563510451595344,
+      "vi_inlinks": 1.0,
+      "vi_views_2024": 0.586911862887719
+    },
+    "vi_views_2024": {
+      "enwiki_views_2024": 0.5965328242815401,
+      "fact_pop_near_T1": null,
+      "sitelinks_T1": 0.4814663718135811,
+      "vi_inlinks": 0.586911862887719,
+      "vi_views_2024": 1.0
+    }
+  },
+  "warning": "No confirmed bot_stub; unknown retained, not proof of no bot effect"
+}

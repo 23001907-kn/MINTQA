@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-12-09T17:47:41.460178+00:00",
+  "milestone_3000": {
+    "eligible_pages": 3000,
+    "sentences": 323793,
+    "wall_seconds_observed": 180.13365159998648,
+    "reference_checks": 44781,
+    "reference_disagreements": 0,
+    "legacy_counts_equal_11d": true,
+    "strict_counts_equal_11d": true,
+    "note": "Manually recorded terminal comparison before the same checkpoint was extended."
+  },
+  "milestone_20000": {
+    "eligible_pages": 20000,
+    "xml_pages_read": 55390,
+    "sentences": 1490196,
+    "cumulative_wall_seconds_observed": 830.4468312999816,
+    "errors": 0,
+    "note": "Recorded terminal/checkpoint before next bounded run; checkpoint subsequently advanced."
+  },
+  "current": {
+    "pages_total": 56595,
+    "pages_eligible": 20500,
+    "sentences": 1517108,
+    "eof": false,
+    "complete_valid": false,
+    "reference_checked_sentences": 44781,
+    "reference_disagreements": 0,
+    "wall_seconds": 882.7061760999495,
+    "cpu_seconds": 733.9375,
+    "peak_rss_bytes": 78426112
+  },
+  "parser_error_count": 0,
+  "policies": [
+    "legacy_compatible",
+    "strict_experimental"
+  ],
+  "status_by_policy": {
+    "legacy_compatible": {
+      "scan_incomplete": 978,
+      "missing_alias": 22
+    },
+    "strict_experimental": {
+      "scan_incomplete": 978,
+      "missing_alias": 22
+    }
+  },
+  "computed": 0,
+  "zero_verified": 0,
+  "na": 1000,
+  "legacy_partial_nonzero": 463,
+  "strict_partial_nonzero": 420,
+  "policy_count_different": 127,
+  "context_ambiguous_count": 3,
+  "notes": [
+    "Partial counts are not official; EOF not reached.",
+    "Legacy counts lexical co-occurrence, not entity disambiguation.",
+    "Metadata obtained after 2026-11 snapshot; alias historical validity unresolved.",
+    "A true full production run still requires confirmed cleaner quality and alias validity; no background process left running."
+  ]
+}

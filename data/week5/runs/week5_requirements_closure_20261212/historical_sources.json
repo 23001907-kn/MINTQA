@@ -1,0 +1,12 @@
+{
+  "20250101": "https://dumps.wikimedia.org/viwiki/20250101/",
+  "20241201": "https://dumps.wikimedia.org/viwiki/20241201/",
+  "archive_search_20250101": "https://archive.org/advancedsearch.php?q=identifier%3Aviwiki-20250101&output=json",
+  "archive_search_20241201": "https://archive.org/advancedsearch.php?q=identifier%3Aviwiki-20241201&output=json",
+  "result": "Web open returned inaccessible for all four URLs. This does not prove archive does not exist. No valid complete historical corpus with verified checksum locally established; fact_pop T1, F/R, median/zero and T1-vs-2026 remain NA.",
+  "discovered_later_fallback": {
+    "url": "https://openbsd.c3sl.ufpr.br/wikipedia/viwiki/20260701/",
+    "listed_compressed_size": "1.1 GB",
+    "note": "2026-07-01 later than requested T1; listing alone does not establish earliest downloadable snapshot; not downloaded or scanned under current instruction not to rerun a 2026 dump."
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "status": "PARTIAL",
+  "inputs": {
+    "data\\week5\\runs\\week5_completion_20261212\\sample_verification_final.jsonl": "55d8ba4425bcaae6a01020f633f5790ef507108f8cc6ef282c7b60f28f3afe46",
+    "data\\week5\\runs\\week5_completion_20261212\\candidate_facts.jsonl": "534ba06546aa8c203ba7d2b1d1fe7d313a4ee3c4f814e7645cd43e3d2b136ed1",
+    "data\\week5\\recovery_20261211\\wikidata_t1_responses.json": "503b23b1d29e65c428ae24decf9433a2455a39fd33e5248da379da41e36512a8"
+  },
+  "outputs": {
+    "1668_page1.png": {
+      "sha256": "e821278d78fa55b9b256136b58b205d6eb859e466bd6ca74d954484a7333c188",
+      "bytes": 468736
+    },
+    "1668_page2.png": {
+      "sha256": "202cc2a94e5072b197f39bc7aedbb6403dac0f7672fa311e1a76a374c9fb792c",
+      "bytes": 529515
+    },
+    "1669_page1.png": {
+      "sha256": "ee23dd1e42ef1848dc994f6a1e4ebbf817b0a4dde6ceb51427b9e30f67ec63e3",
+      "bytes": 434043
+    },
+    "1669_page2.png": {
+      "sha256": "67223061cee59cf77c661e942c98720a4a7ac3fc6917e7470cf02a3460519029",
+      "bytes": 527155
+    },
+    "add_details.py": {
+      "sha256": "32cd61197d9ab201166e12ecfb5ae01dba60237736f820dceda310ca42dee6b1",
+      "bytes": 8051
+    },
+    "cb_chair_t2.html": {
+      "sha256": "01856caa20664ffebf0a9a3ac676e40231306c8407a5e77c90379c834411dc84",
+      "bytes": 177
+    },
+    "cb_decisions.html": {
+      "sha256": "0df15d3a121a66b53036fd35149e057ccb366552bab74dd68a02fdc4583bee84",
+      "bytes": 603605
+    },
+    "checkpoint.json": {
+      "sha256": "816ed334d81e352a52194b625a7262feae6031a585c95acb524c0d3d4fca2a51",
+      "bytes": 150
+    },
+    "committed_reviews.jsonl": {
+      "sha256": "ba2e93a404d8f0a658d7e67dbd0e4c98a2f5d06b029fcc863ee5653b682de0df",
+      "bytes": 276206
+    },
+    "execution_log.jsonl": {
+      "sha256": "5267b69094c7a9dcb630edd40452539995f13f4def1cc0808837dc0c8300eabf",
+      "bytes": 17907
+    },
+    "f1_results.html": {
+      "sha256": "0b82d62e390575084cabd858593dbbb63fb0e34cad08ba9da4e7c257388e4672",
+      "bytes": 438736
+    },
+    "fetch.py": {
+      "sha256": "8458af8c8c29202c4135a57a6cf3cd34c6cd2d74c98fea9acb73346b344d8d55",
+      "bytes": 2201
+    },
+    "fetch_log.json": {
+      "sha256": "871b0be5a290aa1dff9aae044d844024b23fdf39ea51c021175be7c610ec5be5",
+      "bytes": 3277
+    },
+    "finalize.py": {
+      "sha256": "f181161611907956f7512ab66ab111ac32ec27f38ab2a17b47bca5f70ef0aba9",
+      "bytes": 3774
+    },
+    "foreign_appointment.html": {
+      "sha256": "567919ff3fa15cdceb0829df03e844166ff26c2c5d41b52373fc5fc6dc11a448",
+      "bytes": 556606
+    },
+    "foreign_t1.html": {
+      "sha256": "8537ef32b7c38d61dea717481bece646d6049f5bdab345084b71f5ef1309c6d9",
+      "bytes": 37537
+    },
+    "identity_evidence.jsonl": {
+      "sha256": "039a1f7ae1ccf8c94bc5622edff7da3885dba338761fcc82794427a2cd2499a3",
+      "bytes": 22140
+    },
+    "qn_chair_t1.html": {
+      "sha256": "afd43704a2d6a16d31524bd2fbe8eed81f08fb1569b91653978832b9ac10d7f0",
+      "bytes": 116508
+    },
+    "qn_chair_t2.html": {
+      "sha256": "3fc996767a0254e1bae6d06441ecde5d0006eddc171d083758910a497f5e4e00",
+      "bytes": 124118
+    },
+    "qn_secretary_t2.html": {
+      "sha256": "485d153b25557636a808c1afef030cf99576b8330deb0b60ed243eedb87610fb",
+      "bytes": 170655
+    },
+    "resolve.py": {
+      "sha256": "f240e75b51395bf679e0cef43f9a8e097418895e54da250c5c648cc8335ee197",
+      "bytes": 11715
+    },
+    "run_statistics.json": {
+      "sha256": "796e42bcd339b69863d93d026c37ec49edc9f5fd4617e8bc2604f2208f98365d",
+      "bytes": 319
+    },
+    "sample_reviews_updated.jsonl": {
+      "sha256": "ba2e93a404d8f0a658d7e67dbd0e4c98a2f5d06b029fcc863ee5653b682de0df",
+      "bytes": 276206
+    },
+    "source_sample_statistics.json": {
+      "sha256": "8508177bd0afcbb13d9115f94592e9f083ad55e88906e346b316cc2ff67d9be8",
+      "bytes": 1388
+    },
+    "teacher_decisions_needed.md": {
+      "sha256": "18b14259d3247692aa04102444832decccf9261e2b99c362391471fa829a57e3",
+      "bytes": 1345
+    },
+    "temporary_entity_registry.json": {
+      "sha256": "37370ffcf72dc98ec4d3fd26c3628b4701cc894bb3983223607f1dc535be89ac",
+      "bytes": 2046
+    },
+    "test_resolution.py": {
+      "sha256": "a8c5d2f2a0efe3f760b4f68c8ed42c8e0c4715e42ae538ea965d180ca25b73c3",
+      "bytes": 2420
+    },
+    "unresolved_requirements.json": {
+      "sha256": "74cef4eeb36e988b275072a85b65b6e86f7f111f2c6d9c9a2a117ea26864875b",
+      "bytes": 2269
+    },
+    "updated_fact_verification.jsonl": {
+      "sha256": "a0fb73c094b0c8a5303103ff56c3f44460bb2cf0a9de28914f4b5dd2ba15e2db",
+      "bytes": 23842
+    },
+    "verdict_changes.jsonl": {
+      "sha256": "c0f360a772f28e2022faf1fab65745ad26ed05061ceaa91cc7ec37093d481572",
+      "bytes": 485
+    },
+    "wikidata_history_evidence.jsonl": {
+      "sha256": "f183a9306b44f22571f2c14d62e1c93325f9e0365b0510620005e7ef496b57ba",
+      "bytes": 3038
+    }
+  },
+  "tests": {
+    "repository": "220 passed",
+    "resolution": "8 passed",
+    "resume": "77 committed records reloaded; sample hash unchanged"
+  }
+}

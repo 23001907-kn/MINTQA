@@ -1,0 +1,49 @@
+{
+  "created_utc": "2026-12-11T00:35:05.267019+00:00",
+  "gate": "PARTIAL",
+  "outputs": {
+    "data\\week5\\final_review_20261211\\bao_cao_tuan5.pdf": "e69612163d0053ce201940c556ee227e7687b95b98cc35f0fd30d900381a498a",
+    "data\\week5\\final_review_20261211\\benchmark_gaps.json": "631c33cdb22674fe820a27b9bd2032f3b719e9b46a453d1f748db6021418ae52",
+    "data\\week5\\final_review_20261211\\bot_summary.json": "9127279e8122de52b4d9bae6a15cd9eb73f20c23a9cb3d4e0d5601257ca8554a",
+    "data\\week5\\final_review_20261211\\candidate_facts.jsonl": "aeadd08a6c24d7e53117c64257ddfa6963d79f6c5bc1867a59d5099d0a4ddb00",
+    "data\\week5\\final_review_20261211\\date_audit.py": "7b94336d09ad5723016ea61ab14365064b4b81914ad3376ec8aff7606a0a72ed",
+    "data\\week5\\final_review_20261211\\date_change_log.json": "263e661c11514f3e75d0eee43adc4933ce61b19a784b22a34fe9e49d3b123f1b",
+    "data\\week5\\final_review_20261211\\network_probes.json": "52d181ec8bb893997300e5975f01e6a89e67ae64d4ecdb334363d565584089df",
+    "data\\week5\\final_review_20261211\\pdf_comparison.json": "557fa4a0b679271b9b5f92c7eb470178ceeb6c6334e06d88d1457e7c68c5fcbf",
+    "data\\week5\\final_review_20261211\\popularity_results.jsonl": "38ae647f986fc7719dc79ae544ba47fec62a95418fbcece44e341cf836bfefc8",
+    "data\\week5\\final_review_20261211\\prepare.py": "02c6147df3b8db0a3f29bfe7ec9ff5f64580d5b7244bb4602588df2c6f8c7608",
+    "data\\week5\\final_review_20261211\\preview_1.png": "6c06a7410f1067ac42b3cb49a99973903d9835ac66f273a037e858fb9e07bdd6",
+    "data\\week5\\final_review_20261211\\preview_2.png": "799d5dea14f1f6ced8bb8c93e9a47ceb28f5840a4a22ef82d5649d6aad9a4af6",
+    "data\\week5\\final_review_20261211\\preview_3.png": "196eab16acc46bae921009a15ce7434310f208710637f76600622c7c0b9b17fa",
+    "data\\week5\\final_review_20261211\\preview_4.png": "02dbc2a915e71de3c694bf986800427f57b841da12ca07f94b94ac57af215eed",
+    "data\\week5\\final_review_20261211\\preview_all.png": "9f34a9490a619065e4285992bf2120f8dddb42528b6e9cced930f2e6c13526d1",
+    "data\\week5\\final_review_20261211\\README.md": "c8ac8da1e9fe4c56f13e513dbb49723613915d8875ee3bf1cf68ab76823cfbfe",
+    "data\\week5\\final_review_20261211\\render_report.py": "b4912fa86baa7132586d946f5cdfb3ee5a6e36eec4bf6cd190ab9f8975121d41",
+    "data\\week5\\final_review_20261211\\report_lines.json": "396c0a8a3c2b8ee180394ebde62e8ff20232d0849d02d3c1234726b32227d752",
+    "data\\week5\\final_review_20261211\\sample_reviews.jsonl": "eaac3ca900ae4f263b06aa7b0135107cd9ca9017a4a9e100e710b573659aa5ce",
+    "data\\week5\\final_review_20261211\\source1_legal_date_audit.json": "ad38139a29f9a6fb8daa5531faea41ca5480666be562f79efe308ee293f0966d",
+    "data\\week5\\final_review_20261211\\source1_relation_date_groups.json": "409b01eb7e98d00f5ecbf40f2c4a693d829817993d1cd3ab354eb1bf477b8aa2",
+    "data\\week5\\final_review_20261211\\source2_source3_date_audit.json": "2ad83cb59571b38496aa5fafb700c8babcf92f61391ec1ffcc29a424174d7e20",
+    "data\\week5\\final_review_20261211\\spearman_after.json": "53dddf0d5e51b809519cd3c0625dc004281b466a3bc881b6b5dfc3f5b7489573",
+    "data\\week5\\final_review_20261211\\spearman_before.json": "53dddf0d5e51b809519cd3c0625dc004281b466a3bc881b6b5dfc3f5b7489573",
+    "data\\week5\\final_review_20261211\\summary.csv": "c40b042a47930d6ec1ce1b67784e1d1be8762c0a41533c5e1113ffa4f2721f2b",
+    "data\\week5\\final_review_20261211\\summary.json": "ff1132eb641db3cdf15e865f0646673a5222cf6c4c449396ca57ab4248a14b7b",
+    "data\\week5\\final_review_20261211\\summary.py": "e0b773eabbad789ef3dc7668a508e3260edb2779f6b85bfef20dfe4acf30739d",
+    "data\\week5\\final_review_20261211\\test_review.py": "928bed46e662c539990b6887871920cf7bd048aa4a6b00a66651969694f19e3e"
+  },
+  "previous_manifest_checked": 28,
+  "previous_manifest_mismatches": [],
+  "tests": {
+    "repository": "208 passed",
+    "earlier_delivery": "14 passed",
+    "final_review": "5 passed",
+    "pdf_pages": 4,
+    "pdf_lines": "82/82"
+  },
+  "limitations": [
+    "PDF consistency is not semantic verification",
+    "52 source2 legal effect dates not asserted as fact event dates",
+    "full T1 corpus and bot history incomplete",
+    "fact-level validation and semantic dedup incomplete"
+  ]
+}

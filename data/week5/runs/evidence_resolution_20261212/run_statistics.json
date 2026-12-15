@@ -1,0 +1,18 @@
+{
+  "records": 77,
+  "verdicts": {
+    "UNVERIFIED": 74,
+    "PASS": 3
+  },
+  "unknown": {
+    "C2": 70,
+    "C5": 47,
+    "C4": 71,
+    "C3": 4,
+    "C1": 10
+  },
+  "verdict_changes": 2,
+  "independent_sample_attributions": 8,
+  "new_wikidata_revision_count": 0,
+  "reused_t1_revision": 2281058729
+}

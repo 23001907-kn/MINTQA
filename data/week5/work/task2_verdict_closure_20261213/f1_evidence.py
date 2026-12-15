@@ -1,0 +1,5 @@
+import json,pathlib
+p=pathlib.Path('data/week5/work/task2_verdict_closure_20261213/f1_race_date_evidence.json')
+d={'fact_id':'S7-09B-F1-JPN2025-DATE','claim':'Chặng đua chính thức tại Suzuka diễn ra ngày 2025-04-06','official_sources':[{'url':'https://www.fia.com/sites/default/files/spg2025_0062_f1_mediakit_2025_eng_a4_250623_view.pdf#page=12','observation':'Tài liệu FIA liệt kê Japanese Grand Prix ngày 06/04/2025 tại Suzuka.'},{'url':'https://www.formula1.com/en/results/2025/races/1256/japan/race-result','observation':'Kết quả cuộc đua do Formula 1 công bố.'}],'t1_revision':{'qid':'Q128426003','revision_id':2281058729,'timestamp':'2024-11-29T06:24:29Z','url':'https://www.wikidata.org/w/index.php?oldid=2281058729','P580':'2025-04-04','P582':'2025-04-06','P585':'không thấy trong revision đã lưu'},'interpretation':'Ngày đua chính thức và ngày kết thúc cả sự kiện có cùng giá trị nhưng ngữ nghĩa khác; chưa có quy tắc ánh xạ triple và xét tính tương đương được xác nhận. Không suy ra P585 vắng chỉ từ P582.','C2':'UNKNOWN','verdict':'UNVERIFIED','human_verified':False}
+p.write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+print(p)

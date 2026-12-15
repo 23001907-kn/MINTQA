@@ -1,0 +1,16 @@
+{
+  "query": "thành phố Đà Nẵng",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q25282",
+      "label": "Da Nang",
+      "description": "Municipality of Vietnam"
+    },
+    {
+      "qid": "Q32250952",
+      "label": "Thành Phố Đà Nẵng",
+      "description": ""
+    }
+  ]
+}

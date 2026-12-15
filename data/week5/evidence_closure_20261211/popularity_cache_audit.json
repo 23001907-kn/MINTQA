@@ -1,0 +1,18 @@
+{
+  "count": 1000,
+  "sample_hash": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+  "vi_views_12_months_true": 905,
+  "vi_views_value_without_12_months": 0,
+  "qid_page_mapping_independently_verified": "NOT_ESTABLISHED",
+  "redirect_coverage": "Một title cache; đổi tên/redirect lịch sử chưa bảo đảm đầy đủ",
+  "inlinks_measure_dates": {
+    "2026-12-03": 1000
+  },
+  "bot_subject_counts": {
+    "false": 13,
+    "unknown": 629
+  },
+  "snapshot_T1": "Chưa có corpus đầy đủ",
+  "official_export_directory": "https://dumps.wikimedia.org/other/mediawiki_content_current/viwiki/ chỉ hiển thị 2026-08 đến 2026-11 khi kiểm tra; không suy ra mọi kho lưu trữ đều không có",
+  "history_caveat": "Cần đủ segment, checksum, cutoff và identity trang; chưa tái dựng."
+}

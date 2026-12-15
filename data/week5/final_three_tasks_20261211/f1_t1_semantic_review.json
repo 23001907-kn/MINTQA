@@ -1,0 +1,55 @@
+{
+  "qid": "Q128426003",
+  "revision_id": 2281058729,
+  "revision_timestamp": "2024-11-29T06:24:29Z",
+  "url": "https://www.wikidata.org/w/index.php?oldid=2281058729",
+  "P585_absent": true,
+  "P580": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P580",
+        "hash": "71fe5432f681b5d9adebf247c3ee8e8270236de6",
+        "datavalue": {
+          "value": {
+            "time": "+2025-04-04T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "type": "time"
+        }
+      },
+      "type": "statement",
+      "id": "Q128426003$cfb5e79a-40c2-0322-4702-08315746fdf6",
+      "rank": "normal"
+    }
+  ],
+  "P582": [
+    {
+      "mainsnak": {
+        "snaktype": "value",
+        "property": "P582",
+        "hash": "c4d0a4d7bb6c935e8223ece7b82ac94cc260a408",
+        "datavalue": {
+          "value": {
+            "time": "+2025-04-06T00:00:00Z",
+            "timezone": 0,
+            "before": 0,
+            "after": 0,
+            "precision": 11,
+            "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+          },
+          "type": "time"
+        }
+      },
+      "type": "statement",
+      "id": "Q128426003$e60b4592-481d-da7b-19a2-5e01a3a524d8",
+      "rank": "normal"
+    }
+  ],
+  "reason": "T1 revision already gives 2025-04-04 to 2025-04-06 as event start/end. Whether end date is semantically equivalent to actual race date, as opposed to the announced event weekend, requires adjudication; P585 absence alone is not proof the knowledge was absent.",
+  "status": "UNVERIFIED"
+}

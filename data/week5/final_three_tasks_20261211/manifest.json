@@ -1,0 +1,100 @@
+{
+  "created_utc": "2026-12-11T01:24:28.097173+00:00",
+  "gates": {
+    "task1": "PARTIAL",
+    "task2": "PARTIAL",
+    "task3": "PARTIAL",
+    "week5_final": "PARTIAL"
+  },
+  "input_sha256": {
+    "MINTQA-VI - tuần 5.pdf": "1d861f71c8a04947c01dbf428cd2b825fddbc6bc69b437ae2d6a9e230c1fd7f7",
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262",
+    "data\\week5\\final_review_20261211\\candidate_facts.jsonl": "aeadd08a6c24d7e53117c64257ddfa6963d79f6c5bc1867a59d5099d0a4ddb00",
+    "data\\week5\\final_review_20261211\\popularity_results.jsonl": "38ae647f986fc7719dc79ae544ba47fec62a95418fbcece44e341cf836bfefc8",
+    "data\\week5\\final_review_20261211\\sample_reviews.jsonl": "eaac3ca900ae4f263b06aa7b0135107cd9ca9017a4a9e100e710b573659aa5ce",
+    "data\\week5\\runs\\prompt11a_20261209\\sample.jsonl": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+    "data\\week5\\runs\\prompt11h_20261210\\checkpoint.json": "5401877b2009a152da861323d72ae122243a22fa5430797935faa66adf3e3777",
+    "data\\week5\\runs\\prompt06b_20261209\\review.jsonl": "33ffc54df23940ea501b9e4e893b99209e72206d13f2b472af84ce1f5387b4f5"
+  },
+  "outputs_sha256": {
+    "data\\week5\\final_three_tasks_20261211\\apply_bot.py": "5885e3308034a41a90848d11824b948502f9379bff990e82d224c893baa3070a",
+    "data\\week5\\final_three_tasks_20261211\\bao_cao_tuan5.pdf": "5124c686af5b5051453f3c25405709bd21838973a5e3043e52bed2c049d4e7b6",
+    "data\\week5\\final_three_tasks_20261211\\base_summary.py": "2f7b200d40ccbd5914d3fc6ab8fb6da6b33d49baffee48f17c48b17ad8f72721",
+    "data\\week5\\final_three_tasks_20261211\\benchmark_gaps.json": "631c33cdb22674fe820a27b9bd2032f3b719e9b46a453d1f748db6021418ae52",
+    "data\\week5\\final_three_tasks_20261211\\blockers.json": "4b2b52e6e14c0db0905884132004915550aa548f12da6165fcd205976f37e81d",
+    "data\\week5\\final_three_tasks_20261211\\bot_creator_probe.json": "575969e5b7cf61dab84eeba4a041b4b4423572b54ee0fd154ff572551f1adc89",
+    "data\\week5\\final_three_tasks_20261211\\bot_creator_probe.py": "c1a6386063b686c2a0575e63f527b4658b5fcbb16b0b2f4581019443f6f0aa7e",
+    "data\\week5\\final_three_tasks_20261211\\bot_probe.py": "f7d24aa1b7efa2a8ea3e4bb205aa5e0ca415369726b6266779904c761fbfee3d",
+    "data\\week5\\final_three_tasks_20261211\\bot_summary.json": "73c7804d54a16d264faf67efa37d1eda39606777a80f7094c6839deecea8b856",
+    "data\\week5\\final_three_tasks_20261211\\bot_targeted_responses.json": "46f292e33adf75388dd6eb9e580028b87cd14cd0208f20d1c288245781496d61",
+    "data\\week5\\final_three_tasks_20261211\\candidate_facts.jsonl": "c964462411a1aab705f9cb9442bfb6df815c8700a296e02c2abc982a2add8dcc",
+    "data\\week5\\final_three_tasks_20261211\\coverage_audit.py": "1d9d38a97cbc969b1872b791bc8c2e96e9e1b9d610f3d30e816b72574c9a4371",
+    "data\\week5\\final_three_tasks_20261211\\dedup_audit.json": "d9712c9d100e5f8181259d5f79e412d8c7bc62ef0deb8bcb523bcd82e01a0587",
+    "data\\week5\\final_three_tasks_20261211\\f1_t1_semantic_review.json": "6a4b46a3893c66dbdd371a8abc71e94c7e92d19ae7bb39fd631b9e53666264c8",
+    "data\\week5\\final_three_tasks_20261211\\fact_change_log.json": "e1e8fded65505722c52b46bd9ebd4a2fd8b4e938bbbf435b8e7fe1fd1b5d7806",
+    "data\\week5\\final_three_tasks_20261211\\fetch_vpf.py": "e1c96425dd978fe50d0c78710e86e37b74720b0fec30b8812a09255430363310",
+    "data\\week5\\final_three_tasks_20261211\\make_blockers.py": "6b5f5daef50667920465f5d289d262e166060050e24a558c37adfe2b577bbce3",
+    "data\\week5\\final_three_tasks_20261211\\mirror_probes.json": "7895346edf6d454cc7093beac8eec0bb7e99791cbf13713f3b23d88ae607b89d",
+    "data\\week5\\final_three_tasks_20261211\\missing_facts.jsonl": "a5ae0879f0a02eee1aa183b7f6ef262706d5dba98955bbf10d51f7fd3a5e536d",
+    "data\\week5\\final_three_tasks_20261211\\network_probes.json": "52d181ec8bb893997300e5975f01e6a89e67ae64d4ecdb334363d565584089df",
+    "data\\week5\\final_three_tasks_20261211\\pdf_comparison.json": "ec85acbfd2aff29871e83a17365b6dd7768f0f34e715d31a56004cb05cd0f9c6",
+    "data\\week5\\final_three_tasks_20261211\\popularity_results.jsonl": "27e3eef4c49031d26d89d4727c34b3de2cfb38a5378746ed4b126c0e3fae6466",
+    "data\\week5\\final_three_tasks_20261211\\prepare.py": "e5368d679ae77be3d20e317b6d08299de65cdd4254e3b2063fdbb612cd247d0c",
+    "data\\week5\\final_three_tasks_20261211\\preview_1.png": "badc2af49eb924aa60a48d0bf07399659dbc5f39444d964b3fdeb1c68c596333",
+    "data\\week5\\final_three_tasks_20261211\\preview_2.png": "2f32542ce94eac6da4a3a034f5eaf022ae12e276cb13eede74d7b5bae67cef46",
+    "data\\week5\\final_three_tasks_20261211\\preview_3.png": "196eab16acc46bae921009a15ce7434310f208710637f76600622c7c0b9b17fa",
+    "data\\week5\\final_three_tasks_20261211\\preview_4.png": "02dbc2a915e71de3c694bf986800427f57b841da12ca07f94b94ac57af215eed",
+    "data\\week5\\final_three_tasks_20261211\\preview_all.png": "27f715cba723c0c266e7acf450f2ed2dd54aeacbae09b004da6d32801d6e5d89",
+    "data\\week5\\final_three_tasks_20261211\\probe_mirrors.py": "a9fa3789c6385ef99f2932d410710fc729836426a7653014bf22e1ce0dd776e0",
+    "data\\week5\\final_three_tasks_20261211\\README.md": "410d1dc5b2901597fba722392881b1b22413e0dddeb30dab8a219c79dbaa52de",
+    "data\\week5\\final_three_tasks_20261211\\relation_popularity.json": "f19911248224cd260717b600683cfdff3fb2e361fda801ed21214fbaa01a0ac4",
+    "data\\week5\\final_three_tasks_20261211\\relation_popularity.py": "303ae1c3c1fc7ec1700f0354378ca1de45fc2461d32dcc34990f85c4a13b79d7",
+    "data\\week5\\final_three_tasks_20261211\\render_report.py": "03a2040d0b869759fa619d7009415c1173b08bcd93b516aea9fb80529d02024c",
+    "data\\week5\\final_three_tasks_20261211\\report_lines.json": "5b274acfd87e85423f00a86d9ced22dda250a28d9ce50f04e6dc967b25ad9eee",
+    "data\\week5\\final_three_tasks_20261211\\review_f1.py": "b1517db2cdaf78b1a253e843e417b3436868e23d13e0737afc87ae71abd53620",
+    "data\\week5\\final_three_tasks_20261211\\sample_audit.json": "eff3229cea993fa8dda6ab4d8966c8aa9839ab9fbcd7b9e03970bbbef8e136a2",
+    "data\\week5\\final_three_tasks_20261211\\sample_reviews.jsonl": "6904c4b695f46f5e3b1de4aa7f6beffb656daa2e387a1c905daa03fa059cd9eb",
+    "data\\week5\\final_three_tasks_20261211\\sample_statistics.json": "3a7037717a1254fad232d66f4b581ebaafc45acdca4f91055b1064eb0b62ed22",
+    "data\\week5\\final_three_tasks_20261211\\sample_statistics.py": "c0ce53c02ca1a1888f49c70aa205f13d7256c05d9776fb249e229af0ece3619d",
+    "data\\week5\\final_three_tasks_20261211\\source_coverage.json": "8eec38eda1806553a5ef64878ae616097f79f5d9c4c9d3933b08f5763bc4c4eb",
+    "data\\week5\\final_three_tasks_20261211\\summary.csv": "e5b02dce1c5f4ba685bcc9836830ebb1bf9cae458d09eb5230c85d27b19e6d47",
+    "data\\week5\\final_three_tasks_20261211\\summary.json": "adac4dbf2d9ab4356eb17c60f15bba2e988942b9bb45dd3d8f2a9315561f631d",
+    "data\\week5\\final_three_tasks_20261211\\summary.py": "0c2aecce74b456c12ef1ec35f5e09d77501cb4f2ab81a27bfe03f83a4431b1ff",
+    "data\\week5\\final_three_tasks_20261211\\test_three_tasks.py": "dfc7423de3b63711d800352c20e80badf17376c241b64dce5678681196135aea",
+    "data\\week5\\final_three_tasks_20261211\\validate_vpf.py": "5d908a3a63c1b7e87878c9f932974aebb5c14708faa1d735c0313d483d44127f",
+    "data\\week5\\final_three_tasks_20261211\\vpf_evidence_0.html": "980da03a9f7c484324caa8736b310837282ee025d2f88ad1b952b41f2a70af77",
+    "data\\week5\\final_three_tasks_20261211\\vpf_evidence_1.html": "4fb8cb691063d4357ef25d7f71df25ed86781ed9edd464113c110d4f49dd0bad",
+    "data\\week5\\final_three_tasks_20261211\\vpf_evidence_manifest.json": "6baebc1ccc2b76eb183f0104fca430f3dbfa88251fbd071db9b8bdf3f23b0b48"
+  },
+  "previous_outputs_checked": 28,
+  "previous_outputs_mismatch": [],
+  "tests": {
+    "repository": {
+      "passed": 220,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "prior_qa": {
+      "passed": 11,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "three_tasks": {
+      "passed": 9,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "pdf": {
+      "pages": 4,
+      "canonical_lines_checked": 90,
+      "mismatches": 0,
+      "exit_code": 0
+    }
+  },
+  "limitations": [
+    "All sources 1-5 are not exhaustively validated.",
+    "76 samples unresolved; source6 n=N=1.",
+    "T1 corpus/F-R unavailable; 629 bot subjects unknown.",
+    "PDF line agreement does not validate evidence semantics."
+  ]
+}

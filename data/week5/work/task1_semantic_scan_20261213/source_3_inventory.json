@@ -1,0 +1,29 @@
+{
+  "source_id": "3",
+  "status": "PARTIAL",
+  "universe_closed": false,
+  "scope": "existing candidate IDs only; not full verified semantic universe",
+  "candidate_count": 10,
+  "labels": {
+    "New": 10
+  },
+  "fact_ids": [
+    "S3-04A-NNMT-01",
+    "S3-04A-NNMT-02",
+    "S3-04B-01-01",
+    "S3-04B-01-02",
+    "S3-04B-02-01",
+    "S3-04B-02-02",
+    "S3-04B-04-01",
+    "S3-04B-04-02",
+    "S3-04B-05-01",
+    "S3-04B-05-02"
+  ],
+  "fact_ids_sha256": "03f189ebca79b8a41b3ef68cb290e6b437fb73529209edc17360e62b9e48eb3b",
+  "raw_fact_count": null,
+  "semantic_unique_count": null,
+  "verified_both_qid_count": null,
+  "verified_exact_date_count": null,
+  "distinct_events": null,
+  "limitations": "Candidate identity, semantic deduplication, temporal dates, completeness and QID verification remain incomplete."
+}

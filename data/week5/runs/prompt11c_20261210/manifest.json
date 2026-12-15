@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-12-09T17:07:33.325348+00:00",
+  "input_sha256": {
+    "data\\week5\\runs\\prompt11a_20261209\\sample.jsonl": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+    "data\\week5\\runs\\prompt11b_20261209\\entity_metadata.jsonl": "f31699d6bcb237b8a207d854d31681de1bb5447c053fb5b35fac813fcc5b06dd",
+    "data\\week5\\runs\\prompt11b_20261209\\pilot_scan.json": "f926df974f59fd56c40919c69c05a65da333391c1e87eaafaabdc2a8f1c26099",
+    "data\\week5\\runs\\prompt11a_20261209\\manifest.json": "51412bc0a98f4db8de05c304cc01fbe5230fddb4bad02e7644c17e987c5a5d74"
+  },
+  "output_sha256": {
+    "checkpoint.json": "f665b9d597c4c8c142bc410662e06ad8b468229a417502cd52bf80135bd040a8",
+    "fact_pop_results.jsonl": "3d3286fb004b7ee2769460d08bc0263c6f64108ed8b897c2a14537c9a169aec2",
+    "alias_policy.jsonl": "2585b0958ff660e4a1cf4af7d3709922bb6eaa39d862cb62c43a2218e13992ce",
+    "validation_cases.jsonl": "04ba9bedc87aa966dc3cf77707e2008bd447a81049a19e743bb763abf9192593",
+    "actual_wikitext_cases.json": "b3dfe56708fb21a8bf3ce983f5fd4078327cde8da9f115fa466a101d7efdfbab",
+    "statistics.json": "786ac88e1141bb8e57d8b76ef98742db0c0d3508d6182d018b5040a25790bb6a"
+  },
+  "dump_sha256_asserted_from_11b": "5df7ad2f3d57c30f7990bebeb573d94722a181e87d7f373083bd85c8e7c82c9f",
+  "dump_hash_checked_in_11c": false,
+  "alg_version": "11c-experimental-v1",
+  "quality_limitations": [
+    "Sampled alias collision only; global ambiguity unknown",
+    "Removing ambiguous aliases changes measured construct; approval unresolved",
+    "Parser may miss prose embedded in templates, remove legitimate external link labels, or leave other non-prose",
+    "Small validation set cannot establish accuracy",
+    "No full corpus scan; no official zero or computed output"
+  ],
+  "checkpoint_resume": "restart decompression from beginning and skip previously processed page count; deterministic dump and input hashes required",
+  "estimated_pages_total_from_11b": 1305528
+}

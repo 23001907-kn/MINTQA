@@ -1,0 +1,97 @@
+{
+  "status": "PARTIAL",
+  "files": {
+    "bao_cao_tuan5.pdf": {
+      "sha256": "5124c686af5b5051453f3c25405709bd21838973a5e3043e52bed2c049d4e7b6",
+      "bytes": 282633
+    },
+    "base_summary.py": {
+      "sha256": "2f7b200d40ccbd5914d3fc6ab8fb6da6b33d49baffee48f17c48b17ad8f72721",
+      "bytes": 4711
+    },
+    "benchmark_gaps.json": {
+      "sha256": "631c33cdb22674fe820a27b9bd2032f3b719e9b46a453d1f748db6021418ae52",
+      "bytes": 3523
+    },
+    "candidate_facts.jsonl": {
+      "sha256": "c964462411a1aab705f9cb9442bfb6df815c8700a296e02c2abc982a2add8dcc",
+      "bytes": 68256174
+    },
+    "closure.py": {
+      "sha256": "6f757bfb53b7744b03cccaf74c8478b77138dfca049cdc7f040705a2a610bdab",
+      "bytes": 6197
+    },
+    "coverage_matrix.json": {
+      "sha256": "8379b0852f1262afd4a0724e8633caf0dbe26e60f3651c268f3728e7a4d514d0",
+      "bytes": 3797
+    },
+    "f1_t1_semantic_review.json": {
+      "sha256": "6a4b46a3893c66dbdd371a8abc71e94c7e92d19ae7bb39fd631b9e53666264c8",
+      "bytes": 1750
+    },
+    "ministry_office_coverage.jsonl": {
+      "sha256": "cdfc6c290710f95c9e578021a6f0e0b7399844f082469fc3c93ec88d4f323e15",
+      "bytes": 21949
+    },
+    "pdf_comparison.json": {
+      "sha256": "ec85acbfd2aff29871e83a17365b6dd7768f0f34e715d31a56004cb05cd0f9c6",
+      "bytes": 236
+    },
+    "popularity_cache_audit.json": {
+      "sha256": "42978b5d812ea67f421a78481a9a58128768c1c41ffa593a4fc9dbc7eda5570d",
+      "bytes": 859
+    },
+    "popularity_results.jsonl": {
+      "sha256": "27e3eef4c49031d26d89d4727c34b3de2cfb38a5378746ed4b126c0e3fae6466",
+      "bytes": 2876916
+    },
+    "province_office_coverage.jsonl": {
+      "sha256": "a5b58b0a753675f6416514110d501eb3e153aba725ca343a20ab785a2d6fb00a",
+      "bytes": 71256
+    },
+    "README.md": {
+      "sha256": "630770041e279814f5f40f55f2069370d8fc11247e2a0e77f3ae7101c3f98636",
+      "bytes": 1840
+    },
+    "report_lines.json": {
+      "sha256": "5b274acfd87e85423f00a86d9ced22dda250a28d9ce50f04e6dc967b25ad9eee",
+      "bytes": 5258
+    },
+    "sample_audit.json": {
+      "sha256": "eff3229cea993fa8dda6ab4d8966c8aa9839ab9fbcd7b9e03970bbbef8e136a2",
+      "bytes": 4407
+    },
+    "sample_bounds.json": {
+      "sha256": "70a44c9154fb0b5781d444bd6def35b47bbf4a530709cc1c6bd6f851c8fb42ef",
+      "bytes": 2159
+    },
+    "sample_evidence_detail.jsonl": {
+      "sha256": "a9325c3c5ca469e98e6cfc22a98b37289712fca5eb237d63f9faef5e7c495986",
+      "bytes": 220286
+    },
+    "sample_reviews.jsonl": {
+      "sha256": "6904c4b695f46f5e3b1de4aa7f6beffb656daa2e387a1c905daa03fa059cd9eb",
+      "bytes": 297256
+    },
+    "source1_resolutions_coverage.json": {
+      "sha256": "2f8eee36f8d4a33b67c4fae7821753c7e5477dee87f89fc2487a078d38eed1a3",
+      "bytes": 35603
+    },
+    "source2_52_date_review.jsonl": {
+      "sha256": "92479ccedffcd02cff7ccd2d84f3393358d792ef6f5b727be088135f622c22bc",
+      "bytes": 32931
+    },
+    "summary.csv": {
+      "sha256": "e5b02dce1c5f4ba685bcc9836830ebb1bf9cae458d09eb5230c85d27b19e6d47",
+      "bytes": 665
+    },
+    "summary.json": {
+      "sha256": "adac4dbf2d9ab4356eb17c60f15bba2e988942b9bb45dd3d8f2a9315561f631d",
+      "bytes": 17577
+    },
+    "summary.py": {
+      "sha256": "0c2aecce74b456c12ef1ec35f5e09d77501cb4f2ab81a27bfe03f83a4431b1ff",
+      "bytes": 8410
+    }
+  }
+}

@@ -1,0 +1,670 @@
+[
+  {
+    "resolution": "1654",
+    "candidate_fact_ids": 388,
+    "relation_counts": {
+      "hình thành từ": 292,
+      "thuộc cấp tỉnh": 96
+    },
+    "new_entity_names_observed": 96,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "hu; trong đó có 79 xã, 14 phường, 03 đặc khu hình thành sau sắp xếp quy định tại Điều này và 06 xã không thực hiện sắp xếp là các xã Mỹ Hòa Hưng, Bình Giang, Bình Sơn, Hòn Nghệ, Sơn Hải, Tiên Hải.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1654.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1654.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1655",
+    "candidate_fact_ids": 227,
+    "relation_counts": {
+      "thuộc cấp tỉnh": 63,
+      "hình thành từ": 164
+    },
+    "new_entity_names_observed": 63,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "xã và 09 phường; trong đó có 54 xã, 09 phường hình thành sau sắp xếp quy định tại Điều này và 01 xã không thực hiện sắp xếp là xã Hồ Thị Kỷ.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1655.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1655.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1656",
+    "candidate_fact_ids": 355,
+    "relation_counts": {
+      "hình thành từ": 229,
+      "thuộc cấp tỉnh": 126
+    },
+    "new_entity_names_observed": 126,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1656.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1656.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1657",
+    "candidate_fact_ids": 213,
+    "relation_counts": {
+      "hình thành từ": 157,
+      "thuộc cấp tỉnh": 56
+    },
+    "new_entity_names_observed": 56,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1657.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1657.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1658",
+    "candidate_fact_ids": 410,
+    "relation_counts": {
+      "hình thành từ": 312,
+      "thuộc cấp tỉnh": 98
+    },
+    "new_entity_names_observed": 98,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ã và 33 phường; trong đó có 65 xã, 33 phường hình thành sau sắp xếp quy định tại Điều này và 01 xã không thực hiện sắp xếp là xã Tuấn Đạo.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1658.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1658.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1659",
+    "candidate_fact_ids": 371,
+    "relation_counts": {
+      "hình thành từ": 279,
+      "thuộc cấp tỉnh": 92
+    },
+    "new_entity_names_observed": 92,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "khu; trong đó có 23 phường, 68 xã, 01 đặc khu hình thành sau sắp xếp quy định tại Điều này và 02 xã không thực hiện sắp xếp là xã Tam Hải và xã Tân Hiệp.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1659.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1659.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1660",
+    "candidate_fact_ids": 335,
+    "relation_counts": {
+      "hình thành từ": 240,
+      "thuộc cấp tỉnh": 95
+    },
+    "new_entity_names_observed": 95,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ong đó có 82 xã, 14 phường hình thành sau sắp xếp, thực hiện đổi tên quy định tại Điều này và 06 xã không thực hiện sắp xếp là các xã Ea H’Leo, Ea Trang, Ia Lốp, Ia Rvê, Krông Nô, Vụ Bổn.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1660.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1660.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1661",
+    "candidate_fact_ids": 170,
+    "relation_counts": {
+      "thuộc cấp tỉnh": 45,
+      "hình thành từ": 125
+    },
+    "new_entity_names_observed": 45,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1661.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1661.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1662",
+    "candidate_fact_ids": 352,
+    "relation_counts": {
+      "thuộc cấp tỉnh": 88,
+      "hình thành từ": 264
+    },
+    "new_entity_names_observed": 88,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      " đó có 67 xã, 21 phường hình thành sau sắp xếp quy định tại Điều này và 07 đơn vị hành chính cấp xã không thực hiện sắp xếp là phường Phước Tân, phường Tam Phước, các xã Thanh Sơn (huyện Định Quán), Đak Lua, Phú Lý, Bù Gia Mập, Đăk Ơ.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1662.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1662.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1663",
+    "candidate_fact_ids": 398,
+    "relation_counts": {
+      "hình thành từ": 296,
+      "thuộc cấp tỉnh": 102
+    },
+    "new_entity_names_observed": 102,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1663.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1663.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1664",
+    "candidate_fact_ids": 489,
+    "relation_counts": {
+      "hình thành từ": 363,
+      "thuộc cấp tỉnh": 126
+    },
+    "new_entity_names_observed": 126,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "và 25 phường; trong đó có 101 xã, 25 phường hình thành sau sắp xếp quy định tại Điều này và 09 xã không thực hiện sắp xếp là các xã Ia O (huyện Ia Grai), Nhơn Châu, Ia Púch, Ia Mơ, Ia Pnôn, Ia Nan, Ia Dom, Ia Chia và Krong.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1664.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1664.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1665",
+    "candidate_fact_ids": 266,
+    "relation_counts": {
+      "thuộc cấp tỉnh": 67,
+      "hình thành từ": 199
+    },
+    "new_entity_names_observed": 67,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ã và 09 phường; trong đó có 58 xã, 09 phường hình thành sau sắp xếp quy định tại Điều này và 02 xã không thực hiện sắp xếp là xã Sơn Kim 1 và xã Sơn Kim 2.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1665.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1665.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1666",
+    "candidate_fact_ids": 475,
+    "relation_counts": {
+      "hình thành từ": 371,
+      "thuộc cấp tỉnh": 104
+    },
+    "new_entity_names_observed": 104,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1666.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1666.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1667",
+    "candidate_fact_ids": 200,
+    "relation_counts": {
+      "hình thành từ": 135,
+      "thuộc cấp tỉnh": 65
+    },
+    "new_entity_names_observed": 65,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1667.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1667.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1668",
+    "candidate_fact_ids": 341,
+    "relation_counts": {
+      "hình thành từ": 246,
+      "thuộc cấp tỉnh": 95
+    },
+    "new_entity_names_observed": 95,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "đó có 30 phường, 65 xã hình thành sau sắp xếp quy định tại Điều này và 08 đơn vị hành chính cấp xã không thực hiện sắp xếp là phường Tân Lộc, các xã Trường Long, Thạnh Phú, Thới Hưng, Phong Nẫm, Mỹ Phước, Lai Hòa, Vĩnh Hải.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1668.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1668.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1669",
+    "candidate_fact_ids": 223,
+    "relation_counts": {
+      "hình thành từ": 109,
+      "thuộc cấp tỉnh": 114
+    },
+    "new_entity_names_observed": 114,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1669.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1669.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1670",
+    "candidate_fact_ids": 73,
+    "relation_counts": {
+      "hình thành từ": 37,
+      "thuộc cấp tỉnh": 36
+    },
+    "new_entity_names_observed": 36,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "̀ 02 phường; trong đó có 34 xã và 02 phường hình thành sau sắp xếp quy định tại Điều này và 02 xã không thực hiện sắp xếp là xã Mù Cả, xã Tà Tổng.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1670.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1670.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1671",
+    "candidate_fact_ids": 442,
+    "relation_counts": {
+      "thuộc cấp tỉnh": 119,
+      "hình thành từ": 323
+    },
+    "new_entity_names_observed": 119,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "̀ng, 01 đặc khu hình thành sau sắp xếp, thực hiện đổi tên quy định tại Điều này và 04 xã không thực hiện sắp xếp là các xã Quảng Hòa, Quảng Sơn, Quảng Trực, Ninh Gia.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1671.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1671.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1672",
+    "candidate_fact_ids": 233,
+    "relation_counts": {
+      "hình thành từ": 168,
+      "thuộc cấp tỉnh": 65
+    },
+    "new_entity_names_observed": 65,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1672.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1672.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1673",
+    "candidate_fact_ids": 402,
+    "relation_counts": {
+      "hình thành từ": 311,
+      "thuộc cấp tỉnh": 91
+    },
+    "new_entity_names_observed": 91,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ã và 10 phường; trong đó có 81 xã, 10 phường hình thành sau sắp xếp quy định tại Điều này và 08 xã không thực hiện sắp xếp là các xã Nậm Xé, Ngũ Chỉ Sơn, Chế Tạo, Lao Chải, Nậm Có, Tà Xi Láng, Cát Thịnh, Phong Dụ Thượng.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1673.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1673.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1674",
+    "candidate_fact_ids": 502,
+    "relation_counts": {
+      "hình thành từ": 373,
+      "thuộc cấp tỉnh": 129
+    },
+    "new_entity_names_observed": 129,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1674.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1674.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1675",
+    "candidate_fact_ids": 142,
+    "relation_counts": {
+      "hình thành từ": 103,
+      "thuộc cấp tỉnh": 39
+    },
+    "new_entity_names_observed": 39,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "m 21 phường và 19 xã; trong đó có 20 phường, 19 xã hình thành sau sắp xếp tại Điều này và 01 phường không thực hiện sắp xếp là phường Dương Nỗ.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1675.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1675.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1676",
+    "candidate_fact_ids": 610,
+    "relation_counts": {
+      "hình thành từ": 464,
+      "thuộc cấp tỉnh": 146
+    },
+    "new_entity_names_observed": 146,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      " và 15 phường; trong đó có 131 xã, 15 phường hình thành sau sắp xếp quy định tại Điều này và 02 xã không thực hiện sắp xếp là xã Thu Cúc, xã Trung Sơn.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1676.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1676.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1677",
+    "candidate_fact_ids": 359,
+    "relation_counts": {
+      "hình thành từ": 268,
+      "thuộc cấp tỉnh": 91
+    },
+    "new_entity_names_observed": 91,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "khu; trong đó có 81 xã, 09 phường, 01 đặc khu hình thành sau sắp xếp quy định tại Điều này và 05 xã không thực hiện sắp xếp là các xã Đăk Long (huyện Đăk Glei), Ba Xa, Rờ Kơi, Mô Rai, Ia Đal.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1677.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1677.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1678",
+    "candidate_fact_ids": 524,
+    "relation_counts": {
+      "hình thành từ": 403,
+      "thuộc cấp tỉnh": 121
+    },
+    "new_entity_names_observed": 121,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      " và 11 phường; trong đó có 110 xã, 11 phường hình thành sau sắp xếp quy định tại Điều này và 09 xã không thực hiện sắp xếp là các xã Keng Đu, Mỹ Lý, Bắc Lý, Huồi Tụ, Mường Lống, Bình Chuẩn, Hữu Khuông, Lượng Minh, Châu Bình.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1678.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1678.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1679",
+    "candidate_fact_ids": 141,
+    "relation_counts": {
+      "hình thành từ": 88,
+      "thuộc cấp tỉnh": 53
+    },
+    "new_entity_names_observed": 53,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "khu; trong đó có 21 xã, 30 phường, 02 đặc khu hình thành sau sắp xếp quy định tại Điều này và 01 xã không thực hiện sắp xếp là xã Cái Chiên.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1679.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1679.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1680",
+    "candidate_fact_ids": 263,
+    "relation_counts": {
+      "hình thành từ": 186,
+      "thuộc cấp tỉnh": 77
+    },
+    "new_entity_names_observed": 77,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "hu; trong đó có 68 xã, 08 phường, 01 đặc khu hình thành sau sắp xếp quy định tại Điều này và 01 xã không thực hiện sắp xếp là xã Tân Thành (huyện Minh Hóa).",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1680.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1680.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1681",
+    "candidate_fact_ids": 261,
+    "relation_counts": {
+      "hình thành từ": 193,
+      "thuộc cấp tỉnh": 68
+    },
+    "new_entity_names_observed": 68,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "xã và 08 phường; trong đó có 60 xã, 08 phường hình thành sau sắp xếp quy định tại Điều này và 07 xã không thực hiện sắp xếp là các xã Mường Lạn, Phiêng Khoài, Suối Tọ, Ngọc Chiến, Tân Yên, Mường Bám, Mường Lèo.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1681.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1681.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1682",
+    "candidate_fact_ids": 315,
+    "relation_counts": {
+      "thuộc cấp tỉnh": 96,
+      "hình thành từ": 219
+    },
+    "new_entity_names_observed": 96,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1682.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1682.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1683",
+    "candidate_fact_ids": 327,
+    "relation_counts": {
+      "hình thành từ": 237,
+      "thuộc cấp tỉnh": 90
+    },
+    "new_entity_names_observed": 90,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      " và15 phường; trong đó có 75 xã, 15 phường hình thành sau sắp xếp quy định tại Điều này và 02 xã không thực hiện sắp xếp là xã Sảng Mộc, xã Thượng Quan.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1683.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1683.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1684",
+    "candidate_fact_ids": 352,
+    "relation_counts": {
+      "thuộc cấp tỉnh": 111,
+      "hình thành từ": 241
+    },
+    "new_entity_names_observed": 111,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ã và 07 phường; trong đó có 104 xã, 07 phường hình thành sau sắp xếp quy định tại Điều này và 13 xã không thực hiện sắp xếp là các xã Trung Hà, Kiến Thiết, Hùng Đức, Minh Sơn, Minh Tân, Thuận Hòa, Tùng Bá, Thượng Sơn, Cao Bồ, Ngọc Long, Giáp Trung,Tiên Nguyên, Quảng Nguyên.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1684.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1684.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1685",
+    "candidate_fact_ids": 448,
+    "relation_counts": {
+      "hình thành từ": 285,
+      "thuộc cấp tỉnh": 163
+    },
+    "new_entity_names_observed": 163,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ường, 50 xã, 01 đặc khu hình thành sau sắp xếp quy định tại Điều này và 05 đơn vị hành chính cấp xã không thực hiện sắp xếp là phường Thới Hòa, các xã Long Sơn, Hòa Hiệp, Bình Châu, Thạnh An.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1685.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1685.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1686",
+    "candidate_fact_ids": 615,
+    "relation_counts": {
+      "hình thành từ": 470,
+      "thuộc cấp tỉnh": 145
+    },
+    "new_entity_names_observed": 145,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "ã và 19 phường; trong đó có 126 xã, 19 phường hình thành sau sắp xếp quy định tại Điều này và 21 xã không thực hiện sắp xếp là các xã Phú Xuân (huyện Quan Hóa), Mường Chanh, Quang Chiểu, Tam Chung, Pù Nhi, Nhi Sơn, Mường Lý, Trung Lý, Trung Sơn, Na Mèo, Sơn Thủy, Sơn Điện, Mường Mìn, Tam Thanh, Yên K",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1686.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1686.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  },
+  {
+    "resolution": "1687",
+    "candidate_fact_ids": 429,
+    "relation_counts": {
+      "hình thành từ": 309,
+      "thuộc cấp tỉnh": 120
+    },
+    "new_entity_names_observed": 120,
+    "new_entity_count_caveat": "Chuỗi tên ứng viên; chưa chứng minh identity hoặc đầy đủ",
+    "unchanged_mentions": [
+      "và 19 phường; trong đó có 101 xã, 19 phường hình thành sau sắp xếp quy định tại Điều này và 04 xã không thực hiện sắp xếp là các xã Long Hòa (huyện Châu Thành), Đông Hải, Long Vĩnh, Hòa Minh.",
+      "ỉnh và 6 thành phố. Trong đó có 19 tỉnh và 4 thành phố hình thành sau sắp xếp và 11 tỉnh, thành phố không thực hiện sắp xếp."
+    ],
+    "unchanged_updated_confirmed": 0,
+    "unchanged_updated_coverage": "NOT_ENUMERATED",
+    "document_text": "data\\week5\\source1\\1687.txt",
+    "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1687.pdf",
+    "effective_relation_date": "UNVERIFIED",
+    "note": "Nhóm theo mã ID; chưa xác minh từng fact."
+  }
+]

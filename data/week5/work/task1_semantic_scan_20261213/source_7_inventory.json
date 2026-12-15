@@ -1,0 +1,21 @@
+{
+  "source_id": "7",
+  "status": "PARTIAL",
+  "universe_closed": false,
+  "scope": "existing candidate IDs only; not full verified semantic universe",
+  "candidate_count": 2,
+  "labels": {
+    "New": 2
+  },
+  "fact_ids": [
+    "S7-09B-F1-JPN2025-DATE",
+    "S7-09B-F1-JPN2025-VENUE"
+  ],
+  "fact_ids_sha256": "217416cbcd8e2dc3b372c79ae4fd6bdddd7383632e7fe1e4a98f93885803360a",
+  "raw_fact_count": null,
+  "semantic_unique_count": null,
+  "verified_both_qid_count": null,
+  "verified_exact_date_count": null,
+  "distinct_events": null,
+  "limitations": "Candidate identity, semantic deduplication, temporal dates, completeness and QID verification remain incomplete."
+}

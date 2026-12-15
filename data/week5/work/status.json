@@ -1,0 +1,24 @@
+{
+  "source1": {
+    "resolutions_with_sequential_clauses": 34,
+    "resolutions_expected": 34,
+    "clauses": 3194,
+    "subject_unparsed": 2,
+    "candidate_parent_facts": 3192,
+    "candidates_with_both_qids": 0,
+    "verified_pass": 0,
+    "coverage_note": "Sequential numbering does not guarantee correct extraction, legal identity, or semantic completeness."
+  },
+  "source2": {
+    "merger_events": 23,
+    "old_unit_relations_candidate": 52,
+    "verified_pass": 0
+  },
+  "requirements": {
+    "source1_to_5_complete": false,
+    "source6_to_7_scan_complete": false,
+    "sample_verification_wilson_complete": false,
+    "popularity_complete": false,
+    "minimums_assessed": "unknown: no verified fact counts or completed question sets"
+  }
+}

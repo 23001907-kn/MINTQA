@@ -1,0 +1,54 @@
+{
+  "time_utc": "2026-12-10T17:41:46.767300+00:00",
+  "disk_free_bytes": 24557768704,
+  "available_ram_bytes": 1140727808,
+  "probes": {
+    "viwiki_202412": {
+      "url": "https://dumps.wikimedia.org/viwiki/20241201/",
+      "status": 404,
+      "response_bytes": 153
+    },
+    "viwiki_202501": {
+      "url": "https://dumps.wikimedia.org/viwiki/20250101/",
+      "status": 404,
+      "response_bytes": 153
+    },
+    "history_directory": {
+      "url": "https://dumps.wikimedia.org/other/mediawiki_content_history/viwiki/2026-11-01/xml/bzip2/",
+      "status": 200,
+      "response_bytes": 7105,
+      "files_parsed": 46,
+      "size_bytes": 26200633632,
+      "html_sha256": "bb3a282e6c121d2012534edfd0c6e1c110880fa437aa53c1d87d822fd445b6cc"
+    },
+    "archive_search": {
+      "url": "https://archive.org/advancedsearch.php?q=identifier%3A%28viwiki-20250101%2A%29&fl%5B%5D=identifier&output=json",
+      "status": 200,
+      "response_bytes": 220,
+      "json": {
+        "responseHeader": {
+          "status": 0,
+          "QTime": 142,
+          "params": {
+            "query": "identifier:viwiki-20250101*",
+            "qin": "identifier:(viwiki-20250101*)",
+            "fields": "identifier",
+            "wt": "json",
+            "start": 0
+          }
+        },
+        "response": {
+          "numFound": 0,
+          "start": 0,
+          "docs": []
+        }
+      }
+    },
+    "pageviews_probe": {
+      "url": "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/vi.wikipedia/all-access/user/H%C3%A0_N%E1%BB%99i/monthly/20240101/20241231",
+      "status": 200,
+      "response_bytes": 1799,
+      "months": 12
+    }
+  }
+}

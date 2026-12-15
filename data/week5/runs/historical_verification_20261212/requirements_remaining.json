@@ -1,0 +1,46 @@
+{
+  "source_checklist": "D:\\MINTQA\\data\\week5\\runs\\week5_final_sync_20261212\\requirements_checklist.json",
+  "task1": "PARTIAL: bảy nguồn chưa đủ coverage, QID, effective date và dedup ngữ nghĩa",
+  "task2": "PARTIAL: các điều kiện chưa có chứng cứ; Wilson/yield NA với mẫu chưa đủ verdict",
+  "task3": "PARTIAL: thiếu corpus T1; F/R, Spearman T1 và 629 bot_stub chưa rõ",
+  "VI-UPD": "Giữ trong kế hoạch",
+  "stats": {
+    "conditions_unknown": {
+      "C2": 70,
+      "C5": 42,
+      "C4": 42,
+      "C3": 4,
+      "C1": 10
+    },
+    "verdicts": {
+      "UNVERIFIED": 74,
+      "PASS": 3
+    },
+    "by_source": {
+      "1": {
+        "UNVERIFIED": 30
+      },
+      "2": {
+        "UNVERIFIED": 30
+      },
+      "3": {
+        "UNVERIFIED": 10
+      },
+      "4": {
+        "UNVERIFIED": 1
+      },
+      "5": {
+        "UNVERIFIED": 2,
+        "PASS": 1
+      },
+      "6": {
+        "PASS": 1
+      },
+      "7": {
+        "UNVERIFIED": 1,
+        "PASS": 1
+      }
+    },
+    "changes": 5
+  }
+}

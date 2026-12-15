@@ -1,0 +1,22 @@
+{
+  "source_id": "5",
+  "status": "PARTIAL",
+  "universe_closed": false,
+  "scope": "existing candidate IDs only; not full verified semantic universe",
+  "candidate_count": 3,
+  "labels": {
+    "Updated": 3
+  },
+  "fact_ids": [
+    "S2-03A-UPD-CAOBANG-CHUTICH",
+    "S2-03A-UPD-QUANGNINH-CHUTICH",
+    "S5-06A-UPD-QUANGNINH-BITHU"
+  ],
+  "fact_ids_sha256": "dae48de2bc41cb5582820eabfcc93ca47144eab090a2f680c97899d39405aed8",
+  "raw_fact_count": null,
+  "semantic_unique_count": null,
+  "verified_both_qid_count": null,
+  "verified_exact_date_count": null,
+  "distinct_events": null,
+  "limitations": "Candidate identity, semantic deduplication, temporal dates, completeness and QID verification remain incomplete."
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "clause": 1,
+    "new_unit": "xã Tân Thuận",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 2,
+    "new_unit": "xã Tân Tiến",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 3,
+    "new_unit": "xã Tạ An Khương",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 4,
+    "new_unit": "xã Trần Phán",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 5,
+    "new_unit": "xã Thanh Tùng",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 6,
+    "new_unit": "xã Đầm Dơi",
+    "expected_origin_count_pdf_manual": 4,
+    "candidate_origin_count": 4,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 7,
+    "new_unit": "xã Quách Phẩm",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 8,
+    "new_unit": "xã U Minh",
+    "expected_origin_count_pdf_manual": 4,
+    "candidate_origin_count": 4,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 9,
+    "new_unit": "xã Nguyễn Phích",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 10,
+    "new_unit": "xã Khánh Lâm",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 11,
+    "new_unit": "xã Khánh An",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 12,
+    "new_unit": "xã Phan Ngọc Hiển",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 13,
+    "new_unit": "xã Đất Mũi",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 14,
+    "new_unit": "xã Tân Ân",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 15,
+    "new_unit": "xã Khánh Bình",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 16,
+    "new_unit": "xã Đá Bạc",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 17,
+    "new_unit": "xã Khánh Hưng",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 18,
+    "new_unit": "xã Sông Đốc",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 19,
+    "new_unit": "xã Trần Văn Thời",
+    "expected_origin_count_pdf_manual": 6,
+    "candidate_origin_count": 6,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 20,
+    "new_unit": "xã Thới Bình",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 21,
+    "new_unit": "xã Trí Phải",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 22,
+    "new_unit": "xã Tân Lộc",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 23,
+    "new_unit": "xã Biển Bạch",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 24,
+    "new_unit": "xã Đất Mới",
+    "expected_origin_count_pdf_manual": 5,
+    "candidate_origin_count": 5,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 25,
+    "new_unit": "xã Năm Căn",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 26,
+    "new_unit": "xã Tam Giang",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 27,
+    "new_unit": "xã Cái Đôi Vàm",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 28,
+    "new_unit": "xã Nguyễn Việt Khái",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 29,
+    "new_unit": "xã Phú Tân",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 30,
+    "new_unit": "xã Phú Mỹ",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 31,
+    "new_unit": "xã Lương Thế Trân",
+    "expected_origin_count_pdf_manual": 4,
+    "candidate_origin_count": 4,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 32,
+    "new_unit": "xã Tân Hưng",
+    "expected_origin_count_pdf_manual": 4,
+    "candidate_origin_count": 4,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 33,
+    "new_unit": "xã Hưng Mỹ",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 34,
+    "new_unit": "xã Cái Nước",
+    "expected_origin_count_pdf_manual": 5,
+    "candidate_origin_count": 5,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 35,
+    "new_unit": "xã Phong Thạnh",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 36,
+    "new_unit": "xã Hồng Dân",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 37,
+    "new_unit": "xã Vĩnh Lộc",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 38,
+    "new_unit": "xã Ninh Thạnh Lợi",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 39,
+    "new_unit": "xã Ninh Quới",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 40,
+    "new_unit": "xã Gành Hào",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 41,
+    "new_unit": "xã Định Thành",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 42,
+    "new_unit": "xã An Trạch",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 43,
+    "new_unit": "xã Long Điền",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 44,
+    "new_unit": "xã Đông Hải",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 45,
+    "new_unit": "xã Hoà Bình",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 46,
+    "new_unit": "xã Vĩnh Mỹ",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 47,
+    "new_unit": "xã Vĩnh Hậu",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 48,
+    "new_unit": "xã Phước Long",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 49,
+    "new_unit": "xã Vĩnh Phước",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 50,
+    "new_unit": "xã Phong Hiệp",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 51,
+    "new_unit": "xã Vĩnh Thanh",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 52,
+    "new_unit": "xã Vĩnh Lợi",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 53,
+    "new_unit": "xã Hưng Hội",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 54,
+    "new_unit": "xã Châu Thới",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 55,
+    "new_unit": "phường Bạc Liêu",
+    "expected_origin_count_pdf_manual": 5,
+    "candidate_origin_count": 5,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 56,
+    "new_unit": "phường Vĩnh Trạch",
+    "expected_origin_count_pdf_manual": 2,
+    "candidate_origin_count": 2,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 57,
+    "new_unit": "phường Hiệp Thành",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 58,
+    "new_unit": "phường Giá Rai",
+    "expected_origin_count_pdf_manual": 4,
+    "candidate_origin_count": 4,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 59,
+    "new_unit": "phường Láng Tròn",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 60,
+    "new_unit": "phường An Xuyên",
+    "expected_origin_count_pdf_manual": 5,
+    "candidate_origin_count": 5,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 61,
+    "new_unit": "phường Lý Văn Lâm",
+    "expected_origin_count_pdf_manual": 3,
+    "candidate_origin_count": 3,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 62,
+    "new_unit": "phường Tân Thành",
+    "expected_origin_count_pdf_manual": 7,
+    "candidate_origin_count": 7,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  },
+  {
+    "clause": 63,
+    "new_unit": "phường Hoà Thành",
+    "expected_origin_count_pdf_manual": 6,
+    "candidate_origin_count": 6,
+    "delta": 0,
+    "status": "COUNT_MATCH_ONLY; identities, semantic duplicates and qualifiers not comprehensively audited"
+  }
+]

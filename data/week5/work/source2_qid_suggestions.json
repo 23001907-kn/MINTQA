@@ -1,0 +1,147 @@
+[
+  {
+    "query": "Thành phố Hồ Chí Minh",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q1854",
+        "label": "Ho Chi Minh City",
+        "description": "largest city in Vietnam"
+      },
+      {
+        "qid": "Q56063117",
+        "label": "Vietnamese submarine Hồ Chí Minh City",
+        "description": ""
+      },
+      {
+        "qid": "Q14830874",
+        "label": "Ho Chi Minh City to Shanghai overland",
+        "description": "Wikivoyage itinerary"
+      },
+      {
+        "qid": "Q30923428",
+        "label": "Thành phố Hồ Chí Minh",
+        "description": "Wikimedia disambiguation page"
+      },
+      {
+        "qid": "Q949702",
+        "label": "Cong An Ho Chi Minh City FC",
+        "description": "Vietnamese football club"
+      }
+    ]
+  },
+  {
+    "query": "thành phố Cần Thơ",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q216075",
+        "label": "Cần Thơ",
+        "description": "city of Vietnam"
+      },
+      {
+        "qid": "Q11840144",
+        "label": "Cần Thơ",
+        "description": "former city in Can Tho province, Vietnam"
+      }
+    ]
+  },
+  {
+    "query": "thành phố Hải Phòng",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q72818",
+        "label": "Haiphong",
+        "description": "Centrally-governed city in Vietnam"
+      },
+      {
+        "qid": "Q32250514",
+        "label": "Thành Phố Hải Phòng",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "query": "thành phố Đà Nẵng",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q25282",
+        "label": "Da Nang",
+        "description": "Municipality of Vietnam"
+      },
+      {
+        "qid": "Q32250952",
+        "label": "Thành Phố Đà Nẵng",
+        "description": ""
+      }
+    ]
+  },
+  {
+    "query": "tỉnh An Giang",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q36592",
+        "label": "An Giang",
+        "description": "province of Vietnam"
+      }
+    ]
+  },
+  {
+    "query": "tỉnh Bà Rịa - Vũng Tàu",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q36874",
+        "label": "Bà Rịa-Vũng Tàu",
+        "description": "former province of Vietnam"
+      }
+    ]
+  },
+  {
+    "query": "tỉnh Bình Dương",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q36866",
+        "label": "Bình Dương",
+        "description": "former province of Vietnam"
+      }
+    ]
+  },
+  {
+    "query": "tỉnh Bình Phước",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q36672",
+        "label": "Bình Phước",
+        "description": "former province of Vietnam"
+      }
+    ]
+  },
+  {
+    "query": "tỉnh Bình Thuận",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q36869",
+        "label": "Bình Thuận",
+        "description": "former province of Vietnam"
+      }
+    ]
+  },
+  {
+    "query": "tỉnh Bình Định",
+    "status": "ok",
+    "suggestions": [
+      {
+        "qid": "Q36693",
+        "label": "Bình Định",
+        "description": "former province of Vietnam"
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "status": "PARTIAL",
+  "inputs_sha256": {
+    "data\\week5\\runs\\prompt07b_20261209\\manifest.json": "f13ebe5249a1c1f6e69de9f807fa0b57073789491b3d2159d6df6ca877afd9cc",
+    "data\\week5\\runs\\prompt07b_20261209\\sample_3.jsonl": "8a2bb2743e3f9f8afdf4ba4a9212b40dd1263e25572ad4ce026aac13c3621ad6",
+    "data\\week5\\runs\\prompt07b_20261209\\sample_4.jsonl": "e881c21981754774756678e0b47b91bac47fd341d30a3b2b7b9c88e427e43f96",
+    "data\\week5\\runs\\prompt07b_20261209\\sample_5.jsonl": "ca2ce2dfe00774f20756c26050705fe0dfcd6f2acc0a9b447e9fad8de25d82f8",
+    "data\\week5\\runs\\prompt04d_20261209\\quote_review.jsonl": "883cc585262b20002710d1959e5dbc5ce3532112311341bd59e6f9d0a950e9e3",
+    "data\\week5\\runs\\prompt04d_20261209\\facts_corrected.jsonl": "e80231dbda208dacbdf535cc93ced3d24f245400b983cc98bdaf1e2684d16142"
+  },
+  "n_records": 14,
+  "source1_unchanged": "30 not_started",
+  "source2_unchanged": "29 in_progress, 1 not_started",
+  "scope": "Evidence reviewed; legal original, identity, T1 Wikidata and uniqueness pending."
+}

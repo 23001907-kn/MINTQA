@@ -1,0 +1,45 @@
+{
+  "input_sha256": {
+    "data\\week5\\runs\\prompt03a_20261208\\cross_source_screen.json": "d701a71f4c9df5eda53a0bc35454b534f75f04be498444030f4899f81f7c9e7b",
+    "data\\week5\\runs\\prompt03a_20261208\\date_decision_queue.jsonl": "dbebc3a20b3b7153f668c4f16afd466b14a03809db7eeb4226cd3cb1a0356c7b",
+    "data\\week5\\runs\\prompt03a_20261208\\formation_dedup.jsonl": "6c959c3d2f0067b76a42a45df49f018d0df51711f80cd638ca5c4aabbe34c131",
+    "data\\week5\\runs\\prompt03a_20261208\\formation_facts.jsonl": "6c959c3d2f0067b76a42a45df49f018d0df51711f80cd638ca5c4aabbe34c131",
+    "data\\week5\\runs\\prompt03a_20261208\\manifest.json": "b71f18729b8726996d18f24c5eca70d9c06e988eef1b0fb8aa922224d88cfa9f",
+    "data\\week5\\runs\\prompt03a_20261208\\province_inventory.jsonl": "5c11ddaf8ad49b067d39816d7e61fae0f2a58d85dd1f3f89b9dab47a21649366",
+    "data\\week5\\runs\\prompt03a_20261208\\results_summary.json": "01c8a4b4742d11715318a3f0ee856d39f1b2f6e402ea7ccfdbf0f92dc37dd252",
+    "data\\week5\\runs\\prompt03a_20261208\\temp_registry.json": "71014214ddf24fb3dc0b6b152ecc99c1a984b11a0834a631878676dacfad4cc6",
+    "data\\week5\\runs\\prompt03a_20261208\\updated_candidates.jsonl": "9a25d17fcb5864abf50f0857fbcbc6163b1d276cb03c8aa8966310819a8af38c",
+    "data\\week5\\runs\\prompt03a_20261208\\updated_review_queue.jsonl": "82f13edd0a4cd54185d3df1c6bd2ba00801483baf3bddb20a548c252a2737089",
+    "data\\week5\\source2\\202_2025_QH15.pdf": "36e524d2e73f475800cfa1561c2bd5453ae137cde772a2045e5929a3cc0ef93c",
+    "data\\week5\\work\\source2_mergers.csv": "80552460b38fc11019b3bf0a3ad42c53ab0a28f5c67a39f72a75782566b4d01f",
+    "configs\\config.yaml": "d172fb8ad5febee825ad0e1773fe6c0bcb7183f3efec7ae986453283ffd42976"
+  },
+  "role_count": 75,
+  "role_status": {
+    "qid_conflict": 44,
+    "qid_candidate": 31
+  },
+  "same_name_pairs": 23,
+  "conflict_pairs": 22,
+  "fact_count": 52,
+  "historical_status": {
+    "relation_mapping_unresolved": 52
+  },
+  "verified_new": 0,
+  "provisional": 52,
+  "both_verified_qids": 0,
+  "one_verified_qid": 0,
+  "not_two_verified_qids": 52,
+  "fact_date_verified": 0,
+  "date_records": 23,
+  "founding_date_verified": 0,
+  "date_pending": 23,
+  "filled_valid_date_literals": 0,
+  "registry_stable_reversed_order": true,
+  "revision_queries": 56,
+  "revision_status": {
+    "revision_retrieved": 56
+  },
+  "current_p1365_candidate_facts": 29,
+  "scope_warning": "No historical absence is asserted; candidate QIDs and P1365 require independent identity and predicate validation."
+}

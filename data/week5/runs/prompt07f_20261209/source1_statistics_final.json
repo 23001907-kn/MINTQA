@@ -1,0 +1,36 @@
+{
+  "n_sampled": 30,
+  "n_checked": 30,
+  "n_not_started": 0,
+  "n_in_progress": 0,
+  "n_pass": 0,
+  "n_fail": 0,
+  "n_unverified": 30,
+  "n_decided": 0,
+  "decision_coverage": 0.0,
+  "pass_rate_decided": null,
+  "wilson_95": null,
+  "projected_yield": null,
+  "condition_counts": {
+    "C1": {
+      "PASS": 30
+    },
+    "C2": {
+      "UNVERIFIED": 30
+    },
+    "C3": {
+      "N/A": 30
+    },
+    "C4": {
+      "UNVERIFIED": 30
+    },
+    "C5": {
+      "UNVERIFIED": 23,
+      "PASS": 7
+    }
+  },
+  "missing_history_t1": 30,
+  "missing_verified_identity": 30,
+  "parser_errors_proven": 0,
+  "parser_error_note": "Không thấy lỗi bộ ba trong mẫu đã đối chiếu; không suy ra parser đúng toàn bộ."
+}

@@ -1,0 +1,11 @@
+{
+  "query": "tỉnh Bình Thuận",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q36869",
+      "label": "Bình Thuận",
+      "description": "former province of Vietnam"
+    }
+  ]
+}

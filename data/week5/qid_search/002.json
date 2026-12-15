@@ -1,0 +1,16 @@
+{
+  "query": "thành phố Cần Thơ",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q216075",
+      "label": "Cần Thơ",
+      "description": "city of Vietnam"
+    },
+    {
+      "qid": "Q11840144",
+      "label": "Cần Thơ",
+      "description": "former city in Can Tho province, Vietnam"
+    }
+  ]
+}

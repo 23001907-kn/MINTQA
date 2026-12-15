@@ -1,0 +1,8 @@
+{
+  "inputs_sha256": {
+    "data\\week5\\runs\\prompt03c2_20261208\\leadership_review.jsonl": "a5b58b0a753675f6416514110d501eb3e153aba725ca343a20ab785a2d6fb00a",
+    "data\\week5\\runs\\prompt03c2_20261208\\updated_candidate_review.jsonl": "757f2df8ef2853330b0e134327de6e5fd92fe1c921aa7a9ee88feff566a007fc",
+    "data\\week5\\runs\\prompt03a_20261208\\updated_candidates.jsonl": "9a25d17fcb5864abf50f0857fbcbc6163b1d276cb03c8aa8966310819a8af38c"
+  },
+  "status": "PARTIAL"
+}

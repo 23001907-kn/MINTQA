@@ -1,0 +1,61 @@
+{
+  "started_utc": "2026-12-09T15:28:31.042089+00:00",
+  "finished_utc": "2026-12-09T15:28:36.487458+00:00",
+  "wall_seconds": 5.445369,
+  "api_requests": 8,
+  "failed_requests": 0,
+  "successful_batches": 8,
+  "logs_received": 800,
+  "unique_log_ids": 800,
+  "quarters": [
+    {
+      "quarter": "Q1",
+      "requests": 2,
+      "batches": 2,
+      "logs": 200,
+      "status": "more_available_at_cap",
+      "next_continue": {
+        "lecontinue": "20250103164139|38223134",
+        "continue": "-||"
+      }
+    },
+    {
+      "quarter": "Q2",
+      "requests": 2,
+      "batches": 2,
+      "logs": 200,
+      "status": "more_available_at_cap",
+      "next_continue": {
+        "lecontinue": "20250406061712|38277366",
+        "continue": "-||"
+      }
+    },
+    {
+      "quarter": "Q3",
+      "requests": 2,
+      "batches": 2,
+      "logs": 200,
+      "status": "more_available_at_cap",
+      "next_continue": {
+        "lecontinue": "20250703121852|38337546",
+        "continue": "-||"
+      }
+    },
+    {
+      "quarter": "Q4",
+      "requests": 2,
+      "batches": 2,
+      "logs": 200,
+      "status": "more_available_at_cap",
+      "next_continue": {
+        "lecontinue": "20251004064059|41866921",
+        "continue": "-||"
+      }
+    }
+  ],
+  "articles_classified": 0,
+  "independent_candidates": 0,
+  "facts": 0,
+  "fact_note": "No facts are asserted by retrieval; article and independent source review required.",
+  "scope_sha256": "7ba65abcd3113a7c7b117b21afe604d1a747b1b49389f722241cf80e8d56b661"
+}

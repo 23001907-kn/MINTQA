@@ -1,0 +1,90 @@
+MINTQA-VI — BÁO CÁO TUẦN 5 (trạng thái PARTIAL)
+Dữ liệu và kiểm toán đến 11/12/2026 | T1: 31/12/2024; T2: 31/12/2025 (giờ Việt Nam)
+
+1. Nguồn và kiểm chứng ứng viên
+Nguon    Nhan         Raw  Unique  QID2  Ngay   Mau   PASS FAIL UNVER
+1        New        11660    11651       0       0     30     0     0    30
+2        New           52       52       0      52     29     0     0    29
+2        Updated        2        2       0       2      1     0     0     1
+3        New           10       10       0       0     10     0     0    10
+4        Updated        1        1       0       0      1     0     0     1
+5        Updated        3        3       0       2      3     0     0     3
+6        New            1        1       1       0      1     0     0     1
+7        New            2        2       1       2      2     0     0     2
+
+* Thô là số dòng universe có sẵn, không phải tổng fact trích xuất đầy đủ từ văn bản.
+Nguồn 2: 52 quan hệ bổ sung ngày pháp lý 12/06; chính quyền hoạt động 01/07. Nguồn 1: 11.660 dòng trước 9 cặp trùng đã xác nhận; còn 11.651 theo ID. Nguồn 2 và 5 chia sẻ 2 ID, không cộng hai lần vào tổng. Toàn bộ: 11.720 ID; New 11.716, Updated 4, KG-new 0; nhãn đều là ứng viên. Các số sau ID chưa hoàn tất khử trùng ngữ nghĩa giữa nguồn.
+77 lượt mẫu: PASS 0, FAIL 0, UNVERIFIED 77; n quyết định = 0, nên tỷ lệ đạt, Wilson 95% và dự kiến đạt là NA, không phải 0%. QID/2 và ngày là số trường hiện có, chưa chứng minh mọi fact hợp lệ. Số sự kiện và kiểm kê toàn bộ nguồn 1–5: chưa đo đầy đủ.
+Phạm vi nguồn 6–7 bị giới hạn; chưa đủ lịch sử để tính thời gian còn trong hai ngày. Nguồn 7 còn sai lệch lựa chọn chưa giải quyết.
+
+
+2. Đối chiếu mức tối thiểu — CHƯA ĐỦ CƠ SỞ KẾT LUẬN
+
+VI-POP: mục tiêu ~800 câu, tối thiểu 600; P17/P27/P495 <=20% fact; bot_stub <=10% thực thể mỗi loại. Các số benchmark thực tế và tỷ lệ bot: CHƯA ĐO. 200/1.000 (20%) là mẫu nghiên cứu popularity, không phải câu VI-POP.
+
+VI-TI: mục tiêu ~500, tối thiểu 300 câu; >=50% câu một hop N; >=150 fact New khác nhau đã kiểm chứng; hành chính <=60% New. Các chỉ tiêu CHƯA ĐO; 0 PASS trong mẫu không chứng minh toàn universe có 0 fact đạt.
+
+VI-UPD: mục tiêu ~300, tối thiểu 200 câu; mỗi câu đúng một hop U; >=150 fact Updated khác nhau; hành chính >=30% và nhân sự >=30% tính riêng. Các chỉ tiêu CHƯA ĐO; 4 Updated hiện có đều provisional.
+
+Kho câu hỏi cũ: 24 câu, toàn bộ DRAFT_UNVERIFIED; KEEP_DRAFT 7, REVISE 11, REJECT 6. Không có ánh xạ đã xác nhận vào ba bộ; chưa thể tính số câu hoặc khoảng thiếu của từng bộ.
+
+3. Popularity trên mẫu 1.000 fact
+P17/P27/P495: 200/1.000; mẫu gồm 642 chủ thể và được chọn từ cache, không đại diện toàn bộ Wikidata. Dump 01/11/2026 đã đọc hết: 1.305.528 bài hợp lệ, 0 lỗi parser. Legacy: 978 giá trị số gồm 189 zero, 22 NA. Strict: 971 giá trị số gồm 220 zero, 29 NA. Zero chỉ là không match theo bộ alias và pipeline đã dùng.
+
+fact_pop gần T1: 0/1.000, toàn bộ NA; F/R, median theo quan hệ và tỷ lệ zero gần T1: NA. Không thay bằng số 2026. vi_views 2024 đủ 12 tháng: 905; en_views 2024: 557; inlinks đo 03/12/2026: 1.000; sitelinks T1 có revision lưu: 933. Đây là số dòng fact, có chủ thể lặp. Lượt xem theo một tên trang, có thể thiếu đổi tên/redirect.
+
+
+4. Spearman 5 chỉ số — lọc vi_views đủ 12 tháng, pairwise complete
+Thứ tự: fact_pop_T1, vi_views, vi_inlinks, sitelinks_T1, en_views.
+
+Hệ số rho trước loại bot:
+              fact_pop_T1    vi_views  vi_inlinks sitelinks_T1    en_views
+fact_pop_T1            NA          NA          NA          NA          NA
+vi_views               NA       1.000       0.587       0.481       0.597
+vi_inlinks             NA       0.587       1.000       0.556       0.290
+sitelinks_T1           NA       0.481       0.556       1.000       0.666
+en_views               NA       0.597       0.290       0.666       1.000
+
+Số cặp N trước loại bot:
+              fact_pop_T1    vi_views  vi_inlinks sitelinks_T1    en_views
+fact_pop_T1             0           0           0           0           0
+vi_views                0         905         905         900         546
+vi_inlinks              0         905         905         900         546
+sitelinks_T1            0         900         900         900         546
+en_views                0         546         546         546         546
+
+Hệ số rho sau loại true (giữ unknown):
+              fact_pop_T1    vi_views  vi_inlinks sitelinks_T1    en_views
+fact_pop_T1            NA          NA          NA          NA          NA
+vi_views               NA       1.000       0.587       0.481       0.597
+vi_inlinks             NA       0.587       1.000       0.556       0.290
+sitelinks_T1           NA       0.481       0.556       1.000       0.666
+en_views               NA       0.597       0.290       0.666       1.000
+
+Số cặp N sau loại true:
+              fact_pop_T1    vi_views  vi_inlinks sitelinks_T1    en_views
+fact_pop_T1             0           0           0           0           0
+vi_views                0         905         905         900         546
+vi_inlinks              0         905         905         900         546
+sitelinks_T1            0         900         900         900         546
+en_views                0         546         546         546         546
+
+Sau loại bot_stub=true: các ma trận số học giống trên vì chưa có nhãn true được xác minh và còn 637 chủ thể unknown và chính sách tạm giữ unknown. Đây không phải kết quả xác định ảnh hưởng bot; delta thực chất chưa xác định, không có cặp thay đổi lớn nhất. Tương quan fact_pop T1 với 2026: NA, N=0. Dòng fact chia sẻ chủ thể nên các quan sát không độc lập.
+
+bot_stub theo thực thể: events 8/8 unknown, organizations 156/156 unknown, people 217/219 unknown, places 87/88 unknown, works 169/171 unknown; true = 0, false = 5 theo độ dài văn bản T1; 637 unknown. Tỷ lệ true trong nhóm đã xác định là 0/5, không đại diện 642 chủ thể.
+
+
+5. Vấn đề cần quyết định — các phương án dưới đây là ĐỀ XUẤT
+
+• Wikidata T1: lưu revision cuối <= T1, xác minh statement/property và danh tính; chưa đủ chứng cứ cho 77 lượt mẫu.
+• Literal ngày: cho phép object_qid NA, ghi datatype và giá trị ISO; không sinh QID giả.
+• Updated: xác minh cùng chủ thể, cùng quan hệ một giá trị tại T1/T2; giữ người trung gian, không dùng làm đáp án.
+• Trùng nguồn: giữ provenance, chỉ gộp khi cùng danh tính/quan hệ/thời điểm được chứng minh; xác định ownership.
+• Snapshot T1: tiếp tục tìm archive hoặc streaming từng phần history có kiểm coverage. Hai URL tháng 12/2024, 01/2025 trả 404; 4 truy vấn Archive.org không tìm thấy bản phù hợp; chưa chứng minh không có bản khác. History 46 phần là 26,20 GB nén, lớn hơn 24,56 GB trống.
+• F/R khi median dương: cô hướng dẫn chốt xử lý giá trị bằng median; không tự đặt quy tắc.
+• Alias: dựng alias theo revision từng snapshot hoặc công bố rõ đo lexical bằng alias hiện tại; 246 fact có alias trùng trong mẫu.
+• Bot: truy từng pageid với tốc độ giới hạn, kiểm nhóm local/global theo thời gian và revision T1; không lấy username chứa bot làm bằng chứng.
+• Hai ngày nguồn 6–7: xác nhận lịch sử thời gian đã dùng và định nghĩa ngày làm việc trước khi mở rộng.
+• Đủ ngưỡng: kiểm chứng fact, hoàn thiện dedup, phân câu vào bộ và kiểm hop/domain trước khi tính khoảng thiếu.
+
+Nguồn và tái lập: `README.md`, `summary.json`, `summary.csv`, `benchmark_gaps.json`, `spearman_*.json`, `bot_summary.json`, `network_probes.json` trong cùng thư mục; quyết định chi tiết: docs/week5/open_questions.md.

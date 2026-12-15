@@ -413,7 +413,7 @@ Phần này **bắt buộc**. Đây là thứ làm cho benchmark đáng tin.
 |---|---|---|
 | 1–2 | Đọc kỹ MINTQA; tải và thống kê lại dữ liệu gốc (mục 4); khảo sát benchmark QA tiếng Việt; chốt danh sách mô hình và cutoff | Related work nháp; bảng mô hình và cutoff; đề xuất T₁ |
 | 3–4 | **Khảo sát thử:** (a) lấy khoảng 1.000 thực thể, tính đủ các chỉ số popularity, đo tương quan, ước lượng tỷ lệ bài bot; (b) **đếm số fact New và Updated** lấy được từ từng nguồn ở mục 6.2 | **Báo cáo khảo sát** → GVHD chốt định nghĩa popularity và kích thước VI-TI / VI-UPD |
-| 5–7 | (A)(B)(C): trích fact, nhãn thời gian (kể cả từ văn bản chính thức), độ phổ biến; viết template tuyến tính hóa tiếng Việt | Bảng fact có nhãn + thống kê |
+| 5–7 | (A)(B)(C): trích fact, nhãn thời gian (kể cả từ văn bản chính thức), độ phổ biến; viết template tuyến tín h hóa tiếng Việt | Bảng fact có nhãn + thống kê |
 | 8–9 | (D)(E): lấy mẫu chuỗi, sinh và kiểm tra câu hỏi; script xuất dữ liệu kèm kiểm tra định dạng | Dữ liệu v0 + 50 câu mẫu để GVHD xem |
 | 10–11 | (F): người kiểm tra; sửa pipeline; chốt bản v1 | Dữ liệu v1 + báo cáo người kiểm tra + thống kê |
 | 12–15 | Thí nghiệm RQ1–RQ3: closed-book, RAG trực tiếp, DTR, Oracle | Bảng và biểu đồ chính |

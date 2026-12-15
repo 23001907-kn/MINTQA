@@ -1,0 +1,32 @@
+{
+  "t1": 22,
+  "t2": 17,
+  "event_count_documented_partial": 1,
+  "new_raw": 2,
+  "new_safe_dedup": 2,
+  "new_two_qid_verified": 0,
+  "new_date_exact_verified": 0,
+  "new_temporal_verified": 0,
+  "new_provisional": 2,
+  "new_missing_qid": 2,
+  "new_missing_source": 0,
+  "updated_raw": 0,
+  "updated_verified": 0,
+  "updated_relation_pending_review_rows": 2,
+  "coverage": "partial; noninventoried 2025 transfers and unchanged-name agency identity unresolved",
+  "dedup": {
+    "input": 2,
+    "retained": 2,
+    "merged_same_source": 0,
+    "merged_cross_source": 0,
+    "identity_or_conflict_unresolved": 2,
+    "source_allocation": "unresolved: merged facts may cite multiple sources"
+  },
+  "input_sha256": {
+    "data\\week5\\source3\\176_2025_QH15.txt": "7d05270679879ebed1a1443b5f47308c98ca739eabebbc2b307871f277959d14",
+    "data\\week5\\source3\\README.md": "2d8cea3d8ecc6816f0ae73cfaf58df5ffb88f39539ad283a60d64719f852f746",
+    "MINTQA-VI - tuần 5.pdf": "1d861f71c8a04947c01dbf428cd2b825fddbc6bc69b437ae2d6a9e230c1fd7f7",
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262",
+    "src\\week5_pipeline.py": "39882704c2b9fae5b454813c6b3554792d45f839f406eb831e6cdcfb41c0c489"
+  }
+}

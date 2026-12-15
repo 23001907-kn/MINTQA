@@ -1,0 +1,632 @@
+{
+  "dedup": "unique by fact_id only; semantic duplicates unresolved",
+  "raw_scope": "available source universes; not complete source inventories",
+  "qid_scope": "NA: QID identity validation incomplete; syntax count is not verified count",
+  "total_unique_fact_ids": 11722,
+  "source_attributions": 11724,
+  "cross_source_same_id": 2,
+  "labels": {
+    "New": 11716,
+    "Updated": 6
+  },
+  "sample_verdicts": {
+    "UNVERIFIED": 74,
+    "PASS": 3
+  },
+  "rows": [
+    {
+      "source_id": "1",
+      "label": "New",
+      "raw_available_universe_rows": 11660,
+      "unique_source_fact_ids": 11651,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 30,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 30,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "1",
+      "label": "Updated",
+      "raw_available_universe_rows": 2,
+      "unique_source_fact_ids": 2,
+      "qid_both": null,
+      "effective_exact_day": 2,
+      "sampled": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "2",
+      "label": "New",
+      "raw_available_universe_rows": 52,
+      "unique_source_fact_ids": 52,
+      "qid_both": null,
+      "effective_exact_day": 52,
+      "sampled": 29,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 29,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "2",
+      "label": "Updated",
+      "raw_available_universe_rows": 2,
+      "unique_source_fact_ids": 2,
+      "qid_both": null,
+      "effective_exact_day": 2,
+      "sampled": 1,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 1,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "3",
+      "label": "New",
+      "raw_available_universe_rows": 10,
+      "unique_source_fact_ids": 10,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 10,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 10,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "3",
+      "label": "Updated",
+      "raw_available_universe_rows": 0,
+      "unique_source_fact_ids": 0,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "4",
+      "label": "New",
+      "raw_available_universe_rows": 0,
+      "unique_source_fact_ids": 0,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "4",
+      "label": "Updated",
+      "raw_available_universe_rows": 1,
+      "unique_source_fact_ids": 1,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 1,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 1,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "5",
+      "label": "New",
+      "raw_available_universe_rows": 0,
+      "unique_source_fact_ids": 0,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "5",
+      "label": "Updated",
+      "raw_available_universe_rows": 3,
+      "unique_source_fact_ids": 3,
+      "qid_both": null,
+      "effective_exact_day": 2,
+      "sampled": 3,
+      "PASS": 1,
+      "FAIL": 0,
+      "UNVERIFIED": 2,
+      "decided": 1,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "6",
+      "label": "New",
+      "raw_available_universe_rows": 1,
+      "unique_source_fact_ids": 1,
+      "qid_both": null,
+      "effective_exact_day": 1,
+      "sampled": 1,
+      "PASS": 1,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "decided": 1,
+      "pass_rate": 1.0,
+      "wilson95": [
+        0.20654931437723745,
+        1.0
+      ],
+      "projected_yield": 1.0,
+      "events": null
+    },
+    {
+      "source_id": "6",
+      "label": "Updated",
+      "raw_available_universe_rows": 0,
+      "unique_source_fact_ids": 0,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "7",
+      "label": "New",
+      "raw_available_universe_rows": 2,
+      "unique_source_fact_ids": 2,
+      "qid_both": null,
+      "effective_exact_day": 2,
+      "sampled": 2,
+      "PASS": 1,
+      "FAIL": 0,
+      "UNVERIFIED": 1,
+      "decided": 1,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    },
+    {
+      "source_id": "7",
+      "label": "Updated",
+      "raw_available_universe_rows": 0,
+      "unique_source_fact_ids": 0,
+      "qid_both": null,
+      "effective_exact_day": 0,
+      "sampled": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0,
+      "decided": 0,
+      "pass_rate": null,
+      "wilson95": null,
+      "projected_yield": null,
+      "events": null
+    }
+  ],
+  "raw_attribution": 11733,
+  "unique_source_attribution": 11724,
+  "date_attribution": 61,
+  "date_unique": 59,
+  "qid_unique": "NA",
+  "confirmed_removed_source1_duplicates": 9,
+  "suspected_semantic_duplicates": "not quantified, review incomplete",
+  "popularity": {
+    "sample": 1000,
+    "subjects": 642,
+    "restricted_property": 200,
+    "coverage": {
+      "fact_pop_near_T1": 0,
+      "fact_pop_2026": 978,
+      "fact_pop_2026_strict": 971,
+      "vi_views_2024": 905,
+      "vi_inlinks": 1000,
+      "sitelinks_T1": 933,
+      "enwiki_views_2024": 557,
+      "F_R": 0
+    },
+    "legacy_zero": 189,
+    "strict_zero": 220,
+    "bot": {
+      "true": 0,
+      "false": 13,
+      "unknown": 629
+    },
+    "alias_ambiguous": 246
+  },
+  "condition_unknown": {
+    "C2": 70,
+    "C5": 47,
+    "C4": 42,
+    "C3": 4,
+    "C1": 10
+  },
+  "verified_updated_ids": 1,
+  "matrix_before": {
+    "keys": [
+      "fact_pop_near_T1",
+      "vi_views_2024",
+      "vi_inlinks",
+      "sitelinks_T1",
+      "enwiki_views_2024"
+    ],
+    "rho": {
+      "fact_pop_near_T1": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": null,
+        "vi_inlinks": null,
+        "sitelinks_T1": null,
+        "enwiki_views_2024": null
+      },
+      "vi_views_2024": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 1.0,
+        "vi_inlinks": 0.586911862887719,
+        "sitelinks_T1": 0.4814663718135811,
+        "enwiki_views_2024": 0.5965328242815401
+      },
+      "vi_inlinks": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 0.586911862887719,
+        "vi_inlinks": 1.0,
+        "sitelinks_T1": 0.5563510451595344,
+        "enwiki_views_2024": 0.289611717172116
+      },
+      "sitelinks_T1": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 0.4814663718135811,
+        "vi_inlinks": 0.5563510451595344,
+        "sitelinks_T1": 0.9999999999999998,
+        "enwiki_views_2024": 0.6657847127865926
+      },
+      "enwiki_views_2024": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 0.5965328242815402,
+        "vi_inlinks": 0.2896117171721159,
+        "sitelinks_T1": 0.6657847127865926,
+        "enwiki_views_2024": 1.0
+      }
+    },
+    "n": {
+      "fact_pop_near_T1": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 0,
+        "vi_inlinks": 0,
+        "sitelinks_T1": 0,
+        "enwiki_views_2024": 0
+      },
+      "vi_views_2024": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 905,
+        "vi_inlinks": 905,
+        "sitelinks_T1": 900,
+        "enwiki_views_2024": 546
+      },
+      "vi_inlinks": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 905,
+        "vi_inlinks": 905,
+        "sitelinks_T1": 900,
+        "enwiki_views_2024": 546
+      },
+      "sitelinks_T1": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 900,
+        "vi_inlinks": 900,
+        "sitelinks_T1": 900,
+        "enwiki_views_2024": 546
+      },
+      "enwiki_views_2024": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 546,
+        "vi_inlinks": 546,
+        "sitelinks_T1": 546,
+        "enwiki_views_2024": 546
+      }
+    }
+  },
+  "matrix_after": {
+    "keys": [
+      "fact_pop_near_T1",
+      "vi_views_2024",
+      "vi_inlinks",
+      "sitelinks_T1",
+      "enwiki_views_2024"
+    ],
+    "rho": {
+      "fact_pop_near_T1": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": null,
+        "vi_inlinks": null,
+        "sitelinks_T1": null,
+        "enwiki_views_2024": null
+      },
+      "vi_views_2024": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 1.0,
+        "vi_inlinks": 0.586911862887719,
+        "sitelinks_T1": 0.4814663718135811,
+        "enwiki_views_2024": 0.5965328242815401
+      },
+      "vi_inlinks": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 0.586911862887719,
+        "vi_inlinks": 1.0,
+        "sitelinks_T1": 0.5563510451595344,
+        "enwiki_views_2024": 0.289611717172116
+      },
+      "sitelinks_T1": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 0.4814663718135811,
+        "vi_inlinks": 0.5563510451595344,
+        "sitelinks_T1": 0.9999999999999998,
+        "enwiki_views_2024": 0.6657847127865926
+      },
+      "enwiki_views_2024": {
+        "fact_pop_near_T1": null,
+        "vi_views_2024": 0.5965328242815402,
+        "vi_inlinks": 0.2896117171721159,
+        "sitelinks_T1": 0.6657847127865926,
+        "enwiki_views_2024": 1.0
+      }
+    },
+    "n": {
+      "fact_pop_near_T1": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 0,
+        "vi_inlinks": 0,
+        "sitelinks_T1": 0,
+        "enwiki_views_2024": 0
+      },
+      "vi_views_2024": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 905,
+        "vi_inlinks": 905,
+        "sitelinks_T1": 900,
+        "enwiki_views_2024": 546
+      },
+      "vi_inlinks": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 905,
+        "vi_inlinks": 905,
+        "sitelinks_T1": 900,
+        "enwiki_views_2024": 546
+      },
+      "sitelinks_T1": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 900,
+        "vi_inlinks": 900,
+        "sitelinks_T1": 900,
+        "enwiki_views_2024": 546
+      },
+      "enwiki_views_2024": {
+        "fact_pop_near_T1": 0,
+        "vi_views_2024": 546,
+        "vi_inlinks": 546,
+        "sitelinks_T1": 546,
+        "enwiki_views_2024": 546
+      }
+    }
+  },
+  "benchmark": {
+    "question_bank": {
+      "source": "data/MINTQA_QUESTION_BANK.xlsx",
+      "sheet": "Kho câu hỏi",
+      "questions_with_text": 24,
+      "quality": {
+        "KEEP_DRAFT": 7,
+        "REVISE": 11,
+        "REJECT": 6
+      },
+      "hop": {
+        "2": 24
+      },
+      "verified_state": {
+        "DRAFT_UNVERIFIED": 24
+      },
+      "limitation": "Workbook is draft question bank; no confirmed mapping to VI-POP, VI-TI or VI-UPD and no proof all facts satisfy the week-5 rules."
+    },
+    "criteria": [
+      {
+        "criterion": "VI-POP questions",
+        "requirement": "target ~800, minimum 600",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "24 draft questions not mapped and verified as VI-POP"
+      },
+      {
+        "criterion": "VI-POP P17/P27/P495",
+        "requirement": "<=20% of benchmark facts",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "research sample 200/1000 is not benchmark"
+      },
+      {
+        "criterion": "VI-POP bot_stub per type",
+        "requirement": "<=10% entities per type",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "5 subjects false, 637 unknown; research sample is not the benchmark and bot share is not measurable"
+      },
+      {
+        "criterion": "VI-TI questions",
+        "requirement": "target ~500, minimum 300",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "draft questions not mapped to VI-TI"
+      },
+      {
+        "criterion": "VI-TI one N hop",
+        "requirement": ">=50% questions",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "benchmark question hop labels unavailable"
+      },
+      {
+        "criterion": "VI-TI verified New",
+        "requirement": ">=150 distinct verified New facts",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "0 PASS among 77 sampled; full universe not validated"
+      },
+      {
+        "criterion": "VI-TI administrative share",
+        "requirement": "<=60% New facts",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "benchmark fact set and verification not established"
+      },
+      {
+        "criterion": "VI-UPD questions",
+        "requirement": "target ~300, minimum 200",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "draft questions not mapped to VI-UPD"
+      },
+      {
+        "criterion": "VI-UPD exactly one U hop",
+        "requirement": "every question",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "benchmark question hop labels unavailable"
+      },
+      {
+        "criterion": "VI-UPD distinct Updated",
+        "requirement": ">=150 distinct verified Updated facts",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "4 provisional unique Updated candidates; validation incomplete"
+      },
+      {
+        "criterion": "VI-UPD administrative",
+        "requirement": ">=30%",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "verified benchmark facts unavailable"
+      },
+      {
+        "criterion": "VI-UPD personnel",
+        "requirement": ">=30%",
+        "actual": null,
+        "status": "NOT_MEASURABLE",
+        "gap": null,
+        "reason": "verified benchmark facts unavailable"
+      }
+    ]
+  },
+  "checkpoint": {
+    "created_utc": "2026-12-10T17:38:17.022420+00:00",
+    "source_checkpoint_sha256": "b96b9e3a6c446ca01710d00b469c6ed3a98f39d6e88f6fcbb806479aaef13b00",
+    "checkpoint_sha256": "5401877b2009a152da861323d72ae122243a22fa5430797935faa66adf3e3777",
+    "fact_results_sha256": "f55140024da61128931f3fb041a3999fc50027c3697bd8a5e8d752fd15051880",
+    "hashes": {
+      "sample": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+      "dump": "5df7ad2f3d57c30f7990bebeb573d94722a181e87d7f373083bd85c8e7c82c9f",
+      "metadata": "f31699d6bcb237b8a207d854d31681de1bb5447c053fb5b35fac813fcc5b06dd",
+      "pipeline": "c5916eed23de06456a63a85ad1359c019206f055f2850117290f0839ace95f9b",
+      "cleaner": "a950289417f966a9c3addaf38f163cf11440c8a17113a41494fab4835a8244f3",
+      "matcher": "cdd8334ac83217a259d978eaf3e765010e013e7278a0a285e4641658580f84a7"
+    },
+    "pages_total": 2255249,
+    "pages_eligible": 1305528,
+    "sentences": 14035031,
+    "eof": true,
+    "complete_valid": true,
+    "parser_errors": [],
+    "reference_disagreements": 0,
+    "reference_checked_sentences": 44781,
+    "wall_seconds_since_11g": 7931.688684199995,
+    "pages_since_11g": 1176028,
+    "peak_rss_bytes": 106328064,
+    "matched": {
+      "legacy_compatible": 789,
+      "strict_experimental": 751
+    },
+    "status_counts": {
+      "legacy_compatible": {
+        "computed": 789,
+        "zero_verified": 189,
+        "NA": 22
+      },
+      "strict_experimental": {
+        "computed": 751,
+        "NA": 29,
+        "zero_verified": 220
+      }
+    },
+    "missing_alias": 22,
+    "strict_no_unique_alias": 29,
+    "ambiguous_alias": 246,
+    "context_ambiguous": 3,
+    "old_11g_checkpoint_unchanged": true,
+    "old_evidence_unchanged": true,
+    "alias_metadata_limit": "Object alias requested 2026-12-09; old subject cache retrieval time unknown. Historical validity at 2026-11-01 not established.",
+    "metric_caveat": "Lexical co-occurrence, not proof of identity or semantic relation; alias ambiguity retained as flag.",
+    "runtime_failure": false,
+    "parser_failure": false,
+    "intentional_stop": false
+  }
+}

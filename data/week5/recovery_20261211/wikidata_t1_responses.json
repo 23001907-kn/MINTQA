@@ -1,0 +1,74 @@
+[
+  {
+    "qid": "Q125704528",
+    "url": "https://www.wikidata.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Q125704528&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main",
+    "status": 200,
+    "retry_after": null,
+    "retrieved_utc": "2026-12-10T23:41:22.774741+00:00",
+    "response": {
+      "continue": {
+        "rvcontinue": "20241104094050|2269785371",
+        "continue": "||"
+      },
+      "query": {
+        "pages": [
+          {
+            "pageid": 119812838,
+            "ns": 0,
+            "title": "Q125704528",
+            "revisions": [
+              {
+                "revid": 2273583037,
+                "parentid": 2269785371,
+                "timestamp": "2024-11-12T09:19:51Z",
+                "slots": {
+                  "main": {
+                    "contentmodel": "wikibase-item",
+                    "contentformat": "application/json",
+                    "content": "{\"type\":\"item\",\"id\":\"Q125704528\",\"labels\":{\"vi\":{\"language\":\"vi\",\"value\":\"Gi\\u1ea3i b\\u00f3ng \\u0111\\u00e1 V\\u00f4 \\u0111\\u1ecbch Qu\\u1ed1c gia 2024\\u201325\"},\"en\":{\"language\":\"en\",\"value\":\"2024\\u201325 V.League 1\"},\"it\":{\"language\":\"it\",\"value\":\"V League 1 2024-2025\"}},\"descriptions\":{\"ar\":{\"language\":\"ar\",\"value\":\"\\u0645\\u0648\\u0633\\u0645 \\u0631\\u064a\\u0627\\u0636\\u064a \\u0641\\u064a \\u0641\\u064a\\u062a\\u0646\\u0627\\u0645\"}},\"aliases\":[],\"claims\":{\"P31\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P31\",\"hash\":\"ecbb916a7543708b066e45ad27981718c3e43d13\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":27020041,\"id\":\"Q27020041\"},\"type\":\"wikibase-entityid\"}},\"type\":\"statement\",\"id\":\"Q125704528$aa52dcea-4add-fa69-2391-58c213974b88\",\"rank\":\"normal\"}],\"P641\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P641\",\"hash\":\"1624e15e061523279bc14bb6497168e45caacb32\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":2736,\"id\":\"Q2736\"},\"type\":\"wikibase-entityid\"}},\"type\":\"statement\",\"id\":\"Q125704528$69102818-4c1a-2426-fce9-fc1950f94eb0\",\"rank\":\"normal\"}],\"P17\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P17\",\"hash\":\"c40be02120fa6723ead45340635fe0835f073e90\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":881,\"id\":\"Q881\"},\"type\":\"wikibase-entityid\"}},\"type\":\"statement\",\"id\":\"Q125704528$9941605d-464f-c9a9-9085-853d71578447\",\"rank\":\"normal\"}]},\"sitelinks\":{\"viwiki\":{\"site\":\"viwiki\",\"title\":\"Gi\\u1ea3i b\\u00f3ng \\u0111\\u00e1 V\\u00f4 \\u0111\\u1ecbch Qu\\u1ed1c gia 2024\\u201325\",\"badges\":[]},\"enwiki\":{\"site\":\"enwiki\",\"title\":\"2024\\u201325 V.League 1\",\"badges\":[]},\"itwiki\":{\"site\":\"itwiki\",\"title\":\"V League 1 2024-2025\",\"badges\":[]},\"dewiki\":{\"site\":\"dewiki\",\"title\":\"V.League 1 2024\\/25\",\"badges\":[]}}}"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "qid": "Q128426003",
+    "url": "https://www.wikidata.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Q128426003&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main",
+    "status": 200,
+    "retry_after": null,
+    "retrieved_utc": "2026-12-10T23:41:24.363961+00:00",
+    "response": {
+      "continue": {
+        "rvcontinue": "20240907104450|2244888805",
+        "continue": "||"
+      },
+      "query": {
+        "pages": [
+          {
+            "pageid": 122403698,
+            "ns": 0,
+            "title": "Q128426003",
+            "revisions": [
+              {
+                "revid": 2281058729,
+                "parentid": 2244888805,
+                "timestamp": "2024-11-29T06:24:29Z",
+                "slots": {
+                  "main": {
+                    "contentmodel": "wikibase-item",
+                    "contentformat": "application/json",
+                    "content": "{\"type\":\"item\",\"id\":\"Q128426003\",\"labels\":{\"en\":{\"language\":\"en\",\"value\":\"2025 Japanese Grand Prix\"},\"pl\":{\"language\":\"pl\",\"value\":\"Grand Prix Japonii 2025\"}},\"descriptions\":{\"en\":{\"language\":\"en\",\"value\":\"Formula One motor event\"},\"hu\":{\"language\":\"hu\",\"value\":\"aut\\u00f3verseny-futam\"}},\"aliases\":[],\"claims\":{\"P31\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P31\",\"hash\":\"111c4215a11f5aa248eb69e903f1160bca6e1dfd\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":11924610,\"id\":\"Q11924610\"},\"type\":\"wikibase-entityid\"}},\"type\":\"statement\",\"id\":\"Q128426003$b5b9e3c2-41e3-335d-1ffa-d3beb7ddf834\",\"rank\":\"normal\"}],\"P361\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P361\",\"hash\":\"22b9c0582a1e46d0b52ac310172739cfb62eea54\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":115942630,\"id\":\"Q115942630\"},\"type\":\"wikibase-entityid\"}},\"type\":\"statement\",\"qualifiers\":{\"P1545\":[{\"snaktype\":\"value\",\"property\":\"P1545\",\"hash\":\"0e979f28bf306fefdcd352b4eb8dee5da2153a6d\",\"datavalue\":{\"value\":\"3\",\"type\":\"string\"}}],\"P155\":[{\"snaktype\":\"value\",\"property\":\"P155\",\"hash\":\"3a45088418d32c09874010f8e3ae94b936e09cb7\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":115910655,\"id\":\"Q115910655\"},\"type\":\"wikibase-entityid\"}}],\"P156\":[{\"snaktype\":\"value\",\"property\":\"P156\",\"hash\":\"55b40a09e10b24d57672d3246f8ffb604f7c4161\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":115913092,\"id\":\"Q115913092\"},\"type\":\"wikibase-entityid\"}}]},\"qualifiers-order\":[\"P1545\",\"P155\",\"P156\"],\"id\":\"Q128426003$6a403158-4dbf-d5fd-0bd2-c2a7a9f4a264\",\"rank\":\"normal\"}],\"P580\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P580\",\"hash\":\"71fe5432f681b5d9adebf247c3ee8e8270236de6\",\"datavalue\":{\"value\":{\"time\":\"+2025-04-04T00:00:00Z\",\"timezone\":0,\"before\":0,\"after\":0,\"precision\":11,\"calendarmodel\":\"http:\\/\\/www.wikidata.org\\/entity\\/Q1985727\"},\"type\":\"time\"}},\"type\":\"statement\",\"id\":\"Q128426003$cfb5e79a-40c2-0322-4702-08315746fdf6\",\"rank\":\"normal\"}],\"P582\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P582\",\"hash\":\"c4d0a4d7bb6c935e8223ece7b82ac94cc260a408\",\"datavalue\":{\"value\":{\"time\":\"+2025-04-06T00:00:00Z\",\"timezone\":0,\"before\":0,\"after\":0,\"precision\":11,\"calendarmodel\":\"http:\\/\\/www.wikidata.org\\/entity\\/Q1985727\"},\"type\":\"time\"}},\"type\":\"statement\",\"id\":\"Q128426003$e60b4592-481d-da7b-19a2-5e01a3a524d8\",\"rank\":\"normal\"}],\"P17\":[{\"mainsnak\":{\"snaktype\":\"value\",\"property\":\"P17\",\"hash\":\"55178c20e031f1579d34d802f16f6b9951b631e1\",\"datavalue\":{\"value\":{\"entity-type\":\"item\",\"numeric-id\":17,\"id\":\"Q17\"},\"type\":\"wikibase-entityid\"}},\"type\":\"statement\",\"id\":\"Q128426003$a09c6611-4735-e20a-8550-46b7d899e82f\",\"rank\":\"normal\"}]},\"sitelinks\":{\"enwiki\":{\"site\":\"enwiki\",\"title\":\"2025 Japanese Grand Prix\",\"badges\":[\"Q70894304\"]}}}"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "input_sha256": {
+    "data\\week5\\runs\\prompt04a_20261208\\agency_inventory.jsonl": "97f02c6be8d6bb90df489aea94023b7078793836a193e6c5201089bbc0d9ce71",
+    "data\\week5\\runs\\prompt04d_20261209\\facts_corrected.jsonl": "e80231dbda208dacbdf535cc93ced3d24f245400b983cc98bdaf1e2684d16142"
+  },
+  "status": "PARTIAL"
+}

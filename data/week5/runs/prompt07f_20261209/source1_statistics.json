@@ -1,0 +1,31 @@
+{
+  "sample": 30,
+  "checked": 2,
+  "not_started": 28,
+  "in_progress": 0,
+  "pass": 0,
+  "fail": 0,
+  "unverified": 2,
+  "not_yet_assessed": 28,
+  "n_decided_checked": 0,
+  "wilson": null,
+  "projected_yield": null,
+  "condition_counts_checked": {
+    "C1": {
+      "PASS": 2
+    },
+    "C2": {
+      "UNVERIFIED": 2
+    },
+    "C3": {
+      "N/A": 2
+    },
+    "C4": {
+      "UNVERIFIED": 2
+    },
+    "C5": {
+      "UNVERIFIED": 2
+    }
+  },
+  "status": "PARTIAL"
+}

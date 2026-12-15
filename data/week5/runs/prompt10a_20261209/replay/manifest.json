@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-12-09T16:21:47.655722+00:00",
+  "seed": 20261204,
+  "sampling": "Python random.Random(seed).sample; fresh RNG per source; sorted IDs",
+  "universe_sha256": {
+    "6": "435a1fef719b59cc38bb58dd1b8742c47b7d5eeadf5f1a4a913da1a0c9a3dabd",
+    "7": "c415586dc9ec14889e8d55c95671f9ad76070232d1a9be5b19e86a68be955aa1"
+  },
+  "sample_ids": {
+    "6": [
+      "S6-B-VLEAGUE1-202425-CHAMPION"
+    ],
+    "7": [
+      "S7-09B-F1-JPN2025-DATE",
+      "S7-09B-F1-JPN2025-VENUE"
+    ]
+  },
+  "input_sha256": {
+    "data\\week5\\runs\\prompt08a_20261209\\final_v2\\facts.jsonl": "99ffe758900dc8493fe958b2b58f8c509805d1c3ad562acbf91f370324ab5fcd",
+    "data\\week5\\runs\\prompt09b_20261209\\facts.jsonl": "824697a9eaa819e25d8dc04bcc612b1d92c874b1beb375bbe166bd33ae4172d0",
+    "data\\week5\\runs\\prompt09b_20261209\\screening.jsonl": "addc50693be7d02ffca3b484ed892ecabe101719e0bca1146fecb7748e710d48",
+    "data\\week5\\runs\\prompt09b_20261209\\selected_locked.jsonl": "bc79e1ffe716c8dee44126136254f044c0d6eb9c5d0068a6cff6c9a99e86923a",
+    "data\\week5\\runs\\prompt09a_20261209\\review_partial\\classification.jsonl": "e1f35229369216c2cfe5dc4314626236aaf74a644abaabeacc08082ddb83f1f8",
+    "data\\week5\\runs\\prompt07f_20261209\\combined_statistics.json": "5abfcd1e9aed86b90d1ef970fe5fd164a70dfbdbdadf85d8bc3dbcdf0aceb125",
+    "data\\week5\\runs\\prompt07b_20261209\\universe_1_v2.jsonl": "e616329197c49219ea8432af32c2b956c851ccca50b492fbd3ccd0e9835cf625",
+    "data\\week5\\runs\\prompt07a_20261209\\universe_2.jsonl": "4a77e278c2be3a743f0195f307bfdd94b71f9e4a390e256c415bdb387398fd29",
+    "data\\week5\\runs\\prompt07a_20261209\\universe_3.jsonl": "b176fa5efb418dbb335c139781565d813d957787730826daffab506298589464",
+    "data\\week5\\runs\\prompt07a_20261209\\universe_4.jsonl": "bf69bace32cd90a46a427488708909374d6db67db776d00f2ef344cee9e0daab",
+    "data\\week5\\runs\\prompt07a_20261209\\universe_5.jsonl": "8451a588849551082fe8afa6f1cb41583b795bd57ec1b1b835853eaf3cc75e3b"
+  },
+  "source_1_5_stats_inherited_unchanged": true,
+  "old_runs_modified": false,
+  "pdf_page_4_reviewed": true,
+  "cross_source_dedup": "partial, missing identities and semantic relation equivalence",
+  "notes": "No newly selected candidate researched; New history unverified; source 6 effective date provisional."
+}

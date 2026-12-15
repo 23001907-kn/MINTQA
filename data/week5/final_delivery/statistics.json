@@ -1,0 +1,26 @@
+{
+  "bot_stub_unknown": 1000,
+  "candidate_unique_fact_id": 11720,
+  "computed_fact_pop_2026": 978,
+  "cross_source_semantic_dedup": "incomplete",
+  "labels": {
+    "New": 11716,
+    "Updated": 4
+  },
+  "metrics_coverage": {
+    "enwiki_views_2024": 557,
+    "fact_pop_2026": 978,
+    "fact_pop_near_T1": 0,
+    "sitelinks_T1": 933,
+    "vi_inlinks": 1000,
+    "vi_views_2024": 905
+  },
+  "p17_p27_p495": 200,
+  "popularity_sample": 1000,
+  "same_id_cross_source_duplicates": 2,
+  "source1_before_9_confirmed_dedup": 11660,
+  "source_fact_attributions": 11722,
+  "verdicts": {
+    "UNVERIFIED": 77
+  }
+}

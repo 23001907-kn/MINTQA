@@ -1,0 +1,70 @@
+{
+  "created_utc": "2026-12-11T01:10:33.148876+00:00",
+  "gate": "PARTIAL",
+  "input_sha256": {
+    "DINH_HUONG_MINTQA_VI.md": "da8b1bb2873c285284337ee3cd609ab901a81e71849cc90f7d35e5d2166ba262",
+    "data/week5/final_review_20261211/candidate_facts.jsonl": "aeadd08a6c24d7e53117c64257ddfa6963d79f6c5bc1867a59d5099d0a4ddb00",
+    "data/week5/final_review_20261211/sample_reviews.jsonl": "eaac3ca900ae4f263b06aa7b0135107cd9ca9017a4a9e100e710b573659aa5ce",
+    "data/week5/final_review_20261211/popularity_results.jsonl": "38ae647f986fc7719dc79ae544ba47fec62a95418fbcece44e341cf836bfefc8",
+    "data/week5/runs/prompt06b_20261209/review.jsonl": "33ffc54df23940ea501b9e4e893b99209e72206d13f2b472af84ce1f5387b4f5",
+    "data/week5/runs/prompt03c1_20261208/administrative_centre_review.jsonl": "0fb866c559040e673eb8cac4419f135cac5825f2cb1377d70ac0bab781367df7",
+    "data/week5/runs/prompt03c2_20261208/leadership_review.jsonl": "a5b58b0a753675f6416514110d501eb3e153aba725ca343a20ab785a2d6fb00a",
+    "src/vi_upd_pivot.py": "3312d2d221f80e113aa1fa5b1d01bb5344063472bea802d5733377e104cba57f",
+    "src/label_definition_metrics.py": "e73993abd102b2367ff5b7e5a82c2216e9638cd2bc703d2a471d43d3d5686e2e",
+    "tests/test_vi_upd_pivot.py": "4fa0b1fcc8faa45c2ffe26192091ac52c356eb6790714e839ce769c17561c247"
+  },
+  "outputs": {
+    "data\\week5\\runs\\priority_pivot_20261211\\build_run.py": "dc8bf705a4972910dff40773a5577ad9f578dc9879de31bcb60f7ebf1040b791",
+    "data\\week5\\runs\\priority_pivot_20261211\\evidence_fetch_log.json": "69cc12b32d41571b7c2ce42a446db328afd069611e6001a0d1af73195cae5bdc",
+    "data\\week5\\runs\\priority_pivot_20261211\\fetch_targeted.py": "33a7331ebeb8c8eceb956cf072ac220c757e4a28b31e8843fb9e9d8aabc43746",
+    "data\\week5\\runs\\priority_pivot_20261211\\label_validation_results.jsonl": "cb1b6d792b00c2720c13ca80b44aa6652898a359eb40b691f294aefaf5b58bf4",
+    "data\\week5\\runs\\priority_pivot_20261211\\manual_review_queue.jsonl": "0927e21f3571b84c559b7c4fbe60450c7f631d0b798fa4d4732b933a70d5f708",
+    "data\\week5\\runs\\priority_pivot_20261211\\official_evidence_0.html": "758771643426f83025f1627f15540bd168ce04bedebda9f0e204ce5a7fa21761",
+    "data\\week5\\runs\\priority_pivot_20261211\\official_evidence_1.html": "2d7a817e8a920aff454b53cdcb45c7bea74ca6b0a1904cda034809ea558c6103",
+    "data\\week5\\runs\\priority_pivot_20261211\\official_evidence_3.html": "c3ec996cfb7b874b51de9101106c8823246ece430c915b90750fea2d2e23aea1",
+    "data\\week5\\runs\\priority_pivot_20261211\\official_evidence_5.html": "f82aec8a10ce2b39d9e2ee9e68bde6a9d842d8e3d1eb292fe40cb3f081acc01d",
+    "data\\week5\\runs\\priority_pivot_20261211\\recheck.py": "4f3d3d982cf5c1e420d512ff0cf982e83b09df96c15237cc73614d8428cafdf9",
+    "data\\week5\\runs\\priority_pivot_20261211\\review_inventory.json": "a11ecc3e5cbd046d80ac680d841b32608f121c7b57577f8b61b7a40908ccd4bb",
+    "data\\week5\\runs\\priority_pivot_20261211\\scan_sources.py": "4e695254ce9312e688e15ab74bf5105e23fd2e0b07f3423f1f69773a12d8f7b8",
+    "data\\week5\\runs\\priority_pivot_20261211\\scope_priority.json": "a1b26df1b372109ab9de91e1819b5daf2d1d60a138301fbbc34e6efa01fdb558",
+    "data\\week5\\runs\\priority_pivot_20261211\\section9_checklist.json": "118c349407be86abcdbca97e35db74f89fe87fe1d4c24a46f8990c63745fdeb1",
+    "data\\week5\\runs\\priority_pivot_20261211\\section9_measurements.json": "4a278cba5fb79ef0ee1085c6cafbfb35396a49465da55ce50ef6cb582e8962e9",
+    "data\\week5\\runs\\priority_pivot_20261211\\section9_metrics.py": "aa6c7c6a7553230aa1a7497af5dd7e2dcb21fb61fdb24f71ff504f95f2ba9e29",
+    "data\\week5\\runs\\priority_pivot_20261211\\source_scan_inventory.json": "73bcab76aef06f319ee14d5cdfc738431f08cdd158aeda162b7ec54879b23218",
+    "data\\week5\\runs\\priority_pivot_20261211\\targeted_evidence.json": "8e02d513bd66d74a36848c1204c33bb5e605b114a5c3e7594e2ad88253966242",
+    "data\\week5\\runs\\priority_pivot_20261211\\upd_candidates.jsonl": "fbfe9dc636b8de1143a56b3044a289ca1c0546671831de62dd9de9238ff683a4",
+    "data\\week5\\runs\\priority_pivot_20261211\\upd_verified.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "data\\week5\\runs\\priority_pivot_20261211\\verify_run.py": "8ca4905b7b858593eaaa5373922d2dc09d2659f780bf37e21958a24f7ee13264",
+    "data\\week5\\runs\\priority_pivot_20261211\\vi_upd_drafts.jsonl": "7cf2204a4ea04732f1ecf8ec2ef59d145ad15b2fffe5f29d3ec192391316be28",
+    "data\\week5\\runs\\priority_pivot_20261211\\vi_upd_gap_report.json": "bd58cbd00d61b6f47a5f069cacef51f5bb53c8abc69a5ddd4a9a2de7292d3b78",
+    "data\\week5\\runs\\priority_pivot_20261211\\vi_upd_questions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "tests": {
+    "repository": {
+      "passed": 220,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "pivot_fixtures": {
+      "passed": 12,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "final_review": {
+      "passed": 5,
+      "failed": 0,
+      "exit_code": 0
+    },
+    "real_data_validation": {
+      "exit_code": 0,
+      "sample": 77,
+      "candidates": 20
+    }
+  },
+  "warnings": [
+    "16 candidates promoted from observations, not endpoint-verified facts",
+    "Section 9 research tests incomplete; no independent human review",
+    "No automatic verdict raised to PASS",
+    "Semantic identity and dedup not fully verified"
+  ]
+}

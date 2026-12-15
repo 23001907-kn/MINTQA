@@ -1,0 +1,45 @@
+{
+  "locked_at_utc": "2026-12-09 15:27:02 UTC",
+  "endpoint": "https://vi.wikipedia.org/w/api.php",
+  "namespace": 0,
+  "query": {
+    "action": "query",
+    "list": "logevents",
+    "letype": "create",
+    "lenamespace": 0,
+    "leprop": "ids|title|type|timestamp|details",
+    "format": "json",
+    "formatversion": 2,
+    "lelimit": 100,
+    "ledir": "newer"
+  },
+  "quarters": [
+    {
+      "name": "Q1",
+      "start": "2024-12-31T17:00:00Z",
+      "end": "2025-03-31T16:59:59Z"
+    },
+    {
+      "name": "Q2",
+      "start": "2025-03-31T17:00:00Z",
+      "end": "2025-06-30T16:59:59Z"
+    },
+    {
+      "name": "Q3",
+      "start": "2025-06-30T17:00:00Z",
+      "end": "2025-09-30T16:59:59Z"
+    },
+    {
+      "name": "Q4",
+      "start": "2025-09-30T17:00:00Z",
+      "end": "2025-12-31T16:59:59Z"
+    }
+  ],
+  "max_pages_per_quarter": 2,
+  "max_log_events": 800,
+  "max_independent_candidates": 20,
+  "selection": "Duy\u1ec7t log theo qu\u00fd Q1\u2013Q4 v\u00e0 th\u1ee9 t\u1ef1 API c\u0169 \u0111\u1ebfn m\u1edbi; sau khi \u0111\u1ecdc b\u00e0i x\u00e1c \u0111\u1ecbnh \u0111\u00fang 4 lo\u1ea1i, l\u1ea5y t\u1ed1i \u0111a 20 \u1ee9ng vi\u00ean \u0111\u1ea7u \u0111\u1ee7 \u0111i\u1ec1u ki\u1ec7n, kh\u00f4ng \u01b0u ti\u00ean c\u00f3 ch\u1ee9ng c\u1ee9. Kh\u00f4ng ph\u00e2n t\u1ea7ng n\u1ebfu kh\u00f4ng th\u1ec3 x\u00e1c \u0111\u1ecbnh \u0111\u00e1ng tin c\u1eady.",
+  "exclude": "Kh\u00f4ng gian t\u00ean kh\u00e1c 0; chuy\u1ec3n h\u01b0\u1edbng, th\u1eed nghi\u1ec7m, ch\u1ee7 th\u1ec3 kh\u00f4ng x\u00e1c \u0111\u1ecbnh; b\u00e0i t\u1ea1o ngo\u00e0i n\u0103m 2025; s\u1ef1 ki\u1ec7n ch\u1ec9 d\u1ef1 ki\u1ebfn.",
+  "extended_after_t2": "kh\u00f4ng thu\u1ed9c ph\u1ea1m vi",
+  "budget": "Ngu\u1ed3n 6\u20137 t\u1ed1i \u0111a 2 ng\u00e0y l\u00e0m vi\u1ec7c chung; th\u1eddi gian \u0111\u00e3 d\u00f9ng v\u00e0 s\u1ed1 gi\u1edd/ng\u00e0y ch\u01b0a \u0111\u1ee7 c\u01a1 s\u1edf quy \u0111\u1ed5i ch\u00ednh x\u00e1c."
+}

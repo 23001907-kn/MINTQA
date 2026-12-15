@@ -1,0 +1,242 @@
+[
+  {
+    "requirement_id": "S1",
+    "task": "Việc 1",
+    "original_requirement": "Nguồn 1: 34 nghị quyết; xã mới, thành phần cũ, cấp trên, xã không sắp xếp và Updated",
+    "current_evidence": "evidence_closure_20261211/source1_resolutions_coverage.json",
+    "status": "PARTIAL",
+    "missing_evidence": "chưa kiểm kê Updated và identity từng xã",
+    "action": "đối chiếu nghị quyết, parent T1/T2",
+    "output_file": "evidence_closure_20261211/source1_resolutions_coverage.json"
+  },
+  {
+    "requirement_id": "S2",
+    "task": "Việc 1",
+    "original_requirement": "Nguồn 2: tỉnh mới, thành phần cũ, ngày thành lập, thủ phủ và lãnh đạo",
+    "current_evidence": "date_change_log.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "thủ phủ, lãnh đạo và identity chưa đầy đủ",
+    "action": "đối chiếu từng tỉnh",
+    "output_file": "date_change_log.jsonl"
+  },
+  {
+    "requirement_id": "S3",
+    "task": "Việc 1",
+    "original_requirement": "Nguồn 3: tổ chức bộ mới và chức năng của bộ giữ tên",
+    "current_evidence": "data/week5/runs/prompt04d_20261209",
+    "status": "PARTIAL",
+    "missing_evidence": "chưa kiểm kê Updated và chứng cứ toàn bộ",
+    "action": "đối chiếu văn bản tổ chức",
+    "output_file": "data/week5/runs/prompt04d_20261209"
+  },
+  {
+    "requirement_id": "S4",
+    "task": "Việc 1",
+    "original_requirement": "Nguồn 4: nhân sự bộ trưởng chính thức tại T1/T2",
+    "current_evidence": "data/week5/runs/prompt05b_20261209",
+    "status": "PARTIAL",
+    "missing_evidence": "thiếu quyết định và lịch sử nhân sự",
+    "action": "xác minh các endpoint",
+    "output_file": "data/week5/runs/prompt05b_20261209"
+  },
+  {
+    "requirement_id": "S5",
+    "task": "Việc 1",
+    "original_requirement": "Nguồn 5: bí thư và chủ tịch UBND tỉnh",
+    "current_evidence": "evidence_closure_20261211/province_office_coverage.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "thiếu hồ sơ endpoint/identity tại 68 chức vụ",
+    "action": "hoàn thiện ma trận 34 x 2",
+    "output_file": "evidence_closure_20261211/province_office_coverage.jsonl"
+  },
+  {
+    "requirement_id": "S6",
+    "task": "Việc 1",
+    "original_requirement": "Nguồn 6: văn hóa thể thao doanh nghiệp trong tối đa hai ngày",
+    "current_evidence": "data/week5/runs/prompt08a_20261209",
+    "status": "PARTIAL",
+    "missing_evidence": "thời gian quét trước chưa tái dựng đầy đủ",
+    "action": "không mở rộng khi chưa xác minh ngân sách",
+    "output_file": "data/week5/runs/prompt08a_20261209"
+  },
+  {
+    "requirement_id": "S7",
+    "task": "Việc 1",
+    "original_requirement": "Nguồn 7: thực thể mới từ logevents và nguồn gốc",
+    "current_evidence": "data/week5/runs/prompt09b_20261209",
+    "status": "PARTIAL",
+    "missing_evidence": "coverage và statement lịch sử chưa đầy đủ",
+    "action": "xác minh đối tượng đã chọn",
+    "output_file": "data/week5/runs/prompt09b_20261209"
+  },
+  {
+    "requirement_id": "DEDUP",
+    "task": "Việc 1",
+    "original_requirement": "Số thô, duy nhất, QID cả hai đầu, ngày đến ngày, số sự kiện",
+    "current_evidence": "summary.json",
+    "status": "PARTIAL",
+    "missing_evidence": "trùng ngữ nghĩa, identity QID và sự kiện thiếu",
+    "action": "khử trùng bảo toàn provenance",
+    "output_file": "summary.json"
+  },
+  {
+    "requirement_id": "SAMPLE",
+    "task": "Việc 2",
+    "original_requirement": "Tối đa 30 fact ngẫu nhiên mỗi nguồn, seed cố định",
+    "current_evidence": "sample_reviews_updated.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "74 verdict chưa quyết định; C4 còn 42 lượt",
+    "action": "giữ mẫu và kiểm tra C1–C5",
+    "output_file": "sample_verification_final.jsonl"
+  },
+  {
+    "requirement_id": "WILSON",
+    "task": "Việc 2",
+    "original_requirement": "Tỷ lệ, Wilson 95%, projected yield theo nguồn",
+    "current_evidence": "summary.json",
+    "status": "PARTIAL",
+    "missing_evidence": "6 nguồn còn unverified",
+    "action": "tính khi mẫu đủ quyết định",
+    "output_file": "summary.json"
+  },
+  {
+    "requirement_id": "POP_SAMPLE",
+    "task": "Việc 3",
+    "original_requirement": "Mẫu 1000, P17/P27/P495 tối đa 20%",
+    "current_evidence": "popularity_results.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "identity/redirect lịch sử chưa kiểm tra toàn bộ",
+    "action": "xác minh mapping",
+    "output_file": "popularity_results.jsonl"
+  },
+  {
+    "requirement_id": "POP_T1",
+    "task": "Việc 3",
+    "original_requirement": "fact_pop gần T1 trên corpus viwiki đầy đủ",
+    "current_evidence": "popularity_results.jsonl",
+    "status": "BLOCKED",
+    "missing_evidence": "chưa có corpus gần T1 đã kiểm checksum",
+    "action": "khảo sát corpus và dựng snapshot",
+    "output_file": "popularity_results.jsonl"
+  },
+  {
+    "requirement_id": "POP_2026",
+    "task": "Việc 3",
+    "original_requirement": "fact_pop 2026 cùng mẫu",
+    "current_evidence": "popularity_results.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "22 NA; alias hiện tại",
+    "action": "bảo lưu giới hạn",
+    "output_file": "popularity_results.jsonl"
+  },
+  {
+    "requirement_id": "F_R",
+    "task": "Việc 3",
+    "original_requirement": "median quan hệ, gộp loại và F/R",
+    "current_evidence": "summary.json",
+    "status": "BLOCKED",
+    "missing_evidence": "thiếu corpus T1, quy tắc median dương chưa rõ",
+    "action": "cần corpus và quyết định",
+    "output_file": "summary.json"
+  },
+  {
+    "requirement_id": "AUX",
+    "task": "Việc 3",
+    "original_requirement": "vi_views, vi_inlinks, sitelinks T1, enwiki views",
+    "current_evidence": "popularity_results.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "NA và redirect lịch sử",
+    "action": "xác minh từng provenance",
+    "output_file": "popularity_results.jsonl"
+  },
+  {
+    "requirement_id": "SPEARMAN",
+    "task": "Việc 3",
+    "original_requirement": "ma trận 5x5 N và trước/sau bot, so T1/2026",
+    "current_evidence": "summary.json",
+    "status": "PARTIAL",
+    "missing_evidence": "cột fact_pop T1 thiếu; bot unknown",
+    "action": "điền sau khi có dữ liệu",
+    "output_file": "summary.json"
+  },
+  {
+    "requirement_id": "BOT",
+    "task": "Việc 3",
+    "original_requirement": "bot local/global và text dưới 1500 tại T1",
+    "current_evidence": "bot_subject_type_counts.json",
+    "status": "PARTIAL",
+    "missing_evidence": "629 subject unknown",
+    "action": "truy nguồn lịch sử bot và revision",
+    "output_file": "bot_subject_type_counts.json"
+  },
+  {
+    "requirement_id": "POPBENCH",
+    "task": "Benchmark",
+    "original_requirement": "VI-POP tối thiểu 600 và giới hạn P17/P27/P495, bot",
+    "current_evidence": "benchmark_gaps.json",
+    "status": "PARTIAL",
+    "missing_evidence": "chưa có câu benchmark verified",
+    "action": "kiểm tra ngân hàng câu",
+    "output_file": "benchmark_gaps.json"
+  },
+  {
+    "requirement_id": "TIBENCH",
+    "task": "Benchmark",
+    "original_requirement": "VI-TI tối thiểu 300 câu, 50% N, 150 New, <=60% hành chính",
+    "current_evidence": "benchmark_gaps.json",
+    "status": "PARTIAL",
+    "missing_evidence": "thiếu câu/fact đã kiểm chứng",
+    "action": "kiểm tra ngưỡng",
+    "output_file": "benchmark_gaps.json"
+  },
+  {
+    "requirement_id": "UPDBENCH",
+    "task": "Benchmark",
+    "original_requirement": "VI-UPD tối thiểu 200 câu, một hop U, 150 Updated, domain",
+    "current_evidence": "benchmark_gaps.json",
+    "status": "PARTIAL",
+    "missing_evidence": "1 Updated PASS trong mẫu; chưa có 150 fact Updated khác nhau và 200 câu hợp lệ",
+    "action": "không cắt VI-UPD",
+    "output_file": "benchmark_gaps.json"
+  },
+  {
+    "requirement_id": "PRODUCT1",
+    "task": "Bàn giao",
+    "original_requirement": "PDF một báo cáo tối đa bốn trang",
+    "current_evidence": "bao_cao_tuan5.pdf",
+    "status": "PARTIAL",
+    "missing_evidence": "bốn trang, 102 dòng đối chiếu; nhiều thống kê và ngưỡng chưa đo được",
+    "action": "đối chiếu khi có verdict",
+    "output_file": "bao_cao_tuan5.pdf"
+  },
+  {
+    "requirement_id": "PRODUCT2",
+    "task": "Bàn giao",
+    "original_requirement": "Bảng 20 trường cho fact ứng viên",
+    "current_evidence": "candidate_facts_20_fields.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "11.720 ứng viên; evidence/source attribution chi tiết ở candidate_facts.jsonl",
+    "action": "cập nhật khi xác minh",
+    "output_file": "candidate_facts_20_fields.jsonl"
+  },
+  {
+    "requirement_id": "PRODUCT3",
+    "task": "Bàn giao",
+    "original_requirement": "Script đọc fact, in lại bảng như báo cáo",
+    "current_evidence": "summary.py",
+    "status": "PARTIAL",
+    "missing_evidence": "một số chi tiết QID chỉ đúng cú pháp",
+    "action": "đối chiếu summary với evidence",
+    "output_file": "summary.py"
+  },
+  {
+    "requirement_id": "PRODUCT4",
+    "task": "Bàn giao",
+    "original_requirement": "1000 fact popularity đầy đủ trường",
+    "current_evidence": "popularity_results.jsonl",
+    "status": "PARTIAL",
+    "missing_evidence": "T1/F-R NA, bot/mapping chưa đủ",
+    "action": "bổ sung nguồn",
+    "output_file": "popularity_results.jsonl"
+  }
+]

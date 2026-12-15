@@ -1,0 +1,169 @@
+{
+  "status": "PARTIAL",
+  "inputs": {
+    "MINTQA-VI - tuần 5.pdf": "1d861f71c8a04947c01dbf428cd2b825fddbc6bc69b437ae2d6a9e230c1fd7f7",
+    "data\\week5\\runs\\week5_completion_20261212\\candidate_facts.jsonl": "534ba06546aa8c203ba7d2b1d1fe7d313a4ee3c4f814e7645cd43e3d2b136ed1",
+    "data\\week5\\runs\\evidence_resolution_20261212\\sample_reviews_updated.jsonl": "ba2e93a404d8f0a658d7e67dbd0e4c98a2f5d06b029fcc863ee5653b682de0df",
+    "data\\week5\\runs\\prompt11a_20261209\\sample.jsonl": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521"
+  },
+  "outputs": {
+    "add_evidence.py": {
+      "sha256": "90c9211537d59f6f51264c92cbae8e2f862a89fa0cb5dce7d134fbacd6b38b16",
+      "bytes": 3773
+    },
+    "bao_cao_tuan5.pdf": {
+      "sha256": "ced6d2e57c14079f4194ef1bb9abed4d457912a29bad3d96c9e63dc5c7a65792",
+      "bytes": 285529
+    },
+    "base_summary.py": {
+      "sha256": "f3bdc7970a20d04456dcbeb693252359cd92d0e718b2052d596ed5c31b3083dd",
+      "bytes": 4835
+    },
+    "benchmark_gaps.json": {
+      "sha256": "631c33cdb22674fe820a27b9bd2032f3b719e9b46a453d1f748db6021418ae52",
+      "bytes": 3523
+    },
+    "candidate_facts.jsonl": {
+      "sha256": "875248a3e5af8581c7693341c9265d418d94287253e41ac87aa58c8972b02f92",
+      "bytes": 68321320
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "sha256": "e3702f474ceed73ae6e2a2911e433357fb468739e986defaf5d121807d9b2de0",
+      "bytes": 10442936
+    },
+    "condition_statistics.json": {
+      "sha256": "99549bf769167ee8b23a16fcb191298c9ac27c508b6c627f173b062a6529da4e",
+      "bytes": 508
+    },
+    "execution_log.jsonl": {
+      "sha256": "51bcbdac956730a398751c43c78edf07def1ef3e4befa72cbdd388169ba487dd",
+      "bytes": 7341
+    },
+    "f1_date_review.json": {
+      "sha256": "8463c310c048cf4383c72da49739d303e2e08f41f30d22222bf0194368e03257",
+      "bytes": 2621
+    },
+    "finalize_stats.py": {
+      "sha256": "c30aa12d222e0cf1face63311f305d709fbc471b0aad49a6e1164d4758ea1997",
+      "bytes": 3564
+    },
+    "identity_evidence.jsonl": {
+      "sha256": "039a1f7ae1ccf8c94bc5622edff7da3885dba338761fcc82794427a2cd2499a3",
+      "bytes": 22140
+    },
+    "new_condition_changes.jsonl": {
+      "sha256": "76d49c491b7efff56568d5f3c762283839dc9954739f9e8aa7f9164004b82bed",
+      "bytes": 25560
+    },
+    "open_questions.json": {
+      "sha256": "c083e44af3b5472e0a876ddb4dde198fbe0dd03b62e813c187d48febd4edcbf1",
+      "bytes": 3205
+    },
+    "pdf_comparison.json": {
+      "sha256": "af63e898a0d6182587b7393d0a21cbc553af5eecf33141d47236d4b0ee9a136d",
+      "bytes": 237
+    },
+    "popularity_results.jsonl": {
+      "sha256": "27e3eef4c49031d26d89d4727c34b3de2cfb38a5378746ed4b126c0e3fae6466",
+      "bytes": 2876916
+    },
+    "preview_1.png": {
+      "sha256": "1c6605a7ae385689bfe971f1a8a8f1551d89ead7e7d6737fea7a6db5405e2f14",
+      "bytes": 58886
+    },
+    "preview_2.png": {
+      "sha256": "baa238ac3b86026e1e0a9efb3381f60435ef7cb04c630f7e57bae5d9ca47065a",
+      "bytes": 71092
+    },
+    "preview_3.png": {
+      "sha256": "196eab16acc46bae921009a15ce7434310f208710637f76600622c7c0b9b17fa",
+      "bytes": 41006
+    },
+    "preview_4.png": {
+      "sha256": "8fbc311049a7bbf17c456cf3afa68f302f93676205c9a62a85b35f45c5f41b5d",
+      "bytes": 66666
+    },
+    "README.md": {
+      "sha256": "194cc7df6dca20845e036cf86ac9a9ca2070d9473fecdecd4d8a74ae386425fd",
+      "bytes": 3175
+    },
+    "render_report.py": {
+      "sha256": "026e5ad88bf70d1d2061c7836e435c2a08654864d014faba9eaf76688767cd87",
+      "bytes": 870
+    },
+    "report_lines.json": {
+      "sha256": "e2d0be445221e889defa014e65815278eece015200b27380cc307b97bb4b295c",
+      "bytes": 6030
+    },
+    "requirements_checklist.json": {
+      "sha256": "254b6e8ee41abcb623acde0818c6d1e464fbeb51eb71376e235c3f4b8fb751da",
+      "bytes": 9982
+    },
+    "review_source2_identities.py": {
+      "sha256": "e7a45c956a7938fadcee94a156e9dd79d0be9f3c47849d01d3f50b8725d60b90",
+      "bytes": 4874
+    },
+    "sample_reviews_updated.jsonl": {
+      "sha256": "a656cc3f413b3ff1e6e689e665efa9aef733272f937444218be66dc5cff17db9",
+      "bytes": 283768
+    },
+    "source_sample_statistics.json": {
+      "sha256": "2876458d4ae024c52a7def037e580ecdc034555537f7db2642a9a12ef535fa4d",
+      "bytes": 1353
+    },
+    "summary.csv": {
+      "sha256": "7209c4305b064dbd50beff60824a7e5c1aca71eccd8da240cf950f4eb17b5b68",
+      "bytes": 666
+    },
+    "summary.json": {
+      "sha256": "a46113c7e3bf03196970f5245189c49dbba988cfa98c84ddefbedd2a269b3c84",
+      "bytes": 17715
+    },
+    "summary.py": {
+      "sha256": "3aa71f5a21af0cba253dd33ddf2562e84f1fb723828e7ead238e060ee7aa6a49",
+      "bytes": 9549
+    },
+    "sync.py": {
+      "sha256": "b5105e9947b70a17abb87a31f813fd472da792c13b3ff03762d09a5b950fbf45",
+      "bytes": 2423
+    },
+    "teacher_decisions_needed.md": {
+      "sha256": "18b14259d3247692aa04102444832decccf9261e2b99c362391471fa829a57e3",
+      "bytes": 1345
+    },
+    "temporary_entity_registry.json": {
+      "sha256": "c1d8082ae1fe5c42bd8cc253ddaff59f690414020dc3d989ac2e4f17d054b820",
+      "bytes": 15512
+    },
+    "test_sync.py": {
+      "sha256": "9030ee669b49f64242d17ec38bf6bc6f9c9a21d97883c0a4af51a4c49a2ba57c",
+      "bytes": 3291
+    },
+    "unresolved_requirements.json": {
+      "sha256": "74cef4eeb36e988b275072a85b65b6e86f7f111f2c6d9c9a2a117ea26864875b",
+      "bytes": 2269
+    },
+    "updated_fact_verification.jsonl": {
+      "sha256": "4efabec175abdb827cf1bb6bd66490d39475f528d697547d1530ef0bd34ba433",
+      "bytes": 25059
+    },
+    "verdict_changes.jsonl": {
+      "sha256": "c0f360a772f28e2022faf1fab65745ad26ed05061ceaa91cc7ec37093d481572",
+      "bytes": 485
+    },
+    "wikidata_history_evidence.jsonl": {
+      "sha256": "f183a9306b44f22571f2c14d62e1c93325f9e0365b0510620005e7ef496b57ba",
+      "bytes": 3038
+    },
+    "write_notes.py": {
+      "sha256": "9712f2b182c84e5c78867ba582234e15e12ef95947c1aee323c6ff705f7cdf22",
+      "bytes": 5078
+    }
+  },
+  "tests": {
+    "repository": "220 passed",
+    "run": "10 passed",
+    "pdf": "four pages; 102/102 lines match"
+  },
+  "note": "Wilson is suppressed per source with unresolved sampled verdicts."
+}

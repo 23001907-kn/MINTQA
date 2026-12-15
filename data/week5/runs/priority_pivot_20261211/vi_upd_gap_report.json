@@ -1,0 +1,80 @@
+{
+  "candidate_distinct_by_id": 20,
+  "candidate_origin_existing": 4,
+  "candidate_origin_observational_review": 16,
+  "both_endpoint_urls_present": 20,
+  "both_endpoints_verified": 0,
+  "candidate_verdicts": {
+    "UNVERIFIED": 20
+  },
+  "verified_updated_facts": 0,
+  "official_vi_upd_questions": 0,
+  "draft_questions": 20,
+  "shortfall_verified_fact_target_150": 150,
+  "shortfall_official_question_minimum_200": 200,
+  "administrative_share": "NOT_MEASURABLE",
+  "personnel_share": "NOT_MEASURABLE",
+  "per_source": {
+    "1": {
+      "candidate_attributions": 0,
+      "both_endpoint_urls_present": 0,
+      "both_endpoint_verified": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0
+    },
+    "2": {
+      "candidate_attributions": 2,
+      "both_endpoint_urls_present": 2,
+      "both_endpoint_verified": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 2
+    },
+    "3": {
+      "candidate_attributions": 0,
+      "both_endpoint_urls_present": 0,
+      "both_endpoint_verified": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0
+    },
+    "4": {
+      "candidate_attributions": 1,
+      "both_endpoint_urls_present": 1,
+      "both_endpoint_verified": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 1
+    },
+    "5": {
+      "candidate_attributions": 19,
+      "both_endpoint_urls_present": 19,
+      "both_endpoint_verified": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 19
+    },
+    "6": {
+      "candidate_attributions": 0,
+      "both_endpoint_urls_present": 0,
+      "both_endpoint_verified": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0
+    },
+    "7": {
+      "candidate_attributions": 0,
+      "both_endpoint_urls_present": 0,
+      "both_endpoint_verified": 0,
+      "PASS": 0,
+      "FAIL": 0,
+      "UNVERIFIED": 0
+    }
+  },
+  "warnings": [
+    "Review observations are not proven endpoint facts.",
+    "No semantic dedup where entity identity is unclear.",
+    "0 verified here is not proof of zero verified across all possible sources."
+  ]
+}

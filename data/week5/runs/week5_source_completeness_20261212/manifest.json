@@ -1,0 +1,57 @@
+{
+  "created_utc": "2026-12-12T16:55:28.172899+00:00",
+  "prior_run": "week5_targeted_completion_20261212",
+  "new_candidates": 21,
+  "new_verdicts": 0,
+  "gate": "PARTIAL",
+  "files": {
+    "bao_cao_tuan5.pdf": {
+      "sha256": "ec1c4041181c46e865f0fa56dbffa4ba5eccbc38615293e31cc2d8356cb3a842",
+      "bytes": 286506
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "sha256": "fb48dc6bb9f97c58c60dcdfb6e21140c14d9a5d26d65f93d61dc8ffc61e08744",
+      "bytes": 10466263
+    },
+    "candidate_facts.jsonl": {
+      "sha256": "b5ef404e9ce0c9bc730976be78b6144608fcb51e905cf2f13653188f7fab9b19",
+      "bytes": 68367858
+    },
+    "summary.py": {
+      "sha256": "74c3139b9d964acdaebc8cfaeefbd2f2c665d38bbbd5b33b5915f9d7b7696c19",
+      "bytes": 9723
+    },
+    "base_summary.py": {
+      "sha256": "a4ce67b8f5139c92d34ae371064cf06f4db5192a12939d603129c76319f41793",
+      "bytes": 4839
+    },
+    "source1_new_updated.jsonl": {
+      "sha256": "7c4a6888965c4e155e1e50a5caf600cc66ec04d2e0c47df219e1179e92ff1e25",
+      "bytes": 41960
+    },
+    "popularity_results.jsonl": {
+      "sha256": "27e3eef4c49031d26d89d4727c34b3de2cfb38a5378746ed4b126c0e3fae6466",
+      "bytes": 2876916
+    },
+    "sample_reviews_updated.jsonl": {
+      "sha256": "22e66c39e3c2c3800a7d99773408f4eea50e1f5922f92127bb32e71be49c89a4",
+      "bytes": 288757
+    },
+    "source1_resolution_coverage.json": {
+      "sha256": "ed180fce86175d3d45f0288b1676da7700a7f14d3915fb0d96bc430e4ffcdb0a",
+      "bytes": 18335
+    },
+    "resolution1655_counts.json": {
+      "sha256": "6c0c3cfbaab2af0b291dc2b71c885c1d29d85d17be54bec613ab7bf943be76f7",
+      "bytes": 17176
+    },
+    "pdf_comparison.json": {
+      "sha256": "5783307992cd5b0df83ac04c29182dafcf1643eefbd2f5ddd58634658d463cef",
+      "bytes": 237
+    },
+    "test_source_completeness.py": {
+      "sha256": "05f3da7fbef38b1819e1f904b348237533607379501958ac627161220b0150e0",
+      "bytes": 3169
+    }
+  }
+}

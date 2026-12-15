@@ -1,0 +1,47 @@
+[
+  {
+    "url": "https://dumps.wikimedia.org/viwiki/20241201/",
+    "status": 404,
+    "length": null,
+    "content_type": "text/html; charset=utf-8",
+    "body_excerpt": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.22.1</center>\r\n</body>\r\n</html>\r\n",
+    "time_utc": "2026-12-09T16:51:44.902295+00:00"
+  },
+  {
+    "url": "https://dumps.wikimedia.org/viwiki/20250101/",
+    "status": 404,
+    "length": null,
+    "content_type": "text/html; charset=utf-8",
+    "body_excerpt": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx/1.22.1</center>\r\n</body>\r\n</html>\r\n",
+    "time_utc": "2026-12-09T16:51:45.177584+00:00"
+  },
+  {
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_history/viwiki/",
+    "status": 200,
+    "length": null,
+    "content_type": "text/html; charset=utf-8",
+    "body_excerpt": "<html>\r\n<head><title>Index of /other/mediawiki_content_history/viwiki/</title></head>\r\n<body>\r\n<h1>Index of /other/mediawiki_content_history/viwiki/</h1><hr><pre><a href=\"../\">../</a>\r\n<a href=\"2026-08-01/\">2026-08-01/</a>                                        08-Aug-2026 00:01                   -\r\n<a href=\"2026-09-01/\">2026-09-01/</a>                                        07-Sep-2026 10:33                   -\r\n<a href=\"2026-10-01/\">2026-10-01/</a>                                        05-Oct-2026 22:47                   -\r\n<a href=\"2026-11-01/\">2026-11-01/</a>                                        12-Nov-2026 10:10                   -\r\n</pre><hr></body>\r\n</html>\r\n",
+    "time_utc": "2026-12-09T16:51:46.209808+00:00"
+  },
+  {
+    "url": "https://dumps.wikimedia.org/other/mediawiki_content_history/viwiki/2026-11-01/xml/bzip2/SHA256SUMS",
+    "status": 200,
+    "length": "4981",
+    "content_type": "application/octet-stream",
+    "body_excerpt": "b2ae95db83565a36f3c45373bb2141b55a8482f9029e26590b10dacdd24692d0  viwiki-2026-11-01-p1008p4071.xml.bz2\nd5bfbc7e0dad3b5da6b1181c0d06a881fbf1a187267aac13295639ba45f9c833  viwiki-2026-11-01-p102432p139351.xml.bz2\n090c388ab15fab10edfbfed51329a749864c1200d8be5037fbc69a85f2861f65  viwiki-2026-11-01-p11244p18333.xml.bz2\n1277a41bd5d0644075fa9f008fa00fa10383983239623c4a6bf4d98a5f686b61  viwiki-2026-11-01-p1321191p1643767.xml.bz2\ne3517d9dd2922123dca39e9e2521565c7fb760b6cd45dbd825e5ee03c4467447  viwiki-2026-11-01-p13311252p14451509.xml.bz2\n8a7e7968c4ab9fae2e948dc577c38d4f7cb05ee52103bf7d7f7161aeb9fc7ef2  viwiki-2026-11-01-p139353p202425.xml.bz2\nc1efb4821f261ae6c618bbc6b7633bafb9ab42440b179b0853a47d87c5596562  viwiki-2026-11-01-p14451518p15230143.xml.bz2\n729eba05117d3a30e62794748b38e0902af7800d2149494879eca1e6aad3db17  viwiki-2026-11-01-p15230144p17841191.xml.bz2\n970cf69b013317eac18f40763e803c48bb4ff8d6e1e81033d622678c58f22269  viwiki-2026-11-01-p1643768p1902445.xml.bz2\n7a1d568b72c6a44bd3028f33d90b56bc31d45fb5b3c1aa5fe89fe97350a008ba  viwiki-2026-11-01-p17841287p19470010.xml.bz2\n2c747eda8635543c233240b8846ff622f9b2a35bfc635c5ceb6079945e0c659d  viwiki-2026-11-01-p18334p27558.xml.bz2\n90a266dc61e51be8104ecdbf26de30453a2b00a0f91741bcbc7764dc8878bb33  viwiki-2026-11-01-p1902446p2433338.xml.bz2\n15568fc9d17b7d43563e51f079c8567a8bfabc822bb7b7c5d8b2496dd702959b  viwiki-2026-11-01-p19470012p19578626.xml.bz2\n2aeb9590ca3a177b60b7b954bcce9368ea6dfb41425e29c6fd08967dacf4f9d9  viwiki-2026-11-01-p19578627p19643532.xml.bz2\ncf9618f0263519aea2bee38234749284548160796a8bfe681b47db2db27d862f  viwiki-2026-11-01-p19643535p19715215.xml.bz2\n34d1db2675f172ece571d532ae47bf9c19b6b9f991c429df3f1fc40f418cee73  viwiki-2026-11-01-p19658540r66544541r74877962.xml.bz2\nef4bba87da659aae92cb121d9f51e13edd375871e94cf9684f93ac333dfa9064  viwiki-2026-11-01-p19658540r74878328r75683499.xml.bz2\ncab717c28fff6e8de697b940160da6d16259bef289dc9076f6978f33baf4c747  viwiki-2026-11-01-p19715216p19802253.xml.bz2\n19b96645725529c3b963f448e5c223014f06918a9c65b74b59ed9239cdcceb55  viwiki-2026-11-01-p19802254p19855984.xml.bz2\n524355191ccf02abcb15ab9afb561ba1e94e64893d3ca0bef01181d986313486  viwiki-2026-11-01-p19855985p19874918.xml.bz2\nc01112ce7c0bfc12238c94841169a06e0e8062c927ba32e2e61dadeeddbe388e  viwiki-2026-11-01-p19874919p19888273.xml.bz2\n1e064ab416466414c090b59bccb93523237d8ad8f8acb85bc99c912f04636de6  viwiki-2026-11-01-p19888274p19982625.xml.bz2\n249e31f7d712e61ca8400d4630b7f459ce8d1ae73d2f9da63ab857e452147e8d  viwiki-2026-11-01-p19982626p20044429.xml.bz2\n84a6fe28597ec095ee8ae72b8e4948791797b224c1a321ae14172d2ac34165b9  viwiki-2026-11-01-p1p1007.xml.bz2\ne117d115e31e68ba40fc6acdb2f172336cc3f66a6b5ac5562299228d3e06860f  viwiki-2026-11-01-p202426p272409.xml.bz2\nf165685e390ebf42cc1eac8d6e3156a7380a6b5a027db36445b2d9d69e6f283e  viwiki-2026-11-01-p2433340p3133314.xml.bz2\n6cfc51b271ecebd8e9a6a3cb4461d794a0fd6cb4329427b6d533f75d7be54c25  viwiki-2026-11-01-p272411p345686.xml.bz2\n495c4edf6f7139d0387f982ac1154921db21486c",
+    "time_utc": "2026-12-09T16:51:46.505107+00:00"
+  },
+  {
+    "url": "https://archive.org/advancedsearch.php?q=identifier%3Aviwiki-20241201*&output=json",
+    "status": 200,
+    "length": null,
+    "content_type": "application/json",
+    "body_excerpt": "{\"responseHeader\":{\"status\":0,\"QTime\":12,\"params\":{\"query\":\"identifier:viwiki-20241201*\",\"qin\":\"identifier:viwiki-20241201*\",\"fields\":\"_default_\",\"wt\":\"json\",\"start\":0}},\"response\":{\"numFound\":0,\"start\":0,\"docs\":[]}}",
+    "time_utc": "2026-12-09T16:51:47.878485+00:00"
+  },
+  {
+    "url": "https://vi.wikipedia.org/w/api.php?action=query&prop=revisions&titles=H%C3%A0+N%E1%BB%99i&rvprop=ids%7Ctimestamp&rvstart=2024-12-31T16%3A59%3A59Z&rvdir=older&rvlimit=1&format=json&formatversion=2",
+    "status": 200,
+    "body_excerpt": "{\"continue\":{\"rvcontinue\":\"20241219004529|72027769\",\"continue\":\"||\"},\"query\":{\"pages\":[{\"pageid\":80,\"ns\":0,\"title\":\"Hà Nội\",\"revisions\":[{\"revid\":72047647,\"parentid\":72027769,\"timestamp\":\"2024-12-26T01:05:08Z\"}]}]}}"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "query": "Thành phố Hồ Chí Minh",
+  "status": "ok",
+  "suggestions": [
+    {
+      "qid": "Q1854",
+      "label": "Ho Chi Minh City",
+      "description": "largest city in Vietnam"
+    },
+    {
+      "qid": "Q56063117",
+      "label": "Vietnamese submarine Hồ Chí Minh City",
+      "description": ""
+    },
+    {
+      "qid": "Q14830874",
+      "label": "Ho Chi Minh City to Shanghai overland",
+      "description": "Wikivoyage itinerary"
+    },
+    {
+      "qid": "Q30923428",
+      "label": "Thành phố Hồ Chí Minh",
+      "description": "Wikimedia disambiguation page"
+    },
+    {
+      "qid": "Q949702",
+      "label": "Cong An Ho Chi Minh City FC",
+      "description": "Vietnamese football club"
+    }
+  ]
+}

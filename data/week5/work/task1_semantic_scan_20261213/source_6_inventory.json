@@ -1,0 +1,20 @@
+{
+  "source_id": "6",
+  "status": "PARTIAL",
+  "universe_closed": false,
+  "scope": "existing candidate IDs only; not full verified semantic universe",
+  "candidate_count": 1,
+  "labels": {
+    "New": 1
+  },
+  "fact_ids": [
+    "S6-B-VLEAGUE1-202425-CHAMPION"
+  ],
+  "fact_ids_sha256": "8557d09448dfafb1affecd8001f4f39c6bcfe3246ee27cdb57c02f5dcaff8299",
+  "raw_fact_count": null,
+  "semantic_unique_count": null,
+  "verified_both_qid_count": null,
+  "verified_exact_date_count": null,
+  "distinct_events": null,
+  "limitations": "Candidate identity, semantic deduplication, temporal dates, completeness and QID verification remain incomplete."
+}

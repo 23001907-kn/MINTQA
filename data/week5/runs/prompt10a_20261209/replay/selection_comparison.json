@@ -1,0 +1,173 @@
+{
+  "old": [
+    {
+      "logid": 38221940,
+      "pageid": 19911797,
+      "title_at_log": "ASB Classic 2025"
+    },
+    {
+      "logid": 38221615,
+      "pageid": 19911672,
+      "title_at_log": "Cầu Phra Nang Klao"
+    },
+    {
+      "logid": 38221642,
+      "pageid": 19911693,
+      "title_at_log": "Trung tâm Việt Nam và Lưu trữ Việt Nam Sam Johnson"
+    },
+    {
+      "logid": 38221943,
+      "pageid": 19911798,
+      "title_at_log": "ASB Classic 2025 - Đơn nữ"
+    },
+    {
+      "logid": 38221622,
+      "pageid": 19911679,
+      "title_at_log": "Ga cầu Phra Nang Klao MRT"
+    },
+    {
+      "logid": 38222260,
+      "pageid": 19911884,
+      "title_at_log": "Bộ Tư lệnh An ninh Quân đội Nhân dân Triều Tiên"
+    },
+    {
+      "logid": 38221946,
+      "pageid": 19911801,
+      "title_at_log": "ASB Classic 2025 - Đôi nữ"
+    },
+    {
+      "logid": 38221638,
+      "pageid": 19911691,
+      "title_at_log": "Nút giao thông Trạm 2"
+    },
+    {
+      "logid": 38222604,
+      "pageid": 19912003,
+      "title_at_log": "Tập đoàn quân số 5 (Liên bang Nga)"
+    },
+    {
+      "logid": 38223106,
+      "pageid": 19912111,
+      "title_at_log": "Mùa bão Tây Bắc Thái Bình Dương 2025"
+    },
+    {
+      "logid": 38221689,
+      "pageid": 19911722,
+      "title_at_log": "Ga đại học Kasetsart BTS"
+    },
+    {
+      "logid": 38276201,
+      "pageid": 19925060,
+      "title_at_log": "Đại học Hòa bình"
+    },
+    {
+      "logid": 38276917,
+      "pageid": 19925286,
+      "title_at_log": "Giải đua ô tô Công thức 1 Nhật Bản 2025"
+    },
+    {
+      "logid": 38221699,
+      "pageid": 19911725,
+      "title_at_log": "Ga Sai Luat BTS"
+    },
+    {
+      "logid": 38336427,
+      "pageid": 19937435,
+      "title_at_log": "Cúp EFL 2025–26"
+    }
+  ],
+  "corrected": [
+    {
+      "logid": 38221940,
+      "pageid": 19911797,
+      "title_at_log": "ASB Classic 2025"
+    },
+    {
+      "logid": 38221615,
+      "pageid": 19911672,
+      "title_at_log": "Cầu Phra Nang Klao"
+    },
+    {
+      "logid": 38221642,
+      "pageid": 19911693,
+      "title_at_log": "Trung tâm Việt Nam và Lưu trữ Việt Nam Sam Johnson"
+    },
+    {
+      "logid": 38221943,
+      "pageid": 19911798,
+      "title_at_log": "ASB Classic 2025 - Đơn nữ"
+    },
+    {
+      "logid": 38221622,
+      "pageid": 19911679,
+      "title_at_log": "Ga cầu Phra Nang Klao MRT"
+    },
+    {
+      "logid": 38222204,
+      "pageid": 0,
+      "title_at_log": "Đại học Công nghệ Đông Á"
+    },
+    {
+      "logid": 38221946,
+      "pageid": 19911801,
+      "title_at_log": "ASB Classic 2025 - Đôi nữ"
+    },
+    {
+      "logid": 38221638,
+      "pageid": 19911691,
+      "title_at_log": "Nút giao thông Trạm 2"
+    },
+    {
+      "logid": 38222260,
+      "pageid": 19911884,
+      "title_at_log": "Bộ Tư lệnh An ninh Quân đội Nhân dân Triều Tiên"
+    },
+    {
+      "logid": 38223106,
+      "pageid": 19912111,
+      "title_at_log": "Mùa bão Tây Bắc Thái Bình Dương 2025"
+    },
+    {
+      "logid": 38221689,
+      "pageid": 19911722,
+      "title_at_log": "Ga đại học Kasetsart BTS"
+    },
+    {
+      "logid": 38222412,
+      "pageid": 0,
+      "title_at_log": "Đài Phát thanh – Truyền hình Hà Giang"
+    },
+    {
+      "logid": 38276917,
+      "pageid": 19925286,
+      "title_at_log": "Giải đua ô tô Công thức 1 Nhật Bản 2025"
+    },
+    {
+      "logid": 38221699,
+      "pageid": 19911725,
+      "title_at_log": "Ga Sai Luat BTS"
+    },
+    {
+      "logid": 38222604,
+      "pageid": 19912003,
+      "title_at_log": "Tập đoàn quân số 5 (Liên bang Nga)"
+    }
+  ],
+  "retained": 13,
+  "removed": 2,
+  "added": 2,
+  "zero_pageid_newly_selected": [
+    {
+      "logid": 38222204,
+      "pageid": 0,
+      "title_at_log": "Đại học Công nghệ Đông Á"
+    },
+    {
+      "logid": 38222412,
+      "pageid": 0,
+      "title_at_log": "Đài Phát thanh – Truyền hình Hà Giang"
+    }
+  ],
+  "selection_bias_unresolved": true,
+  "note": "Temporary zero-page keys preserve logs, not evidence of distinct pages. No new candidates researched."
+}

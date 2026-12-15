@@ -1,0 +1,54 @@
+{
+  "created_utc": "2026-12-11T00:22:11.261338+00:00",
+  "status": "PARTIAL",
+  "outputs": {
+    "data\\week5\\submission_qa_20261211\\bao_cao_tuan5.pdf": "b6741b3f0010ec93272a1e88da4911939a48cd73d0af12a46741b9ecafbcfe97",
+    "data\\week5\\submission_qa_20261211\\benchmark_gaps.json": "f81b82ed0fa3e40131b23b0758d2ea851a709b0d22bc705b153bb873131c75ba",
+    "data\\week5\\submission_qa_20261211\\bot_summary.json": "9127279e8122de52b4d9bae6a15cd9eb73f20c23a9cb3d4e0d5601257ca8554a",
+    "data\\week5\\submission_qa_20261211\\bot_targeted.py": "6b0821360082f202bc68b3ddecc6c0a259fa8577a026ba3927053fdd41729c55",
+    "data\\week5\\submission_qa_20261211\\bot_targeted_responses.json": "9ed5adf99369b465ceb42b02d7673f6f59bf9f6f8e283aac57777cc886ce1978",
+    "data\\week5\\submission_qa_20261211\\candidate_facts.jsonl": "1d108909a856a5e072e86c184292d44df0f3ca179b6472cfe62f859040931456",
+    "data\\week5\\submission_qa_20261211\\network_probes.json": "52d181ec8bb893997300e5975f01e6a89e67ae64d4ecdb334363d565584089df",
+    "data\\week5\\submission_qa_20261211\\pdf_comparison.json": "2b1954e754fdb6f022b25c8f7487c07fb334d55dac50c75661a3b418eeafae82",
+    "data\\week5\\submission_qa_20261211\\popularity_results.jsonl": "38ae647f986fc7719dc79ae544ba47fec62a95418fbcece44e341cf836bfefc8",
+    "data\\week5\\submission_qa_20261211\\prepare.py": "b267b566a46cc926ed9541ef8fce0a7c54342028554e27a59750eccd70b55e56",
+    "data\\week5\\submission_qa_20261211\\preview_all.png": "f065fab2519b443e2e8de59d0c9c936633bd2b31f5cd7890c83933ea4f20aba9",
+    "data\\week5\\submission_qa_20261211\\preview_page_1.png": "916ba5c61e506e8b959e0ee951b89af3b71be762ee45abb66b44b72c05235e16",
+    "data\\week5\\submission_qa_20261211\\preview_page_2.png": "634a6caa26b5d312264ebca53c4b0e115fd3dbaa679e29b8784196c469ecb655",
+    "data\\week5\\submission_qa_20261211\\preview_page_3.png": "543987b473936fd8634dd638f00539674d8e7dab1ba05aace50e18e818a9f1ad",
+    "data\\week5\\submission_qa_20261211\\preview_page_4.png": "847998683b84d07ede4648505a7992461b0ac8e52da5988c85cad8b9fa358ee4",
+    "data\\week5\\submission_qa_20261211\\README.md": "61f4fac6ef387c2433ac88de0c401cff2f5b2295e03b0445d879e325b1315a80",
+    "data\\week5\\submission_qa_20261211\\render_report.py": "cf0bfbd21699d81abd1d08b6d42c102eb749ae9a88ca27be5216a27a432b5407",
+    "data\\week5\\submission_qa_20261211\\report_source.txt": "2ae5377a56d9456e4c3c6da0452f03c6f34353512ed3879bd086bf4f501cba73",
+    "data\\week5\\submission_qa_20261211\\sample_blocker_scan.json": "1063f0efae1985d03bc706e8e6a2d1c7e85f30600b4ebd7dc01bd0913739f4e7",
+    "data\\week5\\submission_qa_20261211\\source1_legal_date_audit.json": "ad38139a29f9a6fb8daa5531faea41ca5480666be562f79efe308ee293f0966d",
+    "data\\week5\\submission_qa_20261211\\source2_source3_date_audit.json": "1727a7d2d63a02949fbe65b3043899af48a51f21a3ddc22344c9383a7e7c1386",
+    "data\\week5\\submission_qa_20261211\\spearman_after.json": "53dddf0d5e51b809519cd3c0625dc004281b466a3bc881b6b5dfc3f5b7489573",
+    "data\\week5\\submission_qa_20261211\\spearman_before.json": "53dddf0d5e51b809519cd3c0625dc004281b466a3bc881b6b5dfc3f5b7489573",
+    "data\\week5\\submission_qa_20261211\\statistics.json": "819da7f5d0ea38bc9bd45caaaf4a28133c26aadccb4558d97532b768eb17a9da",
+    "data\\week5\\submission_qa_20261211\\summary.csv": "200291aff6785411e76c74f1364b85f7fc6a0ca054c85a9361494ef2ddfc89df",
+    "data\\week5\\submission_qa_20261211\\summary.json": "68d852e2c2b5a3eace5f54ff137d68cfff3c7e070f0d44b6b5117786cf6b6d32",
+    "data\\week5\\submission_qa_20261211\\summary.py": "89645a6f03659dea6c8c7665070229156d07bb12e1bec8bb21d73fe461bcbe53",
+    "data\\week5\\submission_qa_20261211\\test_summary.py": "15acc8600c7a620b696d740b1cda7cb0190422020e40536def88902aa7c604c4"
+  },
+  "recovery_product_sha256": {
+    "candidate_facts.jsonl": "1d108909a856a5e072e86c184292d44df0f3ca179b6472cfe62f859040931456",
+    "popularity_results.jsonl": "1bb16a02c0cd5fea23929cc8d4f98cc9d56a24face8dc66e66664c16dd4b011d",
+    "bao_cao_tuan5.pdf": "e958696de926d3b36ad6bf98de2f8b683d2b6c64d2e866859a6656bb83e98c7f",
+    "verify_delivery.py": "ecbe78ead1f8cc0fc49018ccca94f057d10015472e0f2a94848bf92b175cf476"
+  },
+  "checks": {
+    "repository_tests": "208 passed",
+    "final_delivery_tests": "4 passed",
+    "recovery_tests": "4 passed",
+    "submission_tests": "6 passed",
+    "pdf_pages": 4,
+    "pdf_source_label_rows_matched": "8/8"
+  },
+  "limitations": [
+    "Report comparison covers source-label count table, not all prose figures.",
+    "Semantic dedup incomplete; all 77 verdicts unverified.",
+    "Full T1 corpus unavailable; F/R missing.",
+    "Bot rights historical evidence missing for unknown subjects."
+  ]
+}

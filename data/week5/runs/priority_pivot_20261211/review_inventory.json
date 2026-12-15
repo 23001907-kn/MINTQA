@@ -1,0 +1,30 @@
+{
+  "review_queues": [
+    {
+      "path": "data\\week5\\runs\\prompt03c1_20261208\\administrative_centre_review.jsonl",
+      "rows": 34,
+      "sha256": "0fb866c559040e673eb8cac4419f135cac5825f2cb1377d70ac0bab781367df7"
+    },
+    {
+      "path": "data\\week5\\runs\\prompt03c2_20261208\\leadership_review.jsonl",
+      "rows": 68,
+      "sha256": "a5b58b0a753675f6416514110d501eb3e153aba725ca343a20ab785a2d6fb00a"
+    },
+    {
+      "path": "data\\week5\\runs\\prompt05b_20261209\\inventory.jsonl",
+      "rows": 32,
+      "sha256": "cdfc6c290710f95c9e578021a6f0e0b7399844f082469fc3c93ec88d4f323e15"
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06b_20261209\\review.jsonl",
+      "rows": 18,
+      "sha256": "33ffc54df23940ea501b9e4e893b99209e72206d13f2b472af84ce1f5387b4f5"
+    },
+    {
+      "path": "data\\week5\\runs\\prompt06b_20261209\\timeline_observations.jsonl",
+      "rows": 16,
+      "sha256": "4f781d63743e1339e2abf61d9faa28ec361c728226bf33de4bfe936b172d6095"
+    }
+  ],
+  "note": "Review slots lacking a proven valid triple are not fact counts; scan is limited to enumerated source artifacts."
+}

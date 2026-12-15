@@ -1,0 +1,65 @@
+{
+  "created_utc": "2026-12-12T16:42:22.859793+00:00",
+  "input": "week5_requirements_closure_20261212",
+  "new_candidates": 2,
+  "new_verified_verdicts": 0,
+  "gate": "PARTIAL",
+  "files": {
+    "bao_cao_tuan5.pdf": {
+      "sha256": "d52fc437224d14062b3eb0b40f8143655f6813fcdf3e3c30600f0418bfc595f2",
+      "bytes": 286501
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "sha256": "f1509181f682e63b8067c8f71bbc36412c7038e71cb7295df6455a5c3f00dd16",
+      "bytes": 10444554
+    },
+    "candidate_facts.jsonl": {
+      "sha256": "3af7899cc8a1f7ffe7456a175aee4c58be3a3f647cfc575649531205c3422281",
+      "bytes": 68331425
+    },
+    "summary.py": {
+      "sha256": "b432a4a71a36c66284b151cfd0ef91e144d2a7a366042471b3b50fa2310bb83c",
+      "bytes": 9726
+    },
+    "base_summary.py": {
+      "sha256": "a4ce67b8f5139c92d34ae371064cf06f4db5192a12939d603129c76319f41793",
+      "bytes": 4839
+    },
+    "source1_new_updated.jsonl": {
+      "sha256": "2c168d5e0d780805e4d5172814b803cb63746df8507e74a811cc77f39ab047f4",
+      "bytes": 5319
+    },
+    "popularity_results.jsonl": {
+      "sha256": "27e3eef4c49031d26d89d4727c34b3de2cfb38a5378746ed4b126c0e3fae6466",
+      "bytes": 2876916
+    },
+    "sample_reviews_updated.jsonl": {
+      "sha256": "22e66c39e3c2c3800a7d99773408f4eea50e1f5922f92127bb32e71be49c89a4",
+      "bytes": 288757
+    },
+    "resolution_coverage.json": {
+      "sha256": "c68a1f92e042f1b155105137be3e35deae3ef6ca3e6134514d74fd5c29f458ae",
+      "bytes": 39191
+    },
+    "sample_triage.jsonl": {
+      "sha256": "8635d8d3d015206b301517e2559d41656762d962cf13d972af75efceab2267e8",
+      "bytes": 23825
+    },
+    "history_metadata.json": {
+      "sha256": "417f9fc9871185716265f3dba6cd806df2a095ab51813341ad3e29e6734e133e",
+      "bytes": 640
+    },
+    "viwiki_history_SHA256SUMS": {
+      "sha256": "4ac858af0597e9afc05678a4dcf82208e533b6b7664fbc5fca8bff79236c0640",
+      "bytes": 4981
+    },
+    "pdf_comparison.json": {
+      "sha256": "5783307992cd5b0df83ac04c29182dafcf1643eefbd2f5ddd58634658d463cef",
+      "bytes": 237
+    },
+    "test_targeted.py": {
+      "sha256": "e6bbf156ec518ada174bf344877f71387081e9df92b3c6622b23d29644f58e54",
+      "bytes": 3805
+    }
+  }
+}

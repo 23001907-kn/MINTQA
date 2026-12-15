@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-12-09T18:12:01.039945+00:00",
+  "source_checkpoint_sha256": "72135e24c2e0cbefb7f1bd34c678a4dfe654b17d9ded11c14dcfb41401c01089",
+  "checkpoint_sha256": "e3fcbef2758c66a2609dccde1abcc642580b7b115f71bc44b14b05a03f0cfbea",
+  "hashes": {
+    "sample": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+    "dump": "5df7ad2f3d57c30f7990bebeb573d94722a181e87d7f373083bd85c8e7c82c9f",
+    "metadata": "f31699d6bcb237b8a207d854d31681de1bb5447c053fb5b35fac813fcc5b06dd",
+    "pipeline": "c5916eed23de06456a63a85ad1359c019206f055f2850117290f0839ace95f9b",
+    "cleaner": "a950289417f966a9c3addaf38f163cf11440c8a17113a41494fab4835a8244f3",
+    "matcher": "cdd8334ac83217a259d978eaf3e765010e013e7278a0a285e4641658580f84a7"
+  },
+  "alias_metadata_request_times_utc": [
+    "2026-12-09T16:49:13.309769+00:00",
+    "2026-12-09T16:49:17.217335+00:00",
+    "2026-12-09T16:49:19.861788+00:00",
+    "2026-12-09T16:49:24.437022+00:00",
+    "2026-12-09T16:49:29.199194+00:00",
+    "2026-12-09T16:49:32.590858+00:00",
+    "2026-12-09T16:49:35.671192+00:00",
+    "2026-12-09T16:49:40.514866+00:00"
+  ],
+  "alias_metadata_limit": "Object requests as logged; older subject cache has no exact retrieval timestamp. Aliases are not proven as of dump 2026-11-01.",
+  "metric_name": "fact_pop_dump2026_alias_current",
+  "policies": [
+    "legacy_compatible",
+    "strict_experimental"
+  ],
+  "pages_total": 110353,
+  "pages_eligible": 50000,
+  "sentences": 2388554,
+  "eof": false,
+  "parser_errors": [],
+  "reference_disagreements": 0,
+  "wall_seconds_cumulative": 1428.7084578999784,
+  "wall_seconds_this_chunk": 546.0022818000289,
+  "eligible_pages_this_chunk": 29500,
+  "peak_rss_bytes": 78426112,
+  "partial_match_facts": {
+    "legacy_compatible": 521,
+    "strict_experimental": 484
+  },
+  "preserved_previous_evidence": true,
+  "old_run_checkpoint_unchanged": true,
+  "official_fact_pop_count": 0,
+  "zero_verified_count": 0,
+  "na_count_per_policy": 1000
+}

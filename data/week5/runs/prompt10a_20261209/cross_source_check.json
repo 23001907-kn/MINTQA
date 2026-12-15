@@ -1,0 +1,5 @@
+{
+  "method": "exact subject/object QID pair against frozen 1–5 universes; literals and missing QIDs cannot be decided",
+  "possible_matches": [],
+  "complete_cross_source_dedup": false
+}

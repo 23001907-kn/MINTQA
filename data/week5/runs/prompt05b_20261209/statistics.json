@@ -1,0 +1,13 @@
+{
+  "t1_slots": 18,
+  "t2_slots": 14,
+  "t1_snapshot_verified": 0,
+  "t2_snapshot_verified": 0,
+  "missing_original_appointment_decision": 32,
+  "approval_document_found": 20,
+  "approval_document_effective_date_known": 17,
+  "observed_acting_events": 3,
+  "observed_suspension_events": 1,
+  "updated_candidates": 1,
+  "benchmark_verified": 0
+}

@@ -1,0 +1,206 @@
+{
+  "clauses": 3194,
+  "resolutions": 34,
+  "totals": {
+    "NAME_MATCH_REVIEW": 2671,
+    "predicted_relations": 9970,
+    "potential_missing_names": 1622,
+    "UNPARSED": 109,
+    "POTENTIAL_MISSING_REVIEW": 412,
+    "CONFLICT_QUARANTINE": 2
+  },
+  "by_resolution": {
+    "1654": {
+      "NAME_MATCH_REVIEW": 93,
+      "potential_missing_names": 0,
+      "UNPARSED": 3
+    },
+    "1655": {
+      "NAME_MATCH_REVIEW": 59,
+      "potential_missing_names": 2,
+      "UNPARSED": 2,
+      "POTENTIAL_MISSING_REVIEW": 2
+    },
+    "1656": {
+      "NAME_MATCH_REVIEW": 36,
+      "potential_missing_names": 368,
+      "UNPARSED": 31,
+      "POTENTIAL_MISSING_REVIEW": 59
+    },
+    "1657": {
+      "POTENTIAL_MISSING_REVIEW": 4,
+      "potential_missing_names": 8,
+      "NAME_MATCH_REVIEW": 52
+    },
+    "1658": {
+      "NAME_MATCH_REVIEW": 97,
+      "potential_missing_names": 0,
+      "UNPARSED": 1
+    },
+    "1659": {
+      "NAME_MATCH_REVIEW": 89,
+      "potential_missing_names": 1,
+      "UNPARSED": 2,
+      "POTENTIAL_MISSING_REVIEW": 1
+    },
+    "1660": {
+      "NAME_MATCH_REVIEW": 80,
+      "potential_missing_names": 37,
+      "UNPARSED": 7,
+      "POTENTIAL_MISSING_REVIEW": 9
+    },
+    "1661": {
+      "NAME_MATCH_REVIEW": 43,
+      "potential_missing_names": 4,
+      "UNPARSED": 1,
+      "POTENTIAL_MISSING_REVIEW": 1
+    },
+    "1662": {
+      "NAME_MATCH_REVIEW": 82,
+      "potential_missing_names": 0,
+      "UNPARSED": 6
+    },
+    "1663": {
+      "NAME_MATCH_REVIEW": 97,
+      "potential_missing_names": 12,
+      "UNPARSED": 2,
+      "POTENTIAL_MISSING_REVIEW": 3
+    },
+    "1664": {
+      "NAME_MATCH_REVIEW": 122,
+      "potential_missing_names": 3,
+      "UNPARSED": 3,
+      "POTENTIAL_MISSING_REVIEW": 1
+    },
+    "1665": {
+      "NAME_MATCH_REVIEW": 60,
+      "potential_missing_names": 8,
+      "POTENTIAL_MISSING_REVIEW": 4,
+      "UNPARSED": 3
+    },
+    "1666": {
+      "NAME_MATCH_REVIEW": 100,
+      "potential_missing_names": 13,
+      "POTENTIAL_MISSING_REVIEW": 3,
+      "UNPARSED": 1
+    },
+    "1667": {
+      "NAME_MATCH_REVIEW": 46,
+      "potential_missing_names": 44,
+      "UNPARSED": 7,
+      "POTENTIAL_MISSING_REVIEW": 12
+    },
+    "1668": {
+      "NAME_MATCH_REVIEW": 85,
+      "potential_missing_names": 12,
+      "POTENTIAL_MISSING_REVIEW": 4,
+      "UNPARSED": 6
+    },
+    "1669": {
+      "NAME_MATCH_REVIEW": 43,
+      "potential_missing_names": 266,
+      "POTENTIAL_MISSING_REVIEW": 68,
+      "UNPARSED": 3
+    },
+    "1670": {
+      "NAME_MATCH_REVIEW": 13,
+      "potential_missing_names": 67,
+      "POTENTIAL_MISSING_REVIEW": 23
+    },
+    "1671": {
+      "NAME_MATCH_REVIEW": 115,
+      "potential_missing_names": 3,
+      "UNPARSED": 4,
+      "POTENTIAL_MISSING_REVIEW": 1
+    },
+    "1672": {
+      "NAME_MATCH_REVIEW": 56,
+      "potential_missing_names": 30,
+      "POTENTIAL_MISSING_REVIEW": 9
+    },
+    "1673": {
+      "NAME_MATCH_REVIEW": 90,
+      "potential_missing_names": 1,
+      "POTENTIAL_MISSING_REVIEW": 1
+    },
+    "1674": {
+      "NAME_MATCH_REVIEW": 119,
+      "potential_missing_names": 34,
+      "POTENTIAL_MISSING_REVIEW": 10
+    },
+    "1675": {
+      "NAME_MATCH_REVIEW": 29,
+      "potential_missing_names": 30,
+      "POTENTIAL_MISSING_REVIEW": 9,
+      "UNPARSED": 1
+    },
+    "1676": {
+      "NAME_MATCH_REVIEW": 142,
+      "potential_missing_names": 16,
+      "POTENTIAL_MISSING_REVIEW": 4
+    },
+    "1677": {
+      "NAME_MATCH_REVIEW": 90,
+      "potential_missing_names": 0,
+      "UNPARSED": 1
+    },
+    "1678": {
+      "NAME_MATCH_REVIEW": 121,
+      "potential_missing_names": 0
+    },
+    "1679": {
+      "NAME_MATCH_REVIEW": 29,
+      "potential_missing_names": 72,
+      "CONFLICT_QUARANTINE": 2,
+      "POTENTIAL_MISSING_REVIEW": 19,
+      "UNPARSED": 3
+    },
+    "1680": {
+      "NAME_MATCH_REVIEW": 51,
+      "potential_missing_names": 89,
+      "POTENTIAL_MISSING_REVIEW": 25,
+      "UNPARSED": 1
+    },
+    "1681": {
+      "NAME_MATCH_REVIEW": 68,
+      "potential_missing_names": 0
+    },
+    "1682": {
+      "NAME_MATCH_REVIEW": 73,
+      "potential_missing_names": 76,
+      "UNPARSED": 4,
+      "POTENTIAL_MISSING_REVIEW": 19
+    },
+    "1683": {
+      "NAME_MATCH_REVIEW": 79,
+      "potential_missing_names": 39,
+      "POTENTIAL_MISSING_REVIEW": 10,
+      "UNPARSED": 1
+    },
+    "1684": {
+      "NAME_MATCH_REVIEW": 81,
+      "potential_missing_names": 94,
+      "UNPARSED": 2,
+      "POTENTIAL_MISSING_REVIEW": 28
+    },
+    "1685": {
+      "NAME_MATCH_REVIEW": 102,
+      "potential_missing_names": 189,
+      "POTENTIAL_MISSING_REVIEW": 54,
+      "UNPARSED": 7
+    },
+    "1686": {
+      "UNPARSED": 2,
+      "potential_missing_names": 63,
+      "NAME_MATCH_REVIEW": 131,
+      "POTENTIAL_MISSING_REVIEW": 12
+    },
+    "1687": {
+      "NAME_MATCH_REVIEW": 98,
+      "potential_missing_names": 41,
+      "UNPARSED": 5,
+      "POTENTIAL_MISSING_REVIEW": 17
+    }
+  },
+  "warning": "Review queue only; no automated candidate promotion, identity match, source or semantic dedup."
+}

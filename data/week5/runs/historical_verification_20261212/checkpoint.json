@@ -1,0 +1,9 @@
+{
+  "input_sample_sha256": "a656cc3f413b3ff1e6e689e665efa9aef733272f937444218be66dc5cff17db9",
+  "stage": "reviews_committed",
+  "c2_rows": 29,
+  "deep_attempts": 5,
+  "resume": "python data/week5/runs/historical_verification_20261212/finalize.py",
+  "sample_rows": 77,
+  "condition_changes": 5
+}
