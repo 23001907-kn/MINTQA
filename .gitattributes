@@ -1,1 +1,3 @@
 data/week34_vietnam/viwiki-20261101-pages-articles.xml.bz2 filter=lfs diff=lfs merge=lfs -text
+data/week5/work/task3_dump_20260301/viwiki-20260301-pages-articles.xml.bz2 filter=lfs diff=lfs merge=lfs -text
+data/week5/work/task3_historical_probe_20261213/viwiki-20220501-pages-articles.xml.bz2 filter=lfs diff=lfs merge=lfs -text
