@@ -2,29 +2,30 @@
 
 This research project aims to build a new Vietnamese multi-hop question-answering dataset from Wikidata and verifiable Vietnamese sources, not translate an existing QA benchmark.
 
-## Pilot v1 ? t?nh tr?ng hi?n t?i
+## Pilot v1 — tình trạng hiện tại
 
-B?n c?ng b? m? ngu?n ban ??u kh?ng bao g?m d? li?u pilot, b?n l?u ngu?n hay t?i li?u c? n?i dung b?n th? ba ?ang ch? ki?m tra quy?n t?i ph?n ph?i. C?c ???ng d?n d? li?u v? b?o c?o ???c nh?c d??i ??y m? t? b?n l?m vi?c c?c b?; m?t s? l?nh c?n d? li?u ?? ?? ch?y ??y ??.
+Bản công bố mã nguồn ban đầu không bao gồm dữ liệu pilot, bản lưu nguồn hay tài liệu có nội dung bên thứ ba đang chờ kiểm tra quyền tái phân phối. Các đường dẫn dữ liệu và báo cáo được nhắc dưới đây mô tả bản làm việc cục bộ; một số lệnh cần dữ liệu đó để chạy đầy đủ.
 
-MINTQA nghi?n c?u x?y d?ng d? li?u h?i ??p ti?ng Vi?t theo chu?i **Fact ? Chain ? QA**, v?i ??nh danh, ngu?n v? b?ng ch?ng ?? ph?c v? ki?m tra. Pipeline hi?n c? schema, thu th?p fact, t?o chain, QA draft v? c?ng c? h? tr? review; ch?t l??ng v? b?ng ch?ng v?n c?n ng??i nghi?n c?u ki?m tra.
+MINTQA nghiên cứu xây dựng dữ liệu hỏi đáp tiếng Việt theo chuỗi **Fact → Chain → QA**, với định danh, nguồn và bằng chứng để phục vụ kiểm tra. Pipeline hiện có schema, thu thập fact, tạo chain, QA draft và công cụ hỗ trợ review; chất lượng và bằng chứng vẫn cần người nghiên cứu kiểm tra.
 
-Kho c?u h?i t?ng h?p 24 QA duy nh?t: **7 KEEP_DRAFT, 11 REVISE, 6 REJECT**. C?c con s? n?y bao g?m nhi?u phi?n b?n v? batch, kh?ng ch? 5 QA c?a `data/pilot/`. ??y l? d? li?u nghi?n c?u nh?p; **ch?a c? d? li?u gold**, ch?a ch?ng minh ?? ?i?u ki?n ph?t h?nh benchmark. Xem `data/pilot/report.md` v? `docs/pilot_review_report.md` v? gi?i h?n c?a pilot.
+Kho câu hỏi tổng hợp 24 QA duy nhất: **7 KEEP_DRAFT, 11 REVISE, 6 REJECT**. Các con số này bao gồm nhiều phiên bản và batch, không chỉ 5 QA của `data/pilot/`. Đây là dữ liệu nghiên cứu nháp; **chưa có dữ liệu gold**, chưa chứng minh đủ điều kiện phát hành benchmark. Xem `data/pilot/report.md` và `docs/pilot_review_report.md` về giới hạn của pilot.
 
-### C?u tr?c ch?nh
+### Cấu trúc chính
 
-- `src/`: schema v? c?c b??c x? l? fact, chain, QA v? review.
-- `configs/`: c?u h?nh, quan h? v? ch?nh s?ch ngu?n.
-- `tests/`: ki?m th? t? ??ng; `scripts/`: c?c l?nh d?ng v? xu?t d? li?u.
-- `data/pilot/`, `data/drafts/`, `data/expanded/`: d? li?u pilot v? c?c batch nh?p.
-- `docs/`: ph??ng ph?p, b?o c?o ch?t l??ng v? h??ng d?n review.
+- `src/`: schema và các bước xử lý fact, chain, QA và review.
+- `configs/`: cấu hình, quan hệ và chính sách nguồn.
+- `tests/`: kiểm thử tự động; `scripts/`: các lệnh dựng và xuất dữ liệu.
+- `data/pilot/`, `data/drafts/`, `data/expanded/`: dữ liệu pilot và các batch nháp.
+- `docs/`: phương pháp, báo cáo chất lượng và hướng dẫn review.
 
-### C?p nh?t kho Excel
+### Cập nhật kho Excel
 
-Ch?y `python scripts/build_question_bank.py` t? th? m?c d? ?n ?? t?o l?i `data/MINTQA_QUESTION_BANK.xlsx` t? c?c batch hi?n c?. Script c?n Python v? Node v?i `@oai/artifact-tool` trong Codex runtime; c? th? ch? ??nh th? m?c runtime Node b?ng bi?n `MINTQA_NODE_DEPS`. Script kh?ng ch?nh s?a dataset ngu?n. Kh?ng c? b?o ??m c?c ?o?n tr?ch ho?c b?n l?u t? b?n th? ba ???c ph?p t?i ph?n ph?i; ph?i ki?m tra ?i?u ki?n s? d?ng t?ng ngu?n tr??c khi c?ng b?.
+Chạy `python scripts/build_question_bank.py` từ thư mục dự án để tạo lại `data/MINTQA_QUESTION_BANK.xlsx` từ các batch hiện có. Script cần Python và Node với `@oai/artifact-tool` trong Codex runtime; có thể chỉ định thư mục runtime Node bằng biến `MINTQA_NODE_DEPS`. Script không chỉnh sửa dataset nguồn. Không có bảo đảm các đoạn trích hoặc bản lưu từ bên thứ ba được phép tái phân phối; phải kiểm tra điều kiện sử dụng từng nguồn trước khi công bố.
 
-## Ghi ch? l?ch s? c?c giai ?o?n
+## Ghi chú lịch sử các giai đoạn
 
-C?c m?c d??i ??y m? t? tr?ng th?i v? s? li?u t?i t?ng giai ?o?n; ch?ng kh?ng ph?i tr?ng th?i hi?n t?i c?a to?n d? ?n.
+Các mục dưới đây mô tả trạng thái và số liệu tại từng giai đoạn; chúng không phải trạng thái hiện tại của toàn dự án.
+
 
 The pipeline reads a small configured set of seed entities and permitted properties, loads statements and labels through `wbgetentities`, records raw API responses, filters them, and exports facts and measured statistics. The configured SPARQL endpoint is not yet used. No traversal beyond the seeds is performed; object entities are fetched only for labels. No cache or Wikipedia revision lookup is implemented.
 
