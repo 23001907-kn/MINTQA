@@ -1,0 +1,91 @@
+{
+  "status": "PARTIAL",
+  "baseline": {
+    "candidate_facts": 13491,
+    "resolutions_extraction_complete": 16,
+    "resolutions_global_dedup_complete": 0,
+    "historical_reviews": {
+      "PASS": 7,
+      "FAIL": 0,
+      "UNVERIFIED": 70
+    },
+    "tests_passed": 242
+  },
+  "current": {
+    "candidate_facts": 13828,
+    "candidate_fields": 20,
+    "popularity_rows": 1000,
+    "resolutions_extraction_complete": 33,
+    "resolutions_total": 34,
+    "resolutions_global_dedup_complete": 0,
+    "scoped_source1_raw": 13500,
+    "scoped_source1_raw_new": 13375,
+    "scoped_source1_raw_updated": 125,
+    "identity": {
+      "scope": "event parent identities; predecessor identities local to resolution; not complete global dedup",
+      "candidate_count": 13828,
+      "identity_counts": {
+        "neither": 490,
+        "subject_only": 9409,
+        "both": 3864,
+        "object_only": 65
+      },
+      "both_by_scope": {
+        "2025_PARENT_EVENT": 3136,
+        "RESOLUTION_LOCAL_PREDECESSOR": 577,
+        "2025_PROVINCE_FORMATION": 52,
+        "NEW_AGRICULTURE_MINISTRY_FORMATION": 2,
+        "FOREIGN_MINISTRY_PERSONNEL": 1,
+        "UNCHANGED_COMMUNE_2025_PARENT": 93,
+        "RENAMED_SAME_BOUNDARY_PARENT": 2,
+        "LANGSON_PERSONNEL": 1
+      },
+      "unique_triples_in_local_scopes": 3864,
+      "duplicate_groups_merged": 0,
+      "duplicate_rows_merged": 0,
+      "remaining_ambiguity": "Predecessor IDs from different resolutions cannot be merged without independent legal identity evidence. Secondary crosswalk alone is not official proof.",
+      "benchmark_or_qid_verification": "not established by this process"
+    },
+    "ambiguous_homonym_groups_secondary_reference": 37,
+    "source2_province_formation_unique": 52,
+    "source2_province_formation_events": 23,
+    "source3_new_ministry_formation_unique": 2,
+    "source3_new_ministry_formation_events": 1,
+    "source3_new_ministry_exact_dates": 2,
+    "source4_foreign_minister_unique_in_scope": 1,
+    "source5_evidenced_dates_in_reviewed_scope": 3,
+    "source5_langson_unique_in_scope": 1,
+    "historical_reviews_unchanged": true
+  },
+  "limitations": [
+    "NQ 1679 clause 3 remains quarantined because signed text and other official sources conflict.",
+    "Scoped keys include 577 resolution-local predecessor identities; they are not globally deduplicated.",
+    "Administrative IDs are not Wikidata QIDs; no blanket C2 or C1-C5 PASS follows.",
+    "Source 2 formation scope excludes inception dates and other source-2 relations; source 4 scope covers only Foreign Ministry.",
+    "Sources 2–5 are not complete universes; frozen sampling and source-wide Wilson/yield estimates remain unavailable.",
+    "2022 snapshot is fallback, 22 missing aliases and 145 positive median ties remain unresolved; bot UNKNOWN retained."
+  ],
+  "verification": {
+    "targeted_tests": "7 passed",
+    "full_regression": "247 passed in 49.04 s",
+    "pdf": "4 pages; 108 reported lines checked and all four pages visually inspected",
+    "user_sample_size": 1000
+  },
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "6b94afdd76473b8cd75b77146bf2a28422302961d8daf80cec0aa68df538e0c6",
+    "candidate_facts_20_fields.jsonl": "2a6b2a129ceb54b333228f2b417c7bba27ac764af0f4502e158c3fa75ce16aa4",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "4ba6673ccd359e571417fc42ae36e1843a2aee75dfbcdce25a75981ea97b7fd6"
+  },
+  "artifacts": {
+    "identity": "identity_scoped.jsonl",
+    "unique_scoped": "unique_scoped.jsonl",
+    "homonyms": "ambiguous_homonyms_reference.jsonl",
+    "quarantine": "nq1687_malformed_quarantine.jsonl",
+    "source2": "source2_province_unique.jsonl",
+    "source3": "source3_new_ministry_identity.jsonl",
+    "source4": "source4_foreign_unique.jsonl",
+    "source5": "source5_langson_identity.jsonl",
+    "summary": "summary.json"
+  }
+}

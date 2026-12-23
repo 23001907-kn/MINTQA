@@ -1,0 +1,5 @@
+﻿from pathlib import Path
+p=Path('data/week5/work/closure_20261216/source1_progress.py');s=p.read_text(encoding='utf8')
+s=s.replace("for r in flags:\n if r['resolution']=='1656' or (r['resolution']=='1665' and r['clause']==27):reviewed.add((r['resolution'],r['clause'],r['object']))", "facts={r['fact_id']:r for r in load(W/'work/task13_execution_20261214/new_candidates.jsonl')}\nfor r in load(W/'work/task13_execution_20261214/evidence.jsonl'):\n f=facts[r['fact_id']];obj=f['object'].removesuffix(' (trước sắp xếp; cần định danh)');reviewed.add(('1656',r['clause'],obj))\nfor r in flags:\n if r['resolution']=='1665' and r['clause']==27:reviewed.add((r['resolution'],r['clause'],r['object']))")
+s=s.replace("print('DIAG',len(out),sum(r['signals_total'] for r in out),sum(r['signals_reviewed_extraction_only'] for r in out),sum(r['signals_not_reviewed_extraction'] for r in out))", "assert len(out)==34 and sum(r['signals_reviewed_extraction_only'] for r in out)==422 and sum(r['signals_not_reviewed_extraction'] for r in out)==900")
+p.write_text(s,encoding='utf8')

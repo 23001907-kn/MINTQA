@@ -1,0 +1,32 @@
+{
+  "status": "PARTIAL",
+  "baseline": "recovery_20261220",
+  "batch": {
+    "prior_qualified_predecessors": 22,
+    "new_qualified_predecessors": 139,
+    "total_predecessors_with_2025_context": 161,
+    "resolution_1657_clauses": 56,
+    "scoped_entities": 218,
+    "scoped_fact_pairs": 217,
+    "duplicates_within_scoped_pairs": 0,
+    "identity_dedup_complete_resolutions": 0,
+    "candidate_total": 13489,
+    "popularity_rows": 1000
+  },
+  "caveats": [
+    "The 2025 provincial proposal supports former district context but is not a T1 register; identity at T1 remains unverified.",
+    "No cross-resolution or cross-source dedup completion is claimed.",
+    "No C1-C5 verdict changed."
+  ],
+  "validation": [
+    "12 pytest tests passed",
+    "candidate schema, 161 evidence links, 218 stable IDs and 217 local pairs verified",
+    "report 4 pages and 103 matched lines"
+  ],
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "15420c51b3b5f803d62aca79de9f98952ecae467e43582ed38b39fb35332e7e4",
+    "candidate_facts_20_fields.jsonl": "49abf024ca5c241d3c17a84799d8c513035dbd34ed121a98bdbc89065cd101ad",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "fc370b8a572db0e98f52b6b2a6282dbc26c86985d8132cc55d4f0adc519b53ad"
+  }
+}

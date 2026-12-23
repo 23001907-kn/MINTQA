@@ -1,0 +1,44 @@
+{
+  "created": "2026-12-17",
+  "deliverables": {
+    "bao_cao_tuan5.pdf": {
+      "bytes": 287103,
+      "sha256": "dde759332daf8f7f50da7b43644d0fd964df097c1dd0b4e271f6db5b6f2c25ba"
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "bytes": 11492635,
+      "sha256": "19150e5cd5a66ba96989e4f09dab098803f78b328cd6a9747de93bcd7093e669"
+    },
+    "summary.py": {
+      "bytes": 16112,
+      "sha256": "5127945bb9aa91628a89eefc76316a885417fa133545e851681ce313a0a70eeb"
+    },
+    "popularity_results.jsonl": {
+      "bytes": 3026001,
+      "sha256": "42dd76454821d73df5067570e89040d41350f4228460899273a0e9905172f898"
+    }
+  },
+  "checkpoint": {
+    "pages_total": 522797,
+    "pages_eligible": 374500,
+    "sentences": 4949362,
+    "eof": false
+  },
+  "checkpoint_sha256": "2d15671865836c6c2277ba44b08d79c05839ee07b5043885f1027c545293fe06",
+  "extraction_complete_resolutions": [
+    "1655",
+    "1657",
+    "1670"
+  ],
+  "candidate_count": 12684,
+  "candidate_fields": 20,
+  "popularity_rows": 1000,
+  "source1_signal_reviewed_this_sprint": 194,
+  "source1_signal_remaining_at_extraction_level": 706,
+  "gates": {
+    "task1": "PARTIAL",
+    "task3": "PARTIAL",
+    "week5": "PARTIAL"
+  },
+  "tests": "30 passed; targeted shape and evidence checks passed"
+}

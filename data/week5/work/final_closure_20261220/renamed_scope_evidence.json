@@ -1,0 +1,17 @@
+{
+  "candidate_ids": [
+    "S1-1660-UPD-KRONGNA-RENAMED-PARENT",
+    "S1-1671-UPD-BAGIA-RENAMED-PARENT"
+  ],
+  "sources": [
+    "https://daklak.gov.vn/vi/-/boi-duong-tap-huan-kien-thuc-nghiep-vu-thong-tin-oi-ngoai-tai-xa-bien-gioi-krong-na-huyen-buon-on",
+    "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/10/43127/52613-1-20241249-12501245-nq-ubtvqh15.pdf#page=2",
+    "https://media2.lamdongtructuyen.vn/api/file/fdc2efbb-2c49-4d34-b1a4-af0b0cb2fe30#page=5",
+    "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/6/45114/56828-1-2025801-8021660-nq-ubtvqh15.pdf#page=8",
+    "https://congbao.cdnchinhphu.vn/CongBaoCP/VanBan/2025/6/45126/56851-1-2025803-8041671-nq-ubtvqh15.pdf#page=8",
+    "https://buondon.daklak.gov.vn/xa-buon-don-11250.html",
+    "https://lamdong.gov.vn/sites/tonghop/sxtcdvhc/Shared%20Documents/NQ%20406_HDND.pdf#page=10"
+  ],
+  "note": "Provincial sources say prior communes retained their full boundaries and were renamed in 2025. Their directly superior unit changed from district to province. No claim of a new entity or verified C1-C5.",
+  "status": "SAME_UNIT_NO_BOUNDARY_CHANGE_RENAME_TREATED_AS_UPDATED_CANDIDATE"
+}

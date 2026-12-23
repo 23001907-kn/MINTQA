@@ -1,0 +1,524 @@
+Phụ lục II
+
+# DANH MỤC VÀ MÃ SỐ CÁC ĐƠN VỊ HÀNH CH (https://www.nso.gov.vn/wp-content/uploads/2025/07/19_2025_qd-ttg_30062025-signed-6-143-da-nen.pdf#page=1)
+citeturn28view0 [wordlim: 200] Crawled: last month; Content type: application/pdf; Source: open({"ref_id":"turn16view0","lineno":4180}); Total lines: 4482
+L3958: # 86. TỈNH VĨNH LONG
+L3963: | Mã số | Tên đơn vị hành chính |
+L3964: |---|---|
+L3965: | 28756 | Phường Phú Khương |
+L3966: | 28777 | Phường An Hội |
+L3967: | 28783 | Phường Sơn Đông |
+L3968: | 28789 | Phường Bến Tre |
+L3969: | 28858 | Phường Phú Tân |
+L3970: | 29242 | Phường Trà Vinh |
+L3971: | 29254 | Phường Nguyệt Hóa |
+L3972: | 29263 | Phường Long Đức |
+L3973: | 29398 | Phường Hòa Thuận |
+L3974: | 29512 | Phường Duyên Hải |
+L3975: | 29516 | Phường Trường Long Hòa |
+L3976: | 29551 | Phường Long Châu |
+L3977: | 29557 | Phường Phước Hậu |
+L3978: | 29566 | Phường Tân Ngãi |
+L3979: | 29590 | Phường Thanh Đức |
+L3980: | 29593 | Phường Tân Hạnh |
+L3981: | 29770 | Phường Cái Vồn |
+L3982: | 29771 | Phường Bình Minh |
+L3983: | 29812 | Phường Đông Thành |
+L3984: | 28807 | Xã Giao Long |
+L3985: | 28810 | Xã Phú Túc |
+L3986: | 28840 | Xã Tân Phú |
+L3987: | 28861 | Xã Tiên Thủy |
+L3988: | 28870 | Xã Chợ Lách |
+L3989: | 28879 | Xã Phú Phụng |
+L3990: </table>
+L3991: 
+L3992: 124
+L3993: <table id="e1">
+L3994: <thead>
+L3995: <tr>
+L3996: <th>Mã số</th>
+L3997: <th>Tên đơn vị hành chính</th>
+L3998: </tr>
+L3999: </thead>
+L4000: <tbody>
+L4001: <tr><td>28894</td><td>Xã Vĩnh Thành</td></tr>
+L4002: <tr><td>28901</td><td>Xã Hưng Khánh Trung</td></tr>
+L4003: <tr><td>28903</td><td>Xã Mỏ Cày</td></tr>
+L4004: <tr><td>28915</td><td>Xã Phước Mỹ Trung</td></tr>
+L4005: <tr><td>28921</td><td>Xã Tân Thành Bình</td></tr>
+L4006: <tr><td>28945</td><td>Xã Đồng Khởi</td></tr>
+L4007: <tr><td>28948</td><td>Xã Nhuận Phú Tân</td></tr>
+L4008: <tr><td>28957</td><td>Xã An Định</td></tr>
+L4009: <tr><td>28969</td><td>Xã Thành Thới</td></tr>
+L4010: <tr><td>28981</td><td>Xã Hương Mỹ</td></tr>
+L4011: <tr><td>28984</td><td>Xã Giồng Trôm</td></tr>
+L4012: <tr><td>28987</td><td>Xã Lương Hòa</td></tr>
+L4013: <tr><td>28993</td><td>Xã Lương Phú</td></tr>
+L4014: <tr><td>28996</td><td>Xã Châu Hòa</td></tr>
+L4015: <tr><td>29020</td><td>Xã Phước Long</td></tr>
+L4016: <tr><td>29029</td><td>Xã Tân Hào</td></tr>
+L4017: <tr><td>29044</td><td>Xã Hưng Nhượng</td></tr>
+L4018: <tr><td>29050</td><td>Xã Bình Đại</td></tr>
+L4019: <tr><td>29062</td><td>Xã Phú Thuận</td></tr>
+L4020: <tr><td>29077</td><td>Xã Lộc Thuận</td></tr>
+L4021: <tr><td>29083</td><td>Xã Châu Hưng</td></tr>
+L4022: <tr><td>29089</td><td>Xã Thạnh Trị</td></tr>
+L4023: <tr><td>29104</td><td>Xã Thạnh Phước</td></tr>
+L4024: <tr><td>29107</td><td>Xã Thới Thuận</td></tr>
+L4025: <tr><td>29110</td><td>Xã Ba Tri</td></tr>
+L4026: <tr><td>29122</td><td>Xã Mỹ Chánh Hòa</td></tr>
+L4027: <tr><td>29125</td><td>Xã Bảo Thạnh</td></tr>
+L4028: <tr><td>29137</td><td>Xã Tân Xuân</td></tr>
+L4029: </tbody>
+L4030: </table>
+L4031: Trang 125
+L4032: 
+L4033: <table id="e1">
+L4034: | Mã số | Tên đơn vị hành chính |
+L4035: |---|---|
+L4036: | 29143 | Xã An Ngãi Trung |
+L4037: | 29158 | Xã An Hiệp |
+L4038: | 29167 | Xã Tân Thủy |
+L4039: | 29182 | Xã Thanh Phú |
+L4040: | 29191 | Xã Quới Điền |
+L4041: | 29194 | Xã Đại Điền |
+L4042: | 29221 | Xã Thạnh Hải |
+L4043: | 29224 | Xã An Qui |
+L4044: | 29227 | Xã Thạnh Phong |
+L4045: | 29266 | Xã Càng Long |
+L4046: | 29275 | Xã An Trường |
+L4047: | 29278 | Xã Tân An |
+L4048: | 29287 | Xã Bình Phú |
+L4049: | 29302 | Xã Nhị Long |
+L4050: | 29308 | Xã Cầu Kè |
+L4051: | 29317 | Xã An Phú Tân |
+L4052: | 29329 | Xã Phong Thạnh |
+L4053: | 29335 | Xã Tam Ngãi |
+L4054: | 29341 | Xã Tiểu Cần |
+L4055: | 29362 | Xã Hùng Hòa |
+L4056: | 29365 | Xã Tập Ngãi |
+L4057: | 29371 | Xã Tân Hòa |
+L4058: | 29374 | Xã Châu Thành |
+L4059: | 29386 | Xã Song Lộc |
+L4060: | 29407 | Xã Hưng Mỹ |
+L4061: | 29410 | Xã Hòa Minh |
+L4062: | 29413 | Xã Long Hòa |
+L4063: | 29416 | Xã Cầu Ngang |
+L4064: </table>
+L4065: 
+L4066: Trang 126
+L4067: <table id="e1">
+L4068: | Mã số | Tên đơn vị hành chính |
+L4069: |---:|---|
+L4070: | 29419 | Xã Mỹ Long |
+L4071: | 29431 | Xã Vĩnh Kim |
+L4072: | 29446 | Xã Nhị Trường |
+L4073: | 29455 | Xã Hiệp Mỹ |
+L4074: | 29461 | Xã Trà Cú |
+L4075: | 29467 | Xã Tập Sơn |
+L4076: | 29476 | Xã Lưu Nghiệp Anh |
+L4077: | 29489 | Xã Hàm Giang |
+L4078: | 29491 | Xã Đại An |
+L4079: | 29497 | Xã Đôn Châu |
+L4080: | 29506 | Xã Long Hiệp |
+L4081: | 29513 | Xã Long Thành |
+L4082: | 29518 | Xã Long Hữu |
+L4083: | 29530 | Xã Ngũ Lạc |
+L4084: | 29533 | Xã Long Vĩnh |
+L4085: | 29536 | Xã Đông Hải |
+L4086: | 29584 | Xã An Bình |
+L4087: | 29602 | Xã Long Hồ |
+L4088: | 29611 | Xã Phú Quới |
+L4089: | 29623 | Xã Nhơn Phú |
+L4090: | 29638 | Xã Bình Phước |
+L4091: | 29641 | Xã Cái Nhum |
+L4092: | 29653 | Xã Tân Long Hội |
+L4093: | 29659 | Xã Trung Thành |
+L4094: | 29668 | Xã Quới An |
+L4095: | 29677 | Xã Quới Thiện |
+L4096: | 29683 | Xã Trung Hiệp |
+L4097: | 29698 | Xã Trung Ngãi |
+L4098: </table>
+L4099: Trang 127
+L4100: 
+L4101: <table id="e1">
+L4102: | Mã số | Tên đơn vị hành chính |
+L4103: |---|---|
+L4104: | 29701 | Xã Hiếu Phụng |
+L4105: | 29713 | Xã Hiếu Thành |
+L4106: | 29719 | Xã Tam Bình |
+L4107: | 29728 | Xã Cái Ngang |
+L4108: | 29734 | Xã Hòa Hiệp |
+L4109: | 29740 | Xã Song Phú |
+L4110: | 29767 | Xã Ngãi Tứ |
+L4111: | 29785 | Xã Tân Lược |
+L4112: | 29788 | Xã Mỹ Thuận |
+L4113: | 29800 | Xã Tân Quới |
+L4114: | 29821 | Xã Trà Ôn |
+L4115: | 29830 | Xã Hòa Bình |
+L4116: | 29836 | Xã Trà Côn |
+L4117: | 29845 | Xã Vĩnh Xuân |
+L4118: | 29857 | Xã Lục Sĩ Thành |
+L4119: </table>
+L4120: 
+L4121: 128
+L4122: # 91. TỈNH AN GIANG
+L4123: 
+L4124: **(Tổng số đơn vị hành chính cấp xã: 102, gồm 85 xã, 14 phường, 03 đặc khu)**
+L4125: 
+L4126: <table id="e1">
+L4127: | Mã số | Tên đơn vị hành chính |
+L4128: |---|---|
+L4129: | 30292 | Phường Bình Đức |
+L4130: | 30301 | Phường Mỹ Thới |
+L4131: | 30307 | Phường Long Xuyên |
+L4132: | 30316 | Phường Châu Đốc |
+L4133: | 30325 | Phường Vĩnh Tế |
+L4134: | 30376 | Phường Tân Châu |
+L4135: | 30377 | Phường Long Phú |
+L4136: | 30502 | Phường Thới Sơn |
+L4137: | 30505 | Phường Chi Lăng |
+L4138: | 30520 | Phường Tịnh Biên |
+L4139: | 30742 | Phường Rạch Giá |
+L4140: | 30760 | Phường Vĩnh Thông |
+L4141: | 30766 | Phường Tô Châu |
+L4142: | 30769 | Phường Hà Tiên |
+L4143: | 30313 | Xã Mỹ Hòa Hưng |
+L4144: | 30337 | Xã An Phú |
+L4145: | 30341 | Xã Khánh Bình |
+L4146: | 30346 | Xã Nhơn Hội |
+L4147: | 30352 | Xã Phú Hữu |
+L4148: | 30367 | Xã Vĩnh Hậu |
+L4149: | 30385 | Xã Vĩnh Xương |
+L4150: | 30388 | Xã Tân An |
+L4151: | 30403 | Xã Châu Phong |
+L4152: | 30406 | Xã Phú Tân |
+L4153: | 30409 | Xã Chợ Vàm |
+L4154: </table>
+L4155: 
+L4156: 129
+L4157: 
+L4158: <table id="e1">
+L4159: | Mã số | Tên đơn vị hành chính |
+L4160: |---|---|
+L4161: | 30421 | Xã Phú Lâm |
+L4162: | 30430 | Xã Hòa Lạc |
+L4163: | 30436 | Xã Phú An |
+L4164: | 30445 | Xã Bình Thạnh Đông |
+L4165: | 30463 | Xã Châu Phú |
+L4166: | 30469 | Xã Mỹ Đức |
+L4167: | 30478 | Xã Vĩnh Thạnh Trung |
+L4168: | 30481 | Xã Thạnh Mỹ Tây |
+L4169: | 30487 | Xã Bình Mỹ |
+L4170: | 30526 | Xã An Cư |
+L4171: | 30538 | Xã Núi Cấm |
+L4172: | 30544 | Xã Tri Tôn |
+L4173: | 30547 | Xã Ba Chúc |
+L4174: | 30568 | Xã Vĩnh Gia |
+L4175: | 30577 | Xã Ô Lâm |
+L4176: | 30580 | Xã Cô Tô |
+L4177: | 30589 | Xã An Châu |
+L4178: | 30595 | Xã Cần Đăng |
+L4179: | 30604 | Xã Vĩnh An |
+L4180: | 30607 | Xã Bình Hòa |
+L4181: | 30619 | Xã Vĩnh Hanh |
+L4182: | 30628 | Xã Chợ Mới |
+L4183: | 30631 | Xã Long Điền |
+L4184: | 30643 | Xã Cù Lao Giêng |
+L4185: | 30658 | Xã Nhơn Mỹ |
+L4186: | 30664 | Xã Long Kiến |
+L4187: | 30673 | Xã Hội An |
+L4188: | 30682 | Xã Thoại Sơn |
+L4189: </table>
+L4190: 
+L4191: 130
+L4192: 
+L4193: <table id="e1">
+L4194: | Mã số | Tên đơn vị hành chính |
+L4195: |---|---|
+L4196: | 30685 | Xã Phú Hòa |
+L4197: | 30688 | Xã Óc Eo |
+L4198: | 30691 | Xã Tây Phú |
+L4199: | 30697 | Xã Vĩnh Trạch |
+L4200: | 30709 | Xã Định Mỹ |
+L4201: | 30781 | Xã Tiên Hải |
+L4202: | 30787 | Xã Kiên Lương |
+L4203: | 30790 | Xã Hòa Điền |
+L4204: | 30793 | Xã Vĩnh Điều |
+L4205: | 30796 | Xã Giang Thành |
+L4206: | 30811 | Xã Sơn Hải |
+L4207: | 30814 | Xã Hòn Nghệ |
+L4208: | 30817 | Xã Hòn Đất |
+L4209: | 30823 | Xã Bình Sơn |
+L4210: | 30826 | Xã Bình Giang |
+L4211: | 30835 | Xã Sơn Kiên |
+L4212: | 30838 | Xã Mỹ Thuận |
+L4213: | 30850 | Xã Tân Hiệp |
+L4214: | 30856 | Xã Tân Hội |
+L4215: | 30874 | Xã Thạnh Đông |
+L4216: | 30880 | Xã Châu Thành |
+L4217: | 30886 | Xã Thạnh Lộc |
+L4218: | 30898 | Xã Bình An |
+L4219: | 30904 | Xã Giồng Riềng |
+L4220: | 30910 | Xã Thạnh Hưng |
+L4221: | 30928 | Xã Ngọc Chúc |
+L4222: | 30934 | Xã Hòa Hưng |
+L4223: | 30943 | Xã Long Thạnh |
+L4224: </table>
+L4225: 
+L4226: 131
+L4227: <table id="e1">
+L4228: | Mã số | Tên đơn vị hành chính |
+L4229: |---|---|
+L4230: | 30949 | Xã Hòa Thuận |
+L4231: | 30952 | Xã Gò Quao |
+L4232: | 30958 | Xã Định Hòa |
+L4233: | 30970 | Xã Vĩnh Hòa Hưng |
+L4234: | 30982 | Xã Vĩnh Tuy |
+L4235: | 30985 | Xã An Biên |
+L4236: | 30988 | Xã Tây Yên |
+L4237: | 31006 | Xã Đông Thái |
+L4238: | 31012 | Xã Vĩnh Hòa |
+L4239: | 31018 | Xã An Minh |
+L4240: | 31024 | Xã Đông Hòa |
+L4241: | 31027 | Xã U Minh Thượng |
+L4242: | 31031 | Xã Tân Thạnh |
+L4243: | 31036 | Xã Đông Hưng |
+L4244: | 31042 | Xã Vân Khánh |
+L4245: | 31051 | Xã Vĩnh Phong |
+L4246: | 31064 | Xã Vĩnh Bình |
+L4247: | 31069 | Xã Vĩnh Thuận |
+L4248: | 31078 | Đặc khu Phú Quốc |
+L4249: | 31105 | Đặc khu Thổ Châu |
+L4250: | 31108 | Đặc khu Kiên Hải |
+L4251: </table>
+L4252: Trang 132
+L4253: # 92. THÀNH PHỐ CẦN THƠ
+L4254: 
+L4255: (Tổng số đơn vị hành chính cấp xã: 103, gồm 72 xã, 31 phường)
+L4256: <table id="e1">
+L4257: <thead>
+L4258: <tr>
+L4259: <th>Mã số</th>
+L4260: <th>Tên đơn vị hành chính</th>
+L4261: </tr>
+L4262: </thead>
+L4263: <tbody>
+L4264: <tr><td>31120</td><td>Phường Cái Khế</td></tr>
+L4265: <tr><td>31135</td><td>Phường Ninh Kiều</td></tr>
+L4266: <tr><td>31147</td><td>Phường Tân An</td></tr>
+L4267: <tr><td>31150</td><td>Phường An Bình</td></tr>
+L4268: <tr><td>31153</td><td>Phường Ô Môn</td></tr>
+L4269: <tr><td>31157</td><td>Phường Thới Long</td></tr>
+L4270: <tr><td>31162</td><td>Phường Phước Thới</td></tr>
+L4271: <tr><td>31168</td><td>Phường Bình Thủy</td></tr>
+L4272: <tr><td>31174</td><td>Phường Thới An Đông</td></tr>
+L4273: <tr><td>31183</td><td>Phường Long Tuyền</td></tr>
+L4274: <tr><td>31186</td><td>Phường Cái Răng</td></tr>
+L4275: <tr><td>31201</td><td>Phường Hưng Phú</td></tr>
+L4276: <tr><td>31207</td><td>Phường Thốt Nốt</td></tr>
+L4277: <tr><td>31213</td><td>Phường Tân Lộc</td></tr>
+L4278: <tr><td>31217</td><td>Phường Trung Nhứt</td></tr>
+L4279: <tr><td>31228</td><td>Phường Thuận Hưng</td></tr>
+L4280: <tr><td>31321</td><td>Phường Vị Thanh</td></tr>
+L4281: <tr><td>31333</td><td>Phường Vị Tân</td></tr>
+L4282: <tr><td>31340</td><td>Phường Ngã Bảy</td></tr>
+L4283: <tr><td>31411</td><td>Phường Đại Thành</td></tr>
+L4284: <tr><td>31471</td><td>Phường Long Mỹ</td></tr>
+L4285: <tr><td>31473</td><td>Phường Long Bình</td></tr>
+L4286: <tr><td>31480</td><td>Phường Long Phú 1</td></tr>
+L4287: <tr><td>31507</td><td>Phường Sóc Trăng</td></tr>
+L4288: <tr><td>31510</td><td>Phường Phú Lợi</td></tr>
+L4289: </tbody>
+L4290: </table>
+L4291: Trang 133
+L4292: 
+L4293: <table id="e1">
+L4294: | Mã số | Tên đơn vị hành chính |
+L4295: |---|---|
+L4296: | 31684 | Phường Mỹ Xuyên |
+L4297: | 31732 | Phường Ngã Năm |
+L4298: | 31753 | Phường Mỹ Quới |
+L4299: | 31783 | Phường Vĩnh Châu |
+L4300: | 31789 | Phường Khánh Hòa |
+L4301: | 31804 | Phường Vĩnh Phước |
+L4302: | 31231 | Xã Thạnh An |
+L4303: | 31232 | Xã Vĩnh Thạnh |
+L4304: | 31237 | Xã Vĩnh Trinh |
+L4305: | 31246 | Xã Thạnh Quới |
+L4306: | 31249 | Xã Thạnh Phú |
+L4307: | 31255 | Xã Trung Hưng |
+L4308: | 31258 | Xã Thới Lai |
+L4309: | 31261 | Xã Cờ Đỏ |
+L4310: | 31264 | Xã Thới Hưng |
+L4311: | 31273 | Xã Đông Hiệp |
+L4312: | 31282 | Xã Đông Thuận |
+L4313: | 31288 | Xã Trường Thành |
+L4314: | 31294 | Xã Trường Xuân |
+L4315: | 31299 | Xã Phong Điền |
+L4316: | 31309 | Xã Trường Long |
+L4317: | 31315 | Xã Nhơn Ái |
+L4318: | 31338 | Xã Hòa Lựu |
+L4319: | 31342 | Xã Tân Hòa |
+L4320: | 31348 | Xã Trường Long Tây |
+L4321: | 31360 | Xã Thạnh Xuân |
+L4322: | 31366 | Xã Châu Thành |
+L4323: | 31369 | Xã Đông Phước |
+L4324: </table>
+L4325: 
+L4326: 134
+L4327: 
+L4328: <table id="e1">
+L4329: | Mã số | Tên đơn vị hành chính |
+L4330: |---|---|
+L4331: | 31378 | Xã Phú Hữu |
+L4332: | 31393 | Xã Hòa An |
+L4333: | 31396 | Xã Hiệp Hưng |
+L4334: | 31399 | Xã Tân Bình |
+L4335: | 31408 | Xã Thạnh Hòa |
+L4336: | 31420 | Xã Phụng Hiệp |
+L4337: | 31426 | Xã Phương Bình |
+L4338: | 31432 | Xã Tân Phước Hưng |
+L4339: | 31441 | Xã Vị Thủy |
+L4340: | 31453 | Xã Vĩnh Thuận Đông |
+L4341: | 31459 | Xã Vĩnh Tường |
+L4342: | 31465 | Xã Vị Thanh 1 |
+L4343: | 31489 | Xã Vĩnh Viễn |
+L4344: | 31492 | Xã Lương Tâm |
+L4345: | 31495 | Xã Xà Phiên |
+L4346: | 31528 | Xã Kế Sách |
+L4347: | 31531 | Xã An Lạc Thôn |
+L4348: | 31537 | Xã Phong Nẫm |
+L4349: | 31540 | Xã Thới An Hội |
+L4350: | 31552 | Xã Nhơn Mỹ |
+L4351: | 31561 | Xã Đại Hải |
+L4352: | 31567 | Xã Mỹ Tú |
+L4353: | 31569 | Xã Phú Tâm |
+L4354: | 31570 | Xã Hồ Đắc Kiện |
+L4355: | 31579 | Xã Long Hưng |
+L4356: | 31582 | Xã Thuận Hòa |
+L4357: | 31591 | Xã Mỹ Hương |
+L4358: | 31594 | Xã An Ninh |
+L4359: </table>
+L4360: 
+L4361: Trang 135
+L4362: 
+L4363: <table id="e1">
+L4364: | Mã số | Tên đơn vị hành chính |
+L4365: |---|---|
+L4366: | 31603 | Xã Mỹ Phước |
+L4367: | 31615 | Xã An Thạnh |
+L4368: | 31633 | Xã Cù Lao Dung |
+L4369: | 31639 | Xã Long Phú |
+L4370: | 31645 | Xã Đại Ngãi |
+L4371: | 31654 | Xã Trường Khánh |
+L4372: | 31666 | Xã Tân Thạnh |
+L4373: | 31673 | Xã Trần Đề |
+L4374: | 31675 | Xã Liêu Tú |
+L4375: | 31679 | Xã Lịch Hội Thượng |
+L4376: | 31687 | Xã Tài Văn |
+L4377: | 31699 | Xã Thạnh Thới An |
+L4378: | 31708 | Xã Nhu Gia |
+L4379: | 31717 | Xã Hòa Tú |
+L4380: | 31723 | Xã Ngọc Tố |
+L4381: | 31726 | Xã Gia Hòa |
+L4382: | 31741 | Xã Tân Long |
+L4383: | 31756 | Xã Phú Lộc |
+L4384: | 31759 | Xã Lâm Tân |
+L4385: | 31777 | Xã Vĩnh Lợi |
+L4386: | 31795 | Xã Vĩnh Hải |
+L4387: | 31810 | Xã Lai Hòa |
+L4388: </table>
+L4389: 
+L4390: 136
+L4391: # 96. TỈNH CÀ MAU
+L4392: 
+L4393: (Tổng số đơn vị hành chính cấp xã: 64, gồm 55 xã, 09 phường)
+L4394: 
+L4395: <table id="e1">
+L4396: | Mã số | Tên đơn vị hành chính |
+L4397: |---|---|
+L4398: | 31825 | Phường Bạc Liêu |
+L4399: | 31834 | Phường Vĩnh Trạch |
+L4400: | 31840 | Phường Hiệp Thành |
+L4401: | 31942 | Phường Giá Rai |
+L4402: | 31951 | Phường Láng Tròn |
+L4403: | 32002 | Phường An Xuyên |
+L4404: | 32014 | Phường Lý Văn Lâm |
+L4405: | 32025 | Phường Tân Thành |
+L4406: | 32041 | Phường Hòa Thành |
+L4407: | 31843 | Xã Hồng Dân |
+L4408: | 31849 | Xã Ninh Quới |
+L4409: | 31858 | Xã Vĩnh Lộc |
+L4410: | 31864 | Xã Ninh Thạnh Lợi |
+L4411: | 31867 | Xã Phước Long |
+L4412: | 31876 | Xã Vĩnh Phước |
+L4413: | 31882 | Xã Vĩnh Thanh |
+L4414: | 31885 | Xã Phong Hiệp |
+L4415: | 31891 | Xã Hòa Bình |
+L4416: | 31894 | Xã Châu Thới |
+L4417: | 31900 | Xã Vĩnh Lợi |
+L4418: | 31906 | Xã Hưng Hội |
+L4419: | 31918 | Xã Vĩnh Mỹ |
+L4420: | 31927 | Xã Vĩnh Hậu |
+L4421: | 31957 | Xã Phong Thạnh |
+L4422: | 31972 | Xã Gành Hào |
+L4423: </table>
+L4424: 
+L4425: Trang 137
+L4426: 
+L4427: <table id="e1">
+L4428: | Mã số | Tên đơn vị hành chính |
+L4429: |---|---|
+L4430: | 31975 | Xã Đông Hải |
+L4431: | 31985 | Xã Long Điền |
+L4432: | 31988 | Xã An Trạch |
+L4433: | 31993 | Xã Định Thành |
+L4434: | 32044 | Xã Nguyễn Phích |
+L4435: | 32047 | Xã U Minh |
+L4436: | 32059 | Xã Khánh An |
+L4437: | 32062 | Xã Khánh Lâm |
+L4438: | 32065 | Xã Thới Bình |
+L4439: | 32069 | Xã Biển Bạch |
+L4440: | 32071 | Xã Trí Phải |
+L4441: | 32083 | Xã Tân Lộc |
+L4442: | 32092 | Xã Hồ Thị Kỷ |
+L4443: | 32095 | Xã Trần Văn Thời |
+L4444: | 32098 | Xã Sông Đốc |
+L4445: | 32104 | Xã Đá Bạc |
+L4446: | 32110 | Xã Khánh Bình |
+L4447: | 32119 | Xã Khánh Hưng |
+L4448: | 32128 | Xã Cái Nước |
+L4449: | 32134 | Xã Lương Thế Trân |
+L4450: | 32137 | Xã Tân Hưng |
+L4451: | 32140 | Xã Hưng Mỹ |
+L4452: | 32152 | Xã Đầm Dơi |
+L4453: | 32155 | Xã Tạ An Khương |
+L4454: | 32161 | Xã Trần Phán |
+L4455: | 32167 | Xã Tân Thuận |
+L4456: | 32182 | Xã Quách Phẩm |
+L4457: | 32185 | Xã Thanh Tùng |
+L4458: </table>
+L4459: 
+L4460: 138
+L4461: <table id="e1">
+L4462: <thead>
+L4463: <tr>
+L4464: <th>Mã số</th>
+L4465: <th>Tên đơn vị hành chính</th>
+L4466: </tr>
+L4467: </thead>
+L4468: <tbody>
+L4469: <tr><td>32188</td><td>Xã Tân Tiến</td></tr>
+L4470: <tr><td>32191</td><td>Xã Năm Căn</td></tr>
+L4471: <tr><td>32201</td><td>Xã Đất Mới</td></tr>
+L4472: <tr><td>32206</td><td>Xã Tam Giang</td></tr>
+L4473: <tr><td>32212</td><td>Xã Cái Đôi Vàm</td></tr>
+L4474: <tr><td>32214</td><td>Xã Phú Mỹ</td></tr>
+L4475: <tr><td>32218</td><td>Xã Phú Tân</td></tr>
+L4476: <tr><td>32227</td><td>Xã Nguyễn Việt Khái</td></tr>
+L4477: <tr><td>32236</td><td>Xã Tân Ân</td></tr>
+L4478: <tr><td>32244</td><td>Xã Phan Ngọc Hiển</td></tr>
+L4479: <tr><td>32248</td><td>Xã Đất Mũi</td></tr>
+L4480: </tbody>
+L4481: </table>

@@ -1,0 +1,2 @@
+﻿from pathlib import Path
+p=Path('data/week5/delivery_current/summary.py');s=p.read_text(encoding='utf8');old="'• Chỉ đánh PASS khi đủ chứng cứ; nhiều candidate còn UNVERIFIED.'";new="f\"• Lô mới: {sum(1 for x in (WEEK5/'work'/'batch5000_20261220'/'provenance_changes.jsonl').open(encoding='utf8'))} dòng gắn nguồn văn bản; danh tính còn chờ.\"";assert s.count(old)==1;p.write_text(s.replace(old,new),encoding='utf8')

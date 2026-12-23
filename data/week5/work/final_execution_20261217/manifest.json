@@ -1,0 +1,33 @@
+{
+  "created": "2026-12-17",
+  "files": {
+    "bao_cao_tuan5.pdf": {
+      "sha256": "26668a7c0fa389d5e4ae34e60422fddfbf98ec1468d35c3f14f728bc97dc7c35",
+      "bytes": 287137
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "sha256": "88ca3ae5bca58746841a98231dd02a900143cf0a0826a009d026765552f133e8",
+      "bytes": 11247391
+    },
+    "popularity_results.jsonl": {
+      "sha256": "42dd76454821d73df5067570e89040d41350f4228460899273a0e9905172f898",
+      "bytes": 3026001
+    },
+    "summary.py": {
+      "sha256": "2231265f53681c932a1c1a086f23efa1e438f3c1bab792f81ce17e12aa8ebecf",
+      "bytes": 15839
+    }
+  },
+  "historical_checkpoint": {
+    "pages_total": 296041,
+    "pages_eligible": 174000,
+    "sentences": 3872367,
+    "eof": false
+  },
+  "gates": {
+    "task1": "PARTIAL",
+    "task3": "PARTIAL",
+    "week5": "PARTIAL"
+  },
+  "tests": "30 passed"
+}

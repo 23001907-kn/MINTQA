@@ -1,0 +1,25 @@
+{
+  "resolution": "1671/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 119,
+    "parent_relations": 119,
+    "predecessor_mentions": 326,
+    "unchanged_units": 4,
+    "updated_parent_relations": 5,
+    "renamed_retained_boundary_units": 1,
+    "raw_extracted_triples": 450
+  },
+  "evidence": {
+    "regular": "116 regular clauses checked by subject and source IDs.",
+    "specials": "Clauses 19, 39 and 119 checked against signed source.",
+    "clause_120": "Ba Gia was renamed Da Huoai 3 retaining its boundaries; prior district Da Huoai changed to province. Counted as one Updated candidate, not as a newly merged unit.",
+    "unchanged": "nq1671_added_evidence.json; four expressly unchanged candidate units and prior districts."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Individual exact fact effective dates remain unverified."
+  ]
+}

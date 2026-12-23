@@ -1,0 +1,11 @@
+﻿import collections,json
+from pathlib import Path
+p=Path('data/week5');w=p/'work/final_closure_20261220';rd=lambda f:[json.loads(s) for s in f.read_text(encoding='utf8').splitlines() if s.strip()];facts=rd(p/'delivery_current/candidate_facts_20_fields.jsonl');audit=[x for x in rd(p/'work/sprint06_20261218/automated_clause_reconciliation.jsonl') if x['resolution']=='1685'];rows=[x for x in facts if x['source_id']=='1' and x['fact_id'].startswith(('S1-1685-','1685-1-'))];by=collections.defaultdict(list)
+for row in rows:by[row['subject']].append(row)
+parent='thu\u1ed9c c\u1ea5p t\u1ec9nh';origin='h\u00ecnh th\u00e0nh t\u1eeb';regular=[x for x in audit if x['status']=='NAME_COUNT_MATCH'];assert len(audit)==163 and len(regular)==155
+for z in regular:
+ m=by[z['subject']];assert len([x for x in m if x['relation']==parent])==1;assert {x['fact_id'] for x in m if x['relation']==origin}==set(z['origin_ids'])
+for n,expected in [(16,3),(22,4),(40,3),(61,1),(120,3),(122,2),(143,1),(163,0)]:
+ m=by[next(x['subject'] for x in rows if x['fact_id']==f'S1-1685-{n:03}-parent')];assert len([x for x in m if x['relation']==origin])==expected
+assert len(rows)==655 and sum(x['label']=='Updated' for x in rows)==5
+c={'new_units':163,'parent_relations':163,'predecessor_mentions':487,'unchanged_units':5,'updated_parent_relations':5,'raw_extracted_triples':655};d={'resolution':'1685/NQ-UBTVQH15','extraction_status':'EXTRACTION_COMPLETE','entity_resolution_status':'PARTIAL','benchmark_verification_status':'NOT_SOURCE_WIDE_VERIFIED','coverage':c,'evidence':{'regular':'155 regular clauses checked by subject and source IDs.','specials':'Eight exceptions reviewed; 13 missing predecessor mentions added in six clauses.','con_dao':'C\u00f4n \u0110\u1ea3o district had no commune subdivisions at T1; parent only within old-commune predecessor scope.','unchanged':'nq1685_added_evidence.json; five unchanged candidates; some individual T1 evidence remains pending.'},'limitations':['Extraction is not global identity dedup, QID or C1-C5 verification.','Individual exact fact effective dates remain unverified.']};(w/'nq1685_extraction_decision.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf8');print(c)

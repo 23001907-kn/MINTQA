@@ -1,0 +1,23 @@
+{
+  "resolution": "1673/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 91,
+    "parent_relations": 91,
+    "predecessor_mentions": 311,
+    "unchanged_units": 8,
+    "updated_parent_relations": 8,
+    "raw_extracted_triples": 410
+  },
+  "evidence": {
+    "clauses": "90 regular clauses checked by subject and source IDs.",
+    "clause_55": "Five predecessor mentions present; Son Thuy spelling differs by tone-mark position.",
+    "unchanged": "nq1673_added_evidence.json; eight unchanged candidate units and prior districts."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "For individual unchanged candidates T1 continuity and effective dates remain unverified."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-20",
+  "status": "PARTIAL",
+  "baseline": "sprint07_20261218",
+  "changes": {
+    "candidate_objects_qualified": 22,
+    "clauses": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "candidates_total": 13489,
+    "candidate_field_count": 20,
+    "popularity_rows": 1000,
+    "local_semantic_pairs": 22,
+    "duplicates_within_reviewed_subset": 0,
+    "identity_resolution_complete_resolutions": 0
+  },
+  "limitations": [
+    "Scope is 22 predecessor mentions only; no claim of full cross-resolution or cross-source dedup.",
+    "District evidence comes from the Cao Bang provincial proposal and was checked against resolution 1657; Wikidata QIDs and C1-C5 verdicts remain unverified.",
+    "All other week-5 work remains as reported in sprint07."
+  ],
+  "validation": [
+    "9 pytest tests passed",
+    "candidate schema and reviewed 22 records checked",
+    "report check: 4 pages, 103 lines"
+  ],
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "74a380b68a2bedac69fc518aee296f590aa5362b9bdd87c8c5990571dbf3d41e",
+    "candidate_facts_20_fields.jsonl": "04a66d9dfe85747361df52c760fe60ece2c856678238f5bc6f2d95bc0eda3c38",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "012c7cc0e9d089cabdd5500c4a5f7de41c153df32b9e5c546187e0ea7ffeae6a"
+  }
+}

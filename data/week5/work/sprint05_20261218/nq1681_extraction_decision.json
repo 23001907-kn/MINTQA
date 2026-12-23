@@ -1,0 +1,29 @@
+{
+  "resolution": "1681/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 68,
+    "parent_relations": 68,
+    "predecessor_mentions": 193,
+    "unchanged_2025_06_units": 7,
+    "updated_parent_relations_valid_T1_T2": 5,
+    "raw_extracted_triples": 266
+  },
+  "evidence": {
+    "clause_review": "source1_current_clause_review.jsonl: 68/68 regular clauses text match, one parent each; subject/object identity is not implied.",
+    "unchanged_2025_resolution": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1681-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-son-la-nam-2025-119250616213654219.htm",
+    "old_districts_2023_official": "https://ceid.gov.vn/wp-content/uploads/2023/05/454-qd-btnmt_Signed.pdf",
+    "additional_2024_official_evidence": "https://data.sonla.gov.vn/storage/all/2024/11/FkWiv3sisWD0td7LkDf4C4y1Dsk7TYtlCrOk4kYu.PDF#page=1",
+    "excluded_unchanged_units": {
+      "Tan Yen": "Newly formed under 1280 effective 2025-02-01; no same unit at T1.",
+      "Suoi To": "Boundary enlarged under 1280 effective 2025-02-01; PDF convention distinguishes old/new boundaries."
+    },
+    "resolution_1280": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-1280-nq-ubtvqh15-43243-52857?format=pdf"
+  },
+  "limitations": [
+    "Provisional old parent candidates need entity/QID and exact effective-date verification.",
+    "A text match does not establish semantic dedup or benchmark PASS."
+  ]
+}

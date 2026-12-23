@@ -1,0 +1,4 @@
+﻿from pathlib import Path
+p=Path('data/week5/work/batch5000_20261220/prepare.py');s=p.read_text(encoding='utf8');s=s.replace("result=[];counts=collections.Counter();scope=collections.Counter(); batch=[]", "triage={(z['resolution'],z['clause']):z for z in read(p/'work/completion_sprint_20261217/source1_batch_clause_triage.jsonl')}\nresult=[];counts=collections.Counter();scope=collections.Counter(); batch=[]")
+s=s.replace("if norm(obj) not in official_quote:counts['object_not_in_quote']+=1;continue", "if norm(obj) not in official_quote:\n  t=triage.get((q['resolution'],q['clause']),{}); names=[re.sub(r'\\s*\\((?:huyện|thành phố|thị xã).*$', '', z['object'],flags=re.I) for z in t.get('expected_scopes',[])]\n  if t.get('status')!='TEXT_NAMES_MATCH_REVIEW_SCOPE' or sum(norm(obj)==norm(z) for z in names)!=1:counts['object_not_in_quote']+=1;continue")
+p.write_text(s,encoding='utf8')

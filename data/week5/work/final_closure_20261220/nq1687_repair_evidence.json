@@ -1,0 +1,16 @@
+{
+  "quarantined_malformed": [
+    "S1-1687-030-origin-2",
+    "S1-1687-048-origin-2",
+    "S1-1687-100-origin-2"
+  ],
+  "predecessor_mentions_added": 9,
+  "updated_candidates_added": 4,
+  "sources": [
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1687-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-vinh-long-nam-2025-11925061621323394.htm",
+    "https://datafiles.travinh.gov.vn/tvh/4969/2024/Quy%20hoach/2.-bc_he-thong-bieu_phu-luc_kh2024_chau-thanh.pdf#page=30",
+    "https://travinh.baovinhlong.vn/bien-dao-que-huong/don-bien-phong-long-vinh-day-manh-tuyen-truyen-chong-khai-thac-iuu-38558.html"
+  ],
+  "note": "Malformed objects combined two communes and are not legitimate triples; originals are retained in quarantine, with separate candidates already present. New facts are unverified.",
+  "status": "CANDIDATES_NOT_VERIFIED"
+}

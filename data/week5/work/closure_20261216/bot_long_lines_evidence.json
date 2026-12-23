@@ -1,0 +1,31 @@
+{
+  "evidence": {
+    "Q1033935": {
+      "reason": "A subset of cleaned historical prose lines alone has at least 1500 characters; the short-text condition is false.",
+      "conservative_cleaned_length": 1809,
+      "revision_id": 71862098,
+      "timestamp": "2024-10-13T08:33:36Z",
+      "pageid": 184136,
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=L%C3%AA+Thu%E1%BA%A7n+T%C3%B4ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+      "raw_response": "data\\week5\\work\\task3_t1_bot_individual_20261213\\batch_004.json",
+      "method": "Remove templates, references and other non-prose using clean; count only lines of at least 50 characters, excluding line breaks; retain internal spaces."
+    },
+    "Q10369782": {
+      "reason": "A subset of cleaned historical prose lines alone has at least 1500 characters; the short-text condition is false.",
+      "conservative_cleaned_length": 1565,
+      "revision_id": 69155138,
+      "timestamp": "2022-10-02T03:59:57Z",
+      "pageid": 85594,
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Thi+%C4%90%C3%ACnh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+      "raw_response": "data\\week5\\work\\task3_t1_bot_individual_20261213\\batch_009.json",
+      "method": "Remove templates, references and other non-prose using clean; count only lines of at least 50 characters, excluding line breaks; retain internal spaces."
+    }
+  },
+  "changed_fact_ids": [
+    "wikidata_1554c79fbbcdc270667d11ad9ae79b9cb4887aa0e6d32f5a2b5d9242f2b10dd1",
+    "wikidata_26b45aac9b55de3cb222ba2dbe98688f2a5a79fbbebe588f050399c78fb6cb48",
+    "wikidata_2d4cf44ee74ababef7383259a17cc039e19e242db0953a0693ab286c2b8c5370",
+    "wikidata_9279911fcfcdd80edc7ad513a629496da83d8dd0b78ff388e5fdcc6737d71d5a",
+    "wikidata_a3044cde7ecac880bbf55b6635da6ed3d3c4376f4602e73671669523d48068a0"
+  ]
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "fact_id": "S1-1657-001-origin-1",
+    "old_object": "xã Thạch Lâm (trước sắp xếp; cần định danh)",
+    "new_object": "xã Thạch Lâm (huyện Bảo Lâm, tỉnh Cao Bằng; trước sắp xếp)",
+    "object_internal_id": "VN-NEW-3000001",
+    "subject_internal_id": "VN-NEW-2000286",
+    "entity_type": "xã",
+    "district_before": "Bảo Lâm",
+    "province_before": "Cao Bằng",
+    "identity_status": "PRE_ARRANGEMENT_ENTITY_DISTINCT_FROM_NEW",
+    "evidence_url": "https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf",
+    "evidence_location": "trang 2 tài liệu; mục 4 Thành lập xã Quảng Lâm",
+    "evidence_text": "Xã Quảng Lâm và xã Thạch Lâm (huyện Bảo Lâm)",
+    "resolution": "1657/NQ-UBTVQH15 Điều 1 khoản 1",
+    "note": "Temporary internal ID; not a Wikidata QID. The 2025 Quảng Lâm is distinct from the same-named predecessor under the week-5 boundary rule; C1-C5 verdict remains UNVERIFIED."
+  },
+  {
+    "fact_id": "S1-1657-001-origin-1-split2-review",
+    "old_object": "xã Quảng Lâm (trước sắp xếp; cần định danh)",
+    "new_object": "xã Quảng Lâm (huyện Bảo Lâm, tỉnh Cao Bằng; trước sắp xếp)",
+    "object_internal_id": "VN-NEW-3000002",
+    "subject_internal_id": "VN-NEW-2000286",
+    "entity_type": "xã",
+    "district_before": "Bảo Lâm",
+    "province_before": "Cao Bằng",
+    "identity_status": "PRE_ARRANGEMENT_ENTITY_DISTINCT_FROM_NEW",
+    "evidence_url": "https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf",
+    "evidence_location": "trang 2 tài liệu; mục 4 Thành lập xã Quảng Lâm",
+    "evidence_text": "Xã Quảng Lâm và xã Thạch Lâm (huyện Bảo Lâm)",
+    "resolution": "1657/NQ-UBTVQH15 Điều 1 khoản 1",
+    "note": "Temporary internal ID; not a Wikidata QID. The 2025 Quảng Lâm is distinct from the same-named predecessor under the week-5 boundary rule; C1-C5 verdict remains UNVERIFIED."
+  }
+]

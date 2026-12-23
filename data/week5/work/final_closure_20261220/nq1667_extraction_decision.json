@@ -1,0 +1,26 @@
+{
+  "resolution": "1667/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 65,
+    "parent_relations": 65,
+    "predecessor_mentions": 205,
+    "unchanged_units": 0,
+    "updated_parent_relations": 0,
+    "raw_extracted_triples": 270
+  },
+  "evidence": {
+    "regular_clauses": "58 NAME_COUNT_MATCH clauses checked by subject against IDs.",
+    "special_clauses": "Seven special clauses 14,18,21,27,29,55,65 checked against signed text and sprint06/nq1667_special_evidence.jsonl.",
+    "clause_14": "Three antecedents use legacy IDs; all present.",
+    "clause_55": "Signed text says bo dien tich; scope remains unresolved, but all three named predecessor mentions and parent are present.",
+    "unchanged": "Signed summary specifies 65 post-reorganization units; all 65 are new in article 1, so none unchanged.",
+    "official_resolution": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1667-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-khanh-hoa-nam-2025-119250616200424907.htm"
+  },
+  "limitations": [
+    "Extraction counts do not establish individual legal identity, scope, QID, semantic global dedup or C1-C5.",
+    "Clause 55 wording and exact effective dates remain unresolved."
+  ]
+}

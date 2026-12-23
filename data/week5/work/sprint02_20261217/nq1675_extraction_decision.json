@@ -1,0 +1,24 @@
+{
+  "resolution": "1675/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 39,
+    "parent_relations": 39,
+    "predecessor_mentions": 132,
+    "unchanged_units": 1,
+    "updated_parent_relations_valid_T1_T2": 0,
+    "raw_extracted_triples": 171
+  },
+  "unchanged_unit_exception": {
+    "name": "Dương Nỗ",
+    "reason": "New ward established 2025-01-01, absent at T1; later district-to-city change is not an Updated fact for a subject present at both endpoints.",
+    "evidence": "https://congbao.cdnchinhphu.vn/CongBaoCP/CongBao/2024/12/43338/53045-1-1341-1342.pdf#page=43",
+    "additional": "https://duongno.hue.gov.vn/Du-khach/Thong-tin-du-khach/Thong-tin-can-biet/tb/PHUONG-DUONG-NO-TO-CHUC-LE-CONG-BO-CAC-NGHI-QUYET-QUYET-DINH-VE-CONG-TAC-TO-DAN-PHO-774214?page=1"
+  },
+  "clause23_evidence": "nq1675_clause23_evidence.json",
+  "limitations": [
+    "Subject and object legal identity, QIDs, T1 KG and semantic dedup remain open."
+  ]
+}

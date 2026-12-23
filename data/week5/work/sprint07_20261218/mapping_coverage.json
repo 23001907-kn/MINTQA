@@ -1,0 +1,8 @@
+{
+  "provisional_subject_entities": 3192,
+  "candidate_subject_links": 13102,
+  "distinct_candidate_subject_links": 13102,
+  "candidate_count": 13489,
+  "possible_duplicate_groups_review_only": 0,
+  "note": "Clause-specific new subjects only; object identity and cross-source semantic dedup remain unresolved. No QID assertion or merge."
+}

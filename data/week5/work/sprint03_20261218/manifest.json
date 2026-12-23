@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-18",
+  "deliverables": {
+    "bao_cao_tuan5.pdf": {
+      "sha256": "dbb6b457dfa4d2488eb36b05189967323261b620ddbf923126c81c5d92b1b9e1",
+      "bytes": 287116
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "sha256": "da0f7e4b56e637a8cefd159e60f7dc65c5560bd30c419dc399a96cf8ae1f129e",
+      "bytes": 12054230
+    },
+    "summary.py": {
+      "sha256": "d306f877532574593ad461d40571f7dbfe7d2f4bd9199bdf620236525ed803d7",
+      "bytes": 16467
+    },
+    "popularity_results.jsonl": {
+      "sha256": "42dd76454821d73df5067570e89040d41350f4228460899273a0e9905172f898",
+      "bytes": 3026001
+    }
+  },
+  "checkpoint": {
+    "pages_total": 639015,
+    "pages_eligible": 473500,
+    "sentences": 5513961,
+    "eof": false
+  },
+  "checkpoint_sha256": "76fcf398d8cd81cb95aec54b698dae6a66a6b9cba096e0d17492800756cd5876",
+  "extraction_complete": [
+    "1655",
+    "1657",
+    "1661",
+    "1670",
+    "1675"
+  ],
+  "signal_previous_open": 638,
+  "signal_missing_added_this_sprint": 386,
+  "signal_out_of_scope": 2,
+  "signal_remaining": 250,
+  "candidate_count": 13166,
+  "popularity_count": 1000,
+  "gates": {
+    "task1": "PARTIAL",
+    "task3": "PARTIAL",
+    "week5": "PARTIAL"
+  },
+  "regression": "30 passed"
+}

@@ -1,0 +1,231 @@
+2
+
+phố Cao Bằng) và xã Hoàng Tung (huyện Hòa An), (https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf#page=20)
+citeturn8view0 [wordlim: 200] Crawled: 6 days ago; Content type: application/pdf; Source: open({"ref_id":"turn1view0","lineno":180}); Total lines: 699
+L86: Xã Cô Ba có diện tích tự nhiên 134,52 km², quy mô dân số 8.397 người.
+L87: 
+L88: **14. Thành lập xã Khánh Xuân** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Phan Thanh và xã Khánh Xuân (huyện Bảo Lạc), nơi đặt trụ sở làm việc tại xã Khánh Xuân hiện nay.
+L89: 
+L90: Xã Khánh Xuân có diện tích tự nhiên 109,96 km², quy mô dân số 6.563 người.
+L91: 
+L93: Xã Xuân Trường có diện tích tự nhiên 122,92 km², quy mô dân số 5.669 người.
+L94: 
+L95: **16. Thành lập xã Huy Giáp** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Đình Phùng và xã Huy Giáp (huyện Bảo Lạc), nơi đặt trụ sở làm việc tại xã Huy Giáp hiện nay.
+L96: 
+L97: Xã Huy Giáp có diện tích tự nhiên 133,76 km², quy mô dân số 7.373 người.
+L98: 
+L99: **17. Thành lập xã Ca Thành** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Ca Thành và xã Yên Lạc (huyện Nguyên Bình), nơi đặt trụ sở làm việc tại trụ sở xã Ca Thành hiện nay.
+L100: Xã Ca Thành có 109,85 km² diện tích tự nhiên và quy mô dân số 4.684 người.
+L101: 
+L102: 5
+L103: 
+L104: **18.** Thành lập xã **Phan Thanh** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Phan Thanh và xã Mai Long (huyện Nguyên Bình), nơi đặt trụ sở làm việc tại trụ sở xã Phan Thanh hiện nay.
+L105: 
+L106: Xã Phan Thanh có 138,09 km² diện tích tự nhiên và quy mô dân số 6.647 người.
+L107: **19.** Thành lập xã **Thành Công** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Thành Công và xã Quang Thành (huyện Nguyên Bình), nơi đặt trụ sở làm việc tại trụ sở xã Thành Công hiện nay.
+L108: 
+L109: Xã Thành Công có 140,63 km² diện tích tự nhiên và quy mô dân số 5.138 người.
+L110: 
+L111: **20.** Thành lập xã **Tĩnh Túc** trên cơ sở nhập nguyên trạng 03 ĐVHC: Thị trấn Tĩnh Túc, xã Triệu Nguyên và xã Vũ Nông (huyện Nguyên Bình), nơi đặt trụ sở làm việc tại trụ sở thị trấn Tĩnh Túc hiện nay.
+L112: Xã Tĩnh Túc có diện tích tự nhiên 86,79 km², quy mô dân số 5.850 người.
+L113: 
+L114: **21.** Thành lập xã **Tam Kim** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Hưng Đạo, xã Tam Kim và xã Hoa Thám (huyện Nguyên Bình), nơi đặt trụ sở làm việc tại trụ sở xã Tam Kim hiện nay.
+L115: 
+L116: Xã Tam Kim có diện tích tự nhiên 161,81 km², quy mô dân số 5.864 người.
+L117: **22.** Thành lập xã **Nguyên Bình** trên cơ sở nhập nguyên trạng 03 ĐVHC: Thị trấn Nguyên Bình, xã Thể Dục và xã Vũ Minh (huyện Nguyên Bình), nơi đặt trụ sở làm việc tại trụ sở UBND huyện Nguyên Bình hiện nay.
+L118: 
+L119: Xã Nguyên Bình có diện tích tự nhiên 99,73 km², quy mô dân số 9.278 người.
+L120: 
+L121: **23.** Thành lập xã **Minh Tâm** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Trương Lương (huyện Hòa An) và xã Minh Tâm (huyện Nguyên Bình), nơi đặt trụ sở làm việc tại trụ sở xã Minh Tâm hiện nay.
+L122: Xã Minh Tâm có diện tích tự nhiên 106,64 km², quy mô dân số 8.182 người.
+L123: 
+L124: **24.** Thành lập xã **Thanh Long** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Yên Sơn, xã Ngọc Động và xã Thanh Long (huyện Hà Quảng), nơi đặt trụ sở làm việc tại trụ sở UBND xã Thanh Long hiện nay.
+L125: 
+L126: Xã Thanh Long có diện tích tự nhiên 118,62 km², quy mô dân số 6.507 người.
+L127: **25.** Thành lập xã **Cần Yên** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Cần Nông, xã Cần Yên và xã Lương Thông (huyện Hà Quảng), nơi đặt trụ sở làm việc tại trụ sở UBND xã Cần Yên hiện nay.
+L128: 
+L129: Xã Cần Yên có diện tích tự nhiên 144,64 km², quy mô dân số 10.375 người.
+L130: 
+L131: **26.** Thành lập xã **Thông Nông** trên cơ sở nhập nguyên trạng 03 ĐVHC: Thị trấn Thông Nông, xã Lương Can và xã Đa Thông (huyện Hà Quảng), nơi đặt trụ sở làm việc tại trụ sở UBND thị trấn Thông Nông hiện nay.
+L132: 
+L133: 6
+L134: Xã Thông Nông có diện tích tự nhiên 94,29 km², quy mô dân số 9.458 người.
+L135: 
+L136: **27.** Thành lập **xã Trường Hà** trên cơ sở nhập nguyên trạng 04 ĐVHC: Thị trấn Xuân Hòa, xã Quý Quân, xã Sóc Hà và xã Trường Hà (huyện Hà Quảng), nơi đặt trụ sở làm việc tại trụ sở UBND huyện Hà Quảng hiện nay.
+L137: 
+L138: Xã Trường Hà có diện tích tự nhiên 143,30 km², quy mô dân số 12.736 người.
+L139: **28.** Thành lập **xã Hà Quảng** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Ngọc Đào, xã Mã Ba và xã Hồng Sỹ (huyện Hà Quảng), nơi đặt trụ sở làm việc tại trụ sở xã Ngọc Đào hiện nay.
+L140: 
+L141: Xã Hà Quảng có diện tích tự nhiên 112,25 km², quy mô dân số 10.997 người.
+L142: 
+L143: **29.** Thành lập **xã Lũng Nặm** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Lũng Nặm và xã Thượng Thôn (huyện Hà Quảng), nơi đặt trụ sở làm việc tại trụ sở xã Lũng Nặm hiện nay.
+L144: 
+L145: Xã Lũng Nặm có diện tích tự nhiên 97,59 km², quy mô dân số 7.221 người.
+L146: Sau khi sắp xếp xã Lũng Nặm có diện tích tự nhiên là là 97,59 km² (đạt 97,59% so với quy định).
+L147: Xã Lũng Nặm là xã vùng sâu, vùng xa, biên giới, địa hình đồi núi cao, chia cắt phức tạp, hiểm trở, hạ tầng giao thông còn khó khăn, có đường biên giới quốc gia giáp với Trung Quốc dài 9,08 km, 11 mốc biên giới, 100% là dân tộc thiểu số (chủ yếu là dân tộc Nùng và Mông); có hoạt động của các điểm nhóm tôn giáo và trước đây là địa bàn có hoạt động tổ chức bất hợp pháp Dương Văn Minh, hiện vẫn tiềm ẩn nguy cơ diễn biến phức tạp.
+L148: **30.** Thành lập **xã Tổng Cọt** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Tổng Cọt, xã Nội Thôn và xã Cải Viên (huyện Hà Quảng), nơi đặt trụ sở làm việc tại trụ sở xã Tổng Cọt hiện nay.
+L149: 
+L150: Xã Tổng Cọt có diện tích tự nhiên 100,48 km², quy mô dân số 6.854 người.
+L151: 
+L152: **31.** Thành lập **xã Nam Tuấn** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Đức Long, xã Dân Chủ và xã Nam Tuấn (huyện Hòa An), nơi đặt trụ sở làm việc tại trụ sở xã Nam Tuấn hiện nay.
+L153: Xã Nam Tuấn có diện tích tự nhiên 119,66 km², quy mô dân số 16.310 người.
+L154: 
+L155: **32.** Thành lập **xã Hòa An** trên cơ sở nhập nguyên trạng 03 ĐVHC: Thị trấn Nước Hai, xã Hồng Việt và xã Đại Tiến (huyện Hòa An), nơi đặt trụ sở làm việc tại trụ sở UBND huyện Hòa An hiện nay.
+L156: 
+L157: Xã Hòa An có diện tích tự nhiên 97,03 km², quy mô dân số 20.329 người.
+L158: **33.** Thành lập xã Bạch Đằng trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Bạch Đằng, xã Bình Dương (huyện Hòa An) và xã Thịnh Vượng (huyện Nguyên Bình), Nơi đặt trụ sở làm việc của ĐVHC: Xã Bạch Đằng hiện nay.
+L159: 
+L160: Xã Bạch Đằng có diện tích tự nhiên 141,61 km², quy mô dân số 4.808 người.
+L161: 
+L162: 7
+L163: 
+L164: **34. Thành lập xã Nguyễn Huệ** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Nguyễn Huệ, xã Quang Trung và xã Ngũ Lão (huyện Hòa An), nơi đặt trụ sở làm việc của ĐVHC: Xã Nguyễn Huệ hiện nay.
+L165: Xã Nguyễn Huệ có diện tích tự nhiên 146,80 km², quy mô dân số 9.349 người.
+L166: 
+L167: **35. Thành lập xã Minh Khai** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Minh Khai và xã Quang Trọng (huyện Thạch An), nơi đặt trụ sở làm việc tại trụ sở xã Minh Khai hiện nay.
+L168: 
+L169: Xã Minh Khai có 173,40 km² diện tích tự nhiên và quy mô dân số 4.437 người.
+L170: 
+L171: **36. Thành lập xã Canh Tân** trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Canh Tân và xã Đức Thông (huyện Thạch An), nơi đặt trụ sở làm việc tại trụ sở xã Canh Tân hiện nay.
+L172: Xã Canh Tân có diện tích tự nhiên 132,26 km², quy mô dân số 4.513 người.
+L173: 
+L174: **37. Thành lập xã Kim Đồng** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Kim Đồng, xã Thái Cường (huyện Thạch An) và xã Hồng Nam (huyện Hòa An), nơi đặt trụ sở làm việc tại trụ sở xã Kim Đồng hiện nay.
+L175: 
+L176: Xã Kim Đồng có diện tích tự nhiên 112,06 km², quy mô dân số 6.056 người.
+L177: **38. Thành lập xã Thạch An** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Lê Lai, xã Vân Trình (huyện Thạch An) và xã Tiên Thành (huyện Quảng Hòa), nơi đặt trụ sở làm việc tại trụ sở xã Vân Trình hiện nay.
+L178: 
+L179: Xã Thạch An có diện tích tự nhiên 113,74 km², quy mô dân số 7.589 người.
+L180: Việc điều chỉnh, sắp xếp như trên là cần thiết đảm bảo tính liên kết vùng; xã Thạch An có quốc lộ 4, quốc lộ 34B đi qua, có chợ xã ngay sát đường quốc lộ tạo điều kiện cho người dân, các tiểu thương từ khắp nơi đến họp chợ; khoảng cách từ các thôn xóm đến xã không quá xa, có đường giao thông thuận tiện cho người dân đi lại; có Hang Nà Mẹc (xã Vân Trình cũ) nơi thành lập Chi bộ Đảng đầu tiên huyện Thạch An.
+L181: **39. Thành lập xã Đông Khê** trên cơ sở nhập nguyên trạng 03 ĐVHC: Thị trấn Đông Khê, xã Đức Xuân và xã Trọng Con (huyện Thạch An), nơi đặt trụ sở làm việc tại UBND huyện Thạch An hiện nay.
+L182: 
+L183: Xã Đông Khê có diện tích tự nhiên 125,27 km², quy mô dân số 9.099 người.
+L184: Việc điều chỉnh, sắp xếp như trên là cần thiết đảm bảo tính liên kết vùng; xã Đông Khê có quốc lộ 4, quốc lộ 34B và có dự án đường cao tốc Đồng Đăng - Trà Lĩnh đi qua hiện đang được triển khai xây dựng; Khu di tích lịch sử Chiến thắng Đông Khê trong Chiến dịch Biên giới 1950; Địa điểm Cốc Xả - Điểm cao 477 (xã Trọng Con cũ); Khu du lịch nhà sàn cổ 9 gian…là trung tâm tập trung đông dân cư, trung tâm phát triển kinh tế, văn hóa, xã hội, là xã cửa ngõ của tỉnh Cao Bằng
+L185: 
+L186: 8
+L187: với tỉnh Lạng Sơn; sau sắp xếp mở rộng không gian phát triển, phát huy tiềm năng cơ hội lợi thế cạnh tranh, tạo dư địa và động lực phát triển vùng.
+L188: 
+L189: **40. Thành lập xã Đức Long** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Đức Long, xã Thụy Hùng và xã Lê Lợi (huyện Thạch An), nơi đặt trụ sở làm việc tại xã Đức Long hiện nay.
+L190: 
+L191: Xã Đức Long có diện tích tự nhiên 106,93 km², quy mô dân số 5.236 người.
+L192: **41. Thành lập xã Phục Hòa** trên cơ sở nhập nguyên trạng 04 ĐVHC: Thị trấn Hoà Thuận, Thị trấn Tà Lùng, xã Mỹ Hưng và xã Đại Sơn (huyện Quảng Hòa), nơi đặt trụ sở làm tại trụ sở HĐND&UBND huyện Phục Hòa cũ tại Thị trấn Hoà Thuận hiện nay.
+L193: 
+L194: Xã Phục Hòa có diện tích tự nhiên 122,70 km², quy mô dân số 14.339 người.
+L195: 
+L196: **42. Thành lập xã Bế Văn Đàn** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Bế Văn Đàn, xã Cách Linh và xã Hồng Quang (huyện Quảng Hòa), nơi đặt trụ sở làm việc tại trụ sở xã Cách Linh hiện nay.
+L197: Xã Bế Văn Đàn có diện tích tự nhiên 118,31 km², quy mô dân số 10.253 người.
+L198: 
+L199: **43. Thành lập xã Độc Lập** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Quảng Hưng, xã Độc Lập và xã Cai Bộ (huyện Quảng Hòa), nơi đặt trụ sở làm việc tại trụ sở xã Độc Lập hiện nay.
+L200: 
+L201: Xã Độc Lập có 102,21 km² diện tích tự nhiên và quy mô dân số 8.400 người.
+L202: **44. Thành lập xã Quảng Uyên** trên cơ sở nhập nguyên trạng 04 ĐVHC: Thị trấn Quảng Uyên, xã Phi Hải, xã Chí Thảo và xã Phúc Sen (huyện Quảng Hòa), nơi đặt trụ sở làm việc của tại trụ sở UBND huyện Quảng Hòa hiện nay.
+L203: 
+L204: Xã Quảng Uyên có diện tích tự nhiên 128,05 km², quy mô dân số 16.689 người.
+L205: 
+L206: **45. Thành lập xã Hạnh Phúc** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Ngọc Động, xã Tự Do và xã Hạnh Phúc (huyện Quảng Hòa), nơi đặt trụ sở làm việc tại trụ sở xã Ngọc Động hiện nay.
+L207: Xã Hạnh Phúc có diện tích tự nhiên 126,78 km², quy mô dân số 15.009 người.
+L208: 
+L209: **46. Thành lập xã Quang Hán** trên cơ sở nhập 02 ĐVHC: Xã Quang Hán và xã Quang Vinh (huyện Trùng Khánh), nơi đặt trụ sở làm việc tại xã Quang Hán hiện nay.
+L210: 
+L211: Xã Quang Hán có diện tích tự nhiên 93,61 km², quy mô dân số 6.918 người.
+L212: Sau khi sắp xếp xã Quang Hán có diện tích tự nhiên là là 93,61 km² *(đạt 93,61% so với quy định).* Tuy nhiên, xã Quang Hán là xã vùng sâu, vùng xa, biên giới, địa hình đồi núi cao, chia cắt phức tạp, hiểm trở, hạ tầng giao thông còn khó khăn, đặc biệt là xã Quang Vinh hiện nay. Dân số là đồng bào dân tộc thiểu số chiếm gần 99,9% quy mô dân số.
+L213: 
+L214: 9
+L215: Không thực hiện sắp xếp thêm các ĐVHC khác do địa hình chia cắt phức tạp, là xã biên giới, giai đoạn 2019 - 2021, xã Quang Vinh được sắp xếp, sáp nhập từ 02 xã là Quang Vinh cũ và xã Lưu Ngọc; xã Quang Hán được sắp xếp, sáp nhập từ 02 xã là xã Quang Hán cũ và xã Cô Mười; các xã giáp ranh đều không phù hợp để sắp xếp, sáp nhập.
+L216: **47. Thành lập xã Trà Lĩnh** trên cơ sở nhập nguyên trạng 03 ĐVHC: Thị trấn Trà Lĩnh, xã Cao Chương (huyện Trùng Khánh) và xã Quốc Toản (huyện Quảng Hòa), nơi đặt trụ sở làm việc tại trụ sở Huyện ủy, UBND huyện Trà Lĩnh cũ.
+L217: 
+L218: Xã Trà Lĩnh có diện tích tự nhiên 74,97 km², quy mô dân số 10.805 người.
+L219: 
+L220: **48. Thành lập xã Quang Trung** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Quang Trung, xã Xuân Nội và xã Tri Phương (huyện Trùng Khánh), nơi đặt trụ sở làm việc tại xã Quang Trung hiện nay.
+L221: Xã Quang Trung có diện tích tự nhiên 82,60 km², quy mô dân số 5.975 người.
+L222: 
+L223: **49. Thành lập xã Đoài Dương** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Đoài Dương, xã Cao Thăng và xã Trung Phúc (huyện Trùng Khánh), nơi đặt trụ sở làm việc tại xã Đoài Dương hiện nay.
+L224: 
+L225: Xã Đoài Dương có diện tích tự nhiên 114,48 km², quy mô dân số 12.536 người.
+L226: **50. Thành lập xã Trùng Khánh** trên cơ sở nhập nguyên trạng 04 ĐVHC: Thị trấn Trùng Khánh, xã Lăng Hiếu, xã Đức Hồng và xã Khâm Thành (huyện Trùng Khánh), nơi đặt trụ sở làm việc tại trụ sở Huyện ủy, UBND huyện Trùng Khánh hiện nay.
+L227: 
+L228: Xã Trùng Khánh có diện tích tự nhiên 125,50 km², quy mô dân số 17.849 người.
+L229: 
+L230: **51. Thành lập xã Đàm Thủy** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Đàm Thủy, xã Chí Viễn và xã Phong Châu (huyện Trùng Khánh), nơi đặt trụ sở làm việc tại xã Chí Viễn hiện nay.
+L231: Xã Đàm Thủy có diện tích tự nhiên 114,63 km², quy mô dân số 12.281 người.
+L232: 
+L233: **52. Thành lập xã Đình Phong** trên cơ sở nhập nguyên trạng 04 ĐVHC: Đình Phong, Ngọc Khê, Ngọc Côn, Phong Nặm (huyện Trùng Khánh), nơi đặt trụ sở làm việc tại xã Đình Phong hiện nay.
+L234: 
+L235: Xã Đình Phong có diện tích tự nhiên 113,77 km², quy mô dân số 10.778 người.
+L236: **53. Thành lập xã Hạ Lang** trên cơ sở nhập nguyên trạng 03 ĐVHC: Thị trấn Thanh Nhật, xã Thống Nhất và xã Thị Hoa (huyện Hạ Lang), nơi đặt trụ sở đặt tại trụ sở của Huyện ủy, Hội đồng nhân dân, Ủy ban nhân dân huyện Hạ Lang hiện nay.
+L237: 
+L238: Xã Hạ Lang có diện tích tự nhiên 81,13 km², quy mô dân số 8.091 người.
+L239: 
+L240: 10
+L241: 
+L242: **54.** Thành lập xã **Lý Quốc** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Lý Quốc, xã Minh Long và xã Đồng Loan (huyện Hạ Lang), nơi đặt trụ sở làm việc tại trụ sở xã Lý Quốc hiện nay.
+L243: Xã Lý Quốc có diện tích tự nhiên 102,18 km², quy mô dân số 5.966 người.
+L244: 
+L245: **55.** Thành lập xã **Vinh Quý** trên cơ sở nhập nguyên trạng 04 ĐVHC: Xã Kim Loan, xã An Lạc, xã Cô Ngân, xã Vinh Quý (huyện Hạ Lang), nơi đặt trụ sở làm việc tại trụ sở xã Vinh Quý hiện nay.
+L246: 
+L247: Xã Vinh Quý có diện tích tự nhiên 143,06 km², quy mô dân số 6.920 người;
+L248: **56.** Thành lập xã **Quang Long** trên cơ sở nhập nguyên trạng 03 ĐVHC: Xã Đức Quang, xã Thắng Lợi và xã Quang Long (huyện Hạ Lang), nơi đặt trụ sở làm việc tại trụ sở xã Quang Long hiện nay.
+L249: 
+L250: Xã Quang Long có diện tích tự nhiên 130,15 km², quy mô dân số là 5.768 người.
+L251: ## III. PHƯƠNG ÁN SẮP XẾP, TỔ CHỨC BỘ MÁY, BỐ TRÍ ĐỘI NGŨ CBCCVC, NLĐ VÀ GIẢI QUYẾT CHẾ ĐỘ, CHÍNH SÁCH KHI THỰC HIỆN SẮP XẾP ĐVHC CẤP XÃ
+L252: ### 1. Phương án và lộ trình sắp xếp, kiện toàn tổ chức bộ máy cơ quan, tổ chức sau sắp xếp ĐVHC
+L253: 
+L254: **1.1. Cơ quan Đảng, Mặt trận Tổ quốc và các tổ chức chính trị - xã hội ở cấp xã**
+L255: 
+L256: - Cơ quan Đảng: Cơ quan chuyên trách tham mưu, giúp việc cấp uỷ cấp xã gồm 03 cơ quan: (1) Văn phòng, (2) ban xây dựng đảng, (3) cơ quan uỷ ban kiểm tra đảng uỷ;
+L257: - Uỷ ban Mặt trận Tổ quốc, các tổ chức chính trị - xã hội: Thành lập Văn phòng Mặt trận Tổ quốc cấp xã để thực hiện các nhiệm vụ tham mưu, giúp việc cho Uỷ ban, Ban Thường trực Mặt trận Tổ quốc, các tổ chức chính trị - xã hội ở cấp xã.
+L258: 
+L259: **1.2. Tổ chức chính quyền địa phương**
+L260: 
+L261: Cơ cấu tổ chức chính quyền địa phương cấp xã gồm có HĐND và UBND:
+L262: 
+L263: - Hội đồng nhân dân cấp xã thành lập 02 ban chuyên môn giúp việc là Ban Pháp chế và ban Kinh tế - Xã hội. Trong đó:
+L264:   + Lãnh đạo HĐND cấp xã gồm Chủ tịch (*chức danh kiêm nhiệm*) và 01 Phó Chủ tịch (*chức danh chuyên trách*).
+L265: 
+L266:   + Các Ban của HĐND có Trưởng ban (*chức danh kiêm nhiệm*) và 01 Phó Trưởng ban (*chức danh chuyên trách*).
+L267: 
+L268: - Ủy ban nhân dân cấp xã thành lập 04 phòng và tương đương phù hợp với đặc điểm đô thị, nông thôn, gồm: (1) Văn phòng HĐND và UBND, (2) Phòng Kinh tế (đối với xã) hoặc Phòng Kinh tế, Hạ tầng và Đô thị (đối với phường), (3)
+L269: 
+L270: 11
+L271: Phòng Văn hóa - Xã hội, (4) Trung tâm phục vụ hành chính công. Thực hiện theo hướng dẫn của Chính phủ.
+L272: 
+L273: - Tổ chức và hoạt động của Ban chỉ huy quân sự ở ĐVHC cấp xã mới sau sắp xếp thực hiện theo hướng dẫn của Bộ Quốc phòng.
+L274: ### 1.3. Tổ chức đơn vị sự nghiệp giáo dục, y tế
+L275: 
+L276: *1.3.1. Tổ chức đơn vị sự nghiệp giáo dục:*
+L277: 
+L278: - Giữ nguyên các trường trung học cơ sở (THCS), tiểu học, mầm non công lập trên địa bàn ĐVHC cấp xã thuộc phạm vi sắp xếp.
+L279: - Chuyển giao **474 trường** cho chính quyền cấp xã mới quản lý gồm trường THCS, tiểu học, mầm non. Đối với trường PTDTNT THCS đang nằm trên địa bàn trung tâm huyện sẽ chuyển về xã mới của địa bàn đó quản lý và thực hiện tổ chức, sắp xếp sau khi có văn bản hướng dẫn của Trung ương và Bộ Giáo dục & Đào tạo.
+L280: - Đối với trung tâm giáo dục nghề nghiệp, trung tâm giáo dục thường xuyên thuộc Ủy ban nhân dân cấp huyện hiện nay sẽ chuyển về Sở Giáo dục và Đào tạo quản lý và tổ chức lại để thực hiện cung ứng dịch vụ theo khu vực liên xã, phường.
+L281: 
+L282: *1.3.2. Tổ chức đơn vị sự nghiệp y tế:*
+L283: 
+L284: - Phương án sắp xếp, tổ chức lại các cơ sở y tế cấp huyện, thành phố
+L285: + Đối với các Bệnh viện đa khoa huyện hiện có: duy trì các bệnh viện đa khoa huyện hiện có và chuyển thành bệnh viện đa khoa khu vực *(là đơn vị sự nghiệp công lập trực thuộc Sở Y tế)* để tổ chức cung cấp dịch vụ khám chữa bệnh cho nhân dân trong khu vực liên xã, phường.
+L286: + Đối với các Trung tâm Y tế cấp huyện, thành phố: Duy trì các Trung tâm Y tế huyện, thành phố hiện có và chuyển thành Trung tâm Y tế khu vực *(là đơn vị sự nghiệp công lập trực thuộc Sở Y tế sau sắp xếp để thực hiện các chức năng, nhiệm vụ, quyền hạn theo Thông tư số 32/2024/TT-BYT ngày 15/11/2024 của Bộ Y tế hướng dẫn chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Trung tâm Y tế huyện, quận, thị xã, thành phố thuộc tỉnh, thành phố, thành phố thuộc thành phố trực thuộc Trung ương)*, tiếp tục hỗ trợ về nhân lực, chỉ đạo chuyên môn, nghiệp vụ, bảo đảm thuốc, vật tư, thiết bị y tế cho các trạm y tế xã của các xã, phường sau sắp xếp.
+L287: - Phương án sắp xếp, tổ chức lại các phòng khám đa khoa khu vực và các trạm y tế xã, phường, thị trấn
+L288: 
+L289: + Duy trì, giữ nguyên các Phòng khám đa khoa khu vực, các Trạm Y tế xã, phường, hiện có và chuyển giao cho Ủy ban nhân dân cấp xã, phường mới quản lý. Đảm bảo mỗi xã, phường mới sau sắp xếp có ít nhất 01 Trạm Y tế. Tùy theo quy mô dân số và đặc điểm địa lý của mỗi xã, phường mới để duy trì hoặc tổ chức lại,
+L290: 
+L291: 12
+L292: thành lập thêm các Trạm Y tế do Ủy ban nhân dân cấp xã, phường quản lý để đáp ứng nhu cầu chăm sóc sức khỏe ban đầu của người dân tại địa bàn xã, phường đó.
+L293: 
+L294: + Nhân lực của các Trạm Y tế xã, phường mới được bố trí trên cơ sở tiếp nhận viên chức tại Trạm Y tế xã, phường trước đây và được điều động, bổ sung từ các cơ sở y tế cấp tỉnh, từ Trung tâm Y tế huyện, thành phố trước đây để bảo đảm mỗi Trạm Y tế xã, phường mới có ít nhất từ 02 bác sỹ trở lên.
+L295: + Tiếp tục duy trì hoạt động 11 Điểm trạm y tế theo Quyết định số 1749/QĐ-UBND ngày 25/11/2022 của Ủy ban nhân dân tỉnh Cao Bằng đến ngày 31/12/2027; 11 Điểm trạm y tế nằm trên địa bàn xã nào sau khi thực hiện sắp xếp, tổ chức lại đơn vị hành chính cấp xã và tổ chức chính quyền địa phương 02 cấp tỉnh Cao Bằng sẽ do Trạm Y tế xã mới thuộc UBND xã mới quản lý.
+L296: **1.4.** Các đơn vị sự nghiệp công lập hiện nay đang thuộc quyền quản lý của huyện uỷ, thành uỷ và UBND cấp huyện sắp xếp theo hướng tinh gọn đầu mối, bảo đảm cung ứng nhiều dịch vụ công cơ bản, thiết yếu trên địa bàn ĐVHC cấp xã, liên xã sau khi sắp xếp ĐVHC, thực hiện mô hình chính quyền địa phương 02 cấp. Trong đó:
+L297: - Trước mắt không thành lập mới Trung tâm chính trị, sử dụng Trung tâm chính trị cấp huyện hiện có theo hướng đặt trực thuộc đảng uỷ xã, phường nơi có trụ sở Trung tâm chính trị cấp huyện để phục vụ chung công tác đào tạo, bồi dưỡng cán bộ, đảng viên, công chức xã, phường của các địa phương trong cùng đơn vị hành chính cấp huyện trước sắp xếp.
+L298: - Sắp xếp, tổ chức 01 đơn vị sự nghiệp cung ứng dịch vụ sự nghiệp công cơ bản, thiết yếu cho người dân trên địa bàn xã, phường (trên cơ sở sắp xếp, bố trí đội ngũ viên chức hiện có tại Trung tâm Văn hóa và Truyền thông và Trung tâm Dịch vụ nông nghiệp cấp huyện; có thể bố trí thêm đội ngũ cán bộ, công chức cấp xã có trình độ chuyên môn phù hợp).
+L299: - Mỗi xã, phường thành lập 01 đơn vị sự nghiệp công lập (Ban quản lý dự án) hoạt động trong lĩnh vực xây dựng, phát triển quỹ đất, giải phóng mặt bằng để giúp UBND cấp xã thực hiện nhiệm vụ của cấp quyết định đầu tư hoặc nhiệm vụ chủ đầu tư đối với các dự án đầu tư xây dựng trong phạm vi địa giới hành chính của xã, phường quản lý; Đối với các dự án liên xã, liên phường, các dự án có quy mô lớn (nhóm B trở lên), kết cấu phức tạp thì cấp quyết định đầu tư sẽ là UBND tỉnh và giao cho Ban quản lý dự án chuyên ngành của tỉnh làm chủ đầu tư.
+L300: **1.5.** Tiếp tục rà soát, thực hiện việc cơ cấu lại hoặc giải thể các đơn vị sự nghiệp công lập hoạt động không hiệu quả, bảo đảm nâng cao chất lượng cung ứng dịch vụ sự nghiệp công cơ bản, thiết yếu gắn với cơ cấu lại, giảm viên chức hưởng lương từ ngân sách nhà nước theo yêu cầu của Nghị quyết số 19-NQ/TW
+L301: 
+L302: 13
+L303: 
+L304: ngày 25/10/2017 của Hội nghị Trung ương 6 khóa XII về tiếp tục đổi mới và quản lý, nâng cao chất lượng và hiệu quả hoạt động của các đơn vị sự nghiệp công lập.
+L305: **2. Phương án và lộ trình bố trí, sắp xếp cán bộ, công chức, viên chức, người lao động và người hoạt động không chuyên trách ở cấp xã sau sắp xếp ĐVHC**
+L306: 
+L307: *2.1. Phương án sắp xếp cán bộ, công chức về công tác tại cấp xã và cán bộ, công chức cấp xã*
+L308: Trước mắt giữ nguyên số lượng cán bộ, công chức, viên chức cấp huyện và cán bộ, công chức cấp xã hiện có trước sắp xếp để bố trí cho ĐVHC mới (sau sắp xếp). Thực hiện việc rà soát, tinh giản biên chế gắn với cơ cấu và nâng cao chất lượng đội ngũ CBCCVC cấp xã đáp ứng yêu cầu nhiệm vụ, bảo đảm trong thời hạn 05 năm đúng quy định.
+L309: 
+L310: **a) Sắp xếp bố trí cán bộ, công chức cấp huyện về xã**
+L311: Tổng số cán bộ công chức cấp huyện, thành phố (10 đơn vị): **1.255 người** (*trong đó khối đảng, đoàn thể: 476 người, khối chính quyền: 779 người*). Trước mắt bố trí, sắp xếp **1.255** cán bộ, công chức cấp huyện nói trên công tác tại 56 xã, phường, sau đó thực hiện tinh giản biên chế gắn với cơ cấu nâng cao chất lượng đội ngũ theo lộ trình trong 05 năm.
+L312: 
+L313: **b) Sắp xếp bố trí cán bộ, công chức cấp xã**

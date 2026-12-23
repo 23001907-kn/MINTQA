@@ -1,0 +1,47 @@
+{
+  "resolution": "1655/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "signed_pdf": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1655.pdf",
+  "signed_pdf_sha256": "b37718001a5cef52f0e8d14a3295073601b711117e2240dd1cb60e6e958fe747",
+  "signed_pdf_pages_read": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "coverage": {
+    "new_units": 63,
+    "new_unit_parent_triples": 63,
+    "new_unit_origin_triples": 185,
+    "unreorganized_units": [
+      "xã Hồ Thị Kỷ"
+    ],
+    "unreorganized_parent_updated_candidates": 1,
+    "raw_extracted_triples": 249,
+    "scope_by_origin": {
+      "whole": 144,
+      "partial": 22,
+      "remainder": 19
+    }
+  },
+  "cross_resolution_name_collisions": {
+    "checked_candidate_subject_object_pairs": 185,
+    "different_new_subject_province": 8,
+    "semantic_entity_resolution": "pending"
+  },
+  "provenance": {
+    "origin_review": "data\\week5\\work\\final_execution_20261217\\nq1655_185_scope_identity_review.jsonl",
+    "clause_comparison": "data\\week5\\work\\closure_20261216\\nq1655_clause_comparison.jsonl",
+    "unchanged_unit_evidence": "data\\week5\\work\\closure_20261216\\nq1655_hothiky_endpoint_evidence.json"
+  },
+  "date_note": "Văn bản NQ hiệu lực 16/06/2025; chính quyền đơn vị mới hoạt động 01/07/2025. Ngày fact chưa áp đặt thống nhất khi còn cần quyết định quy ước.",
+  "limitations": [
+    "Trích xuất theo NQ không xác nhận New theo Wikidata T1.",
+    "Địa bàn cũ và QID chưa được xác minh đồng loạt; chưa coi 249 là unique ngữ nghĩa toàn nguồn.",
+    "Các verdict C1–C5 và mẫu lịch sử không thay đổi."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "resolution": "1681",
+  "added_candidate": "S1-1681-UPD-MUONGBAM-PARENT",
+  "t1_evidence": "https://data.sonla.gov.vn/storage/all/2024/11/FkWiv3sisWD0td7LkDf4C4y1Dsk7TYtlCrOk4kYu.PDF#page=1",
+  "source_resolution": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1681-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-son-la-nam-2025-119250616213654219.htm",
+  "additional_findings": [
+    {
+      "subject": "Tân Yên",
+      "issue": "Established 2025-02-01, so cannot assume same subject existed at T1.",
+      "source": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43243/52857-1-20241283-12841280-nq-ubtvqh15.pdf"
+    },
+    {
+      "subject": "Suối Tọ",
+      "issue": "Boundary changed 2025-02-01, so same-entity T1 comparison requires application of source convention and identity review.",
+      "source": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/11/43243/52857-1-20241283-12841280-nq-ubtvqh15.pdf"
+    }
+  ],
+  "status": "PARTIAL"
+}

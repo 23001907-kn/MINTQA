@@ -1,0 +1,32 @@
+{
+  "resolution": "1679/NQ-UBTVQH15",
+  "status": "UNRESOLVED_WITH_REASON",
+  "signed_pdf": {
+    "path": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1679.pdf",
+    "sha256": "212867d2561f3898b1aac439a64485efc36e4852dc3484c8cca061ca0c9eb2c5",
+    "page": 1,
+    "clause_3": "Điều chỉnh một phần diện tích của xã Hải Hòa để nhập vào xã Hải Lạng.",
+    "page_2_clause_7": "Sắp xếp xã Đồng Rui, một phần xã Hải Lạng và một phần xã Hải Hòa được điều chỉnh theo khoản 3 thành xã Hải Lạng mới.",
+    "inspection": "Raster pages nq1679_signed_1.png and nq1679_signed_2.png visually inspected."
+  },
+  "gazette": {
+    "url": "https://congbao.cdnchinhphu.vn/CongBaoCP/VanBan/2025/6/45135/56868-1-2025805-8061679-nq-ubtvqh15.pdf",
+    "pdf_page": 2,
+    "printed_page": 20,
+    "clause_3": "Điều chỉnh một phần diện tích tự nhiên của xã Hải Hòa để nhập vào xã Hải Lạng."
+  },
+  "government_web_full_text": {
+    "url": "https://xaydungchinhsach.chinhphu.vn/sap-xep-dvhc-danh-sach-54-xa-phuong-dac-khu-cua-tinh-quang-ninh-119250623075745303.htm",
+    "clause_3": "Sắp xếp một phần diện tích tự nhiên, quy mô dân số của xã Hải Lạng và một phần diện tích tự nhiên của xã Hải Hòa thành xã mới có tên gọi là xã Hải Hòa."
+  },
+  "statistics_crosswalk": {
+    "url": "https://danhmuchanhchinh.nso.gov.vn/Doi_Chieu_Moi.aspx",
+    "observation": "Hải Hòa retains code 06799; part of its area adjusted into Hải Lạng."
+  },
+  "provincial_account": {
+    "url": "https://www.quangninh.gov.vn/chuyen-de/antoangiaothong/Trang/ChiTietTinTuc.aspx?nid=157354",
+    "observation": "Describes new Hải Hòa as based on portions of the old Hải Hòa and Hải Lạng."
+  },
+  "conclusion": "Signed PDF and gazette agree on clause 3, while government web full text and a provincial description differ. No explicit correction or authoritative resolution of the contradictory texts located. Do not decide formation or scopes solely to match aggregate totals. Three disputed clause-3 candidates quarantined; other signed-text candidates retained.",
+  "decision_needed": "Which authoritative version or formal correction governs the existence and predecessor composition of Hai Hoa and the scope of Hai Lang?"
+}

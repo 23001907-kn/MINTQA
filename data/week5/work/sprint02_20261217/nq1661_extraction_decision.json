@@ -1,0 +1,19 @@
+{
+  "resolution": "1661/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 45,
+    "parent_relations": 45,
+    "predecessor_mentions": 129,
+    "unchanged_units": 0,
+    "updated_parent_relations": 0,
+    "raw_extracted_triples": 174
+  },
+  "source": "data/week5/work/source1_batch_stage_20261213_v2/congbao_801_802.pdf pages 65-69",
+  "clause39": "Source text joined Pu Nhi and following word; two existing candidate IDs checked directly.",
+  "limitations": [
+    "Legal identity, QIDs, T1 KG and semantic dedup remain open."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "resolution": "1669/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 114,
+    "parent_relations": 114,
+    "predecessor_mentions": 441,
+    "unchanged_units": 0,
+    "updated_parent_relations": 0,
+    "raw_extracted_triples": 555
+  },
+  "evidence": {
+    "clauses": "sprint06 automated_clause_reconciliation.jsonl: regular clauses match, clause 17 parser spacing manually reviewed",
+    "specials": "sprint06 nq1669_special_evidence.jsonl: clause 90 has three remainders, clause 113 has 12 predecessors",
+    "bach_long_vi": "https://cdn.haiphong.gov.vn/gov-hpg/SiteFolders/Root/6464/DT%20l%E1%BA%A7n%204%20%C4%90%E1%BB%81%20%C3%A1n%20SX%C4%90VHC%20c%E1%BA%A5p%20huy%E1%BB%87n%2C%20c%E1%BA%A5p%20x%C3%A3.pdf#page=44",
+    "scope": "Clause 114 restructures the entire Bach Long Vi district, which had no commune-level divisions; parent only in source-1 predecessor scope.",
+    "summary": "114 new units; signed summary reports 114 and no unchanged communes."
+  },
+  "limitations": [
+    "Names and scope do not establish identity or semantic dedup.",
+    "QIDs and exact fact-effective dates remain unverified."
+  ]
+}

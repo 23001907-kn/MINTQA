@@ -1,0 +1,63 @@
+{
+  "status": "PARTIAL",
+  "date": "2026-12-20",
+  "baseline": "global_bulk_20261220",
+  "batches": [
+    {
+      "batch": "01",
+      "attempted_distinct": 1000,
+      "resolved_event_scope": 1000,
+      "unresolved": 0
+    },
+    {
+      "batch": "02",
+      "attempted_distinct": 1000,
+      "resolved_event_scope": 1000,
+      "unresolved": 0
+    },
+    {
+      "batch": "03",
+      "attempted_distinct": 1135,
+      "resolved_event_scope_after_exception_review": 1135,
+      "unresolved": 0
+    }
+  ],
+  "exception_rechecks": [
+    {
+      "attempted": 175,
+      "resolved": 173,
+      "unresolved": 2
+    },
+    {
+      "attempted": 2,
+      "resolved": 2,
+      "unresolved": 0
+    }
+  ],
+  "scope": {
+    "new_contextual_parent_mappings": 3135,
+    "all_parent_candidate_mappings": 3191,
+    "total_fact_mappings": 3778,
+    "entity_catalog_records": 666,
+    "exact_triple_duplicates_in_scope": 0,
+    "resolutions_with_new_parent_mappings": 33,
+    "identity_dedup_complete_resolutions": 0,
+    "extraction_complete_resolutions": 16
+  },
+  "limits": [
+    "Entity IDs and fact keys are contextual; global identity and cross-source semantic dedup not complete.",
+    "Candidate New and provisional entity evidence are not proof of C1-C5 or T1 Wikidata absence.",
+    "33 province IDs are scoped as 2025 endpoint; QIDs remain unverified."
+  ],
+  "validation": [
+    "Full regression: 238 tests passed in 28.15 seconds",
+    "3135 object updates, source evidence, schema, 3778 mappings, and 3191 parent coverage checked",
+    "PDF four pages and 103 lines match summary"
+  ],
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "187f9dd9f7e21b667459b5be80c7bc4c02c83147f8b69d5d8f2216aca17e9625",
+    "candidate_facts_20_fields.jsonl": "8b72f198bfe8e6459a1f9d3f868876d78f6bcdfe5479e378f86a689c059710a0",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "6178aa7b93aa3cea094414e8473d757defa5495e8bce455a95cc7a374300c569"
+  }
+}

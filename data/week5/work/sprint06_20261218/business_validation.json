@@ -1,0 +1,34 @@
+{
+  "candidate_count": 13487,
+  "candidate_labels": {
+    "New": 13447,
+    "Updated": 40
+  },
+  "popularity_count": 1000,
+  "historic_valid": 978,
+  "missing_alias": 22,
+  "F_R": {
+    "R": 392,
+    "F": 441,
+    "None": 167
+  },
+  "resolutions_complete": 14,
+  "formal_entity_resolution_complete": 0,
+  "quarantined": [
+    "S1-1679-003-parent",
+    "S1-1679-003-origin-1",
+    "S1-1679-003-origin-2"
+  ],
+  "historical_scan": {
+    "pages_total": 2109223,
+    "pages_eligible": 1271847,
+    "sentences": 11722091,
+    "eof": true,
+    "complete_valid": true,
+    "reference_checked_sentences": 0,
+    "reference_disagreements": 0
+  },
+  "semantic_unique": "NA",
+  "regression": "30 passed",
+  "pdf_check": "4 pages, 102 matched text lines; rendered pages inspected"
+}

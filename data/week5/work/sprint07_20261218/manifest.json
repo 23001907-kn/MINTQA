@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-18",
+  "status": "PARTIAL",
+  "baseline_sprint06": {
+    "candidate_count": 13487,
+    "extraction_complete": 14,
+    "identity_dedup_complete": 0,
+    "historical_pass_fail_unverified": [
+      7,
+      0,
+      70
+    ]
+  },
+  "current": {
+    "candidate_count": 13489,
+    "labels": {
+      "New": 13447,
+      "Updated": 42
+    },
+    "extraction_complete": 16,
+    "extraction_total": 34,
+    "scoped_raw_new": 5710,
+    "scoped_raw_updated": 30,
+    "identity_dedup_complete": 0,
+    "entity_subject_provisional": 3192,
+    "candidate_subject_links": 13102,
+    "semantic_unique": null,
+    "source2_5_universes_complete": 0,
+    "historical_pass_fail_unverified": [
+      7,
+      0,
+      70
+    ]
+  },
+  "popularity": {
+    "records": 1000,
+    "unclassified_reason": {
+      "positive_median_tie_rule_unspecified": 145,
+      "missing_alias": 22
+    },
+    "reproduced_rho": 0.9018679618304212,
+    "n": 978,
+    "sample_sha256_verified": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+    "alias_sha256_verified": "f31699d6bcb237b8a207d854d31681de1bb5447c053fb5b35fac813fcc5b06dd",
+    "checkpoint_eof": true,
+    "reference_checked_sentences": 0
+  },
+  "validation": "30 regression tests passed; all candidate IDs unique and have 20 fields; 1000 popularity rows; 2022 rho reproduced; sample and alias hashes match checkpoint; quarantined IDs absent; PDF four pages, 103 matched lines.",
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "5dab958c132868433db2695c0ec0f0ded966c36ffb77515c4b737bbe494cba82",
+    "candidate_facts_20_fields.jsonl": "87e53d4a71a4b557b8e2289088103d9b3afe42202c7f4c9cfcc2688820af8383",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "8268d968f0786829cc4a41af9a85c3a8f4c7106c39f22958acfe7be99ab64424"
+  },
+  "limitations": [
+    "Subject mapping is provisional and does not resolve predecessor identity or semantic dedup.",
+    "2022 alias validity at snapshot unverified; full scan reference mode checked zero sentences.",
+    "18 source-1 resolutions and universes for sources 2-5 remain partial.",
+    "Question for teacher: resolve contradictory NQ1679 texts and F/R positive-median ties."
+  ]
+}

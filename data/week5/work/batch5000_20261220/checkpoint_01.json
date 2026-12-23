@@ -1,0 +1,18 @@
+{
+  "batch": 1,
+  "attempted": 5000,
+  "official_document_provenance_confirmed": 4186,
+  "remaining_without_new_provenance_conclusion": 814,
+  "new_subject_identity_confirmed": 0,
+  "new_object_identity_confirmed": 0,
+  "new_both_identity_confirmed": 0,
+  "semantic_dedup_completed": 0,
+  "status": "PARTIAL_PROVENANCE_ONLY",
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "33e1ddd80451812deb009dfc08f5527475a0261656800f6dd922ffef8b525a07",
+    "candidate_facts_20_fields.jsonl": "5ea3a38407be2147b886af3f98f2cc0c49f9f5890d78c0a3ad42bab73b6f7e2b",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "a8263709f2877bb9176c63ac72710104c0960a4ddc0d1cb093c310ffbc358249"
+  },
+  "validation": "All 20-field schemas and provenance updates verified; PDF four pages and 103 lines match summary."
+}

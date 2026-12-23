@@ -1,0 +1,21 @@
+{
+  "missing_F_R_reasons": {
+    "positive_median_tie_rule_unspecified": 145,
+    "missing_alias": 22
+  },
+  "other_explicit_causes": {
+    "missing_fact_pop_without_missing_alias": 0,
+    "insufficient_group": 0,
+    "missing_subject_type": 0
+  },
+  "spearman_2022_2026": 0.9018679618304212,
+  "paired_n": 978,
+  "legacy_strict_rho": 0.9157788857506062,
+  "legacy_strict_n": 978,
+  "F_R": {
+    "R": 392,
+    "F": 441,
+    "None": 167
+  },
+  "metadata_repaired": "Cleared stale missing reasons for populated values and labeled unresolved reasons individually; no numeric counts changed."
+}

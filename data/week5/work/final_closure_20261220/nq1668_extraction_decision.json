@@ -1,0 +1,23 @@
+{
+  "resolution": "1668/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 95,
+    "parent_relations": 95,
+    "predecessor_mentions": 258,
+    "unchanged_units": 8,
+    "updated_parent_relations": 8,
+    "raw_extracted_triples": 361
+  },
+  "evidence": {
+    "regular": "89 regular clauses checked by subject and source IDs.",
+    "specials": "Six parser exceptions checked against signed source, including numeric names.",
+    "unchanged": "nq1668_added_evidence.json; eight prior districts supported by official proposals with 2024 inventory."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Individual exact fact effective dates remain unverified."
+  ]
+}

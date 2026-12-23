@@ -1,0 +1,25 @@
+{
+  "resolution": "1660/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 95,
+    "parent_relations": 95,
+    "predecessor_mentions": 287,
+    "unchanged_units": 6,
+    "updated_parent_relations": 7,
+    "renamed_retained_boundary_units": 1,
+    "raw_extracted_triples": 389
+  },
+  "evidence": {
+    "regular": "89 regular clauses checked by subject and source IDs.",
+    "specials": "Six special clauses checked; 10 missing predecessors in clauses 66 and 89 added.",
+    "clause_96": "Krông Na simply renamed Buôn Đôn with unchanged area and population. The commune retained boundaries, was renamed and changed direct parent; included separately as one Updated candidate, not as a newly merged unit.",
+    "unchanged": "nq1660_added_evidence.json; six unchanged candidates; individual T1 continuity pending."
+  },
+  "limitations": [
+    "The renamed unchanged-boundary unit is counted separately from six expressly unchanged units.",
+    "Extraction is not global identity dedup, QID or C1-C5 verification."
+  ]
+}

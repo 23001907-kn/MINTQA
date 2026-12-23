@@ -1,0 +1,69 @@
+{
+  "fact_id": "S5-2025-HANOI-CHUTICH",
+  "before": {
+    "source_id": "5",
+    "domain": "nhân sự",
+    "label": "Updated",
+    "subject": "thành phố Hà Nội",
+    "subject_qid": null,
+    "object_qid": null,
+    "effective_date": null,
+    "access_date": "2026-12-13",
+    "label_source": "official_doc",
+    "in_sample": false,
+    "check_result": "UNVERIFIED",
+    "fail_reason": {
+      "5": "Cần xác minh QID, ngày hiệu lực cụ thể, tính đầy đủ giá trị trung gian và loại trùng ngữ nghĩa; không thuộc mẫu chính thức."
+    },
+    "fact_id": "S5-2025-HANOI-CHUTICH",
+    "relation": "chủ tịch UBND",
+    "object": "Vũ Đại Thắng",
+    "old_value": "Trần Sỹ Thanh",
+    "intermediate_values": [
+      {
+        "value": "Nguyễn Đức Trung",
+        "role": "Chủ tịch UBND thành phố Hà Nội",
+        "source_url": "https://baochinhphu.vn/phe-chuan-ket-qua-bau-mien-nhiem-chuc-vu-chu-tich-pho-chu-tich-ubnd-ha-noi-102251118120353577.htm"
+      }
+    ],
+    "passed_date": "2025-12-09",
+    "doc_url": "https://vanban.chinhphu.vn/?docid=216161&pageid=27160",
+    "quote": "Quyết định số 2669/QĐ-TTg phê chuẩn kết quả bầu chức vụ Chủ tịch Ủy ban nhân dân thành phố Hà Nội nhiệm kỳ 2021–2026."
+  },
+  "after": {
+    "source_id": "5",
+    "domain": "nhân sự",
+    "label": "Updated",
+    "subject": "thành phố Hà Nội",
+    "subject_qid": null,
+    "object_qid": null,
+    "effective_date": "2025-12-09",
+    "access_date": "2026-12-13",
+    "label_source": "official_doc",
+    "in_sample": false,
+    "check_result": "UNVERIFIED",
+    "fail_reason": {
+      "5": "Đã đối chiếu hai mốc và quyết định hiệu lực; QID, dedup ngữ nghĩa và điều kiện kiểm chứng benchmark chưa xác minh."
+    },
+    "fact_id": "S5-2025-HANOI-CHUTICH",
+    "relation": "chủ tịch UBND",
+    "object": "Vũ Đại Thắng",
+    "old_value": "Trần Sỹ Thanh",
+    "intermediate_values": [
+      {
+        "value": "Nguyễn Đức Trung",
+        "role": "Chủ tịch UBND thành phố Hà Nội",
+        "source_url": "https://baochinhphu.vn/phe-chuan-ket-qua-bau-mien-nhiem-chuc-vu-chu-tich-pho-chu-tich-ubnd-ha-noi-102251118120353577.htm"
+      }
+    ],
+    "passed_date": "2025-12-09",
+    "doc_url": "https://vanban.chinhphu.vn/?docid=216161&pageid=27160",
+    "quote": "Điều 1 phê chuẩn kết quả bầu ông Vũ Đại Thắng; Điều 2: Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành."
+  },
+  "signed_pdf": "data\\week5\\work\\final_execution_20261217\\2669-ttg.signed.pdf",
+  "signed_pdf_sha256": "ea68c2639566f8a6f890ae86116cb0bafc1426a3e21685e95ad08896a12d5a07",
+  "effective_clause": "Điều 2: Quyết định này có hiệu lực thi hành kể từ ngày ký ban hành.",
+  "decision_date": "2025-12-09",
+  "election_date": "2025-11-28",
+  "scope": "endpoint reconciliation, not benchmark verification"
+}

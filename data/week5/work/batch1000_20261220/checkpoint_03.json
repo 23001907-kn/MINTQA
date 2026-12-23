@@ -1,0 +1,15 @@
+{
+  "batch": 3,
+  "attempted": 1135,
+  "resolved": 960,
+  "unresolved": 175,
+  "resolutions": 10,
+  "notes": "No QID or benchmark verification; object updated to formal provincial-level name. Unresolved refers to parent candidates with missing/mismatching evidence only.",
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "b137722cfc6e6fc78f36a4d63bfbc9a9918b8b97a6fe0d79464f07889191b279",
+    "candidate_facts_20_fields.jsonl": "6764859816259dbf37b3fb153b012e3d0cafc911d067d4ea85add5c5bd2dc802",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "6178aa7b93aa3cea094414e8473d757defa5495e8bce455a95cc7a374300c569"
+  },
+  "validation": "Candidate schema, IDs, mapped object values, QID and verdict checked; PDF 4 pages and 103 lines match summary."
+}

@@ -1,0 +1,27 @@
+{
+  "1654": {
+    "extraction_status": "EXTRACTION_COMPLETE",
+    "decision": "nq1654_extraction_decision.json",
+    "note": "Four Kiên Hải commune predecessors established from provincial source and added; six unchanged commune candidates added. Identity and verification remain incomplete."
+  },
+  "1679": {
+    "extraction_status": "PARTIAL",
+    "clause_3": "Official sources conflict between an adjustment to Hải Lạng and a new Hải Hòa formed from parts of two communes; see nq1679_clause03_conflict.json.",
+    "clause_7": "Contribution scope of Hải Hòa depends on clause 3 conflict.",
+    "unchanged": "Cái Chiên Updated candidate added; exact effective date unverified."
+  },
+  "1684": {
+    "extraction_status": "PARTIAL",
+    "clauses_7_110": "Six missing predecessor candidates added from signed text.",
+    "clause_57": "Parser split Lao Và Chải into two incorrect names; one corrected candidate exists.",
+    "clause_111": "Phong Quang exists as manually corrected candidate, omitted from parser output.",
+    "unchanged": "13 Updated candidates added with old parents based on official 2023 list; T1 continuity remains to be demonstrated.",
+    "count_limitation": "Exact source-wide count and semantic uniqueness remain pending complete comparison and identity review."
+  },
+  "1658": {
+    "extraction_status": "EXTRACTION_COMPLETE",
+    "decision": "nq1658_extraction_decision.json",
+    "limitation": "Not entity resolution complete or benchmark verified."
+  },
+  "other_resolutions": "See source1_current_clause_review.jsonl and original source/gazette; generated parser comparison is triage and is not proof of completeness."
+}

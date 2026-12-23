@@ -1,0 +1,13 @@
+{
+  "source_pdf": "data/week5/work/source1_batch_stage_20261213_v2/congbao_803_804.pdf#page=83",
+  "clause": 23,
+  "raw_quote": "Sắp xếp toàn bộ diện tích tự nhiên, quy mô dân số của các xã Hương Bình, Bình Thành và Bình Tiếnthành xã mới có tên gọi là xã Bình Điền .",
+  "issue": "Source PDF has missing space between name and following word; source quote is preserved verbatim, three old entities transcribed from text.",
+  "candidate_ids": [
+    "S1-1675-023-origin-sprint02-01",
+    "S1-1675-023-origin-sprint02-02",
+    "S1-1675-023-origin-sprint02-03"
+  ],
+  "scope": "whole",
+  "old_identity": "UNVERIFIED"
+}

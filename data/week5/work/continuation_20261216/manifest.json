@@ -1,0 +1,26 @@
+{
+  "delivery": {
+    "bao_cao_tuan5.pdf": {
+      "sha256": "586fa629ab9b7f20f8c966cd73c135f5d8970a8b017d49adbd0c66c0d7196cb7",
+      "bytes": 286375
+    },
+    "candidate_facts_20_fields.jsonl": {
+      "sha256": "4aa32c535efe55fecaaee36ac4607f8e97e9f51b56e1221dcca4a30fa4874720",
+      "bytes": 11247398
+    },
+    "summary.py": {
+      "sha256": "7f55e359fd20204386027d6b8e06a5ee0b583f7cf26407b6f835a0d149111b8f",
+      "bytes": 14025
+    },
+    "popularity_results.jsonl": {
+      "sha256": "a592cb569d9447ccb1e28d7583c78027190352d3fa1d5d051a0216505b8f7fef",
+      "bytes": 3012834
+    }
+  },
+  "candidate_rows": 12487,
+  "popularity_rows": 1000,
+  "pdf_pages": 4,
+  "gate_task1": "PARTIAL",
+  "gate_task3": "PARTIAL",
+  "week5_final_gate": "PARTIAL"
+}

@@ -1,0 +1,29 @@
+{
+  "evidence": {
+    "Q1033985": {
+      "reason": "Historical cleaned prose exceeds 1500 even after removing all whitespace; creator status not inferred.",
+      "conservative_nonwhitespace_characters": 1811,
+      "revision_id": 71782696,
+      "timestamp": "2024-09-20T09:31:29Z",
+      "pageid": 42519,
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=%C4%90%E1%BA%B7ng+Tr%E1%BA%A7n+C%C3%B4n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+      "raw_response": "data\\week5\\work\\task3_t1_bot_individual_20261213\\batch_008.json",
+      "method": "week5_popularity_11c.clean, then exclude all whitespace from count; historical revision at or before T1"
+    },
+    "Q10731138": {
+      "reason": "Historical cleaned prose exceeds 1500 even after removing all whitespace; creator status not inferred.",
+      "conservative_nonwhitespace_characters": 3726,
+      "revision_id": 71945828,
+      "timestamp": "2024-11-17T14:08:46Z",
+      "pageid": 285496,
+      "url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ai+%C4%91%C3%A3+%C4%91%E1%BA%B7t+t%C3%AAn+cho+d%C3%B2ng+s%C3%B4ng%3F&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+      "raw_response": "data\\week5\\work\\task3_t1_bot_individual_20261213\\serial_021.json",
+      "method": "week5_popularity_11c.clean, then exclude all whitespace from count; historical revision at or before T1"
+    }
+  },
+  "changed_fact_ids": [
+    "wikidata_336a48650a02718bb41532a2e4665b459c4a6affaff0b273ecaa49e6ad91d1a7",
+    "wikidata_338afb458cb5b0bdb9e945ada8b73554f38ed4aa59dea7322dc548a628971563",
+    "wikidata_f71bdc0daf973482301c0e05319ec0b1e5dc2a5b4b29e13a4d22366970afb019"
+  ]
+}

@@ -1,0 +1,2 @@
+﻿import json,pathlib,collections
+W=pathlib.Path('data/week5');q=[json.loads(s) for s in (W/'work/closure_20261216/nq1655_clause_comparison.jsonl').open(encoding='utf8')];p=json.loads((W/'runs/week5_source_completeness_20261212/resolution1655_counts.json').read_text(encoding='utf8'));print(len(q),sum(sum(r.get('expected',{}).values()) for r in q),sum(sum(r.get('existing',{}).values()) for r in q),sum(x['expected_origin_count_pdf_manual'] for x in p),sum(x['candidate_origin_count'] for x in p),len(p))

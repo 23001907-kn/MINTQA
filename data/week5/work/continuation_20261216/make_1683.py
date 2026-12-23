@@ -1,0 +1,5 @@
+﻿from pathlib import Path
+s=Path('data/week5/work/continuation_20261216/nq1663_batch.py').read_text(encoding='utf8');a=s.index('expected=');b=s.index('\ndef norm',a)
+s=s[:a]+'''expected={39:[('xã Hà Châu','whole'),('xã Nga My','whole'),('xã Điềm Thụy','whole'),('xã Thượng Đình','remainder')],76:[('phường Trưng Vương','whole'),('phường Túc Duyên','whole'),('phường Đồng Quang','whole'),('phường Quang Trung','whole'),('phường Hoàng Văn Thụ','whole'),('phường Tân Thịnh','whole'),('phường Phan Đình Phùng','whole'),('phường Gia Sàng','partial')],79:[('phường Hương Sơn','whole'),('xã Đồng Liên','whole'),('phường Gia Sàng','remainder'),('phường Cam Giá','remainder')],87:[('phường Trung Thành (thành phố Phổ Yên)','whole'),('phường Đông Cao','whole'),('phường Tân Phú','whole'),('phường Thuận Thành','whole')]}
+'''+s[b:]
+s=s.replace('1663','1683').replace('len(evidence)==12','len(evidence)==20').replace('nq1683_three_clauses.jsonl','nq1683_four_clauses.jsonl');Path('data/week5/work/continuation_20261216/nq1683_batch.py').write_text(s,encoding='utf8')

@@ -1,0 +1,303 @@
+MINTQA-VI — Giao việc tuần 5
+Dec 4, 2026  · ​Duc Pham
+Đã chốt
+Nội dung
+Quyết định
+T₁
+Hết ngày 31/12/2024, giờ Việt Nam. Giữ nguyên.
+T₂
+Hết ngày 31/12/2025, giờ Việt Nam. Giữ nguyên.
+Thay đổi nhân sự năm 2026 không tính.
+Nhóm mô hình chính
+Chọn sau khi xong dữ liệu. Nhóm chính chỉ gồm mô
+hình mở có cutoff không muộn hơn 12/2024. Mô
+hình có cutoff muộn hơn vẫn đánh giá nhưng báo
+cáo riêng.
+Chỉ số popularity chính
+fact_pop , dùng để gán nhãn F/R.
+Chỉ số phụ
+vi_views : tổng 12 tháng năm 2024, trang thiếu
+tháng thì để NA, không gán 0. vi_inlinks : số hiện
+tại, ghi ngày đo. global_pop : sitelinks tại T₁ và lượt
+xem enwiki 2024, báo cáo riêng.
+Gán F/R
+Theo trung vị fact_pop  tính riêng cho từng quan
+hệ. Quan hệ dưới 30 fact gộp theo loại thực thể chủ
+thể. Nếu trung vị bằng 0: R là fact có fact_pop  = 0.
+bot_stub
+Trang do tài khoản bot (cục bộ hoặc toàn cục) tạo
+và có văn bản thuần dưới 1.500 ký tự tại T₁. Trong
+VI-POP, tối đa 10% thực thể mỗi loại.
+VI-POP
+Mục tiêu ~800 câu, tối thiểu 600. Nhóm
+P17/P27/P495 tối đa 20% số fact.
+VI-TI
+Mục tiêu ~500 câu, tối thiểu 300. Ít nhất 50% số
+câu có một hop N. Ít nhất 150 fact New khác nhau
+đã kiểm chứng. Hành chính tối đa 60% số fact New.
+VI-UPD
+Mục tiêu ~300 câu, tối thiểu 200. Mỗi câu có đúng
+một hop U. Ít nhất 150 fact Updated khác nhau.
+Hành chính và nhân sự mỗi loại ít nhất 30%.
+Page 1 of 7
+Danh sách việc tuần 5
+Làm theo thứ tự dưới đây. Chi tiết từng việc nằm ở các mục sau.
+Việc 1: Đếm New và Updated theo từng nguồn
+Với mỗi nguồn dưới đây, đếm toàn bộ fact mà nguồn đó cho được, không chọn ví dụ. Đọc
+văn bản gốc, trích fact ra bảng, rồi đếm bằng script.
+Việc 1, nguồn 1–2: đếm toàn bộ fact New/Updated từ các nghị quyết sắp xếp xã, tỉnh,
+gồm cả trung tâm hành chính mới.
+Việc 1, nguồn 3–5: đếm toàn bộ thay đổi về bộ, nhân sự cấp bộ và cấp tỉnh, từ
+01/01/2025 đến 31/12/2025.
+Việc 2: kiểm chứng ngẫu nhiên 30 fact mỗi nguồn, tính tỷ lệ đạt và khoảng tin cậy 95%.
+Việc 1, nguồn 6–7: quét trong tối đa 2 ngày, kể cả bài viwiki tạo sau T₁.
+Việc 3: tính lại fact_pop  gần T₁, ma trận tương quan đủ 5 chỉ số, gắn cờ bot_stub .
+Đối chiếu số dự kiến đạt với mức tối thiểu ở mục Đã chốt. Chỗ nào có nguy cơ thiếu thì
+nêu rõ.
+#
+Nguồn
+Fact New cần
+đếm
+Fact Updated cần
+đếm
+Văn bản gốc
+1
+Sắp xếp đơn vị
+hành chính cấp
+xã, hiệu lực
+01/07/2025
+xã/phường mới →
+thuộc tỉnh;
+xã/phường mới →
+hình thành từ xã
+cũ
+xã/phường không
+sắp xếp → cấp
+trên trực tiếp đổi
+từ huyện sang
+tỉnh
+Nghị quyết của
+UBTVQH cho từng
+tỉnh, đủ 34 tỉnh/thành
+2
+Hợp nhất tỉnh
+tỉnh mới → hình
+thành từ tỉnh cũ;
+ngày thành lập
+tỉnh giữ tên →
+trung tâm hành
+chính (thủ phủ),
+lãnh đạo
+Nghị quyết
+202/2025/QH15
+3
+Sắp xếp bộ, cơ
+quan ngang bộ
+năm 2025
+bộ mới → hình
+thành từ bộ cũ
+bộ giữ tên → chức
+năng hoặc cơ
+quan được sáp
+nhập vào
+Nghị quyết của Quốc
+hội về cơ cấu tổ chức
+Chính phủ năm 2025
+Page 2 of 7
+Với nguồn 1–5, đếm hết. Với nguồn 6–7, đếm trong tối đa 2 ngày làm việc và ghi rõ phạm vi
+đã quét (ví dụ: "phim chiếu rạp năm 2025 theo danh sách X").
+Mỗi nguồn báo cáo đủ các số sau:
+1. Số fact thô trích được.
+2. Số còn lại sau khử trùng lặp, kể cả trùng giữa các nguồn.
+3. Số khớp được QID Wikidata cho cả chủ thể và đối tượng.
+4. Số có ngày hiệu lực rõ đến ngày.
+Mọi nguồn chỉ tính thay đổi có hiệu lực trong khoảng (T₁, T₂], tức từ 01/01/2025 đến hết
+31/12/2025. Nếu một chức vụ đổi người nhiều lần trong khoảng này, Updated so giá trị tại T₁
+với giá trị tại T₂. Người giữ chức ở giữa ghi vào cột intermediate_values , không dùng làm
+đáp án.
+#
+Nguồn
+Fact New cần
+đếm
+Fact Updated cần
+đếm
+Văn bản gốc
+4
+Nhân sự cấp bộ
+—
+bộ → bộ trưởng
+chính thức
+Danh sách thành viên
+Chính phủ trên
+chinhphu.vn; nghị
+quyết phê chuẩn
+5
+Nhân sự cấp tỉnh
+—
+tỉnh → bí thư tỉnh
+ủy; tỉnh → chủ
+tịch UBND
+Cổng thông tin của
+34 tỉnh/thành; Báo
+Chính phủ
+6
+Văn hóa, thể thao,
+doanh nghiệp
+phim → ngày phát
+hành; giải đấu →
+đội vô địch
+câu lạc bộ, đội
+tuyển → huấn
+luyện viên trưởng;
+doanh nghiệp
+niêm yết → CEO
+Báo chính thống;
+công bố thông tin của
+sở giao dịch chứng
+khoán
+7
+Thực thể mới
+bài viwiki được
+tạo sau T₁ về sự
+kiện, công trình,
+tổ chức, giải
+thưởng → ngày
+thành lập hoặc
+diễn ra, địa điểm
+—
+Nhật ký tạo trang
+viwiki (API logevents,
+letype=create); đối
+chiếu quyết định
+thành lập hoặc báo
+chính thống
+Page 3 of 7
+Việc 2: Kiểm chứng mẫu và tính tỷ lệ đạt
+Không cần kiểm chứng hết mọi fact trong tuần này. Với mỗi nguồn, lấy ngẫu nhiên 30 fact
+(ít hơn 30 thì lấy hết), cố định seed, rồi kiểm tra từng fact theo danh sách sau:
+1. Đúng chủ thể, quan hệ và đối tượng theo văn bản gốc.
+2. New: statement không có trong Wikidata tại T₁ và sự kiện xảy ra sau T₁, không muộn
+hơn T₂.
+3. Updated: cùng chủ thể và quan hệ; có giá trị cũ đúng tại T₁ và giá trị mới đúng tại T₂,
+mỗi giá trị có nguồn.
+4. Định danh rõ: chủ thể mới và cũ cùng tên được phân biệt (ví dụ xã Hy Cương cũ và
+mới).
+5. Câu hỏi về fact này có một đáp án duy nhất, không mơ hồ.
+Fact đạt khi qua cả 5 điều kiện. Với mỗi fact bị loại, ghi điều kiện bị trượt.
+Kết quả cần nộp là tỷ lệ đạt theo từng nguồn và số fact dự kiến đạt (= số sau khử trùng
+lặp × tỷ lệ đạt). Báo cáo cả khoảng tin cậy 95% (Wilson) của tỷ lệ đạt.
+Việc 3: Tính popularity theo định nghĩa đã chốt
+Tính lại các chỉ số theo mục Đã chốt, trên một mẫu fact mới đa dạng hơn.
+1. Lấy lại mẫu 1.000 fact. Nhóm P17, P27, P495 chiếm tối đa 20%. Phần còn lại lấy từ các
+quan hệ sẽ dùng trong benchmark: P131, P36, P6, P488, P169, P286, P35, P39, P57, P50,
+P159, P19, P20.
+2. Tính fact_pop  trên bản viwiki gần T₁ nhất. Tìm bản dump tháng 01/2025 hoặc
+12/2024 trên dumps.wikimedia.org hoặc archive.org. Nếu không có, dùng bản cũ nhất
+tải được và ghi rõ ngày. Báo cáo Spearman giữa bản này và bản 2026 trên cùng tập
+fact.
+3. Gán F/R theo quy tắc đã chốt. Báo cáo trung vị và tỷ lệ fact có fact_pop  = 0 của từng
+quan hệ.
+4. Ma trận Spearman đủ 5 chỉ số: fact_pop , vi_views , vi_inlinks , sitelinks tại T₁,
+lượt xem enwiki 2024. Ghi số cặp hợp lệ của từng ô. Kết quả chính chỉ dùng trang có
+đủ 12 tháng lượt xem.
+5. Gắn cờ bot_stub  theo quy tắc đã chốt, kiểm tra cả nhóm bot cục bộ và toàn cục. Báo
+cáo tỷ lệ bot_stub  theo từng loại thực thể.
+6. Kiểm tra ảnh hưởng của bài bot. Tính lại ma trận ở bước 4 sau khi bỏ các trang
+bot_stub , rồi chỉ ra chỉ số nào thay đổi nhiều nhất.
+Page 4 of 7
+Quy ước bắt buộc
+Dùng thống nhất các quy ước sau cho mọi nguồn. Nếu gặp trường hợp không khớp quy
+ước nào, ghi vào danh sách câu hỏi, không tự đặt quy ước mới.
+Vấn đề
+Quy ước
+Đơn vị đếm
+Một fact = một bộ ba (chủ thể, quan hệ, đối tượng).
+"Xã X hình thành từ A, B, C" là 3 fact. Báo cáo thêm
+số sự kiện để tham khảo.
+New
+Statement không có tại T₁ và sự kiện xảy ra trong
+khoảng (T₁, T₂].
+KG-new
+Statement không có tại T₁ nhưng sự kiện xảy ra
+trước T₁. Không tính vào New.
+Updated
+Cùng chủ thể, cùng quan hệ, giá trị tại T₁ khác giá
+trị tại T₂, ngày hiệu lực trong (T₁, T₂]. Chỉ dùng quan
+hệ một giá trị tại mỗi thời điểm. Giá trị trung gian
+(khi đổi nhiều lần) không phải đáp án.
+Quan hệ hành chính
+"Thuộc" là cấp trên trực tiếp, không tính quan hệ
+bắc cầu (xã → huyện, không phải xã → tỉnh trước
+01/07/2025).
+Đơn vị cùng tên
+Đơn vị mới và đơn vị cũ cùng tên là hai thực thể
+khác nhau nếu ranh giới thay đổi. Đơn vị không sắp
+xếp là cùng một thực thể.
+Thực thể chưa có QID
+Gán mã tạm dạng VN-NEW-0001 , ghi văn bản gốc
+làm định danh.
+Nhân sự
+Chỉ tính chức vụ chính thức. Quyền bộ trưởng, phụ
+trách, điều hành ghi cột riêng, không cộng vào
+tổng.
+Ngày hiệu lực
+Lấy ngày văn bản có hiệu lực (ví dụ 01/07/2025),
+không phải ngày thông qua. Ghi cả hai ngày.
+Nguồn mâu thuẫn
+Văn bản chính thức được ưu tiên hơn Wikidata. Ghi
+label_source  = official_doc , wikidata  hoặc
+news .
+Page 5 of 7
+Sản phẩm nộp
+Hạn nộp: hết tuần 5. Nộp đủ bốn sản phẩm sau.
+1. Một báo cáo duy nhất, tối đa 4 trang, thay cho báo cáo tuần 3–4. Không nối thêm đợt
+mới vào cuối báo cáo cũ. Báo cáo gồm:
+bảng tổng hợp theo mẫu dưới đây, kèm nhận xét mỗi tập có đạt mức tối thiểu
+không;
+kết quả Việc 3 (ma trận Spearman có và không có trang bot_stub , tỷ lệ bot_stub
+theo loại thực thể);
+danh sách vấn đề cần quyết định, mỗi vấn đề kèm phương án đề xuất.
+2. Bảng fact ứng viên (CSV hoặc JSONL), mỗi dòng một fact, có các cột: fact_id ,
+source_id , domain , label  (New / Updated / KG-new), subject , subject_qid ,
+relation , object , object_qid , old_value  (chỉ Updated), intermediate_values ,
+effective_date , passed_date , doc_url , quote , access_date , label_source ,
+in_sample , check_result , fail_reason .
+3. Script đọc bảng fact và in ra bảng tổng hợp. Chạy lại phải ra đúng số trong báo cáo.
+4. Tệp kết quả popularity cho mẫu fact mới: fact_pop  (bản gần T₁ và bản 2026), nhãn
+F/R, vi_views , vi_inlinks , sitelinks T₁, lượt xem enwiki, bot_stub .
+Mẫu bảng tổng hợp (mỗi nguồn hai dòng nếu có cả New và Updated):
+Vấn đề
+Quy ước
+Lĩnh vực
+Mỗi fact gắn một nhãn lĩnh vực: hành chính, nhân
+sự, tổ chức, văn hóa, thể thao, doanh nghiệp. Dùng
+để kiểm tra giới hạn tỷ lệ lĩnh vực ở mục Đã chốt.
+Page 6 of 7
+Nguồn
+Nhãn
+Thô
+Sau khử
+trùng
+Có
+QID
+Có
+ngày
+Mẫu
+kiểm
+Đạt
+Tỷ lệ đạt (KTC
+95%)
+Dự kiến
+đạt
+1.
+Xã/phường
+New
+1.
+Xã/phường
+Updated
+…
+Tổng
+New
+Tổng
+Updated
+Page 7 of 7

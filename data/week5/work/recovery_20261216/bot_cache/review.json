@@ -1,0 +1,1332 @@
+[
+  {
+    "subject": {
+      "qid": "Q1001816",
+      "title": "Long Tuyền (làng cổ)",
+      "wd_t1_revision": 1990804143
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Long+Tuy%E1%BB%81n+%28l%C3%A0ng+c%E1%BB%95%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_000.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 198437,
+    "revision_id": 70689620,
+    "timestamp": "2023-09-15T22:34:59Z",
+    "conservative_characters": 2703
+  },
+  {
+    "subject": {
+      "qid": "Q1006267",
+      "title": "Thích Trí Quang",
+      "wd_t1_revision": 2280310503
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Th%C3%ADch+Tr%C3%AD+Quang&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_001.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 108794,
+    "revision_id": 71692009,
+    "timestamp": "2024-09-05T09:51:26Z",
+    "conservative_characters": 19748
+  },
+  {
+    "subject": {
+      "qid": "Q1033812",
+      "title": "Phan Huy Ích",
+      "wd_t1_revision": 2244379931
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Phan+Huy+%C3%8Dch&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_002.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 41080,
+    "revision_id": 71993006,
+    "timestamp": "2024-12-05T17:32:15Z",
+    "conservative_characters": 4702
+  },
+  {
+    "subject": {
+      "qid": "Q1033931",
+      "title": "Lê Thần Tông",
+      "wd_t1_revision": 1922987382
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=L%C3%AA+Th%E1%BA%A7n+T%C3%B4ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_003.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 232770,
+    "revision_id": 72012957,
+    "timestamp": "2024-12-13T15:22:07Z",
+    "conservative_characters": 13523
+  },
+  {
+    "subject": {
+      "qid": "Q1057829",
+      "title": "Elly Trần",
+      "wd_t1_revision": 2284253588
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Elly+Tr%E1%BA%A7n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_014.json",
+    "result": "UNKNOWN",
+    "pageid": 574291,
+    "revision_id": 72020618,
+    "timestamp": "2024-12-16T05:20:36Z",
+    "conservative_characters": 1250
+  },
+  {
+    "subject": {
+      "qid": "Q1060315",
+      "title": "Tôn Thất Thuyết",
+      "wd_t1_revision": 2280164692
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=T%C3%B4n+Th%E1%BA%A5t+Thuy%E1%BA%BFt&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_015.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 41832,
+    "revision_id": 71864611,
+    "timestamp": "2024-10-14T07:22:51Z",
+    "conservative_characters": 21431
+  },
+  {
+    "subject": {
+      "qid": "Q106103792",
+      "title": "Bố già (phim 2021)",
+      "wd_t1_revision": 2221175623
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=B%E1%BB%91+gi%C3%A0+%28phim+2021%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_016.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19534189,
+    "revision_id": 71813934,
+    "timestamp": "2024-09-27T10:10:58Z",
+    "conservative_characters": 16508
+  },
+  {
+    "subject": {
+      "qid": "Q1063923",
+      "title": "Bùi Thị Xuân",
+      "wd_t1_revision": 2244881590
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=B%C3%B9i+Th%E1%BB%8B+Xu%C3%A2n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_017.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 33986,
+    "revision_id": 71598120,
+    "timestamp": "2024-08-11T08:30:08Z",
+    "conservative_characters": 10344
+  },
+  {
+    "subject": {
+      "qid": "Q106872819",
+      "title": "Hạ đỏ",
+      "wd_t1_revision": 1980108200
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%E1%BA%A1+%C4%91%E1%BB%8F&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_018.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 15644101,
+    "revision_id": 71449501,
+    "timestamp": "2024-06-14T18:48:50Z",
+    "conservative_characters": 2495
+  },
+  {
+    "subject": {
+      "qid": "Q10730249",
+      "title": "12A và 4H",
+      "wd_t1_revision": 1431586482
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=12A+v%C3%A0+4H&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_019.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 413828,
+    "revision_id": 71686242,
+    "timestamp": "2024-09-04T11:39:29Z",
+    "conservative_characters": 1887
+  },
+  {
+    "subject": {
+      "qid": "Q10731137",
+      "title": "Ai xuôi vạn lý",
+      "wd_t1_revision": 2195898187
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ai+xu%C3%B4i+v%E1%BA%A1n+l%C3%BD&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_020.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1645290,
+    "revision_id": 71447410,
+    "timestamp": "2024-06-14T01:12:32Z",
+    "conservative_characters": 5515
+  },
+  {
+    "subject": {
+      "qid": "Q10731138",
+      "title": "Ai đã đặt tên cho dòng sông?",
+      "wd_t1_revision": 1925102845
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ai+%C4%91%C3%A3+%C4%91%E1%BA%B7t+t%C3%AAn+cho+d%C3%B2ng+s%C3%B4ng%3F&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_021.json",
+    "result": "UNKNOWN",
+    "pageid": 285496,
+    "revision_id": 71945828,
+    "timestamp": "2024-11-17T14:08:46Z",
+    "conservative_characters": 825
+  },
+  {
+    "subject": {
+      "qid": "Q10733145",
+      "title": "An Cốc",
+      "wd_t1_revision": 1430853622
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=An+C%E1%BB%91c&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_022.json",
+    "result": "UNKNOWN",
+    "pageid": 299634,
+    "revision_id": 68608967,
+    "timestamp": "2022-05-16T22:57:12Z",
+    "conservative_characters": 538
+  },
+  {
+    "subject": {
+      "qid": "Q1073778",
+      "title": "Phan Xích Long",
+      "wd_t1_revision": 2108628440
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Phan+X%C3%ADch+Long&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_023.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 186086,
+    "revision_id": 71943959,
+    "timestamp": "2024-11-16T21:30:29Z",
+    "conservative_characters": 5452
+  },
+  {
+    "subject": {
+      "qid": "Q10743160",
+      "title": "Bản Cát Cát",
+      "wd_t1_revision": 1067977245
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=B%E1%BA%A3n+C%C3%A1t+C%C3%A1t&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_024.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 334456,
+    "revision_id": 71357804,
+    "timestamp": "2024-05-09T12:40:24Z",
+    "conservative_characters": 2292
+  },
+  {
+    "subject": {
+      "qid": "Q10748657",
+      "title": "Núi Chư Jôr",
+      "wd_t1_revision": 2020587641
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=N%C3%BAi+Ch%C6%B0+J%C3%B4r&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_025.json",
+    "result": "UNKNOWN",
+    "pageid": 1243242,
+    "revision_id": 71462367,
+    "timestamp": "2024-06-21T07:05:35Z",
+    "conservative_characters": 119
+  },
+  {
+    "subject": {
+      "qid": "Q10748751",
+      "title": "Chị Dậu (phim)",
+      "wd_t1_revision": 2031228108
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ch%E1%BB%8B+D%E1%BA%ADu+%28phim%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_026.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1265761,
+    "revision_id": 70942291,
+    "timestamp": "2023-12-05T10:54:29Z",
+    "conservative_characters": 2823
+  },
+  {
+    "subject": {
+      "qid": "Q10752014",
+      "title": "Công ty Cổ phần Dịch vụ Bưu chính Viễn thông Sài Gòn",
+      "wd_t1_revision": 2251037344
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=C%C3%B4ng+ty+C%E1%BB%95+ph%E1%BA%A7n+D%E1%BB%8Bch+v%E1%BB%A5+B%C6%B0u+ch%C3%ADnh+Vi%E1%BB%85n+th%C3%B4ng+S%C3%A0i+G%C3%B2n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_027.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 51793,
+    "revision_id": 71788576,
+    "timestamp": "2024-09-21T15:01:13Z",
+    "conservative_characters": 1586
+  },
+  {
+    "subject": {
+      "qid": "Q1076729",
+      "title": "Đại học Quốc gia Hà Nội",
+      "wd_t1_revision": 2271730196
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=%C4%90%E1%BA%A1i+h%E1%BB%8Dc+Qu%E1%BB%91c+gia+H%C3%A0+N%E1%BB%99i&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_028.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 17854,
+    "revision_id": 72006907,
+    "timestamp": "2024-12-11T04:42:10Z",
+    "conservative_characters": 13013
+  },
+  {
+    "subject": {
+      "qid": "Q10770564",
+      "title": "Hà Nội mùa đông năm 46",
+      "wd_t1_revision": 2204072911
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%C3%A0+N%E1%BB%99i+m%C3%B9a+%C4%91%C3%B4ng+n%C4%83m+46&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_029.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 647722,
+    "revision_id": 71926259,
+    "timestamp": "2024-11-09T03:32:47Z",
+    "conservative_characters": 12337
+  },
+  {
+    "subject": {
+      "qid": "Q10771879",
+      "title": "Học viện Chính trị Quốc gia Hồ Chí Minh",
+      "wd_t1_revision": 2263359672
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%E1%BB%8Dc+vi%E1%BB%87n+Ch%C3%ADnh+tr%E1%BB%8B+Qu%E1%BB%91c+gia+H%E1%BB%93+Ch%C3%AD+Minh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_030.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 62280,
+    "revision_id": 72059153,
+    "timestamp": "2024-12-31T05:30:34Z",
+    "conservative_characters": 3134
+  },
+  {
+    "subject": {
+      "qid": "Q10771894",
+      "title": "Học viện Ngân hàng (Việt Nam)",
+      "wd_t1_revision": 2261012436
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%E1%BB%8Dc+vi%E1%BB%87n+Ng%C3%A2n+h%C3%A0ng+%28Vi%E1%BB%87t+Nam%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_031.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 87655,
+    "revision_id": 72053076,
+    "timestamp": "2024-12-28T09:14:31Z",
+    "conservative_characters": 10171
+  },
+  {
+    "subject": {
+      "qid": "Q10771896",
+      "title": "Học viện Quân y (Việt Nam)",
+      "wd_t1_revision": 1691739208
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%E1%BB%8Dc+vi%E1%BB%87n+Qu%C3%A2n+y+%28Vi%E1%BB%87t+Nam%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_032.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 57274,
+    "revision_id": 72011140,
+    "timestamp": "2024-12-12T19:22:02Z",
+    "conservative_characters": 13863
+  },
+  {
+    "subject": {
+      "qid": "Q10772320",
+      "title": "Hội Điện ảnh Việt Nam",
+      "wd_t1_revision": 1878606146
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%E1%BB%99i+%C4%90i%E1%BB%87n+%E1%BA%A3nh+Vi%E1%BB%87t+Nam&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_033.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 657896,
+    "revision_id": 71722486,
+    "timestamp": "2024-09-08T10:12:49Z",
+    "conservative_characters": 1871
+  },
+  {
+    "subject": {
+      "qid": "Q10779426",
+      "title": "Khu du lịch Bửu Long",
+      "wd_t1_revision": 1787421549
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Khu+du+l%E1%BB%8Bch+B%E1%BB%ADu+Long&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_034.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 131452,
+    "revision_id": 71273800,
+    "timestamp": "2024-04-07T12:33:25Z",
+    "conservative_characters": 3988
+  },
+  {
+    "subject": {
+      "qid": "Q10783080",
+      "title": "Kính vạn hoa (truyện)",
+      "wd_t1_revision": 2286449195
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=K%C3%ADnh+v%E1%BA%A1n+hoa+%28truy%E1%BB%87n%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_035.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 36564,
+    "revision_id": 71897990,
+    "timestamp": "2024-10-29T14:16:28Z",
+    "conservative_characters": 7855
+  },
+  {
+    "subject": {
+      "qid": "Q10787981",
+      "title": "Lê Đình Trưởng",
+      "wd_t1_revision": 2246282735
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=L%C3%AA+%C4%90%C3%ACnh+Tr%C6%B0%E1%BB%9Fng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_036.json",
+    "result": "UNKNOWN",
+    "pageid": 1464885,
+    "revision_id": 70989555,
+    "timestamp": "2023-12-23T05:13:30Z",
+    "conservative_characters": 231
+  },
+  {
+    "subject": {
+      "qid": "Q10787990",
+      "title": "Lê Đắc Lâm",
+      "wd_t1_revision": 2230379111
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=L%C3%AA+%C4%90%E1%BA%AFc+L%C3%A2m&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_037.json",
+    "result": "UNKNOWN",
+    "pageid": 1463320,
+    "revision_id": 65071644,
+    "timestamp": "2021-06-19T07:58:58Z",
+    "conservative_characters": 772
+  },
+  {
+    "subject": {
+      "qid": "Q10788009",
+      "title": "Lò Văn Puốn",
+      "wd_t1_revision": 2230372625
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=L%C3%B2+V%C4%83n+Pu%E1%BB%91n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_038.json",
+    "result": "UNKNOWN",
+    "pageid": 1462975,
+    "revision_id": 65846232,
+    "timestamp": "2021-08-27T13:47:43Z",
+    "conservative_characters": 551
+  },
+  {
+    "subject": {
+      "qid": "Q10788419",
+      "title": "Lưỡi dao (phim)",
+      "wd_t1_revision": 2178851655
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=L%C6%B0%E1%BB%A1i+dao+%28phim%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_039.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 375098,
+    "revision_id": 71437360,
+    "timestamp": "2024-06-09T13:23:39Z",
+    "conservative_characters": 4094
+  },
+  {
+    "subject": {
+      "qid": "Q10796557",
+      "title": "Mắt biếc (tiểu thuyết)",
+      "wd_t1_revision": 1981818646
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=M%E1%BA%AFt+bi%E1%BA%BFc+%28ti%E1%BB%83u+thuy%E1%BA%BFt%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_040.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 122648,
+    "revision_id": 71996431,
+    "timestamp": "2024-12-07T10:13:15Z",
+    "conservative_characters": 2329
+  },
+  {
+    "subject": {
+      "qid": "Q10796617",
+      "title": "Mộ Trạch",
+      "wd_t1_revision": 1997639293
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=M%E1%BB%99+Tr%E1%BA%A1ch&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_041.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 59242,
+    "revision_id": 72002807,
+    "timestamp": "2024-12-09T22:38:18Z",
+    "conservative_characters": 6659
+  },
+  {
+    "subject": {
+      "qid": "Q10798960",
+      "title": "Nguyễn Anh Tuấn (võ sĩ Karatedo)",
+      "wd_t1_revision": 1782535476
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Anh+Tu%E1%BA%A5n+%28v%C3%B5+s%C4%A9+Karatedo%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_042.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 503021,
+    "revision_id": 69594865,
+    "timestamp": "2023-01-23T00:49:24Z",
+    "conservative_characters": 1777
+  },
+  {
+    "subject": {
+      "qid": "Q10798966",
+      "title": "Nguyễn Bá Khoản",
+      "wd_t1_revision": 2167642755
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+B%C3%A1+Kho%E1%BA%A3n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_043.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 213220,
+    "revision_id": 67487588,
+    "timestamp": "2021-12-10T12:51:20Z",
+    "conservative_characters": 2683
+  },
+  {
+    "subject": {
+      "qid": "Q10798984",
+      "title": "Nguyễn Bắc Việt (chính khách)",
+      "wd_t1_revision": 2230373068
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+B%E1%BA%AFc+Vi%E1%BB%87t+%28ch%C3%ADnh+kh%C3%A1ch%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_044.json",
+    "result": "UNKNOWN",
+    "pageid": 1463530,
+    "revision_id": 67813701,
+    "timestamp": "2022-01-03T13:01:49Z",
+    "conservative_characters": 911
+  },
+  {
+    "subject": {
+      "qid": "Q10798990",
+      "title": "Nguyễn Cao Phúc",
+      "wd_t1_revision": 2230379242
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Cao+Ph%C3%BAc&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_045.json",
+    "result": "UNKNOWN",
+    "pageid": 1463391,
+    "revision_id": 64636252,
+    "timestamp": "2021-03-21T11:17:21Z",
+    "conservative_characters": 87
+  },
+  {
+    "subject": {
+      "qid": "Q10799002",
+      "title": "Nguyễn Châu",
+      "wd_t1_revision": 2141026727
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Ch%C3%A2u&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_046.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 291194,
+    "revision_id": 69017278,
+    "timestamp": "2022-08-20T02:20:17Z",
+    "conservative_characters": 3386
+  },
+  {
+    "subject": {
+      "qid": "Q10799008",
+      "title": "Nguyễn Chí Vịnh",
+      "wd_t1_revision": 2280565446
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Ch%C3%AD+V%E1%BB%8Bnh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_047.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 59548,
+    "revision_id": 71994923,
+    "timestamp": "2024-12-06T15:21:16Z",
+    "conservative_characters": 12362
+  },
+  {
+    "subject": {
+      "qid": "Q10799012",
+      "title": "Nguyễn Côn",
+      "wd_t1_revision": 2230373101
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+C%C3%B4n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_048.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 495324,
+    "revision_id": 71312506,
+    "timestamp": "2024-04-21T00:16:42Z",
+    "conservative_characters": 4709
+  },
+  {
+    "subject": {
+      "qid": "Q10799048",
+      "title": "Nguyễn Danh",
+      "wd_t1_revision": 2230373140
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Danh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_049.json",
+    "result": "UNKNOWN",
+    "pageid": 1464936,
+    "revision_id": 66712721,
+    "timestamp": "2021-11-05T12:31:02Z",
+    "conservative_characters": 590
+  },
+  {
+    "subject": {
+      "qid": "Q10799054",
+      "title": "Nguyễn Danh Trình",
+      "wd_t1_revision": 2230373153
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Danh+Tr%C3%ACnh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_050.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1465091,
+    "revision_id": 68040239,
+    "timestamp": "2022-01-24T15:35:58Z",
+    "conservative_characters": 2348
+  },
+  {
+    "subject": {
+      "qid": "Q10799056",
+      "title": "Nguyễn Diệu Hoa",
+      "wd_t1_revision": 2176444646
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Di%E1%BB%87u+Hoa&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_051.json",
+    "result": "UNKNOWN",
+    "pageid": 96865,
+    "revision_id": 71723272,
+    "timestamp": "2024-09-08T13:39:11Z",
+    "conservative_characters": 914
+  },
+  {
+    "subject": {
+      "qid": "Q10799057",
+      "title": "Nguyễn Doãn Khánh",
+      "wd_t1_revision": 2230379258
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Do%C3%A3n+Kh%C3%A1nh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_052.json",
+    "result": "UNKNOWN",
+    "pageid": 573576,
+    "revision_id": 72002901,
+    "timestamp": "2024-12-10T00:20:49Z",
+    "conservative_characters": 966
+  },
+  {
+    "subject": {
+      "qid": "Q10799077",
+      "title": "Nguyễn Duy Trinh",
+      "wd_t1_revision": 2292398394
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Duy+Trinh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_053.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 56232,
+    "revision_id": 71960187,
+    "timestamp": "2024-11-23T18:10:59Z",
+    "conservative_characters": 3209
+  },
+  {
+    "subject": {
+      "qid": "Q10799085",
+      "title": "Nguyễn Gia Kiểng",
+      "wd_t1_revision": 2244549290
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Gia+Ki%E1%BB%83ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_054.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 647419,
+    "revision_id": 67824970,
+    "timestamp": "2022-01-03T21:51:57Z",
+    "conservative_characters": 3842
+  },
+  {
+    "subject": {
+      "qid": "Q10799126",
+      "title": "Nguyễn Hà Phan",
+      "wd_t1_revision": 2230373250
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+H%C3%A0+Phan&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_055.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 470262,
+    "revision_id": 72042816,
+    "timestamp": "2024-12-24T05:48:02Z",
+    "conservative_characters": 3056
+  },
+  {
+    "subject": {
+      "qid": "Q10799131",
+      "title": "Nguyễn Hòa (Trần Doanh)",
+      "wd_t1_revision": 2230373261
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+H%C3%B2a+%28Tr%E1%BA%A7n+Doanh%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_056.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 562820,
+    "revision_id": 71676917,
+    "timestamp": "2024-09-03T00:22:10Z",
+    "conservative_characters": 3036
+  },
+  {
+    "subject": {
+      "qid": "Q10799135",
+      "title": "Nguyễn Hạnh Phúc",
+      "wd_t1_revision": 2230379320
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+H%E1%BA%A1nh+Ph%C3%BAc&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_057.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 234866,
+    "revision_id": 70879323,
+    "timestamp": "2023-11-12T03:48:44Z",
+    "conservative_characters": 3518
+  },
+  {
+    "subject": {
+      "qid": "Q10799270",
+      "title": "Nguyễn Lộ Trạch",
+      "wd_t1_revision": 2289341343
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+L%E1%BB%99+Tr%E1%BA%A1ch&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_058.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 832250,
+    "revision_id": 68482803,
+    "timestamp": "2022-04-17T08:21:57Z",
+    "conservative_characters": 6282
+  },
+  {
+    "subject": {
+      "qid": "Q10799285",
+      "title": "Nguyễn Minh Quang (bộ trưởng)",
+      "wd_t1_revision": 2230376643
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Minh+Quang+%28b%E1%BB%99+tr%C6%B0%E1%BB%9Fng%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_059.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 643797,
+    "revision_id": 71698888,
+    "timestamp": "2024-09-06T13:54:44Z",
+    "conservative_characters": 3813
+  },
+  {
+    "subject": {
+      "qid": "Q10799307",
+      "title": "Nguyễn Mạnh Tường (vận động viên)",
+      "wd_t1_revision": 2010228742
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+M%E1%BA%A1nh+T%C6%B0%E1%BB%9Dng+%28v%E1%BA%ADn+%C4%91%E1%BB%99ng+vi%C3%AAn%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_060.json",
+    "result": "UNKNOWN",
+    "pageid": 143101,
+    "revision_id": 68734088,
+    "timestamp": "2022-06-15T11:26:04Z",
+    "conservative_characters": 625
+  },
+  {
+    "subject": {
+      "qid": "Q10799314",
+      "title": "Nguyễn Một",
+      "wd_t1_revision": 2247454808
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+M%E1%BB%99t&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_061.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1309892,
+    "revision_id": 71864464,
+    "timestamp": "2024-10-14T05:37:25Z",
+    "conservative_characters": 3166
+  },
+  {
+    "subject": {
+      "qid": "Q10799319",
+      "title": "Nguyễn Nam Khánh",
+      "wd_t1_revision": 1918990463
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Nam+Kh%C3%A1nh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_062.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 364838,
+    "revision_id": 69878024,
+    "timestamp": "2023-04-13T15:28:27Z",
+    "conservative_characters": 2588
+  },
+  {
+    "subject": {
+      "qid": "Q10799336",
+      "title": "Nguyễn Ngọc Huy",
+      "wd_t1_revision": 2242775338
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Ng%E1%BB%8Dc+Huy&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_063.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1377967,
+    "revision_id": 71551658,
+    "timestamp": "2024-07-24T23:16:17Z",
+    "conservative_characters": 7333
+  },
+  {
+    "subject": {
+      "qid": "Q10799344",
+      "title": "Nguyễn Ngọc Minh",
+      "wd_t1_revision": 2172013909
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Ng%E1%BB%8Dc+Minh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_064.json",
+    "result": "UNKNOWN",
+    "pageid": 1464776,
+    "revision_id": 70469739,
+    "timestamp": "2023-07-22T09:42:11Z",
+    "conservative_characters": 858
+  },
+  {
+    "subject": {
+      "qid": "Q10799354",
+      "title": "Nguyễn Ngọc Trân",
+      "wd_t1_revision": 2230376715
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Ng%E1%BB%8Dc+Tr%C3%A2n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_065.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1463065,
+    "revision_id": 72052000,
+    "timestamp": "2024-12-27T16:09:53Z",
+    "conservative_characters": 9556
+  },
+  {
+    "subject": {
+      "qid": "Q10799364",
+      "title": "Nguyễn Như Hoạt",
+      "wd_t1_revision": 2230376730
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Nh%C6%B0+Ho%E1%BA%A1t&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_066.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 194877,
+    "revision_id": 66100575,
+    "timestamp": "2021-09-09T21:07:00Z",
+    "conservative_characters": 1831
+  },
+  {
+    "subject": {
+      "qid": "Q10799365",
+      "title": "Nguyễn Như Vĩ",
+      "wd_t1_revision": 2230376737
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Nh%C6%B0+V%C4%A9&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_067.json",
+    "result": "UNKNOWN",
+    "pageid": 1463100,
+    "revision_id": 68671915,
+    "timestamp": "2022-06-01T02:54:10Z",
+    "conservative_characters": 550
+  },
+  {
+    "subject": {
+      "qid": "Q10799400",
+      "title": "Nguyễn Phương Lan",
+      "wd_t1_revision": 2241386286
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Ph%C6%B0%C6%A1ng+Lan&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_068.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 288895,
+    "revision_id": 67616729,
+    "timestamp": "2021-12-19T11:30:41Z",
+    "conservative_characters": 1900
+  },
+  {
+    "subject": {
+      "qid": "Q10799419",
+      "title": "Nguyễn Quang Lập",
+      "wd_t1_revision": 2141028739
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Quang+L%E1%BA%ADp&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_069.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 336139,
+    "revision_id": 71962721,
+    "timestamp": "2024-11-24T17:51:35Z",
+    "conservative_characters": 4614
+  },
+  {
+    "subject": {
+      "qid": "Q10799422",
+      "title": "Nguyễn Quang Sáng",
+      "wd_t1_revision": 2284661533
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Quang+S%C3%A1ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_070.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 69015,
+    "revision_id": 71636886,
+    "timestamp": "2024-08-26T14:26:05Z",
+    "conservative_characters": 3067
+  },
+  {
+    "subject": {
+      "qid": "Q10799425",
+      "title": "Nguyễn Quang Thân",
+      "wd_t1_revision": 2141028785
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Quang+Th%C3%A2n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_071.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 478373,
+    "revision_id": 70697968,
+    "timestamp": "2023-09-16T23:41:42Z",
+    "conservative_characters": 1702
+  },
+  {
+    "subject": {
+      "qid": "Q10799463",
+      "title": "Nguyễn Sĩ Lâm",
+      "wd_t1_revision": 2230376788
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+S%C4%A9+L%C3%A2m&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_072.json",
+    "result": "UNKNOWN",
+    "pageid": 1462882,
+    "revision_id": 64638399,
+    "timestamp": "2021-03-21T14:11:00Z",
+    "conservative_characters": 533
+  },
+  {
+    "subject": {
+      "qid": "Q10799468",
+      "title": "Nguyễn Sơn Hà",
+      "wd_t1_revision": 2241386293
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+S%C6%A1n+H%C3%A0&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_073.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 163292,
+    "revision_id": 71852454,
+    "timestamp": "2024-10-10T00:44:33Z",
+    "conservative_characters": 8474
+  },
+  {
+    "subject": {
+      "qid": "Q10799476",
+      "title": "Nguyễn Sỹ Hội",
+      "wd_t1_revision": 2230376828
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+S%E1%BB%B9+H%E1%BB%99i&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_074.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1463275,
+    "revision_id": 65469968,
+    "timestamp": "2021-08-14T12:47:34Z",
+    "conservative_characters": 1645
+  },
+  {
+    "subject": {
+      "qid": "Q10799486",
+      "title": "Nguyễn Thanh Hải (nữ chính khách)",
+      "wd_t1_revision": 2220592789
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thanh+H%E1%BA%A3i+%28n%E1%BB%AF+ch%C3%ADnh+kh%C3%A1ch%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_075.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1463242,
+    "revision_id": 72048768,
+    "timestamp": "2024-12-26T11:13:40Z",
+    "conservative_characters": 6626
+  },
+  {
+    "subject": {
+      "qid": "Q10799490",
+      "title": "Nguyễn Thanh Nam",
+      "wd_t1_revision": 2230373483
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thanh+Nam&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_076.json",
+    "result": "UNKNOWN",
+    "pageid": 1463356,
+    "revision_id": 68543028,
+    "timestamp": "2022-04-29T10:12:14Z",
+    "conservative_characters": 1497
+  },
+  {
+    "subject": {
+      "qid": "Q10799491",
+      "title": "Nguyễn Thanh Nghị",
+      "wd_t1_revision": 2010691390
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thanh+Ngh%E1%BB%8B&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_077.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 592361,
+    "revision_id": 71278236,
+    "timestamp": "2024-04-08T09:25:53Z",
+    "conservative_characters": 4648
+  },
+  {
+    "subject": {
+      "qid": "Q10799494",
+      "title": "Nguyễn Thanh Phương",
+      "wd_t1_revision": 2230376847
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thanh+Ph%C6%B0%C6%A1ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_078.json",
+    "result": "UNKNOWN",
+    "pageid": 3227539,
+    "revision_id": 68940209,
+    "timestamp": "2022-08-04T23:21:22Z",
+    "conservative_characters": 1406
+  },
+  {
+    "subject": {
+      "qid": "Q10799504",
+      "title": "Nguyễn Thanh Toàn",
+      "wd_t1_revision": 2230376874
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thanh+To%C3%A0n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_079.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 1465085,
+    "revision_id": 71505543,
+    "timestamp": "2024-07-08T01:44:39Z",
+    "conservative_characters": 1787
+  },
+  {
+    "subject": {
+      "qid": "Q10799505",
+      "title": "Nguyễn Thanh Tân",
+      "wd_t1_revision": 2230373516
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thanh+T%C3%A2n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_080.json",
+    "result": "UNKNOWN",
+    "pageid": 1465067,
+    "revision_id": 71191399,
+    "timestamp": "2024-03-05T07:10:23Z",
+    "conservative_characters": 834
+  },
+  {
+    "subject": {
+      "qid": "Q10799507",
+      "title": "Nguyễn Thanh Tùng (Thái Nguyên)",
+      "wd_t1_revision": 2230376886
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thanh+T%C3%B9ng+%28Th%C3%A1i+Nguy%C3%AAn%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_081.json",
+    "result": "UNKNOWN",
+    "pageid": 1463548,
+    "revision_id": 65333267,
+    "timestamp": "2021-08-06T04:03:39Z",
+    "conservative_characters": 576
+  },
+  {
+    "subject": {
+      "qid": "Q10799515",
+      "title": "Nguyễn Thiết Hùng",
+      "wd_t1_revision": 2261402993
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Thi%E1%BA%BFt+H%C3%B9ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_082.json",
+    "result": "UNKNOWN",
+    "pageid": 1462852,
+    "revision_id": 67850309,
+    "timestamp": "2022-01-05T04:03:10Z",
+    "conservative_characters": 574
+  },
+  {
+    "subject": {
+      "qid": "Q10799536",
+      "title": "Nguyễn Thành Nam (doanh nhân)",
+      "wd_t1_revision": 2189574222
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Th%C3%A0nh+Nam+%28doanh+nh%C3%A2n%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_083.json",
+    "result": "UNKNOWN",
+    "pageid": 349047,
+    "revision_id": 71835060,
+    "timestamp": "2024-10-03T01:51:55Z",
+    "conservative_characters": 1487
+  },
+  {
+    "subject": {
+      "qid": "Q10799541",
+      "title": "Nguyễn Thành Thơ (Cần Thơ)",
+      "wd_t1_revision": 2230376926
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Th%C3%A0nh+Th%C6%A1+%28C%E1%BA%A7n+Th%C6%A1%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_084.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 803323,
+    "revision_id": 71724212,
+    "timestamp": "2024-09-08T17:02:41Z",
+    "conservative_characters": 7884
+  },
+  {
+    "subject": {
+      "qid": "Q10799565",
+      "title": "Nguyễn Thúy Anh",
+      "wd_t1_revision": 2230373530
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Th%C3%BAy+Anh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_085.json",
+    "result": "UNKNOWN",
+    "pageid": 1463175,
+    "revision_id": 71840905,
+    "timestamp": "2024-10-05T14:18:51Z",
+    "conservative_characters": 1260
+  },
+  {
+    "subject": {
+      "qid": "Q10799580",
+      "title": "Nguyễn Thế Hùng (phi công)",
+      "wd_t1_revision": 2141029280
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Th%E1%BA%BF+H%C3%B9ng+%28phi+c%C3%B4ng%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_086.json",
+    "result": "UNKNOWN",
+    "pageid": 1746531,
+    "revision_id": 71687607,
+    "timestamp": "2024-09-04T14:18:53Z",
+    "conservative_characters": 609
+  },
+  {
+    "subject": {
+      "qid": "Q10799582",
+      "title": "Nguyễn Thế Thảo",
+      "wd_t1_revision": 2230373554
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nguy%E1%BB%85n+Th%E1%BA%BF+Th%E1%BA%A3o&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_087.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 113537,
+    "revision_id": 71727375,
+    "timestamp": "2024-09-09T09:21:13Z",
+    "conservative_characters": 2108
+  },
+  {
+    "subject": {
+      "qid": "Q10801189",
+      "title": "Những cô gái chân dài",
+      "wd_t1_revision": 2200761774
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nh%E1%BB%AFng+c%C3%B4+g%C3%A1i+ch%C3%A2n+d%C3%A0i&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_088.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 91715,
+    "revision_id": 71959956,
+    "timestamp": "2024-11-23T16:19:18Z",
+    "conservative_characters": 2208
+  },
+  {
+    "subject": {
+      "qid": "Q10801969",
+      "title": "Nâm Nung",
+      "wd_t1_revision": 2083161401
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=N%C3%A2m+Nung&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_089.json",
+    "result": "UNKNOWN",
+    "pageid": 1250904,
+    "revision_id": 68704403,
+    "timestamp": "2022-06-10T08:58:17Z",
+    "conservative_characters": 1180
+  },
+  {
+    "subject": {
+      "qid": "Q10802014",
+      "title": "Núi Ba Thê",
+      "wd_t1_revision": 1910172482
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=N%C3%BAi+Ba+Th%C3%AA&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_090.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 249196,
+    "revision_id": 71582340,
+    "timestamp": "2024-08-05T15:18:42Z",
+    "conservative_characters": 2262
+  },
+  {
+    "subject": {
+      "qid": "Q10802017",
+      "title": "Núi Bân",
+      "wd_t1_revision": 2075586800
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=N%C3%BAi+B%C3%A2n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_091.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 499422,
+    "revision_id": 68256996,
+    "timestamp": "2022-03-09T06:53:20Z",
+    "conservative_characters": 3021
+  },
+  {
+    "subject": {
+      "qid": "Q10802050",
+      "title": "Núi Thiên Ấn",
+      "wd_t1_revision": 2229566102
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=N%C3%BAi+Thi%C3%AAn+%E1%BA%A4n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_092.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 40779,
+    "revision_id": 71254238,
+    "timestamp": "2024-03-30T10:33:55Z",
+    "conservative_characters": 2720
+  },
+  {
+    "subject": {
+      "qid": "Q10802214",
+      "title": "Nổi gió",
+      "wd_t1_revision": 2031228119
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=N%E1%BB%95i+gi%C3%B3&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_093.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 91923,
+    "revision_id": 69325152,
+    "timestamp": "2022-11-17T17:22:19Z",
+    "conservative_characters": 3174
+  },
+  {
+    "subject": {
+      "qid": "Q10805714",
+      "title": "Phân hiệu Đại học Đà Nẵng tại Kon Tum",
+      "wd_t1_revision": 1324907671
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%C3%A2n+hi%E1%BB%87u+%C4%90%E1%BA%A1i+h%E1%BB%8Dc+%C4%90%C3%A0+N%E1%BA%B5ng+t%E1%BA%A1i+Kon+Tum&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_094.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 94333,
+    "revision_id": 71654326,
+    "timestamp": "2024-08-30T07:53:05Z",
+    "conservative_characters": 2387
+  },
+  {
+    "subject": {
+      "qid": "Q10806950",
+      "title": "Phạm Mạnh Hùng (chính khách)",
+      "wd_t1_revision": 2230379684
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+M%E1%BA%A1nh+H%C3%B9ng+%28ch%C3%ADnh+kh%C3%A1ch%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_095.json",
+    "result": "UNKNOWN",
+    "pageid": 1464984,
+    "revision_id": 68887193,
+    "timestamp": "2022-07-22T19:24:00Z",
+    "conservative_characters": 1299
+  },
+  {
+    "subject": {
+      "qid": "Q10806963",
+      "title": "Phạm Ngọc Thạch",
+      "wd_t1_revision": 2292563165
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Ng%E1%BB%8Dc+Th%E1%BA%A1ch&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_096.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 112379,
+    "revision_id": 70405840,
+    "timestamp": "2023-07-04T14:45:45Z",
+    "conservative_characters": 4842
+  },
+  {
+    "subject": {
+      "qid": "Q10806972",
+      "title": "Phạm Nhật Vượng",
+      "wd_t1_revision": 2258678262
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Nh%E1%BA%ADt+V%C6%B0%E1%BB%A3ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_097.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 319060,
+    "revision_id": 72027870,
+    "timestamp": "2024-12-19T02:22:05Z",
+    "conservative_characters": 8248
+  },
+  {
+    "subject": {
+      "qid": "Q10806979",
+      "title": "Phạm Phương Thảo (chính khách)",
+      "wd_t1_revision": 2230379696
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Ph%C6%B0%C6%A1ng+Th%E1%BA%A3o+%28ch%C3%ADnh+kh%C3%A1ch%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_098.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 142815,
+    "revision_id": 71151249,
+    "timestamp": "2024-02-18T14:41:01Z",
+    "conservative_characters": 3114
+  },
+  {
+    "subject": {
+      "qid": "Q10806985",
+      "title": "Phạm Quang Khải",
+      "wd_t1_revision": 2230379732
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Quang+Kh%E1%BA%A3i&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_099.json",
+    "result": "UNKNOWN",
+    "pageid": 1463304,
+    "revision_id": 66874374,
+    "timestamp": "2021-11-12T13:20:54Z",
+    "conservative_characters": 709
+  },
+  {
+    "subject": {
+      "qid": "Q10806988",
+      "title": "Phạm Quý Ngọ",
+      "wd_t1_revision": 2220603784
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Qu%C3%BD+Ng%E1%BB%8D&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_100.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 521999,
+    "revision_id": 71974857,
+    "timestamp": "2024-11-30T01:23:17Z",
+    "conservative_characters": 3738
+  },
+  {
+    "subject": {
+      "qid": "Q10806990",
+      "title": "Phạm Quý Tỵ",
+      "wd_t1_revision": 2230374452
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Qu%C3%BD+T%E1%BB%B5&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_101.json",
+    "result": "UNKNOWN",
+    "pageid": 1463092,
+    "revision_id": 71481502,
+    "timestamp": "2024-06-29T01:11:39Z",
+    "conservative_characters": 1032
+  },
+  {
+    "subject": {
+      "qid": "Q10806994",
+      "title": "Phạm Sơn Hà",
+      "wd_t1_revision": 2230379746
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+S%C6%A1n+H%C3%A0&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_102.json",
+    "result": "UNKNOWN",
+    "pageid": 1464952,
+    "revision_id": 65103274,
+    "timestamp": "2021-06-25T13:58:11Z",
+    "conservative_characters": 82
+  },
+  {
+    "subject": {
+      "qid": "Q10807003",
+      "title": "Phạm Thiều",
+      "wd_t1_revision": 2292502873
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Thi%E1%BB%81u&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_103.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 281685,
+    "revision_id": 71974871,
+    "timestamp": "2024-11-30T01:43:09Z",
+    "conservative_characters": 4808
+  },
+  {
+    "subject": {
+      "qid": "Q10807006",
+      "title": "Phạm Thị Thùy Dương",
+      "wd_t1_revision": 2244550393
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ph%E1%BA%A1m+Th%E1%BB%8B+Th%C3%B9y+D%C6%B0%C6%A1ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\recovery_20261216\\bot_cache\\serial_104.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 786084,
+    "revision_id": 71734451,
+    "timestamp": "2024-09-10T17:44:55Z",
+    "conservative_characters": 1611
+  }
+]

@@ -1,0 +1,559 @@
+Phụ lục II
+
+# DANH MỤC VÀ MÃ SỐ CÁC ĐƠN VỊ HÀNH CH (https://www.nso.gov.vn/wp-content/uploads/2025/07/19_2025_qd-ttg_30062025-signed-6-143-da-nen.pdf#page=1)
+citeturn20view0 [wordlim: 200] Crawled: last month; Content type: application/pdf; Source: open({"ref_id":"turn16view0","lineno":980}); Total lines: 4482
+L790: <tr><td>05528</td><td>Phường Bách Quang</td></tr>
+L791: <tr><td>05533</td><td>Phường Bá Xuyên</td></tr>
+L792: <tr><td>05710</td><td>Phường Linh Sơn</td></tr>
+L793: <tr><td>05857</td><td>Phường Phúc Thuận</td></tr>
+L794: <tr><td>05860</td><td>Phường Phổ Yên</td></tr>
+L795: <tr><td>05890</td><td>Phường Vạn Xuân</td></tr>
+L796: <tr><td>05899</td><td>Phường Trung Thành</td></tr>
+L797: <tr><td>01849</td><td>Xã Phong Quang</td></tr>
+L798: <tr><td>01864</td><td>Xã Bằng Thành</td></tr>
+L799: <tr><td>01879</td><td>Xã Cao Minh</td></tr>
+L800: <tr><td>01882</td><td>Xã Nghiên Loan</td></tr>
+L801: <tr><td>01894</td><td>Xã Phúc Lộc</td></tr>
+L802: <tr><td>01906</td><td>Xã Ba Bể</td></tr>
+L803: <tr><td>01912</td><td>Xã Chợ Rã</td></tr>
+L804: <tr><td>01921</td><td>Xã Thượng Minh</td></tr>
+L805: <tr><td>01933</td><td>Xã Đồng Phúc</td></tr>
+L806: <tr><td>01936</td><td>Xã Nà Phặc</td></tr>
+L807: </tbody>
+L808: </table>
+L809: 26
+L810: 
+L811: <table id="e1">
+L812: | Mã số | Tên đơn vị hành chính |
+L813: |---|---|
+L814: | 01942 | Xã Bằng Vân |
+L815: | 01954 | Xã Ngân Sơn |
+L816: | 01957 | Xã Thượng Quan |
+L817: | 01960 | Xã Hiệp Lực |
+L818: | 01969 | Xã Phủ Thông |
+L819: | 01981 | Xã Vĩnh Thông |
+L820: | 02008 | Xã Cẩm Giàng |
+L821: | 02014 | Xã Bạch Thông |
+L822: | 02020 | Xã Chợ Đồn |
+L823: | 02026 | Xã Nam Cường |
+L824: | 02038 | Xã Quảng Bạch |
+L825: | 02044 | Xã Yên Thịnh |
+L826: | 02071 | Xã Nghĩa Tá |
+L827: | 02083 | Xã Yên Phong |
+L828: | 02086 | Xã Chợ Mới |
+L829: | 02101 | Xã Thanh Mai |
+L830: | 02104 | Xã Tân Kỳ |
+L831: | 02107 | Xã Thanh Thịnh |
+L832: | 02116 | Xã Yên Bình |
+L833: | 02143 | Xã Văn Lang |
+L834: | 02152 | Xã Cường Lợi |
+L835: | 02155 | Xã Na Rì |
+L836: | 02176 | Xã Trần Phú |
+L837: | 02185 | Xã Côn Minh |
+L838: | 02191 | Xã Xuân Dương |
+L839: | 05488 | Xã Đại Phúc |
+L840: | 05503 | Xã Tân Cương |
+L841: | 05542 | Xã Lam Vỹ |
+L842: </table>
+L843: 
+L844: Trang 27
+L845: 
+L846: <table id="e1">
+L847: | Mã số | Tên đơn vị hành chính |
+L848: |---|---|
+L849: | 05551 | Xã Kim Phượng |
+L850: | 05563 | Xã Phượng Tiến |
+L851: | 05569 | Xã Định Hóa |
+L852: | 05581 | Xã Trung Hội |
+L853: | 05587 | Xã Bình Yên |
+L854: | 05602 | Xã Phú Đình |
+L855: | 05605 | Xã Bình Thành |
+L856: | 05611 | Xã Phú Lương |
+L857: | 05620 | Xã Yên Trạch |
+L858: | 05632 | Xã Hợp Thành |
+L859: | 05641 | Xã Vô Tranh |
+L860: | 05662 | Xã Trại Cau |
+L861: | 05665 | Xã Văn Lăng |
+L862: | 05674 | Xã Quang Sơn |
+L863: | 05680 | Xã Văn Hán |
+L864: | 05692 | Xã Đồng Hỷ |
+L865: | 05707 | Xã Nam Hòa |
+L866: | 05716 | Xã Võ Nhai |
+L867: | 05719 | Xã Sảng Mộc |
+L868: | 05722 | Xã Nghinh Tường |
+L869: | 05725 | Xã Thần Sa |
+L870: | 05740 | Xã La Hiên |
+L871: | 05746 | Xã Tràng Xá |
+L872: | 05755 | Xã Dân Tiến |
+L873: | 05773 | Xã Phú Xuyên |
+L874: | 05776 | Xã Đức Lương |
+L875: | 05788 | Xã Phú Lạc |
+L876: | 05800 | Xã Phú Thịnh |
+L877: </table>
+L878: 
+L879: 28
+L880: 
+L881: <table id="e1">
+L882: | Mã số | Tên đơn vị hành chính |
+L883: |---|---|
+L884: | 05809 | Xã An Khánh |
+L885: | 05818 | Xã La Bằng |
+L886: | 05830 | Xã Đại Từ |
+L887: | 05845 | Xã Vạn Phú |
+L888: | 05851 | Xã Quân Chu |
+L889: | 05881 | Xã Thành Công |
+L890: | 05908 | Xã Phú Bình |
+L891: | 05917 | Xã Tân Khánh |
+L892: | 05923 | Xã Tân Thành |
+L893: | 05941 | Xã Điềm Thụy |
+L894: | 05953 | Xã Kha Sơn |
+L895: </table>
+L896: 
+L897: 29
+L898: # 20. TỈNH LẠNG SƠN
+L899: 
+L900: **(Tổng số đơn vị hành chính cấp xã: 65, gồm 61 xã, 04 phường)**
+L901: 
+L902: <table id="e1">
+L903: | Mã số | Tên đơn vị hành chính |
+L904: |---|---|
+L905: | 05977 | Phường Đông Kinh |
+L906: | 05983 | Phường Lương Văn Tri |
+L907: | 05986 | Phường Tam Thanh |
+L908: | 06187 | Phường Kỳ Lừa |
+L909: | 06001 | Xã Đoàn Kết |
+L910: | 06004 | Xã Quốc Khánh |
+L911: | 06019 | Xã Tân Tiến |
+L912: | 06037 | Xã Kháng Chiến |
+L913: | 06040 | Xã Thất Khê |
+L914: | 06046 | Xã Tràng Định |
+L915: | 06058 | Xã Quốc Việt |
+L916: | 06073 | Xã Hoa Thám |
+L917: | 06076 | Xã Quý Hòa |
+L918: | 06079 | Xã Hồng Phong |
+L919: | 06085 | Xã Thiện Hòa |
+L920: | 06091 | Xã Thiện Thuật |
+L921: | 06103 | Xã Thiện Long |
+L922: | 06112 | Xã Bình Gia |
+L923: | 06115 | Xã Tân Văn |
+L924: | 06124 | Xã Na Sầm |
+L925: | 06148 | Xã Thụy Hùng |
+L926: | 06151 | Xã Hội Hoan |
+L927: | 06154 | Xã Văn Lãng |
+L928: | 06172 | Xã Hoàng Văn Thụ |
+L929: | 06184 | Xã Đồng Đăng |
+L930: </table>
+L931: 
+L932: 30
+L933: 
+L934: <table id="e1">
+L935: | Mã số | Tên đơn vị hành chính |
+L936: |---|---|
+L937: | 06196 | Xã Ba Sơn |
+L938: | 06211 | Xã Cao Lộc |
+L939: | 06220 | Xã Công Sơn |
+L940: | 06253 | Xã Văn Quan |
+L941: | 06280 | Xã Điềm He |
+L942: | 06286 | Xã Khánh Khê |
+L943: | 06298 | Xã Yên Phúc |
+L944: | 06313 | Xã Tri Lễ |
+L945: | 06316 | Xã Tân Đoàn |
+L946: | 06325 | Xã Bắc Sơn |
+L947: | 06337 | Xã Tân Tri |
+L948: | 06349 | Xã Hưng Vũ |
+L949: | 06364 | Xã Vũ Lễ |
+L950: | 06367 | Xã Vũ Lăng |
+L951: | 06376 | Xã Nhất Hòa |
+L952: | 06385 | Xã Hữu Lũng |
+L953: | 06391 | Xã Yên Bình |
+L954: | 06400 | Xã Hữu Liên |
+L955: | 06415 | Xã Vân Nham |
+L956: | 06427 | Xã Cai Kinh |
+L957: | 06436 | Xã Thiện Tân |
+L958: | 06445 | Xã Tân Thành |
+L959: | 06457 | Xã Tuấn Sơn |
+L960: | 06463 | Xã Chi Lăng |
+L961: | 06475 | Xã Bằng Mạc |
+L962: | 06481 | Xã Chiến Thắng |
+L963: | 06496 | Xã Nhân Lý |
+L964: | 06505 | Xã Vạn Linh |
+L965: </table>
+L966: 
+L967: 31
+L968: 
+L969: <table id="e1">
+L970: | Mã số | Tên đơn vị hành chính |
+L971: |---|---|
+L972: | 06517 | Xã Quan Sơn |
+L973: | 06526 | Xã Na Dương |
+L974: | 06529 | Xã Lộc Bình |
+L975: | 06541 | Xã Mẫu Sơn |
+L976: | 06565 | Xã Khuất Xá |
+L977: | 06577 | Xã Thống Nhất |
+L978: | 06601 | Xã Lợi Bác |
+L979: | 06607 | Xã Xuân Dương |
+L980: | 06613 | Xã Đình Lập |
+L981: | 06616 | Xã Thái Bình |
+L982: | 06625 | Xã Kiên Mộc |
+L983: | 06637 | Xã Châu Sơn |
+L984: </table>
+L985: 
+L986: Trang 32
+L987: # 22. TỈNH QUẢNG NINH
+L988: 
+L989: (Tổng số đơn vị hành chính cấp xã: 54, gồm 22 xã, 30 phường, 02 đặc khu)
+L990: 
+L991: <table id="e1">
+L992: | Mã số | Tên đơn vị hành chính |
+L993: |---|---|
+L994: | 06652 | Phường Hà Tu |
+L995: | 06658 | Phường Cao Xanh |
+L996: | 06661 | Phường Việt Hưng |
+L997: | 06673 | Phường Bãi Cháy |
+L998: | 06676 | Phường Hà Lầm |
+L999: | 06685 | Phường Hồng Gai |
+L1000: | 06688 | Phường Hạ Long |
+L1001: | 06706 | Phường Tuần Châu |
+L1002: | 06709 | Phường Móng Cái 2 |
+L1003: | 06712 | Phường Móng Cái 1 |
+L1004: | 06736 | Phường Móng Cái 3 |
+L1005: | 06760 | Phường Mông Dương |
+L1006: | 06778 | Phường Quang Hanh |
+L1007: | 06781 | Phường Cửa Ông |
+L1008: | 06793 | Phường Cẩm Phả |
+L1009: | 06811 | Phường Uông Bí |
+L1010: | 06820 | Phường Vàng Danh |
+L1011: | 06832 | Phường Yên Tử |
+L1012: | 07030 | Phường Hoành Bồ |
+L1013: | 07069 | Phường Mạo Khê |
+L1014: | 07081 | Phường Bình Khê |
+L1015: | 07090 | Phường An Sinh |
+L1016: | 07093 | Phường Đông Triều |
+L1017: | 07114 | Phường Hoàng Quế |
+L1018: </table>
+L1019: 
+L1020: 33
+L1021: 
+L1022: <table id="e1">
+L1023: | Mã số | Tên đơn vị hành chính |
+L1024: |---|---|
+L1025: | 07132 | Phường Quảng Yên |
+L1026: | 07135 | Phường Đông Mai |
+L1027: | 07147 | Phường Hiệp Hòa |
+L1028: | 07168 | Phường Hà An |
+L1029: | 07180 | Phường Liên Hòa |
+L1030: | 07183 | Phường Phong Cốc |
+L1031: | 06724 | Xã Hải Sơn |
+L1032: | 06733 | Xã Hải Ninh |
+L1033: | 06757 | Xã Vĩnh Thực |
+L1034: | 06799 | Xã Hải Hòa |
+L1035: | 06838 | Xã Bình Liêu |
+L1036: | 06841 | Xã Hoành Mô |
+L1037: | 06856 | Xã Lục Hồn |
+L1038: | 06862 | Xã Tiên Yên |
+L1039: | 06874 | Xã Điền Xá |
+L1040: | 06877 | Xã Đông Ngũ |
+L1041: | 06886 | Xã Hải Lạng |
+L1042: | 06895 | Xã Đầm Hà |
+L1043: | 06913 | Xã Quảng Tân |
+L1044: | 06922 | Xã Quảng Hà |
+L1045: | 06931 | Xã Quảng Đức |
+L1046: | 06946 | Xã Đường Hoa |
+L1047: | 06967 | Xã Cái Chiên |
+L1048: | 06970 | Xã Ba Chẽ |
+L1049: | 06979 | Xã Kỳ Thượng |
+L1050: | 06985 | Xã Lương Minh |
+L1051: </table>
+L1052: 
+L1053: 34
+L1054: 
+L1055: <table id="e1">
+L1056: | Mã số | Tên đơn vị hành chính |
+L1057: |---|---|
+L1058: | 07054 | Xã Quảng La |
+L1059: | 07060 | Xã Thống Nhất |
+L1060: | .06994 | Đặc khu Vân Đồn |
+L1061: | 07192 | Đặc khu Cô Tô |
+L1062: </table>
+L1063: 
+L1064: 35
+L1065: # 24. TỈNH BẮC NINH
+L1066: 
+L1067: (Tổng số đơn vị hành chính cấp xã: 99, gồm 66 xã, 33 phường)
+L1068: 
+L1069: <table id="e1">
+L1070: | Mã số | Tên đơn vị hành chính |
+L1071: |---|---|
+L1072: | 07210 | Phường Bắc Giang |
+L1073: | 07228 | Phường Đa Mai |
+L1074: | 07525 | Phường Chũ |
+L1075: | 07612 | Phường Phượng Sơn |
+L1076: | 07681 | Phường Yên Dũng |
+L1077: | 07682 | Phường Tân An |
+L1078: | 07696 | Phường Tiền Phong |
+L1079: | 07699 | Phường Tân Tiến |
+L1080: | 07738 | Phường Cảnh Thụy |
+L1081: | 07774 | Phường Tự Lạn |
+L1082: | 07777 | Phường Việt Yên |
+L1083: | 07795 | Phường Nếnh |
+L1084: | 07798 | Phường Vân Hà |
+L1085: | 09169 | Phường Vũ Ninh |
+L1086: | 09187 | Phường Kinh Bắc |
+L1087: | 09190 | Phường Võ Cường |
+L1088: | 09247 | Phường Quế Võ |
+L1089: | 09253 | Phường Nhân Hòa |
+L1090: | 09265 | Phường Phương Liễu |
+L1091: | 09286 | Phường Nam Sơn |
+L1092: | 09295 | Phường Bồng Lai |
+L1093: | 09301 | Phường Đào Viên |
+L1094: | 09325 | Phường Hạp Lĩnh |
+L1095: | 09367 | Phường Từ Sơn |
+L1096: | 09370 | Phường Tam Sơn |
+L1097: </table>
+L1098: 
+L1099: Trang 36
+L1100: 
+L1101: <table id="e1">
+L1102: | Mã số | Tên đơn vị hành chính |
+L1103: |---|---|
+L1104: | 09379 | Phường Phù Khê |
+L1105: | 09385 | Phường Đồng Nguyên |
+L1106: | 09400 | Phường Thuận Thành |
+L1107: | 09409 | Phường Mão Điền |
+L1108: | 09427 | Phường Trí Quả |
+L1109: | 09430 | Phường Trạm Lộ |
+L1110: | 09433 | Phường Song Liễu |
+L1111: | 09445 | Phường Ninh Xá |
+L1112: | 07246 | Xã Xuân Lương |
+L1113: | 07264 | Xã Tam Tiến |
+L1114: | 07282 | Xã Đồng Kỳ |
+L1115: | 07288 | Xã Yên Thế |
+L1116: | 07294 | Xã Bố Hạ |
+L1117: | 07306 | Xã Nhã Nam |
+L1118: | 07330 | Xã Phúc Hòa |
+L1119: | 07333 | Xã Quang Trung |
+L1120: | 07339 | Xã Tân Yên |
+L1121: | 07351 | Xã Ngọc Thiện |
+L1122: | 07375 | Xã Lạng Giang |
+L1123: | 07381 | Xã Tiên Lục |
+L1124: | 07399 | Xã Kép |
+L1125: | 07420 | Xã Mỹ Thái |
+L1126: | 07432 | Xã Tân Dĩnh |
+L1127: | 07444 | Xã Lục Nam |
+L1128: | 07450 | Xã Đông Phú |
+L1129: | 07462 | Xã Bảo Đài |
+L1130: | 07486 | Xã Nghĩa Phương |
+L1131: | 07489 | Xã Trường Sơn |
+L1132: </table>
+L1133: 
+L1134: Trang 37
+L1135: <table id="e1">
+L1136: <thead>
+L1137: <tr>
+L1138: <th>Mã số</th>
+L1139: <th>Tên đơn vị hành chính</th>
+L1140: </tr>
+L1141: </thead>
+L1142: <tbody>
+L1143: <tr><td>07492</td><td>Xã Lục Sơn</td></tr>
+L1144: <tr><td>07498</td><td>Xã Bắc Lũng</td></tr>
+L1145: <tr><td>07519</td><td>Xã Cẩm Lý</td></tr>
+L1146: <tr><td>07531</td><td>Xã Tân Sơn</td></tr>
+L1147: <tr><td>07534</td><td>Xã Sa Lý</td></tr>
+L1148: <tr><td>07537</td><td>Xã Biên Sơn</td></tr>
+L1149: <tr><td>07543</td><td>Xã Sơn Hải</td></tr>
+L1150: <tr><td>07552</td><td>Xã Kiên Lao</td></tr>
+L1151: <tr><td>07573</td><td>Xã Biển Động</td></tr>
+L1152: <tr><td>07582</td><td>Xã Lục Ngạn</td></tr>
+L1153: <tr><td>07594</td><td>Xã Đèo Gia</td></tr>
+L1154: <tr><td>07603</td><td>Xã Nam Dương</td></tr>
+L1155: <tr><td>07615</td><td>Xã Sơn Động</td></tr>
+L1156: <tr><td>07616</td><td>Xã Tây Yên Tử</td></tr>
+L1157: <tr><td>07621</td><td>Xã Vân Sơn</td></tr>
+L1158: <tr><td>07627</td><td>Xã Đại Sơn</td></tr>
+L1159: <tr><td>07642</td><td>Xã Yên Định</td></tr>
+L1160: <tr><td>07654</td><td>Xã An Lạc</td></tr>
+L1161: <tr><td>07663</td><td>Xã Tuấn Đạo</td></tr>
+L1162: <tr><td>07672</td><td>Xã Dương Hưu</td></tr>
+L1163: <tr><td>07735</td><td>Xã Đồng Việt</td></tr>
+L1164: <tr><td>07822</td><td>Xã Hoàng Vân</td></tr>
+L1165: <tr><td>07840</td><td>Xã Hiệp Hòa</td></tr>
+L1166: <tr><td>07864</td><td>Xã Hợp Thịnh</td></tr>
+L1167: <tr><td>07870</td><td>Xã Xuân Cẩm</td></tr>
+L1168: <tr><td>09193</td><td>Xã Yên Phong</td></tr>
+L1169: <tr><td>09202</td><td>Xã Tam Giang</td></tr>
+L1170: <tr><td>09205</td><td>Xã Yên Trung</td></tr>
+L1171: </tbody>
+L1172: </table>
+L1173: 38
+L1174: 
+L1175: <table id="e1">
+L1176: | Mã số | Tên đơn vị hành chính |
+L1177: |---|---|
+L1178: | 09208 | Xã Tam Đa |
+L1179: | 09238 | Xã Văn Môn |
+L1180: | 09292 | Xã Phù Lãng |
+L1181: | 09313 | Xã Chi Lăng |
+L1182: | 09319 | Xã Tiên Du |
+L1183: | 09334 | Xã Liên Bão |
+L1184: | 09340 | Xã Đại Đồng |
+L1185: | 09343 | Xã Tân Chi |
+L1186: | 09349 | Xã Phật Tích |
+L1187: | 09454 | Xã Gia Bình |
+L1188: | 09466 | Xã Cao Đức |
+L1189: | 09469 | Xã Đại Lai |
+L1190: | 09475 | Xã Nhân Thắng |
+L1191: | 09487 | Xã Đông Cứu |
+L1192: | 09496 | Xã Lương Tài |
+L1193: | 09499 | Xã Trung Kênh |
+L1194: | 09523 | Xã Trung Chính |
+L1195: | 09529 | Xã Lâm Thao |
+L1196: </table>
+L1197: 
+L1198: 39
+L1199: ## 25. TỈNH PHÚ THỌ
+L1200: (Tổng số đơn vị hành chính cấp xã: 148, gồm 133 xã, 15 phường)
+L1201: 
+L1202: <table id="e1">
+L1203: | Mã số | Tên đơn vị hành chính |
+L1204: |---|---|
+L1205: | 04792 | Phường Tân Hòa |
+L1206: | 04795 | Phường Hòa Bình |
+L1207: | 04828 | Phường Thống Nhất |
+L1208: | 04894 | Phường Kỳ Sơn |
+L1209: | 07894 | Phường Nông Trang |
+L1210: | 07900 | Phường Việt Trì |
+L1211: | 07909 | Phường Thanh Miếu |
+L1212: | 07918 | Phường Vân Phú |
+L1213: | 07942 | Phường Phú Thọ |
+L1214: | 07948 | Phường Âu Cơ |
+L1215: | 07954 | Phường Phong Châu |
+L1216: | 08707 | Phường Vĩnh Yên |
+L1217: | 08716 | Phường Vĩnh Phúc |
+L1218: | 08740 | Phường Phúc Yên |
+L1219: | 08746 | Phường Xuân Hòa |
+L1220: | 04831 | Xã Đà Bắc |
+L1221: | 04846 | Xã Đức Nhàn |
+L1222: | 04849 | Xã Tân Pheo |
+L1223: | 04873 | Xã Quy Đức |
+L1224: | 04876 | Xã Cao Sơn |
+L1225: | 04891 | Xã Tiền Phong |
+L1226: | 04897 | Xã Thịnh Minh |
+L1227: | 04924 | Xã Lương Sơn |
+L1228: | 04960 | Xã Liên Sơn |
+L1229: | 04978 | Xã Kim Bôi |
+L1230: </table>
+L1231: 
+L1232: 40
+L1233: 
+L1234: <table id="e1">
+L1235: | Mã số | Tên đơn vị hành chính |
+L1236: |---|---|
+L1237: | 04990 | Xã Nhật Sơn |
+L1238: | 05014 | Xã Mường Động |
+L1239: | 05047 | Xã Cao Dương |
+L1240: | 05068 | Xã Hợp Kim |
+L1241: | 05086 | Xã Dũng Tiến |
+L1242: | 05089 | Xã Cao Phong |
+L1243: | 05092 | Xã Thung Nai |
+L1244: | 05116 | Xã Mường Thàng |
+L1245: | 05128 | Xã Tân Lạc |
+L1246: | 05134 | Xã Mường Hoa |
+L1247: | 05152 | Xã Vân Sơn |
+L1248: | 05158 | Xã Mường Bi |
+L1249: | 05191 | Xã Toàn Thắng |
+L1250: | 05200 | Xã Mai Châu |
+L1251: | 05206 | Xã Tân Mai |
+L1252: | 05212 | Xã Pà Cò |
+L1253: | 05245 | Xã Bao La |
+L1254: | 05251 | Xã Mai Hạ |
+L1255: | 05266 | Xã Lạc Sơn |
+L1256: | 05287 | Xã Mường Vang |
+L1257: | 05290 | Xã Nhân Nghĩa |
+L1258: | 05293 | Xã Thượng Cốc |
+L1259: | 05305 | Xã Yên Phú |
+L1260: | 05323 | Xã Quyết Thắng |
+L1261: | 05329 | Xã Ngọc Sơn |
+L1262: | 05347 | Xã Đại Đồng |
+L1263: | 05353 | Xã Yên Thủy |
+L1264: | 05362 | Xã Lạc Lương |
+L1265: </table>
+L1266: 
+L1267: Trang 41
+L1268: 
+L1269: <table id="e1">
+L1270: | Mã số | Tên đơn vị hành chính |
+L1271: |---|---|
+L1272: | 05386 | Xã Yên Trị |
+L1273: | 05392 | Xã Lạc Thủy |
+L1274: | 05395 | Xã An Nghĩa |
+L1275: | 05425 | Xã An Bình |
+L1276: | 07969 | Xã Đoan Hùng |
+L1277: | 07996 | Xã Bằng Luân |
+L1278: | 07999 | Xã Chí Đám |
+L1279: | 08023 | Xã Tây Cốc |
+L1280: | 08038 | Xã Chân Mộng |
+L1281: | 08053 | Xã Hạ Hòa |
+L1282: | 08071 | Xã Đan Thượng |
+L1283: | 08110 | Xã Hiền Lương |
+L1284: | 08113 | Xã Yên Kỳ |
+L1285: | 08134 | Xã Văn Lang |
+L1286: | 08143 | Xã Vĩnh Chân |
+L1287: | 08152 | Xã Thanh Ba |
+L1288: | 08173 | Xã Quảng Yên |
+L1289: | 08203 | Xã Hoàng Cương |
+L1290: | 08209 | Xã Đông Thành |
+L1291: | 08218 | Xã Chí Tiên |
+L1292: | 08227 | Xã Liên Minh |
+L1293: | 08230 | Xã Phú Ninh |
+L1294: | 08236 | Xã Phú Mỹ |
+L1295: | 08245 | Xã Trạm Thản |
+L1296: | 08254 | Xã Dân Chủ |
+L1297: | 08275 | Xã Bình Phú |
+L1298: | 08290 | Xã Yên Lập |
+L1299: | 08296 | Xã Sơn Lương |
+L1300: </table>
+L1301: 
+L1302: 42
+L1303: <table id="e1">
+L1304: | Mã số | Tên đơn vị hành chính |
+L1305: |---|---|
+L1306: | 08305 | Xã Xuân Viên |
+L1307: | 08311 | Xã Trung Sơn |
+L1308: | 08323 | Xã Thượng Long |
+L1309: | 08338 | Xã Minh Hòa |
+L1310: | 08341 | Xã Cẩm Khê |
+L1311: | 08344 | Xã Tiên Lương |
+L1312: | 08377 | Xã Văn Bán |
+L1313: | 08398 | Xã Phú Khê |
+L1314: | 08416 | Xã Hùng Việt |
+L1315: | 08431 | Xã Đồng Lương |
+L1316: | 08434 | Xã Tam Nông |
+L1317: | 08443 | Xã Hiền Quan |
+L1318: | 08467 | Xã Vạn Xuân |
+L1319: | 08479 | Xã Thọ Văn |
+L1320: | 08494 | Xã Lâm Thao |
+L1321: | 08500 | Xã Xuân Lũng |
+L1322: | 08515 | Xã Hy Cương |
+L1323: | 08521 | Xã Phùng Nguyên |
+L1324: | 08527 | Xã Bản Nguyên |
+L1325: | 08542 | Xã Thanh Sơn |
+L1326: | 08545 | Xã Thu Cúc |
+L1327: | 08560 | Xã Lai Đồng |
+L1328: | 08566 | Xã Tân Sơn |
+L1329: | 08584 | Xã Võ Miếu |
+L1330: | 08590 | Xã Xuân Đài |
+L1331: | 08593 | Xã Minh Đài |
+L1332: | 08611 | Xã Văn Miếu |
+L1333: | 08614 | Xã Cự Đồng |
+L1334: </table>
+L1335: 43
+L1336: 
+L1337: <table id="e1">
+L1338: | Mã số | Tên đơn vị hành chính |
+L1339: |---|---|
+L1340: | 08620 | Xã Long Cốc |
+L1341: | 08632 | Xã Hương Cần |
+L1342: | 08635 | Xã Khả Cửu |
+L1343: | 08656 | Xã Yên Sơn |
+L1344: | 08662 | Xã Đào Xá |

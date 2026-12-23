@@ -1,0 +1,23 @@
+{
+  "resolution": "1677/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 91,
+    "parent_relations": 91,
+    "predecessor_mentions": 268,
+    "unchanged_units": 5,
+    "updated_parent_relations": 5,
+    "raw_extracted_triples": 364
+  },
+  "evidence": {
+    "regular_clauses": "90 regular clauses checked by subject and source IDs.",
+    "clause_91": "Ly Son district had no commune subdivisions, so district predecessor is outside assignment commune scope.",
+    "unchanged": "nq1677_added_evidence.json; five unchanged units and prior districts corroborated."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Exact fact effective dates remain unverified."
+  ]
+}

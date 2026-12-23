@@ -1,0 +1,24 @@
+{
+  "resolution": "1665/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 67,
+    "parent_relations": 67,
+    "predecessor_mentions": 209,
+    "unchanged_units": 2,
+    "updated_parent_relations": 2,
+    "raw_extracted_triples": 278
+  },
+  "evidence": {
+    "regular_clauses": "63 regular clauses checked by subject and source IDs.",
+    "clause_27": "Signed text omits a separator between two predecessor names; three actual mentions verified.",
+    "clauses_62_64": "Manual review preserves district split on Kỳ Lợi; four missing clause 63 antecedents added.",
+    "unchanged": "nq1665_added_evidence.json; two unchanged units with official 2024 prior-district evidence."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Exact fact effective dates remain unverified."
+  ]
+}

@@ -1,0 +1,5 @@
+﻿from pathlib import Path
+s=Path('data/week5/work/continuation_20261216/nq1663_batch.py').read_text(encoding='utf8');a=s.index('expected=');b=s.index('\ndef norm',a)
+s=s[:a]+'''expected={19:[('xã Suối Cát','whole'),('xã Cam Hòa','partial'),('xã Cam Tân','partial'),('xã Suối Tân','partial')],20:[('xã Sơn Tân','whole'),('xã Cam Hiệp Bắc','remainder'),('xã Cam Hiệp Nam','remainder'),('xã Cam Hòa','remainder'),('xã Cam Tân','remainder'),('xã Suối Tân','remainder')],35:[('xã Nhị Hà','whole'),('xã Phước Hà','whole')],36:[('xã An Hải','whole'),('xã Phước Dinh','whole'),('phường Đông Hải','partial')],53:[('phường Cam Nghĩa','whole'),('phường Cam Phúc Bắc','whole'),('xã Cam Thành Nam','whole')],61:[('phường Mỹ Bình','whole'),('phường Mỹ Đông','whole'),('phường Mỹ Hải','whole'),('phường Đông Hải','remainder')],63:[('phường Phước Mỹ','whole'),('phường Bảo An','whole'),('xã Thành Hải','whole')]}
+'''+s[b:]
+s=s.replace('1663','1667').replace('len(evidence)==12','len(evidence)==25').replace('nq1667_three_clauses.jsonl','nq1667_seven_clauses.jsonl');Path('data/week5/work/continuation_20261216/nq1667_batch.py').write_text(s,encoding='utf8')

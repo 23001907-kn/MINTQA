@@ -1,0 +1,45 @@
+{
+  "status": "PARTIAL",
+  "date": "2026-12-18",
+  "candidate_count": 13419,
+  "candidate_labels": {
+    "New": 13400,
+    "Updated": 19
+  },
+  "popularity_count": 1000,
+  "signal_disposition": {
+    "MISSING_ADDED": 897,
+    "CORRECTED": 1,
+    "OUT_OF_SCOPE": 2
+  },
+  "signal_sprint04": "249 new candidates, 1 corrected existing",
+  "additional_clause_changes": "9 added, 5 malformed parser rows merged with retained candidates; originals preserved in audit",
+  "extraction_complete_resolutions": 5,
+  "entity_resolution_complete_resolutions": 0,
+  "historical_verdicts": {
+    "PASS": 7,
+    "FAIL": 0,
+    "UNVERIFIED": 70
+  },
+  "checkpoint": {
+    "pages_total": 724414,
+    "pages_eligible": 545000,
+    "sentences": 5777411,
+    "eof": false,
+    "complete_valid": false
+  },
+  "scanner": "Stopped after checkpoint; no background worker; resume with --resume",
+  "tests": "30 passed; 20 fields, unique IDs, 1000 popularity rows, 900 dispositions and candidate references validated; PDF 4 pages / 102 matched lines",
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "b11e8b872b33dd43d1e072b5ce5a15bbd00b7f98a2171bd17427ff0acc69f23e",
+    "candidate_facts_20_fields.jsonl": "9b6b167944ffc3afaf7f967ffa5c240e675b62558fa7c385bb333ea70335c208",
+    "popularity_results.jsonl": "42dd76454821d73df5067570e89040d41350f4228460899273a0e9905172f898",
+    "summary.py": "dacc0a1578fdec19472bb93a448c8f21bf94b2cdb0c9deef587fc03802544863"
+  },
+  "checkpoint_sha256": "026b33a2268df064f7124a8cbe7a4297bdd6b7f19b05161890aeccb1d1d555d7",
+  "limitations": [
+    "Extraction decisions are not entity resolution or benchmark verification.",
+    "Clause comparison and provisional identity file are automated triage, not semantic dedup; refreshed before the final nine additions.",
+    "Sources 2-5 are not fully closed; historical corpus is incomplete."
+  ]
+}

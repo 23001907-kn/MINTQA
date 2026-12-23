@@ -1,0 +1,11 @@
+﻿import collections,json
+from pathlib import Path
+p=Path('data/week5');w=p/'work/final_closure_20261220';read=lambda f:[json.loads(s) for s in f.read_text(encoding='utf8').splitlines() if s.strip()];facts=read(p/'delivery_current/candidate_facts_20_fields.jsonl');audit=[x for x in read(p/'work/sprint06_20261218/automated_clause_reconciliation.jsonl') if x['resolution']=='1665'];rows=[x for x in facts if x['source_id']=='1' and x['fact_id'].startswith(('S1-1665-','1665-1-'))];by=collections.defaultdict(list)
+for row in rows:by[row['subject']].append(row)
+parent='thu\u1ed9c c\u1ea5p t\u1ec9nh';origin='h\u00ecnh th\u00e0nh t\u1eeb';regular=[x for x in audit if x['status']=='NAME_COUNT_MATCH'];assert len(audit)==67 and len(regular)==63
+for z in regular:
+ m=by[z['subject']];assert len([x for x in m if x['relation']==parent])==1;assert {x['fact_id'] for x in m if x['relation']==origin}==set(z['origin_ids'])
+for n,expected in [(27,3),(62,3),(63,4),(64,4)]:
+ m=by[next(x['subject'] for x in rows if x['fact_id']==f'S1-1665-{n:03d}-parent')];assert len([x for x in m if x['relation']==parent])==1 and len([x for x in m if x['relation']==origin])==expected
+assert len(rows)==278 and len([x for x in rows if x['relation']==origin])==209 and sum(x['label']=='Updated' for x in rows)==2
+c={'new_units':67,'parent_relations':67,'predecessor_mentions':209,'unchanged_units':2,'updated_parent_relations':2,'raw_extracted_triples':278};d={'resolution':'1665/NQ-UBTVQH15','extraction_status':'EXTRACTION_COMPLETE','entity_resolution_status':'PARTIAL','benchmark_verification_status':'NOT_SOURCE_WIDE_VERIFIED','coverage':c,'evidence':{'regular_clauses':'63 regular clauses checked by subject and source IDs.','clause_27':'Signed text omits a separator between two predecessor names; three actual mentions verified.','clauses_62_64':'Manual review preserves district split on K\u1ef3 L\u1ee3i; four missing clause 63 antecedents added.','unchanged':'nq1665_added_evidence.json; two unchanged units with official 2024 prior-district evidence.'},'limitations':['Extraction is not global identity dedup, QID or C1-C5 verification.','Exact fact effective dates remain unverified.']};(w/'nq1665_extraction_decision.json').write_text(json.dumps(d,ensure_ascii=False,indent=2)+'\n',encoding='utf8');print(c)

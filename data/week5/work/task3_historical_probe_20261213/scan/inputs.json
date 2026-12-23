@@ -1,0 +1,10 @@
+{
+  "snapshot": "2022-05-01",
+  "url": "https://archive.org/details/viwiki-20220501",
+  "sha1": "0aa4b92bcc0dc3b6d2cea058e75184fcc7a1c6c8",
+  "sha256": "aee80b8584ada4a8b98d174f5e26bdde5e97fa030c75bfc6e60121f415bcdec0",
+  "namespace": "{http://www.mediawiki.org/xml/export-0.10/}",
+  "sample_sha256": "b655a3ad9c5284c4d8e5196476acf5be7f70ac3e1946613175fcc3d5ba3c1521",
+  "alias_sha256": "f31699d6bcb237b8a207d854d31681de1bb5447c053fb5b35fac813fcc5b06dd",
+  "limitations": "Fallback trước T1 hơn hai năm rưỡi; alias hiện tại, không khẳng định khớp 2022 hay T1; co-mention không xác minh quan hệ."
+}

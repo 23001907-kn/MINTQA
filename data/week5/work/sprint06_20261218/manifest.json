@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-18",
+  "status": "PARTIAL",
+  "baseline_sprint04": {
+    "candidate": 13419,
+    "extraction_complete": 5,
+    "entity_resolution_complete": 0,
+    "historical_sample": {
+      "PASS": 7,
+      "FAIL": 0,
+      "UNVERIFIED": 70
+    },
+    "scan_eof": false
+  },
+  "current": {
+    "candidate": 13487,
+    "candidate_labels": {
+      "New": 13447,
+      "Updated": 40
+    },
+    "quarantined_disputed_candidates": 3,
+    "exact_duplicate_rows_merged_in_sprint05": 9,
+    "parser_compound_rows_removed_in_sprint06": 2,
+    "orthography_rows_corrected_in_sprint06": 2,
+    "extraction_complete": 14,
+    "extraction_total": 34,
+    "entity_resolution_complete": 0,
+    "provisional_new_subject_ids": 3191,
+    "disputed_provisional_subjects": 1,
+    "semantic_unique": null,
+    "source2_5_universes_complete": 0,
+    "historic_verdicts": {
+      "PASS": 7,
+      "FAIL": 0,
+      "UNVERIFIED": 70
+    },
+    "resolved_C2": 0,
+    "nq1669_added_predecessors": 15,
+    "nq1669_extraction_status": "PARTIAL"
+  },
+  "historical_scan": {
+    "pages_total": 2109223,
+    "pages_eligible": 1271847,
+    "sentences": 11722091,
+    "eof": true,
+    "complete_valid": true,
+    "reference_checked_sentences": 0,
+    "reference_disagreements": 0
+  },
+  "fallback_popularity": {
+    "snapshot": "2022-05-01",
+    "coverage": 978,
+    "missing_alias": 22,
+    "zero_count": 258,
+    "spearman_2022_vs_2026": 0.9018679618304212,
+    "spearman_n": 978,
+    "F_R": {
+      "R": 392,
+      "F": 441,
+      "None": 167
+    },
+    "strict_sensitivity": {
+      "paired_n": 978,
+      "spearman_legacy_vs_strict": 0.9157788857506062,
+      "different_counts": 164,
+      "legacy_zero": 258,
+      "strict_zero": 296
+    }
+  },
+  "bot_stub_subjects": {
+    "true": 1,
+    "false": 171,
+    "unknown": 470
+  },
+  "tests": "30 regression tests passed; 20 fields, unique IDs, 1000 popularity rows, 14 decisions, missing-alias NA and quarantine checked. PDF 4 pages, 102 matched text lines, rendered pages inspected.",
+  "limitations": [
+    "Scanner EOF structural completion is not whole-corpus independent reference validation: 0 reference-mode sentences; 722 selected stored sentences and 3000-page pilot independently compared without mismatch.",
+    "2022 is fallback, not T1; aliases are current and historical applicability is unverified.",
+    "No semantic uniqueness or benchmark PASS inferred from candidates, text matches or temporary IDs.",
+    "Clause 3 of NQ 1679 has contradictory official sources; three related candidates remain quarantined.",
+    "20 resolutions, semantic identities, source universes 2-5 and historical C2 remain incomplete."
+  ],
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "257ae40056ab0f37549e7549c8bdf19a819a93cde0b7fc3a33005c2efc2d51e3",
+    "candidate_facts_20_fields.jsonl": "93ec506229d1910487a1fb1aed8a7f5e32b79703fcb04402829986edb5e2ecb7",
+    "popularity_results.jsonl": "5fb322cd35d5195d2f53c26fb0ab1f062a7d670d0f57e0f6400fcccbea644d93",
+    "summary.py": "6ee3d90294a8af1be648d0d5c98683feffd2b1d139a9980102a99f376f68af39"
+  },
+  "checkpoint_sha256": "8fd16bf31d1471fab831ad2da46ce5e0fb015122e69ad48c5243b368d57a83b0"
+}

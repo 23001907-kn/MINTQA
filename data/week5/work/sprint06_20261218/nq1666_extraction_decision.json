@@ -1,0 +1,36 @@
+{
+  "resolution": "1666/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 104,
+    "parent_relations": 104,
+    "predecessor_mentions": 384,
+    "unchanged_units": 0,
+    "updated_parent_relations": 0,
+    "raw_extracted_triples": 488
+  },
+  "evidence": {
+    "automated": "automated_clause_reconciliation.jsonl; regular clause name counts match; compare subject across all candidate ID formats.",
+    "special_manual_clauses": [
+      {
+        "clause": 53,
+        "predecessors": [
+          "thị trấn Đông Hưng",
+          "xã Nguyên Xá (huyện Đông Hưng)",
+          "xã Đông La",
+          "xã Đông Các",
+          "xã Đông Sơn",
+          "xã Đông Hợp"
+        ]
+      }
+    ],
+    "unchanged_check": "The signed resolution summary gives the same number of total communes/wards as the independently enumerated distinct new subjects, so no additional unchanged unit is asserted.",
+    "gazette": "data/week5/work/source1_batch_stage_20261213_v2/gazette_clause_comparison_v3.jsonl"
+  },
+  "limitations": [
+    "Text comparison normalizes qualifiers; source scope and old identities require further semantic review.",
+    "No QID, exact fact date or benchmark verification implied."
+  ]
+}

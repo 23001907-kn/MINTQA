@@ -1,0 +1,265 @@
+[
+  {
+    "subject": {
+      "qid": "Q117794004",
+      "title": "Xa và gần",
+      "wd_t1_revision": 1880193612
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Xa+v%C3%A0+g%E1%BA%A7n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q117794004.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19798711,
+    "revision_id": 71095397,
+    "timestamp": "2024-01-28T07:47:27Z",
+    "conservative_characters": 1950
+  },
+  {
+    "subject": {
+      "qid": "Q11791161",
+      "title": "Bi, đừng sợ!",
+      "wd_t1_revision": 2283765393
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Bi%2C+%C4%91%E1%BB%ABng+s%E1%BB%A3%21&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q11791161.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19684306,
+    "revision_id": 69919131,
+    "timestamp": "2023-04-24T15:38:52Z",
+    "conservative_characters": 6106
+  },
+  {
+    "subject": {
+      "qid": "Q118744849",
+      "title": "Bên trong vỏ kén vàng",
+      "wd_t1_revision": 2177506950
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=B%C3%AAn+trong+v%E1%BB%8F+k%C3%A9n+v%C3%A0ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q118744849.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19805767,
+    "revision_id": 71505571,
+    "timestamp": "2024-07-08T01:59:20Z",
+    "conservative_characters": 8230
+  },
+  {
+    "subject": {
+      "qid": "Q1193051",
+      "title": "Mùi đu đủ xanh",
+      "wd_t1_revision": 2292649752
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=M%C3%B9i+%C4%91u+%C4%91%E1%BB%A7+xanh&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q1193051.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 93651,
+    "revision_id": 71577028,
+    "timestamp": "2024-08-03T11:51:05Z",
+    "conservative_characters": 7027
+  },
+  {
+    "subject": {
+      "qid": "Q119518744",
+      "title": "Bỏ trốn (phim)",
+      "wd_t1_revision": 1916650745
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=B%E1%BB%8F+tr%E1%BB%91n+%28phim%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q119518744.json",
+    "result": "UNKNOWN",
+    "pageid": 19809262,
+    "revision_id": 71867741,
+    "timestamp": "2024-10-16T01:03:43Z",
+    "conservative_characters": 1188
+  },
+  {
+    "subject": {
+      "qid": "Q120204727",
+      "title": "Hội Phổi Việt Nam",
+      "wd_t1_revision": 1928046822
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%E1%BB%99i+Ph%E1%BB%95i+Vi%E1%BB%87t+Nam&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q120204727.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19810417,
+    "revision_id": 71172119,
+    "timestamp": "2024-02-26T07:29:17Z",
+    "conservative_characters": 4116
+  },
+  {
+    "subject": {
+      "qid": "Q121756130",
+      "title": "Chống Lừa Đảo",
+      "wd_t1_revision": 2215335911
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ch%E1%BB%91ng+L%E1%BB%ABa+%C4%90%E1%BA%A3o&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q121756130.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19640438,
+    "revision_id": 71916777,
+    "timestamp": "2024-11-05T07:14:03Z",
+    "conservative_characters": 13307
+  },
+  {
+    "subject": {
+      "qid": "Q122143828",
+      "title": "Học viện Chính trị Công an nhân dân (Việt Nam)",
+      "wd_t1_revision": 1993338051
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=H%E1%BB%8Dc+vi%E1%BB%87n+Ch%C3%ADnh+tr%E1%BB%8B+C%C3%B4ng+an+nh%C3%A2n+d%C3%A2n+%28Vi%E1%BB%87t+Nam%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q122143828.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 3158727,
+    "revision_id": 71265480,
+    "timestamp": "2024-04-04T00:29:39Z",
+    "conservative_characters": 3455
+  },
+  {
+    "subject": {
+      "qid": "Q122457706",
+      "title": "Tổng công ty Sông Thu",
+      "wd_t1_revision": 2059570411
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=T%E1%BB%95ng+c%C3%B4ng+ty+S%C3%B4ng+Thu&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q122457706.json",
+    "result": "UNKNOWN",
+    "pageid": 3171991,
+    "revision_id": 71311127,
+    "timestamp": "2024-04-20T12:13:02Z",
+    "conservative_characters": 1410
+  },
+  {
+    "subject": {
+      "qid": "Q1237486",
+      "title": "Đa Minh Maria Hồ Ngọc Cẩn",
+      "wd_t1_revision": 2254164167
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=%C4%90a+Minh+Maria+H%E1%BB%93+Ng%E1%BB%8Dc+C%E1%BA%A9n&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q1237486.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 282907,
+    "revision_id": 71602618,
+    "timestamp": "2024-08-13T05:48:19Z",
+    "conservative_characters": 12344
+  },
+  {
+    "subject": {
+      "qid": "Q123992172",
+      "title": "Những đứa con của làng",
+      "wd_t1_revision": 2035984938
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nh%E1%BB%AFng+%C4%91%E1%BB%A9a+con+c%E1%BB%A7a+l%C3%A0ng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q123992172.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19843655,
+    "revision_id": 71948767,
+    "timestamp": "2024-11-18T20:17:22Z",
+    "conservative_characters": 4433
+  },
+  {
+    "subject": {
+      "qid": "Q124516759",
+      "title": "Mai (phim)",
+      "wd_t1_revision": 2273148783
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Mai+%28phim%29&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q124516759.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19852572,
+    "revision_id": 72051762,
+    "timestamp": "2024-12-27T14:07:55Z",
+    "conservative_characters": 13173
+  },
+  {
+    "subject": {
+      "qid": "Q124620657",
+      "title": "Đào, phở và piano",
+      "wd_t1_revision": 2292802637
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=%C4%90%C3%A0o%2C+ph%E1%BB%9F+v%C3%A0+piano&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q124620657.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19854172,
+    "revision_id": 72052582,
+    "timestamp": "2024-12-28T03:18:48Z",
+    "conservative_characters": 46566
+  },
+  {
+    "subject": {
+      "qid": "Q1262191",
+      "title": "Những mảnh đời rừng",
+      "wd_t1_revision": 2254201539
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Nh%E1%BB%AFng+m%E1%BA%A3nh+%C4%91%E1%BB%9Di+r%E1%BB%ABng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q1262191.json",
+    "result": "UNKNOWN",
+    "pageid": 19702721,
+    "revision_id": 69003473,
+    "timestamp": "2022-08-16T16:39:20Z",
+    "conservative_characters": 1301
+  },
+  {
+    "subject": {
+      "qid": "Q126688992",
+      "title": "Yêu đi, đừng sợ!",
+      "wd_t1_revision": 2283813458
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Y%C3%AAu+%C4%91i%2C+%C4%91%E1%BB%ABng+s%E1%BB%A3%21&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q126688992.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19874681,
+    "revision_id": 71919349,
+    "timestamp": "2024-11-06T05:41:09Z",
+    "conservative_characters": 3425
+  },
+  {
+    "subject": {
+      "qid": "Q126689252",
+      "title": "Em muốn làm người nổi tiếng",
+      "wd_t1_revision": 2187800424
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Em+mu%E1%BB%91n+l%C3%A0m+ng%C6%B0%E1%BB%9Di+n%E1%BB%95i+ti%E1%BA%BFng&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q126689252.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19843200,
+    "revision_id": 71972856,
+    "timestamp": "2024-11-29T01:36:15Z",
+    "conservative_characters": 3757
+  },
+  {
+    "subject": {
+      "qid": "Q1284826",
+      "title": "Ga Bình Triệu",
+      "wd_t1_revision": 2280872038
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Ga+B%C3%ACnh+Tri%E1%BB%87u&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q1284826.json",
+    "result": "UNKNOWN",
+    "pageid": 135561,
+    "revision_id": 71174027,
+    "timestamp": "2024-02-27T03:46:21Z",
+    "conservative_characters": 877
+  },
+  {
+    "subject": {
+      "qid": "Q130118399",
+      "title": "Lửa trung tuyến",
+      "wd_t1_revision": 2245701337
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=L%E1%BB%ADa+trung+tuy%E1%BA%BFn&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q130118399.json",
+    "result": "FALSE_LONG_TEXT",
+    "pageid": 19887211,
+    "revision_id": 71875679,
+    "timestamp": "2024-10-20T03:59:03Z",
+    "conservative_characters": 1567
+  },
+  {
+    "subject": {
+      "qid": "Q130118412",
+      "title": "Biển gọi",
+      "wd_t1_revision": 2245701416
+    },
+    "api_url": "https://vi.wikipedia.org/w/api.php?action=query&format=json&formatversion=2&prop=revisions&titles=Bi%E1%BB%83n+g%E1%BB%8Di&rvstart=2024-12-31T16%3A59%3A59Z&rvlimit=1&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&maxlag=5",
+    "raw_response": "data\\week5\\work\\final_execution_20261217\\bot_cache\\Q130118412.json",
+    "result": "UNKNOWN",
+    "reason": "AssertionError()"
+  }
+]

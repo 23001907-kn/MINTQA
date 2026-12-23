@@ -1,0 +1,22 @@
+﻿import json,pathlib,re,unicodedata
+p=pathlib.Path('data/week5');w=p/'work/bulk_20261220';d=p/'delivery_current'; rows=[json.loads(x) for x in (d/'candidate_facts_20_fields.jsonl').read_text(encoding='utf8').splitlines()];by={x['fact_id']:x for x in rows};aud={x['clause']:x for x in map(json.loads,(p/'work/sprint06_20261218/automated_clause_reconciliation.jsonl').read_text(encoding='utf8').splitlines()) if x['resolution']=='1657'}; mapped={x['fact_id']:x for x in map(json.loads,(p/'work/sprint07_20261218/subject_fact_mapping.jsonl').read_text(encoding='utf8').splitlines())};first=json.loads((w/'resolved_identity.json').read_text(encoding='utf8')); prior=json.loads((p/'work/recovery_20261220/nq1657_identity_evidence.json').read_text(encoding='utf8')); new=json.loads((w/'bulk_preview2.json').read_text(encoding='utf8'))['found'];
+# Explicit assignments derived from the provincial proposal, grouped by former district.
+groups={20:[('Trương Lương','huyện Hòa An'),('Minh Tâm','huyện Nguyên Bình')],30:[('Thịnh Vượng','huyện Nguyên Bình'),('Bình Dương','huyện Hòa An'),('Bạch Đằng','huyện Hòa An')],34:[('Hồng Nam','huyện Hòa An'),('Thái Cường','huyện Thạch An'),('Kim Đồng','huyện Thạch An')],35:[('Tiên Thành','huyện Quảng Hòa'),('Vân Trình','huyện Thạch An'),('Lê Lai','huyện Thạch An')],38:[('Tà Lùng','huyện Quảng Hòa'),('Hòa Thuận','huyện Quảng Hòa'),('Mỹ Hưng','huyện Quảng Hòa'),('Đại Sơn','huyện Quảng Hòa')],44:[('Trà Lĩnh','huyện Trùng Khánh'),('Cao Chương','huyện Trùng Khánh'),('Quốc Toản','huyện Quảng Hòa')],54:[('Sông Hiến','thành phố Cao Bằng'),('Đề Thám','thành phố Cao Bằng'),('Hợp Giang','thành phố Cao Bằng'),('Hưng Đạo','thành phố Cao Bằng'),('Hoàng Tung','huyện Hòa An')],55:[('Ngọc Xuân','thành phố Cao Bằng'),('Sông Bằng','thành phố Cao Bằng'),('Vĩnh Quang','thành phố Cao Bằng')],56:[('Tân Giang','thành phố Cao Bằng'),('Duyệt Trung','thành phố Cao Bằng'),('Hòa Chung','thành phố Cao Bằng'),('Chu Trinh','thành phố Cao Bằng'),('Lê Chung','huyện Hòa An')]}
+text='\n'.join((w/n).read_text(encoding='utf8') for n in ['cao_bang_text_a.txt','cao_bang_text_b.txt','cao_bang_text_c.txt']);lines=[re.sub(r'^L\d+:\s*','',x).replace('**','') for x in text.splitlines()];
+for clause,items in groups.items():
+ a=aud[clause]; assert len(items)==len(a['origin_ids'])==a['expected_count'] and a['status']=='NAME_COUNT_MATCH'
+ subject=re.sub(r' \(.*','',a['subject']); options=[line for line in lines if re.search(r'Thành lập\s+'+re.escape(subject)+r'\s+trên cơ sở',line,re.I) and 'ĐVHC:' in line]; assert options,(clause,subject)
+ source=max(options,key=len); sub=source.split('ĐVHC:',1)[1].split(', nơi đặt',1)[0].split(', Nơi đặt',1)[0]
+ for fid,(name,area) in zip(a['origin_ids'],items):
+  r=by[fid]; assert name.casefold() in r['object'].casefold(),(fid,name,r['object']); normalized=lambda s:unicodedata.normalize('NFD',s.casefold()).replace('o\u0300a','oa\u0300')
+  assert normalized(name) in normalized(sub),(clause,name,sub)
+  old=r['object']; base=re.sub(r' \(trước sắp xếp; cần định danh\)$','',old);base=re.sub(r' \((?:huyện|thành phố) [^)]+\)$','',base); assert base!=old
+  new.append({'fact_id':fid,'clause':clause,'subject_internal_id':mapped[fid]['subject_internal_id'],'old_object':old,'new_object':f'{base} ({area}, tỉnh Cao Bằng; trước sắp xếp)','district_before':area,'proposal_quote':source,'status':'RESOLVED_WITH_CONTEXT','source_url':'https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf','resolution':f'1657/NQ-UBTVQH15 Điều 1 khoản {clause}','qid_verified':None,'object_internal_id':f'VN-NEW-{3100104+len(new)+1}'})
+assert len({x['fact_id'] for x in prior+first+new})==len(prior+first+new)
+assert len({x['object_internal_id'] for x in prior+first+new})==len(prior+first+new)
+for x in new:
+ r=by[x['fact_id']];assert r['object']==x['old_object'] and r['object_qid'] is None and r['check_result']=='UNVERIFIED';r['object']=x['new_object']
+assert len(rows)==13489 and all(len(x)==20 for x in rows)
+(w/'resolved_identity_round2.json').write_text(json.dumps(new,ensure_ascii=False,indent=2)+'\n',encoding='utf8');(d/'candidate_facts_20_fields.jsonl').write_text(''.join(json.dumps(x,ensure_ascii=False)+'\n' for x in rows),encoding='utf8')
+print('new',len(new),'total',len(prior+first+new),'clauses',len({x.get('clause',int(x['fact_id'][8:11])) for x in prior+first+new}))
+

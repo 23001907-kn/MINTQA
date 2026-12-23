@@ -1,0 +1,40 @@
+{
+  "status": "PARTIAL",
+  "official_annex": {
+    "source": "https://www.nso.gov.vn/wp-content/uploads/2025/07/19_2025_qd-ttg_30062025-signed-6-143-da-nen.pdf",
+    "date": "2025-07-01",
+    "province_count": 34,
+    "administrative_codes": 3321,
+    "ocr_punctuation_repairs": [
+      "line 1060: leading dot on 06994",
+      "line 2613: trailing dot on 20941"
+    ]
+  },
+  "subject_resolution": {
+    "exact_authority_matches": 3137,
+    "unmatched_subjects": 55,
+    "candidate_subjects_independently_matched": 12879,
+    "candidate_both_endpoints_contextually_resolved": 3136,
+    "global_dedup_complete": false
+  },
+  "crosswalk_reference": {
+    "source": "https://github.com/HuyChuong/vietnam-administrative-units/blob/main/data/xa-cu-moi.csv",
+    "license": "CC BY 4.0",
+    "source_attribution": "Địa Chỉ Việt (diachiviet.com), dữ liệu mở đơn vị hành chính",
+    "rows": 10618,
+    "candidate_matches": 9150,
+    "status": "SECONDARY_REFERENCE_ONLY_NOT_OFFICIAL_PROOF",
+    "scope_warning": "2026 source; source notes historical name matching and possible errors; district/old code not independently verified."
+  },
+  "limitations": [
+    "2025 administrative codes are not Wikidata QIDs; historical QID and C1-C5 not assessed.",
+    "Both endpoint figures are event-context matches, not benchmark-verified or global dedup.",
+    "Crosswalk reference matches are unverified proposals, not identity resolutions."
+  ],
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "c0d2031ed9a87bc67e0d252848c35ba00f7196953e709b395a10c1dc67902b30",
+    "candidate_facts_20_fields.jsonl": "d0b65b3a1253483396cbe68fbff8196103ce883cfc21e7aa98e5e8044604bb10",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "b8331e49b02d3e8aab9b872ea665564ea53d22267241f338caca39af8a0fd593"
+  }
+}

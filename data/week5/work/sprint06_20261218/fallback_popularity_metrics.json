@@ -1,0 +1,296 @@
+{
+  "status": "FALLBACK_LEXICAL_PROVISIONAL",
+  "snapshot": "2022-05-01",
+  "corpus_eof": true,
+  "coverage": 978,
+  "missing_alias": 22,
+  "zero_count": 258,
+  "spearman_2022_vs_2026": 0.9018679618304212,
+  "spearman_n": 978,
+  "F_R": {
+    "R": 392,
+    "F": 441,
+    "None": 167
+  },
+  "group_medians": [
+    {
+      "type": "relation",
+      "name": "P57",
+      "n_valid": 132,
+      "median": 1.0,
+      "zero_rate": 0.44696969696969696
+    },
+    {
+      "type": "relation",
+      "name": "P131",
+      "n_valid": 179,
+      "median": 6,
+      "zero_rate": 0.10614525139664804
+    },
+    {
+      "type": "subject_type",
+      "name": "works",
+      "n_valid": 21,
+      "median": 4,
+      "zero_rate": 0.047619047619047616
+    },
+    {
+      "type": "relation",
+      "name": "P20",
+      "n_valid": 73,
+      "median": 2,
+      "zero_rate": 0.1917808219178082
+    },
+    {
+      "type": "relation",
+      "name": "P19",
+      "n_valid": 177,
+      "median": 1,
+      "zero_rate": 0.2768361581920904
+    },
+    {
+      "type": "relation",
+      "name": "P39",
+      "n_valid": 125,
+      "median": 1,
+      "zero_rate": 0.336
+    },
+    {
+      "type": "relation",
+      "name": "P159",
+      "n_valid": 53,
+      "median": 3,
+      "zero_rate": 0.24528301886792453
+    },
+    {
+      "type": "relation",
+      "name": "P17",
+      "n_valid": 67,
+      "median": 1,
+      "zero_rate": 0.4925373134328358
+    },
+    {
+      "type": "relation",
+      "name": "P495",
+      "n_valid": 66,
+      "median": 1.0,
+      "zero_rate": 0.3787878787878788
+    },
+    {
+      "type": "relation",
+      "name": "P27",
+      "n_valid": 67,
+      "median": 6,
+      "zero_rate": 0.04477611940298507
+    },
+    {
+      "type": "subject_type",
+      "name": "organizations",
+      "n_valid": 3,
+      "median": 6,
+      "zero_rate": 0.0
+    },
+    {
+      "type": "subject_type",
+      "name": "places",
+      "n_valid": 15,
+      "median": 148,
+      "zero_rate": 0.0
+    }
+  ],
+  "limitations": [
+    "Fallback 2022, not T1; current alias metadata is not verified for 2022.",
+    "Full run did not independently compare each sentence to reference; 3000-page pilot and 722 stored selected sentences showed no mismatch.",
+    "Median ties above zero remain NA; user decision required.",
+    "Co-mention is lexical, not relation or entity verification."
+  ],
+  "relations": [
+    {
+      "property_id": "P131",
+      "n_total": 179,
+      "n_valid": 179,
+      "median_relation": 6,
+      "zero_count": 19,
+      "zero_rate": 0.10614525139664804,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P131"
+      }
+    },
+    {
+      "property_id": "P159",
+      "n_total": 53,
+      "n_valid": 53,
+      "median_relation": 3,
+      "zero_count": 13,
+      "zero_rate": 0.24528301886792453,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P159"
+      }
+    },
+    {
+      "property_id": "P169",
+      "n_total": 2,
+      "n_valid": 2,
+      "median_relation": 4.0,
+      "zero_count": 0,
+      "zero_rate": 0.0,
+      "f_r_group": {
+        "type": "subject_type",
+        "value": "organizations"
+      }
+    },
+    {
+      "property_id": "P17",
+      "n_total": 67,
+      "n_valid": 67,
+      "median_relation": 1,
+      "zero_count": 33,
+      "zero_rate": 0.4925373134328358,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P17"
+      }
+    },
+    {
+      "property_id": "P19",
+      "n_total": 178,
+      "n_valid": 177,
+      "median_relation": 1,
+      "zero_count": 49,
+      "zero_rate": 0.2768361581920904,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P19"
+      }
+    },
+    {
+      "property_id": "P20",
+      "n_total": 74,
+      "n_valid": 73,
+      "median_relation": 2,
+      "zero_count": 14,
+      "zero_rate": 0.1917808219178082,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P20"
+      }
+    },
+    {
+      "property_id": "P27",
+      "n_total": 67,
+      "n_valid": 67,
+      "median_relation": 6,
+      "zero_count": 3,
+      "zero_rate": 0.04477611940298507,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P27"
+      }
+    },
+    {
+      "property_id": "P35",
+      "n_total": 7,
+      "n_valid": 7,
+      "median_relation": 63,
+      "zero_count": 0,
+      "zero_rate": 0.0,
+      "f_r_group": {
+        "type": "subject_type",
+        "value": "places"
+      }
+    },
+    {
+      "property_id": "P36",
+      "n_total": 6,
+      "n_valid": 6,
+      "median_relation": 243.5,
+      "zero_count": 0,
+      "zero_rate": 0.0,
+      "f_r_group": {
+        "type": "subject_type",
+        "value": "places"
+      }
+    },
+    {
+      "property_id": "P39",
+      "n_total": 134,
+      "n_valid": 125,
+      "median_relation": 1,
+      "zero_count": 42,
+      "zero_rate": 0.336,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P39"
+      }
+    },
+    {
+      "property_id": "P488",
+      "n_total": 1,
+      "n_valid": 1,
+      "median_relation": 6,
+      "zero_count": 0,
+      "zero_rate": 0.0,
+      "f_r_group": {
+        "type": "subject_type",
+        "value": "organizations"
+      }
+    },
+    {
+      "property_id": "P495",
+      "n_total": 66,
+      "n_valid": 66,
+      "median_relation": 1.0,
+      "zero_count": 25,
+      "zero_rate": 0.3787878787878788,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P495"
+      }
+    },
+    {
+      "property_id": "P50",
+      "n_total": 22,
+      "n_valid": 21,
+      "median_relation": 4,
+      "zero_count": 1,
+      "zero_rate": 0.047619047619047616,
+      "f_r_group": {
+        "type": "subject_type",
+        "value": "works"
+      }
+    },
+    {
+      "property_id": "P57",
+      "n_total": 142,
+      "n_valid": 132,
+      "median_relation": 1.0,
+      "zero_count": 59,
+      "zero_rate": 0.44696969696969696,
+      "f_r_group": {
+        "type": "relation",
+        "value": "P57"
+      }
+    },
+    {
+      "property_id": "P6",
+      "n_total": 2,
+      "n_valid": 2,
+      "median_relation": 132.0,
+      "zero_count": 0,
+      "zero_rate": 0.0,
+      "f_r_group": {
+        "type": "subject_type",
+        "value": "places"
+      }
+    }
+  ],
+  "strict_sensitivity": {
+    "paired_n": 978,
+    "spearman_legacy_vs_strict": 0.9157788857506062,
+    "different_counts": 164,
+    "legacy_zero": 258,
+    "strict_zero": 296
+  }
+}

@@ -1,0 +1,2 @@
+﻿from pathlib import Path
+p=Path('data/week5/delivery_current/summary.py');s=p.read_text(encoding='utf8');old="f\"• {sum(1 for r in read(WEEK5/'work'/'intensive_20261220'/'fact_identity_all.jsonl') if r['subject_global_id'] and r['object_global_id'])} fact cấp tỉnh rõ hai đầu tại sự kiện; dedup toàn cục chờ.\"";new="f\"• {len(read(WEEK5/'work'/'intensive_20261220'/'dedup_2025_parent_scope.jsonl'))} New cấp tỉnh unique trong phạm vi đã rà; chờ dedup toàn cục.\"";assert old in s;p.write_text(s.replace(old,new),encoding='utf8')

@@ -1,0 +1,9 @@
+{
+  "type": "independent_reference_on_stored_evidence_sentences",
+  "sentences": 722,
+  "counts": {
+    "legacy_checked": 722,
+    "strict_checked": 722
+  },
+  "limitations": "Evidence sentences are selected positive matches and truncated at 500 characters; not a random sample and cannot validate every corpus sentence. Original scan used no reference mode."
+}

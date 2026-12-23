@@ -1,0 +1,86 @@
+{
+  "resolution": "1657/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 56,
+    "parent_relations": 56,
+    "predecessor_mentions": 161,
+    "unchanged_units": 0,
+    "updated_parent_relations": 0,
+    "raw_extracted_triples": 217
+  },
+  "qualified_mentions": [
+    {
+      "clause": 3,
+      "source_object": "xã Vĩnh Quang (huyện Bảo Lâm)",
+      "candidate_id": "S1-1657-003-origin-1"
+    },
+    {
+      "clause": 7,
+      "source_object": "xã Hưng Đạo (huyện Bảo Lạc)",
+      "candidate_id": "S1-1657-007-origin-3"
+    },
+    {
+      "clause": 11,
+      "source_object": "xã Phan Thanh (huyện Bảo Lạc)",
+      "candidate_id": "S1-1657-011-origin-1"
+    },
+    {
+      "clause": 15,
+      "source_object": "xã Phan Thanh (huyện Nguyên Bình)",
+      "candidate_id": "S1-1657-015-origin-1"
+    },
+    {
+      "clause": 17,
+      "source_object": "xã Hưng Đạo (huyện Nguyên Bình)",
+      "candidate_id": "S1-1657-017-origin-1"
+    },
+    {
+      "clause": 21,
+      "source_object": "xã Ngọc Động (huyện Hà Quảng)",
+      "candidate_id": "S1-1657-021-origin-1"
+    },
+    {
+      "clause": 28,
+      "source_object": "xã Đức Long (huyện Hòa An)",
+      "candidate_id": "S1-1657-028-origin-1"
+    },
+    {
+      "clause": 31,
+      "source_object": "xã Quang Trung (huyện Hòa An)",
+      "candidate_id": "S1-1657-031-origin-1"
+    },
+    {
+      "clause": 37,
+      "source_object": "xã Đức Long (huyện Thạch An)",
+      "candidate_id": "S1-1657-037-origin-1"
+    },
+    {
+      "clause": 42,
+      "source_object": "xã Ngọc Động (huyện Quảng Hòa)",
+      "candidate_id": "S1-1657-042-origin-1"
+    },
+    {
+      "clause": 45,
+      "source_object": "xã Quang Trung (huyện Trùng Khánh)",
+      "candidate_id": "S1-1657-045-02a2-01"
+    },
+    {
+      "clause": 54,
+      "source_object": "xã Hưng Đạo (thành phố Cao Bằng)",
+      "candidate_id": "S1-1657-054-02a3-04"
+    },
+    {
+      "clause": 55,
+      "source_object": "xã Vĩnh Quang (thành phố Cao Bằng)",
+      "candidate_id": "S1-1657-055-origin-3"
+    }
+  ],
+  "signed_gazette": "data/week5/work/source1_batch_stage_20261213_v2/congbao_801_802.pdf pages 34-38",
+  "limitations": [
+    "Source text qualifiers checked, legal entity and QIDs remain unverified.",
+    "Raw mentions are not semantic deduplication."
+  ]
+}

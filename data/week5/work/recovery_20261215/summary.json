@@ -1,0 +1,460 @@
+﻿{
+  "conditions_unknown": {
+    "C2": 70,
+    "C5": 42,
+    "C1": 4,
+    "C4": 4
+  },
+  "resolutions_complete": 0,
+  "resolutions_total": 34,
+  "candidate_ids": 12213,
+  "labels": {
+    "New": 12199,
+    "Updated": 14
+  },
+  "rows": [
+    {
+      "source": "1",
+      "label": "New",
+      "candidate_ids": 12134,
+      "date_field_present": 0,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "1",
+      "label": "Updated",
+      "candidate_ids": 5,
+      "date_field_present": 5,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "2",
+      "label": "New",
+      "candidate_ids": 52,
+      "date_field_present": 52,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "2",
+      "label": "Updated",
+      "candidate_ids": 2,
+      "date_field_present": 2,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "3",
+      "label": "New",
+      "candidate_ids": 10,
+      "date_field_present": 0,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "4",
+      "label": "Updated",
+      "candidate_ids": 4,
+      "date_field_present": 0,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "5",
+      "label": "Updated",
+      "candidate_ids": 5,
+      "date_field_present": 2,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "6",
+      "label": "New",
+      "candidate_ids": 1,
+      "date_field_present": 1,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    },
+    {
+      "source": "7",
+      "label": "New",
+      "candidate_ids": 2,
+      "date_field_present": 2,
+      "raw": null,
+      "semantic_unique": null,
+      "verified_both_qid": null,
+      "verified_effective_dates": null,
+      "events": null
+    }
+  ],
+  "historical_sample": {
+    "1": {
+      "n": 30,
+      "pass": 0,
+      "fail": 0,
+      "unverified": 30,
+      "official_sample": false,
+      "rate": null,
+      "wilson95": null,
+      "projected_yield": null
+    },
+    "2": {
+      "n": 30,
+      "pass": 1,
+      "fail": 0,
+      "unverified": 29,
+      "official_sample": false,
+      "rate": null,
+      "wilson95": null,
+      "projected_yield": null
+    },
+    "3": {
+      "n": 10,
+      "pass": 0,
+      "fail": 0,
+      "unverified": 10,
+      "official_sample": false,
+      "rate": null,
+      "wilson95": null,
+      "projected_yield": null
+    },
+    "4": {
+      "n": 1,
+      "pass": 1,
+      "fail": 0,
+      "unverified": 0,
+      "official_sample": false,
+      "rate": null,
+      "wilson95": null,
+      "projected_yield": null
+    },
+    "5": {
+      "n": 3,
+      "pass": 3,
+      "fail": 0,
+      "unverified": 0,
+      "official_sample": false,
+      "rate": null,
+      "wilson95": null,
+      "projected_yield": null
+    },
+    "6": {
+      "n": 1,
+      "pass": 1,
+      "fail": 0,
+      "unverified": 0,
+      "official_sample": false,
+      "rate": null,
+      "wilson95": null,
+      "projected_yield": null
+    },
+    "7": {
+      "n": 2,
+      "pass": 1,
+      "fail": 0,
+      "unverified": 1,
+      "official_sample": false,
+      "rate": null,
+      "wilson95": null,
+      "projected_yield": null
+    }
+  },
+  "popularity": {
+    "facts": 1000,
+    "restricted": 200,
+    "coverage": {
+      "fact_pop_near_T1": 0,
+      "fact_pop_2026": 978,
+      "F_R": 0,
+      "vi_views_2024": 905,
+      "vi_inlinks": 1000,
+      "sitelinks_T1": 933,
+      "enwiki_views_2024": 557
+    },
+    "subjects": 642,
+    "bot": {
+      "false": 92,
+      "unknown": 549,
+      "true": 1
+    },
+    "bot_by_type": {
+      "works": {
+        "false": 13,
+        "unknown": 158
+      },
+      "places": {
+        "unknown": 81,
+        "false": 7
+      },
+      "people": {
+        "false": 44,
+        "unknown": 174,
+        "true": 1
+      },
+      "organizations": {
+        "unknown": 128,
+        "false": 28
+      },
+      "events": {
+        "unknown": 8
+      }
+    },
+    "historical_vs_2026_spearman": null
+  },
+  "matrix_before": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_inlinks": {
+        "rho": null,
+        "n": 0
+      },
+      "sitelinks_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "enwiki_views_2024": {
+        "rho": null,
+        "n": 0
+      }
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 1.0,
+        "n": 905
+      },
+      "vi_inlinks": {
+        "rho": 0.586911862887719,
+        "n": 905
+      },
+      "sitelinks_T1": {
+        "rho": 0.4814663718135811,
+        "n": 900
+      },
+      "enwiki_views_2024": {
+        "rho": 0.5965328242815401,
+        "n": 546
+      }
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 0.586911862887719,
+        "n": 905
+      },
+      "vi_inlinks": {
+        "rho": 1.0,
+        "n": 905
+      },
+      "sitelinks_T1": {
+        "rho": 0.5563510451595344,
+        "n": 900
+      },
+      "enwiki_views_2024": {
+        "rho": 0.289611717172116,
+        "n": 546
+      }
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 0.4814663718135811,
+        "n": 900
+      },
+      "vi_inlinks": {
+        "rho": 0.5563510451595344,
+        "n": 900
+      },
+      "sitelinks_T1": {
+        "rho": 0.9999999999999998,
+        "n": 900
+      },
+      "enwiki_views_2024": {
+        "rho": 0.6657847127865926,
+        "n": 546
+      }
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 0.5965328242815402,
+        "n": 546
+      },
+      "vi_inlinks": {
+        "rho": 0.2896117171721159,
+        "n": 546
+      },
+      "sitelinks_T1": {
+        "rho": 0.6657847127865926,
+        "n": 546
+      },
+      "enwiki_views_2024": {
+        "rho": 1.0,
+        "n": 546
+      }
+    }
+  },
+  "matrix_excluding_true": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_inlinks": {
+        "rho": null,
+        "n": 0
+      },
+      "sitelinks_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "enwiki_views_2024": {
+        "rho": null,
+        "n": 0
+      }
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 1.0,
+        "n": 904
+      },
+      "vi_inlinks": {
+        "rho": 0.5858237640620054,
+        "n": 904
+      },
+      "sitelinks_T1": {
+        "rho": 0.48032792272856,
+        "n": 899
+      },
+      "enwiki_views_2024": {
+        "rho": 0.5965328242815401,
+        "n": 546
+      }
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 0.5858237640620053,
+        "n": 904
+      },
+      "vi_inlinks": {
+        "rho": 1.0,
+        "n": 904
+      },
+      "sitelinks_T1": {
+        "rho": 0.5553914800356454,
+        "n": 899
+      },
+      "enwiki_views_2024": {
+        "rho": 0.289611717172116,
+        "n": 546
+      }
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 0.48032792272856,
+        "n": 899
+      },
+      "vi_inlinks": {
+        "rho": 0.5553914800356454,
+        "n": 899
+      },
+      "sitelinks_T1": {
+        "rho": 1.0,
+        "n": 899
+      },
+      "enwiki_views_2024": {
+        "rho": 0.6657847127865926,
+        "n": 546
+      }
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": {
+        "rho": null,
+        "n": 0
+      },
+      "vi_views_2024": {
+        "rho": 0.5965328242815402,
+        "n": 546
+      },
+      "vi_inlinks": {
+        "rho": 0.2896117171721159,
+        "n": 546
+      },
+      "sitelinks_T1": {
+        "rho": 0.6657847127865926,
+        "n": 546
+      },
+      "enwiki_views_2024": {
+        "rho": 1.0,
+        "n": 546
+      }
+    }
+  },
+  "limitations": [
+    "Universe incomplete; counts by ID are not semantic dedup.",
+    "QID identity, event count, exact fact-effective dates and raw completeness not established.",
+    "Historical sample is not a new frozen sample; no source-wide inference.",
+    "Unknown bot status is retained after excluding true; effect is not established."
+  ]
+}

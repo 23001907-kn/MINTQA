@@ -1,0 +1,24 @@
+{
+  "resolution": "1687/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 120,
+    "parent_relations": 120,
+    "predecessor_mentions": 354,
+    "unchanged_units": 4,
+    "updated_parent_relations": 4,
+    "raw_extracted_triples": 478
+  },
+  "evidence": {
+    "regular": "112 regular clauses checked by subject and source IDs.",
+    "specials": "Eight exceptions reviewed; 9 missing predecessors added in clauses 52, 107 and 108.",
+    "malformed": "Three corrupted combined-name objects quarantined; separate real predecessors retained.",
+    "unchanged": "nq1687_repair_evidence.json; four unchanged candidates and prior districts corroborated."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Individual exact fact effective dates remain unverified."
+  ]
+}

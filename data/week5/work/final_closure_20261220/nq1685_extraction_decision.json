@@ -1,0 +1,24 @@
+{
+  "resolution": "1685/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 163,
+    "parent_relations": 163,
+    "predecessor_mentions": 487,
+    "unchanged_units": 5,
+    "updated_parent_relations": 5,
+    "raw_extracted_triples": 655
+  },
+  "evidence": {
+    "regular": "155 regular clauses checked by subject and source IDs.",
+    "specials": "Eight exceptions reviewed; 13 missing predecessor mentions added in six clauses.",
+    "con_dao": "Côn Đảo district had no commune subdivisions at T1; parent only within old-commune predecessor scope.",
+    "unchanged": "nq1685_added_evidence.json; five unchanged candidates; some individual T1 evidence remains pending."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Individual exact fact effective dates remain unverified."
+  ]
+}

@@ -1,0 +1,2 @@
+﻿import json,pathlib,collections
+F=[json.loads(x) for x in pathlib.Path('data/week5/work/task1_bulk_source1_20261213/gazette_locator.jsonl').open(encoding='utf8')];print(collections.Counter(r['resolution'] for r in F)['1656']);E=[json.loads(x) for x in pathlib.Path('data/week5/work/task13_execution_20261214/evidence.jsonl').open(encoding='utf8')];print('evidence',len(E),collections.Counter(x['clause'] for x in E))

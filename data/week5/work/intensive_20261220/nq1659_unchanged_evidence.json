@@ -1,0 +1,26 @@
+{
+  "facts": [
+    "S1-1659-UPD-TAMHAI-PARENT",
+    "S1-1659-UPD-TANHIEP-PARENT"
+  ],
+  "basis": [
+    {
+      "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1659-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-thanh-pho-da-nang-nam-2025-119250616202714604.htm",
+      "description": "NQ 1659 Điều 1 khoản 93: hai xã không sắp xếp và thuộc địa bàn Đà Nẵng mới."
+    },
+    {
+      "url": "https://congbao.chinhphu.vn/tai-ve-van-ban-so-389-qd-ttg-41886-50145?format=pdf#page=37",
+      "description": "Công báo năm 2024: xã Tam Hải, huyện Núi Thành, Quảng Nam."
+    },
+    {
+      "url": "https://hoianheritage.danang.gov.vn/uploads/download/files/thong-tin-bao-ton-di-san-0367_2024-1.pdf#page=81",
+      "description": "Hồ sơ Hội An năm 2024: xã Tân Hiệp thuộc thành phố Hội An."
+    },
+    {
+      "url": "https://www.sav.gov.vn/vi/bai-viet/nghi-quyet-so-2032025qh15-cua-quoc-hoi-sua-doi-bo-sung-mot-so-dieu-cua-hien-phap-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam",
+      "description": "NQ 203 hiệu lực 16/06; cấp huyện kết thúc hoạt động 01/07. Chưa áp đặt effective_date quan hệ."
+    }
+  ],
+  "status": "UPDATED_CANDIDATES_NOT_BENCHMARK_VERIFIED",
+  "timing_note": "Chưa xác định chắc ngày hiệu lực fact theo quy ước PDF; để null và không đánh đồng hai mốc 16/06 và 01/07."
+}

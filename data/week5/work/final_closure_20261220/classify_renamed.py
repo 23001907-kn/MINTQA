@@ -1,0 +1,6 @@
+﻿import json
+from pathlib import Path
+p=Path('data/week5');w=p/'work/final_closure_20261220';f=p/'delivery_current/candidate_facts_20_fields.jsonl';rows=[json.loads(s) for s in f.read_text(encoding='utf8').splitlines()];ids={'S1-1660-UPD-KRONGNA-RENAMED-PARENT','S1-1671-UPD-BAGIA-RENAMED-PARENT'}
+for x in rows:
+ if x['fact_id'] in ids:x['fail_reason']='Ch\u01b0a x\u00e1c minh QID, ng\u00e0y hi\u1ec7u l\u1ef1c quan h\u1ec7 v\u00e0 \u0111\u1ee7 \u0111i\u1ec1u ki\u1ec7n C1\u2013C5.'
+f.write_text(''.join(json.dumps(x,ensure_ascii=False)+'\n' for x in rows),encoding='utf8');ep=w/'renamed_scope_evidence.json';e=json.loads(ep.read_text(encoding='utf8'));e['status']='SAME_UNIT_NO_BOUNDARY_CHANGE_RENAME_TREATED_AS_UPDATED_CANDIDATE';e['note']='Provincial sources say prior communes retained their full boundaries and were renamed in 2025. Their directly superior unit changed from district to province. No claim of a new entity or verified C1-C5.';e['sources']+=['https://buondon.daklak.gov.vn/xa-buon-don-11250.html','https://lamdong.gov.vn/sites/tonghop/sxtcdvhc/Shared%20Documents/NQ%20406_HDND.pdf#page=10'];ep.write_text(json.dumps(e,ensure_ascii=False,indent=2)+'\n',encoding='utf8');print('classified two retained-boundary renames as Updated candidates')

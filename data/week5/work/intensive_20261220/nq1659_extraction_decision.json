@@ -1,0 +1,25 @@
+{
+  "resolution": "1659/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 92,
+    "parent_relations": 92,
+    "predecessor_mentions": 279,
+    "unchanged_units": 2,
+    "updated_parent_relations": 2,
+    "raw_extracted_triples": 373
+  },
+  "evidence": {
+    "regular_clauses": "89 NAME_COUNT_MATCH clauses checked against candidate IDs by subject, including legacy IDs.",
+    "clause_57": "Four predecessor communes/town and one parent row checked against signed clause.",
+    "clause_63": "Four predecessor rows; Duy Hoa spellings differ only in placement of the same tone mark.",
+    "clause_92": "Hoang Sa parent row present. Named predecessor is a district, outside the assignment old commune predecessor scope.",
+    "unchanged": "nq1659_unchanged_evidence.json; Tam Hai and Tan Hiep have two Updated candidates."
+  },
+  "limitations": [
+    "Textual extraction is not entity resolution, semantic dedup, QID or C1-C5 verification.",
+    "Scope qualifiers and fact effective dates remain to be verified for individual facts."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "resolution": "1682/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 96,
+    "parent_relations": 96,
+    "predecessor_mentions": 302,
+    "unchanged_units": 0,
+    "updated_parent_relations": 0,
+    "raw_extracted_triples": 398
+  },
+  "evidence": {
+    "normal_clauses": "automated_clause_reconciliation.jsonl: regular name counts match with subject-scoped lookup across all ID formats.",
+    "special_clause_6": "Seven antecedent rows under legacy IDs 1682-1-006-manual02a4c-01 through -07 match the signed quote, including partial and remainder scopes.",
+    "special_clauses_26_74_91": "nq1682_special_evidence.jsonl",
+    "unchanged_check": "Signed summary says 96 total units; 96 distinct named new subjects and parent rows were identified."
+  },
+  "limitations": [
+    "Scope and identity require verification; textual normalized comparison is not semantic dedup.",
+    "QIDs and fact effective dates remain unverified."
+  ]
+}

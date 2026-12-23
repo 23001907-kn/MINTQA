@@ -1,0 +1,23 @@
+{
+  "resolution": "1674/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 129,
+    "parent_relations": 129,
+    "predecessor_mentions": 405,
+    "unchanged_units": 0,
+    "updated_parent_relations": 0,
+    "raw_extracted_triples": 534
+  },
+  "evidence": {
+    "clauses": "automated_clause_reconciliation.jsonl: all clause normalized names match current candidates following manually evidenced repairs.",
+    "repair": "nq1672_1674_parser_repairs.jsonl",
+    "unchanged_check": "Signed summary total equals distinct new-subject and parent count; no unchanged unit asserted."
+  },
+  "limitations": [
+    "Name normalization and scope do not establish old identity or semantic dedup.",
+    "QIDs and exact fact dates remain unverified."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resolution": "1654/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 96,
+    "parent_relations": 96,
+    "predecessor_mentions": 296,
+    "unchanged_units": 6,
+    "updated_parent_relations": 6,
+    "raw_extracted_triples": 398
+  },
+  "evidence": {
+    "regular_93_clauses": "source1_current_clause_review.jsonl: 93 matching regular clauses; three special districts were manually reconciled.",
+    "clause_94": "nq1654_kienhai_evidence.jsonl; official provincial account expressly identifies four predecessor communes.",
+    "clauses_95_96": "Signed Gazette names eight antecedents of Phu Quoc and one antecedent of Tho Chau.",
+    "unchanged": "nq1654_unchanged_candidates.jsonl",
+    "t1_2024_hon_dat": "https://kiengiang.gov.vn/Lists/TinTuc/Attachments/12103/3463-QD-UBND.pdf#page=8",
+    "2024_rearrangement": "https://g7.cdnchinhphu.vn/api/download/stream?Url=wrAnHONIk_iV30imFi4FfAVl7oUvg5QpvcKV9XhqlQlmtiKkfWjxBaUmKVnIrT9UgqaJO-uoDWgzp1aWvEEn40B-p2Y5s48FpSAlIZGdsVpWIXHPmVTp9e1eUjHVXUOipiZnmuN8fUcm2ic-6VX4GA~~&file_name=2024_1249+%2B+1250_1247-NQ-UBTVQH15.pdf"
+  },
+  "limitations": [
+    "Textual inventory and source-supported counts are not entity resolution or semantic dedup.",
+    "QID identities and exact effective dates remain unverified."
+  ]
+}

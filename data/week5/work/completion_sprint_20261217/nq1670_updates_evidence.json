@@ -1,0 +1,19 @@
+{
+  "resolution": "1670",
+  "unchanged_units": [
+    "Mù Cả",
+    "Tà Tổng"
+  ],
+  "t1_district": "Mường Tè",
+  "t2_province": "Lai Châu",
+  "sources": [
+    "https://muongte.laichau.gov.vn/laws/detail/To-chuc-Ngay-hoi-van-hoa-the-thao-va-du-lich-huyen-Muong-Te-nam-2024-1166/?download=1&id=0#page=3",
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1670-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lai-chau-nam-2025-119250616215807976.htm",
+    "https://congbao.cdnchinhphu.vn/CongBaoCP/VanBan/2025/6/45430/57438-1-2025919-92019-2025-qd-ttg.pdf#page=24"
+  ],
+  "candidate_ids": [
+    "S1-1670-UPD-MUCA-PARENT",
+    "S1-1670-UPD-TATONG-PARENT"
+  ],
+  "note": "Extraction comparison only; entity resolution and benchmark verification partial; date convention requires review."
+}

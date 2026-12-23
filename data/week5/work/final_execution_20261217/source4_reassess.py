@@ -1,0 +1,9 @@
+﻿import json,pathlib,collections
+W=pathlib.Path('data/week5');old=W/'work/closure_20261216/source4_t2_ministries_reconciled.jsonl';out=W/'work/final_execution_20261217/source4_t2_reassessment.jsonl';rows=[json.loads(x) for x in old.read_text(encoding='utf8').splitlines()]
+for r in rows:
+ if r['ministry_t2']=='Bộ Văn hóa, Thể thao và Du lịch':
+  r.update(classification='UNCHANGED',reason='Bộ tiếp nhận chức năng báo chí, xuất bản, không có bằng chứng thành lập bộ khác; cùng người giữ chức tại hai mốc.',intermediate_official_ministers=[],additional_urls=['https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/3/43-1cp.signed.pdf','https://xaydungchinhsach.chinhphu.vn/phuong-an-sap-xep-bo-may-cac-bo-tong-cuc-tap-doan-tong-cong-ty-119250112182044853.htm'],status_basis='NQ 176 giữ tên; NĐ 43/2025 quy định chức năng được tiếp nhận. UNCHANGED là kết luận hai mốc, không xác nhận từng biến cố giữa kỳ.')
+ if r['ministry_t2']=='Bộ Công Thương':
+  r.update(classification='NOT_APPLICABLE',reason='Danh sách Chính phủ ghi Nguyễn Hồng Diên đến 20/12/2025, từ 20/12 Lê Mạnh Hùng giữ quyền; không có giá trị Bộ trưởng chính thức mới được danh sách ghi tại T2, không tạo Updated với người quyền.',additional_urls=['https://xaydungchinhsach.chinhphu.vn/thu-tuong-trao-quyet-dinh-giao-dong-chi-le-manh-hung-giu-chuc-quyen-bo-truong-bo-cong-thuong-119251222130603851.htm','https://xaydungchinhsach.chinhphu.vn/tieu-su-dong-chi-le-manh-hung-bo-truong-bo-cong-thuong-119260409090830222.htm'],status_basis='Quyết định 2768/QĐ-TTg 20/12/2025 giao quyền; tiểu sử cho biết vẫn là quyền từ 01/2026. N/A cho phép so sánh hai giá trị chính thức, không khẳng định chức vụ đã bị bãi bỏ.')
+assert len(rows)==14
+out.write_text(''.join(json.dumps(r,ensure_ascii=False)+'\n' for r in rows),encoding='utf8');print(collections.Counter(r['classification'] for r in rows))

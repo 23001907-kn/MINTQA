@@ -1,0 +1,16 @@
+{
+  "fact_id": "S1-1655-UPD-HOTHIKY-PARENT",
+  "scope": "Một xã không sắp xếp trong NQ 1655 khoản 64; một candidate quan hệ cấp trên trực tiếp",
+  "old_value": "huyện Thới Bình",
+  "new_value": "tỉnh Cà Mau",
+  "same_subject_basis": "NQ 1655 khoản 64 nêu rõ xã Hồ Thị Kỷ không thực hiện sắp xếp",
+  "t1_source": "https://hothiky.camau.gov.vn/gioi-thieu-chung/gioi-thieu-chung-103949",
+  "t1_source_observation": "Trang giới thiệu địa phương ghi xã Hồ Thị Kỷ thuộc huyện Thới Bình.",
+  "two_tier_source": "https://xaydungchinhsach.chinhphu.vn/nghi-quyet-203-2025-qh15-sua-doi-bo-sung-mot-so-dieu-cua-hien-phap-nuoc-cong-hoa-xa-hoi-chu-nghia-viet-nam-119250616181735552.htm",
+  "two_tier_observation": "Kết thúc hoạt động đơn vị hành chính cấp huyện từ 01/07/2025.",
+  "signed_resolution": "data\\week5\\runs\\prompt02a_20261208\\signed_resolutions\\1655.pdf",
+  "signed_resolution_sha256": "b37718001a5cef52f0e8d14a3295073601b711117e2240dd1cb60e6e958fe747",
+  "effective_date_candidate": "2025-07-01",
+  "status": "ENDPOINTS_CORROBORATED_BENCHMARK_UNVERIFIED",
+  "limitations": "Chưa xác minh QID; quy ước ngày hiệu lực fact trong trường hợp tổ chức lại có thể cần xác nhận; không thay verdict Việc 2."
+}

@@ -1,0 +1,21 @@
+{
+  "resolution": "1679",
+  "clause": 3,
+  "classification": "CONFLICTING_OFFICIAL_SOURCES_CANDIDATES_ONLY",
+  "candidates": [
+    "S1-1679-003-parent",
+    "S1-1679-003-origin-1",
+    "S1-1679-003-origin-2"
+  ],
+  "published_resolution_clause": {
+    "url": "https://xaydungchinhsach.chinhphu.vn/sap-xep-dvhc-danh-sach-54-xa-phuong-dac-khu-cua-tinh-quang-ninh-119250623075745303.htm",
+    "quote": "Sắp xếp một phần diện tích tự nhiên, quy mô dân số của xã Hải Lạng và một phần diện tích tự nhiên của xã Hải Hòa thành xã mới có tên gọi là xã Hải Hòa."
+  },
+  "gazette_clause": {
+    "url": "https://congbao.cdnchinhphu.vn/CongBaoCP/VanBan/2025/6/45135/56868-1-2025805-8061679-nq-ubtvqh15.pdf#page=2",
+    "quote": "Điều chỉnh một phần diện tích tự nhiên của xã Hải Hòa để nhập vào xã Hải Lạng."
+  },
+  "provincial_description": "https://www.quangninh.gov.vn/chuyen-de/antoangiaothong/Trang/ChiTietTinTuc.aspx?nid=157354",
+  "statistical_crosswalk": "https://danhmuchanhchinh.nso.gov.vn/Doi_Chieu_Moi.aspx",
+  "limitation": "Census and provincial description report different composition; signed original and subsequent corrections not conclusively reconciled. Do not mark extraction complete."
+}

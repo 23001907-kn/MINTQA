@@ -1,0 +1,1008 @@
+[
+  {
+    "resolution": "1654",
+    "province": "An Giang",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint05_20261218\\nq1654_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 96,
+      "text_diff": 0,
+      "manual_special": 3
+    },
+    "unchanged_names": [
+      "xã Mỹ Hòa Hưng",
+      "xã Bình Giang",
+      "xã Bình Sơn",
+      "xã Hòn Nghệ",
+      "xã Sơn Hải",
+      "xã Tiên Hải"
+    ],
+    "updated_candidate_ids": [
+      "S1-1654-UPD-UNCHANGED-01",
+      "S1-1654-UPD-UNCHANGED-02",
+      "S1-1654-UPD-UNCHANGED-03",
+      "S1-1654-UPD-UNCHANGED-04",
+      "S1-1654-UPD-UNCHANGED-05",
+      "S1-1654-UPD-UNCHANGED-06"
+    ],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1654/NQ-UBTVQH15",
+      "raw_new": 392,
+      "raw_updated": 6,
+      "raw_total": 398,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint05_20261218\\nq1654_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1655",
+    "province": "Cà Mau",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\final_execution_20261217\\nq1655_extraction_decision.json",
+    "automated_clause_counts": {},
+    "unchanged_names": [
+      "xã Hồ Thị Kỷ"
+    ],
+    "updated_candidate_ids": [
+      "S1-1655-UPD-HOTHIKY-PARENT"
+    ],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence.",
+      "1655 uses a separate signed clause audit; not included in this parser triage."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1655/NQ-UBTVQH15",
+      "raw_new": 248,
+      "raw_updated": 1,
+      "raw_total": 249,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\final_execution_20261217\\nq1655_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1656",
+    "province": "Hà Nội",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 126,
+      "text_diff": 1,
+      "manual_special": 31
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1657",
+    "province": "Cao Bằng",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\completion_sprint_20261217\\nq1657_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 56,
+      "text_diff": 0
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1657/NQ-UBTVQH15",
+      "raw_new": 217,
+      "raw_updated": 0,
+      "raw_total": 217,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\completion_sprint_20261217\\nq1657_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1658",
+    "province": "Bắc Ninh",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint05_20261218\\nq1658_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 98,
+      "text_diff": 0,
+      "manual_special": 1
+    },
+    "unchanged_names": [
+      "xã Tuấn Đạo"
+    ],
+    "updated_candidate_ids": [
+      "S1-1658-UPD-TUANDAO-PARENT"
+    ],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1658/NQ-UBTVQH15",
+      "raw_new": 410,
+      "raw_updated": 1,
+      "raw_total": 411,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data/week5/work/sprint05_20261218/nq1658_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1659",
+    "province": "Đà Nẵng",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 92,
+      "text_diff": 1,
+      "manual_special": 2
+    },
+    "unchanged_names": [
+      "xã Tam Hải",
+      "xã Tân Hiệp"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1660",
+    "province": "Đắk Lắk",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 96,
+      "text_diff": 0,
+      "manual_special": 7
+    },
+    "unchanged_names": [
+      "xã Ea H’Leo",
+      "xã Ea Trang",
+      "xã Ia Lốp",
+      "xã Ia Rvê",
+      "xã Krông Nô",
+      "xã Vụ Bổn"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1661",
+    "province": "Điện Biên",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint02_20261217\\nq1661_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 45,
+      "text_diff": 0,
+      "manual_special": 1
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1661/NQ-UBTVQH15",
+      "raw_new": 174,
+      "raw_updated": 0,
+      "raw_total": 174,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint02_20261217\\nq1661_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1662",
+    "province": "Đồng Nai",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 88,
+      "text_diff": 0,
+      "manual_special": 6
+    },
+    "unchanged_names": [
+      "phường Phước Tân",
+      "phường Tam Phước",
+      "xã Thanh Sơn (huyện Định Quán)",
+      "xã Đak Lua",
+      "xã Phú Lý",
+      "xã Bù Gia Mập",
+      "xã Đăk Ơ"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1663",
+    "province": "Đồng Tháp",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint06_20261218\\nq1663_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 102,
+      "text_diff": 0,
+      "manual_special": 2
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1663/NQ-UBTVQH15",
+      "raw_new": 410,
+      "raw_updated": 0,
+      "raw_total": 410,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint06_20261218\\nq1663_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1664",
+    "province": "Gia Lai",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 126,
+      "text_diff": 0,
+      "manual_special": 3
+    },
+    "unchanged_names": [
+      "xã Ia O (huyện Ia Grai)",
+      "xã Nhơn Châu",
+      "xã Ia Púch",
+      "xã Ia Mơ",
+      "xã Ia Pnôn",
+      "xã Ia Nan",
+      "xã Ia Dom",
+      "xã Ia Chia",
+      "xã Krong"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1665",
+    "province": "Hà Tĩnh",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 67,
+      "text_diff": 1,
+      "manual_special": 3
+    },
+    "unchanged_names": [
+      "xã Sơn Kim 1",
+      "xã Sơn Kim 2"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1666",
+    "province": "Hưng Yên",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint06_20261218\\nq1666_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 104,
+      "text_diff": 0,
+      "manual_special": 1
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1666/NQ-UBTVQH15",
+      "raw_new": 488,
+      "raw_updated": 0,
+      "raw_total": 488,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint06_20261218\\nq1666_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1667",
+    "province": "Khánh Hòa",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 65,
+      "text_diff": 0,
+      "manual_special": 7
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1668",
+    "province": "Cần Thơ",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 95,
+      "text_diff": 0,
+      "manual_special": 6
+    },
+    "unchanged_names": [
+      "phường Tân Lộc",
+      "xã Trường Long",
+      "xã Thạnh Phú",
+      "xã Thới Hưng",
+      "xã Phong Nẫm",
+      "xã Mỹ Phước",
+      "xã Lai Hòa",
+      "xã Vĩnh Hải"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1669",
+    "province": "Hải Phòng",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 114,
+      "text_diff": 1,
+      "manual_special": 3
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "raw_new": 555,
+      "raw_updated": 0,
+      "raw_total": 555,
+      "evidence": "data\\week5\\work\\sprint07_20261218\\nq1669_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1670",
+    "province": "Lai Châu",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\completion_sprint_20261217\\nq1670_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 36,
+      "text_diff": 0
+    },
+    "unchanged_names": [
+      "xã Mù Cả",
+      "xã Tà Tổng"
+    ],
+    "updated_candidate_ids": [
+      "S1-1670-UPD-MUCA-PARENT",
+      "S1-1670-UPD-TATONG-PARENT"
+    ],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1670/NQ-UBTVQH15",
+      "raw_new": 140,
+      "raw_updated": 2,
+      "raw_total": 142,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\completion_sprint_20261217\\nq1670_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1671",
+    "province": "Lâm Đồng",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 120,
+      "text_diff": 0,
+      "manual_special": 4
+    },
+    "unchanged_names": [
+      "xã Quảng Hòa",
+      "xã Quảng Sơn",
+      "xã Quảng Trực",
+      "xã Ninh Gia"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1672",
+    "province": "Lạng Sơn",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint06_20261218\\nq1672_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 65,
+      "text_diff": 0
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1672/NQ-UBTVQH15",
+      "raw_new": 261,
+      "raw_updated": 0,
+      "raw_total": 261,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint06_20261218\\nq1672_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1673",
+    "province": "Lào Cai",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 91,
+      "text_diff": 1
+    },
+    "unchanged_names": [
+      "xã Nậm Xé",
+      "xã Ngũ Chỉ Sơn",
+      "xã Chế Tạo",
+      "xã Lao Chải",
+      "xã Nậm Có",
+      "xã Tà Xi Láng",
+      "xã Cát Thịnh",
+      "xã Phong Dụ Thượng"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1674",
+    "province": "Ninh Bình",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint06_20261218\\nq1674_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 129,
+      "text_diff": 0
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1674/NQ-UBTVQH15",
+      "raw_new": 534,
+      "raw_updated": 0,
+      "raw_total": 534,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint06_20261218\\nq1674_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1675",
+    "province": "Huế",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint02_20261217\\nq1675_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 39,
+      "text_diff": 0,
+      "manual_special": 1
+    },
+    "unchanged_names": [
+      "phường Dương Nỗ"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1675/NQ-UBTVQH15",
+      "raw_new": 171,
+      "raw_updated": 0,
+      "raw_total": 171,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint02_20261217\\nq1675_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1676",
+    "province": "Phú Thọ",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 146,
+      "text_diff": 0
+    },
+    "unchanged_names": [
+      "xã Thu Cúc",
+      "xã Trung Sơn"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "raw_new": 618,
+      "raw_updated": 2,
+      "raw_total": 620,
+      "evidence": "data\\week5\\work\\sprint07_20261218\\nq1676_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1677",
+    "province": "Quảng Ngãi",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 91,
+      "text_diff": 0,
+      "manual_special": 1
+    },
+    "unchanged_names": [
+      "xã Đăk Long (huyện Đăk Glei)",
+      "xã Ba Xa",
+      "xã Rờ Kơi",
+      "xã Mô Rai",
+      "xã Ia Đal"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1678",
+    "province": "Nghệ An",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 121,
+      "text_diff": 0
+    },
+    "unchanged_names": [
+      "xã Keng Đu",
+      "xã Mỹ Lý",
+      "xã Bắc Lý",
+      "xã Huồi Tụ",
+      "xã Mường Lống",
+      "xã Bình Chuẩn",
+      "xã Hữu Khuông",
+      "xã Lượng Minh",
+      "xã Châu Bình"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1679",
+    "province": "Quảng Ninh",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 53,
+      "text_diff": 0,
+      "manual_special": 5
+    },
+    "unchanged_names": [
+      "xã Cái Chiên"
+    ],
+    "updated_candidate_ids": [
+      "S1-1679-UPD-CAICHIEN-PARENT"
+    ],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1680",
+    "province": "Quảng Trị",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 77,
+      "text_diff": 0,
+      "manual_special": 1
+    },
+    "unchanged_names": [
+      "xã Tân Thành (huyện Minh Hóa)"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1681",
+    "province": "Sơn La",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint05_20261218\\nq1681_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 68,
+      "text_diff": 0
+    },
+    "unchanged_names": [
+      "xã Mường Lạn",
+      "xã Phiêng Khoài",
+      "xã Suối Tọ",
+      "xã Ngọc Chiến",
+      "xã Tân Yên",
+      "xã Mường Bám",
+      "xã Mường Lèo"
+    ],
+    "updated_candidate_ids": [
+      "S1-1681-UPD-MUONGLAN-PARENT",
+      "S1-1681-UPD-MUONGLEO-PARENT",
+      "S1-1681-UPD-NGOCCHIEN-PARENT",
+      "S1-1681-UPD-PHIENGKHOAI-PARENT",
+      "S1-1681-UPD-MUONGBAM-PARENT"
+    ],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1681/NQ-UBTVQH15",
+      "raw_new": 261,
+      "raw_updated": 5,
+      "raw_total": 266,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint05_20261218\\nq1681_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1682",
+    "province": "Tây Ninh",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint06_20261218\\nq1682_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 96,
+      "text_diff": 0,
+      "manual_special": 4
+    },
+    "unchanged_names": [],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1682/NQ-UBTVQH15",
+      "raw_new": 398,
+      "raw_updated": 0,
+      "raw_total": 398,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint06_20261218\\nq1682_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1683",
+    "province": "Thái Nguyên",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 90,
+      "text_diff": 0,
+      "manual_special": 1
+    },
+    "unchanged_names": [
+      "xã Sảng Mộc",
+      "xã Thượng Quan"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1684",
+    "province": "Tuyên Quang",
+    "status": "EXTRACTION_COMPLETE",
+    "decision_evidence": "data\\week5\\work\\sprint06_20261218\\nq1684_extraction_decision.json",
+    "automated_clause_counts": {
+      "clauses": 111,
+      "text_diff": 2,
+      "manual_special": 2
+    },
+    "unchanged_names": [
+      "xã Trung Hà",
+      "xã Kiến Thiết",
+      "xã Hùng Đức",
+      "xã Minh Sơn",
+      "xã Minh Tân",
+      "xã Thuận Hòa",
+      "xã Tùng Bá",
+      "xã Thượng Sơn",
+      "xã Cao Bồ",
+      "xã Ngọc Long",
+      "xã Giáp Trung",
+      "xã Tiên Nguyên",
+      "xã Quảng Nguyên"
+    ],
+    "updated_candidate_ids": [
+      "S1-1684-UPD-UNCHANGED-01",
+      "S1-1684-UPD-UNCHANGED-02",
+      "S1-1684-UPD-UNCHANGED-03",
+      "S1-1684-UPD-UNCHANGED-04",
+      "S1-1684-UPD-UNCHANGED-05",
+      "S1-1684-UPD-UNCHANGED-06",
+      "S1-1684-UPD-UNCHANGED-07",
+      "S1-1684-UPD-UNCHANGED-08",
+      "S1-1684-UPD-UNCHANGED-09",
+      "S1-1684-UPD-UNCHANGED-10",
+      "S1-1684-UPD-UNCHANGED-11",
+      "S1-1684-UPD-UNCHANGED-12",
+      "S1-1684-UPD-UNCHANGED-13"
+    ],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": {
+      "resolution": "1684/NQ-UBTVQH15",
+      "raw_new": 433,
+      "raw_updated": 13,
+      "raw_total": 446,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint06_20261218\\nq1684_extraction_decision.json"
+    },
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": null
+  },
+  {
+    "resolution": "1685",
+    "province": "Thành phố Hồ Chí Minh",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 163,
+      "text_diff": 1,
+      "manual_special": 7
+    },
+    "unchanged_names": [
+      "phường Thới Hòa",
+      "xã Long Sơn",
+      "xã Hòa Hiệp",
+      "xã Bình Châu",
+      "xã Thạnh An"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1686",
+    "province": "Thanh Hóa",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 145,
+      "manual_special": 2,
+      "text_diff": 0
+    },
+    "unchanged_names": [
+      "xã Phú Xuân (huyện Quan Hóa)",
+      "xã Mường Chanh",
+      "xã Quang Chiểu",
+      "xã Tam Chung",
+      "xã Pù Nhi",
+      "xã Nhi Sơn",
+      "xã Mường Lý",
+      "xã Trung Lý",
+      "xã Trung Sơn",
+      "xã Na Mèo",
+      "xã Sơn Thủy",
+      "xã Sơn Điện",
+      "xã Mường Mìn",
+      "xã Tam Thanh",
+      "xã Yên Khương",
+      "xã Yên Thắng",
+      "xã Xuân Thái",
+      "xã Bát Mọt",
+      "xã Yên Nhân",
+      "xã Lương Sơn",
+      "xã Vạn Xuân"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  },
+  {
+    "resolution": "1687",
+    "province": "Vĩnh Long",
+    "status": "PARTIAL",
+    "decision_evidence": null,
+    "automated_clause_counts": {
+      "clauses": 120,
+      "text_diff": 3,
+      "manual_special": 5
+    },
+    "unchanged_names": [
+      "xã Long Hòa (huyện Châu Thành)",
+      "xã Đông Hải",
+      "xã Long Vĩnh",
+      "xã Hòa Minh"
+    ],
+    "updated_candidate_ids": [],
+    "limitations": [
+      "Automated name matching removes qualifiers and cannot prove identity or scope.",
+      "Manual specials and source conflicts require clause evidence."
+    ],
+    "scoped_raw_triples": null,
+    "entity_resolution_status": "PARTIAL",
+    "partial_note": "For PARTIAL, complete raw count is unresolved; automatic clause triage is not proof of scope."
+  }
+]

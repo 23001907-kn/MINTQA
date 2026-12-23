@@ -1,0 +1,16 @@
+{
+  "updated_ids": [
+    "S1-1671-UPD-QUANGHOA-PARENT",
+    "S1-1671-UPD-QUANGSON-PARENT",
+    "S1-1671-UPD-QUANGTRUC-PARENT",
+    "S1-1671-UPD-NINHGIA-PARENT"
+  ],
+  "sources": [
+    "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1671-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-lam-dong-nam-2025-119250616201715664.htm",
+    "https://vbpl.moj.gov.vn/hanam/Pages/vbpq-toanvan.aspx?ItemID=13038",
+    "https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/4/289-ttg.signed.pdf#page=177",
+    "https://baolamdong.vn/dak-nong-du-kien-co-3-xa-khong-sap-nhap-249759.html"
+  ],
+  "note": "Clause 120 renames Ba Gia to Da Huoai 3; keep that case open pending treatment under the assignment scope.",
+  "status": "PARTIAL"
+}

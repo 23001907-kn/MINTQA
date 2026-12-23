@@ -1,0 +1,29 @@
+{
+  "resolution": "1684/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 111,
+    "parent_relations": 111,
+    "predecessor_mentions": 322,
+    "unchanged_units": 13,
+    "updated_parent_relations": 13,
+    "raw_extracted_triples": 446
+  },
+  "evidence": {
+    "regular_clauses": "data/week5/work/sprint06_20261218/automated_clause_reconciliation.jsonl; manual corrections described below.",
+    "clauses_7_110": "data/week5/work/sprint05_20261218/nq1684_special_missing.jsonl",
+    "clause_57": "data/week5/work/sprint03_20261218/nq1684_manual_corrections.jsonl; Lao Va Chai is one commune, not two.",
+    "clause_111": "data/week5/work/sprint03_20261218/nq1684_manual_corrections.jsonl; Phong Quang manually included.",
+    "unchanged_units": "data/week5/work/sprint05_20261218/nq1684_unchanged_candidates.jsonl",
+    "2023_official_old_districts": "https://ceid.gov.vn/wp-content/uploads/2023/05/454-qd-btnmt_Signed.pdf",
+    "2024_tuyenquang_reorganization": "https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2024/7/42444/51193-1-2024917-9181106-nq-ubtvqh15.pdf",
+    "2024_administrative_resolution_catalog": "https://danhmuchanhchinh.nso.gov.vn/NghiDinh.aspx",
+    "legal_resolution": "https://tuyengiao.hagiang.gov.vn/upload/64711/20250618/signed-nq_1684_cua_ubtvqh_ve_sap_xep_xa_cua_tinh_tuyen_quang_8bf8e.pdf"
+  },
+  "limitations": [
+    "Old district evidence combines 2023 list with later administrative reorganization review; fact dates, QIDs and predecessor identity remain unverified.",
+    "No semantic dedup or benchmark PASS is implied."
+  ]
+}

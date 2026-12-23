@@ -1,0 +1,24 @@
+{
+  "resolution": "1676/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 146,
+    "parent_relations": 146,
+    "predecessor_mentions": 472,
+    "unchanged_units": 2,
+    "updated_parent_relations": 2,
+    "raw_extracted_triples": 620
+  },
+  "evidence": {
+    "clauses": "sprint06 automated_clause_reconciliation.jsonl: 146 clauses name/count match, no manual specials",
+    "unchanged": "https://soyte.phutho.gov.vn/Chuyen-muc-tin/Chi-tiet-tin/title/14979/ctitle/21",
+    "resolution": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-quyet-so-1676-nq-ubtvqh15-sap-xep-cac-dvhc-cap-xa-cua-tinh-phu-tho-nam-2025-119250616204317326.htm",
+    "detail": "146 new units + 2 unchanged units = 148 per signed text; direct former districts cited by provincial health department"
+  },
+  "limitations": [
+    "Name/count audit does not prove identity, scope, or semantic dedup.",
+    "QIDs and exact dates remain unverified."
+  ]
+}

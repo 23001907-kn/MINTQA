@@ -1,0 +1,4 @@
+﻿import json,pathlib,hashlib,collections
+W=pathlib.Path('data/week5');D=W/'delivery_current';O=W/'work/continuation_20261216'
+files=['bao_cao_tuan5.pdf','candidate_facts_20_fields.jsonl','summary.py','popularity_results.jsonl'];m={x:{'sha256':hashlib.sha256((D/x).read_bytes()).hexdigest(),'bytes':(D/x).stat().st_size} for x in files}
+pop=[json.loads(x) for x in (D/'popularity_results.jsonl').read_text(encoding='utf8').splitlines()];print('FACT BOT',dict(collections.Counter(x['bot_stub'] for x in pop)));print('HASH',json.dumps(m,indent=2));print('SUBJECTS',len({x['subject_qid'] for x in pop}));print('checkpoint_sha256',hashlib.sha256((W/'work/task3_historical_probe_20261213/scan/checkpoint.json').read_bytes()).hexdigest());(O/'manifest.json').write_text(json.dumps({'delivery':m,'candidate_rows':12487,'popularity_rows':len(pop),'pdf_pages':4,'gate_task1':'PARTIAL','gate_task3':'PARTIAL','week5_final_gate':'PARTIAL'},ensure_ascii=False,indent=2)+'\n',encoding='utf8')

@@ -1,0 +1,171 @@
+ (https://raw.githubusercontent.com/HuyChuong/vietnam-administrative-units/main/data/xa-cu-moi.csv)
+citeturn81view0 [wordlim: 200] Crawled: today; Content type: text/plain; Source: open({"ref_id":"turn34view0","lineno":6900}); Total lines: 10619
+L6845: 23395,"Xã Pờ Y","Huyện Ngọc Hồi","Kon Tum",23377,"Xã Bờ Y",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Bờ Y"
+L6846: 23398,"Xã Sa Loong","Huyện Ngọc Hồi","Kon Tum",23392,"Xã Sa Loong",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6847: 23401,"Thị trấn Đăk Tô","Huyện Đắk Tô","Kon Tum",23401,"Xã Đăk Tô",51,"Tỉnh Quảng Ngãi","toàn bộ","Thị trấn Đắk Tô"
+L6848: 23427,"Xã Đăk Rơ Nga","Huyện Đắk Tô","Kon Tum",23428,"Xã Ngọk Tụ",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Rơ Nga"
+L6849: 23430,"Xã Đăk Trăm","Huyện Đắk Tô","Kon Tum",23430,"Xã Kon Đào",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Trăm"
+L6850: 23440,"Xã Diên Bình","Huyện Đắk Tô","Kon Tum",23401,"Xã Đăk Tô",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6851: 23434,"Xã Kon Đào","Huyện Đắk Tô","Kon Tum",23430,"Xã Kon Đào",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6852: 23428,"Xã Ngọk Tụ","Huyện Đắk Tô","Kon Tum",23428,"Xã Ngọk Tụ",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6853: 23443,"Xã Pô Kô","Huyện Đắk Tô","Kon Tum",23401,"Xã Đăk Tô",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6854: 23437,"Xã Tân Cảnh","Huyện Đắk Tô","Kon Tum",23401,"Xã Đăk Tô",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6855: 23431,"Xã Văn Lem","Huyện Đắk Tô","Kon Tum",23430,"Xã Kon Đào",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6856: 23473,"Thị trấn Măng Đen","Huyện Kon Plông","Kon Tum",23473,"Xã Măng Đen",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6857: 23452,"Xã Đăk Nên","Huyện Kon Plông","Kon Tum",23455,"Xã Măng Bút",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Nên"
+L6858: 23455,"Xã Đăk Ring","Huyện Kon Plông","Kon Tum",23455,"Xã Măng Bút",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Ring"
+L6859: 23461,"Xã Đăk Tăng","Huyện Kon Plông","Kon Tum",23473,"Xã Măng Đen",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Tăng"
+L6860: 23476,"Xã Hiếu","Huyện Kon Plông","Kon Tum",23476,"Xã Kon Plông",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6861: 23458,"Xã Măng Bút","Huyện Kon Plông","Kon Tum",23455,"Xã Măng Bút",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Măng Buk"
+L6862: 23470,"Xã Măng Cành","Huyện Kon Plông","Kon Tum",23473,"Xã Măng Đen",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6863: 23464,"Xã Ngọk Tem","Huyện Kon Plông","Kon Tum",23476,"Xã Kon Plông",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Ngok Tem"
+L6864: 23467,"Xã Pờ Ê","Huyện Kon Plông","Kon Tum",23476,"Xã Kon Plông",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6865: 23479,"Thị trấn Đăk Rve","Huyện Kon Rẫy","Kon Tum",23479,"Xã Đăk Rve",51,"Tỉnh Quảng Ngãi","toàn bộ","Thị trấn Đắk Rve"
+L6866: 23482,"Xã Đăk Kôi","Huyện Kon Rẫy","Kon Tum",23485,"Xã Đăk Kôi",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Kôi"
+L6867: 23491,"Xã Đăk Pne","Huyện Kon Rẫy","Kon Tum",23479,"Xã Đăk Rve",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Pne"
+L6868: 23488,"Xã Đăk Ruồng","Huyện Kon Rẫy","Kon Tum",23497,"Xã Kon Braih",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Ruồng"
+L6869: 23485,"Xã Đăk Tơ Lung","Huyện Kon Rẫy","Kon Tum",23485,"Xã Đăk Kôi",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Tơ Lung"
+L6870: 23494,"Xã Đăk Tờ Re","Huyện Kon Rẫy","Kon Tum",23497,"Xã Kon Braih",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Tờ Re"
+L6871: 23497,"Xã Tân Lập","Huyện Kon Rẫy","Kon Tum",23497,"Xã Kon Braih",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6872: 23500,"Thị trấn Đăk Hà","Huyện Đắk Hà","Kon Tum",23500,"Xã Đăk Hà",51,"Tỉnh Quảng Ngãi","toàn bộ","Thị trấn Đắk Hà"
+L6873: 23506,"Xã Đăk Hring","Huyện Đắk Hà","Kon Tum",23512,"Xã Đăk Mar",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk HRing"
+L6874: 23524,"Xã Đăk La","Huyện Đắk Hà","Kon Tum",23500,"Xã Đăk Hà",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk La"
+L6875: 23504,"Xã Đăk Long","Huyện Đắk Hà","Kon Tum",23504,"Xã Đăk Pxi",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6876: 23512,"Xã Đăk Mar","Huyện Đắk Hà","Kon Tum",23512,"Xã Đăk Mar",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Mar"
+L6877: 23510,"Xã Đăk Ngọk","Huyện Đắk Hà","Kon Tum",23510,"Xã Đăk Ui",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6878: 23503,"Xã Đăk Pxi","Huyện Đắk Hà","Kon Tum",23504,"Xã Đăk Pxi",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk PXi"
+L6879: 23509,"Xã Đăk Ui","Huyện Đắk Hà","Kon Tum",23510,"Xã Đăk Ui",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Ui"
+L6880: 23521,"Xã Hà Mòn","Huyện Đắk Hà","Kon Tum",23500,"Xã Đăk Hà",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6881: 23518,"Xã Ngọk Réo","Huyện Đắk Hà","Kon Tum",23515,"Xã Ngọk Réo",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Ngok Réo"
+L6882: 23515,"Xã Ngọk Wang","Huyện Đắk Hà","Kon Tum",23515,"Xã Ngọk Réo",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Ngok Wang"
+L6883: 23527,"Thị trấn Sa Thầy","Huyện Sa Thầy","Kon Tum",23527,"Xã Sa Thầy",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6884: 23534,"Xã Hơ Moong","Huyện Sa Thầy","Kon Tum",23534,"Xã Sa Bình",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6885: 23536,"Xã Mô Rai","Huyện Sa Thầy","Kon Tum",23536,"Xã Mô Rai",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6886: 23530,"Xã Rờ Kơi","Huyện Sa Thầy","Kon Tum",23530,"Xã Rờ Kơi",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Rơ Kơi"
+L6887: 23545,"Xã Sa Bình","Huyện Sa Thầy","Kon Tum",23534,"Xã Sa Bình",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6888: 23542,"Xã Sa Nghĩa","Huyện Sa Thầy","Kon Tum",23534,"Xã Sa Bình",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6889: 23533,"Xã Sa Nhơn","Huyện Sa Thầy","Kon Tum",23527,"Xã Sa Thầy",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6890: 23539,"Xã Sa Sơn","Huyện Sa Thầy","Kon Tum",23527,"Xã Sa Thầy",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6891: 23554,"Xã Ya Ly","Huyện Sa Thầy","Kon Tum",23548,"Xã Ya Ly",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Ya ly"
+L6892: 23551,"Xã Ya Tăng","Huyện Sa Thầy","Kon Tum",23548,"Xã Ya Ly",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6893: 23548,"Xã Ya Xiêr","Huyện Sa Thầy","Kon Tum",23548,"Xã Ya Ly",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6894: 23425,"Xã Đăk Hà","Huyện Tu Mơ Rông","Kon Tum",23425,"Xã Tu Mơ Rông",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Hà"
+L6895: 23407,"Xã Đăk Na","Huyện Tu Mơ Rông","Kon Tum",23416,"Xã Đăk Sao",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Na"
+L6896: 23417,"Xã Đăk Rơ Ông","Huyện Tu Mơ Rông","Kon Tum",23419,"Xã Đăk Tờ Kan",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Rơ Ông"
+L6897: 23416,"Xã Đăk Sao","Huyện Tu Mơ Rông","Kon Tum",23416,"Xã Đăk Sao",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Sao"
+L6898: 23419,"Xã Đăk Tờ Kan","Huyện Tu Mơ Rông","Kon Tum",23419,"Xã Đăk Tờ Kan",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Đắk Tờ Kan"
+L6899: 23410,"Xã Măng Ri","Huyện Tu Mơ Rông","Kon Tum",23446,"Xã Măng Ri",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6900: 23404,"Xã Ngọk Lây","Huyện Tu Mơ Rông","Kon Tum",23446,"Xã Măng Ri",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Ngọc Lây"
+L6901: 23413,"Xã Ngọk Yêu","Huyện Tu Mơ Rông","Kon Tum",23446,"Xã Măng Ri",51,"Tỉnh Quảng Ngãi","toàn bộ","Xã Ngọc Yêu"
+L6902: 23446,"Xã Tê Xăng","Huyện Tu Mơ Rông","Kon Tum",23446,"Xã Măng Ri",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6903: 23422,"Xã Tu Mơ Rông","Huyện Tu Mơ Rông","Kon Tum",23425,"Xã Tu Mơ Rông",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6904: 23449,"Xã Văn Xuôi","Huyện Tu Mơ Rông","Kon Tum",23446,"Xã Măng Ri",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6905: 23535,"Xã Ia Đal","Huyện Ia H' Drai","Kon Tum",23535,"Xã Ia Đal",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6906: 23537,"Xã Ia Dom","Huyện Ia H' Drai","Kon Tum",23538,"Xã Ia Tơi",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6907: 23538,"Xã Ia Tơi","Huyện Ia H' Drai","Kon Tum",23538,"Xã Ia Tơi",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6908: ,"Huyện Lý Sơn",,,21548,"Đặc khu Lý Sơn",51,"Tỉnh Quảng Ngãi","toàn bộ",
+L6909: 23586,"Phường Chi Lăng","Thành phố Pleiku","Gia Lai",23586,"Phường Hội Phú",52,"Tỉnh Gia Lai","toàn bộ",
+L6910: 23560,"Phường Diên Hồng","Thành phố Pleiku","Gia Lai",23563,"Phường Diên Hồng",52,"Tỉnh Gia Lai","toàn bộ",
+L6911: 23579,"Phường Đống Đa","Thành phố Pleiku","Gia Lai",23584,"Phường Thống Nhất",52,"Tỉnh Gia Lai","toàn bộ",
+L6912: 23572,"Phường Hoa Lư","Thành phố Pleiku","Gia Lai",23575,"Phường Pleiku",52,"Tỉnh Gia Lai","toàn bộ",
+L6913: 23569,"Phường Hội Phú","Thành phố Pleiku","Gia Lai",23586,"Phường Hội Phú",52,"Tỉnh Gia Lai","toàn bộ",
+L6914: 23566,"Phường Hội Thương","Thành phố Pleiku","Gia Lai",23575,"Phường Pleiku",52,"Tỉnh Gia Lai","toàn bộ",
+L6915: 23563,"Phường Ia Kring","Thành phố Pleiku","Gia Lai",23563,"Phường Diên Hồng",52,"Tỉnh Gia Lai","toàn bộ",
+L6916: 23570,"Phường Phù Đổng","Thành phố Pleiku","Gia Lai",23575,"Phường Pleiku",52,"Tỉnh Gia Lai","toàn bộ",
+L6917: 23575,"Phường Tây Sơn","Thành phố Pleiku","Gia Lai",23575,"Phường Pleiku",52,"Tỉnh Gia Lai","toàn bộ",
+L6918: 23582,"Phường Thắng Lợi","Thành phố Pleiku","Gia Lai",23602,"Phường An Phú",52,"Tỉnh Gia Lai","toàn bộ",
+L6919: 23578,"Phường Thống Nhất","Thành phố Pleiku","Gia Lai",23584,"Phường Thống Nhất",52,"Tỉnh Gia Lai","toàn bộ",
+L6920: 23581,"Phường Trà Bá","Thành phố Pleiku","Gia Lai",23586,"Phường Hội Phú",52,"Tỉnh Gia Lai","toàn bộ",
+L6921: 23557,"Phường Yên Đỗ","Thành phố Pleiku","Gia Lai",23563,"Phường Diên Hồng",52,"Tỉnh Gia Lai","toàn bộ",
+L6922: 23584,"Phường Yên Thế","Thành phố Pleiku","Gia Lai",23584,"Phường Thống Nhất",52,"Tỉnh Gia Lai","toàn bộ",
+L6923: 23602,"Xã An Phú","Thành phố Pleiku","Gia Lai",23602,"Phường An Phú",52,"Tỉnh Gia Lai","toàn bộ",
+L6924: 23590,"Xã Biển Hồ","Thành phố Pleiku","Gia Lai",23590,"Xã Biển Hồ",52,"Tỉnh Gia Lai","toàn bộ",
+L6925: 23599,"Xã Chư Á","Thành phố Pleiku","Gia Lai",23602,"Phường An Phú",52,"Tỉnh Gia Lai","toàn bộ",
+L6926: 23605,"Xã Diên Phú","Thành phố Pleiku","Gia Lai",23563,"Phường Diên Hồng",52,"Tỉnh Gia Lai","toàn bộ",
+L6927: 23611,"Xã Gào","Thành phố Pleiku","Gia Lai",23611,"Xã Gào",52,"Tỉnh Gia Lai","toàn bộ",
+L6928: 23608,"Xã Ia Kênh","Thành phố Pleiku","Gia Lai",23611,"Xã Gào",52,"Tỉnh Gia Lai","toàn bộ",
+L6929: 23596,"Xã Trà Đa","Thành phố Pleiku","Gia Lai",23575,"Phường Pleiku",52,"Tỉnh Gia Lai","toàn bộ",
+L6930: 23614,"Phường An Bình","Thị xã An Khê","Gia Lai",23614,"Phường An Bình",52,"Tỉnh Gia Lai","toàn bộ",
+L6931: 23620,"Phường An Phú","Thị xã An Khê","Gia Lai",23617,"Phường An Khê",52,"Tỉnh Gia Lai","toàn bộ",
+L6932: 23630,"Phường An Phước","Thị xã An Khê","Gia Lai",23617,"Phường An Khê",52,"Tỉnh Gia Lai","toàn bộ",
+L6933: 23623,"Phường An Tân","Thị xã An Khê","Gia Lai",23617,"Phường An Khê",52,"Tỉnh Gia Lai","toàn bộ",
+L6934: 23633,"Phường Ngô Mây","Thị xã An Khê","Gia Lai",23617,"Phường An Khê",52,"Tỉnh Gia Lai","toàn bộ",
+L6935: 23617,"Phường Tây Sơn","Thị xã An Khê","Gia Lai",23617,"Phường An Khê",52,"Tỉnh Gia Lai","toàn bộ",
+L6936: 23629,"Xã Cửu An","Thị xã An Khê","Gia Lai",23629,"Xã Cửu An",52,"Tỉnh Gia Lai","toàn bộ",
+L6937: 23632,"Xã Song An","Thị xã An Khê","Gia Lai",23629,"Xã Cửu An",52,"Tỉnh Gia Lai","toàn bộ",
+L6938: 23635,"Xã Thành An","Thị xã An Khê","Gia Lai",23617,"Phường An Khê",52,"Tỉnh Gia Lai","toàn bộ",
+L6939: 23626,"Xã Tú An","Thị xã An Khê","Gia Lai",23629,"Xã Cửu An",52,"Tỉnh Gia Lai","toàn bộ",
+L6940: 23627,"Xã Xuân An","Thị xã An Khê","Gia Lai",23629,"Xã Cửu An",52,"Tỉnh Gia Lai","toàn bộ",
+L6941: 24041,"Phường Cheo Reo","Thị xã Ayun Pa","Gia Lai",24044,"Phường Ayun Pa",52,"Tỉnh Gia Lai","toàn bộ",
+L6942: 24044,"Phường Đoàn Kết","Thị xã Ayun Pa","Gia Lai",24044,"Phường Ayun Pa",52,"Tỉnh Gia Lai","toàn bộ",
+L6943: 24042,"Phường Hòa Bình","Thị xã Ayun Pa","Gia Lai",24044,"Phường Ayun Pa",52,"Tỉnh Gia Lai","toàn bộ",
+L6944: 24045,"Phường Sông Bờ","Thị xã Ayun Pa","Gia Lai",24044,"Phường Ayun Pa",52,"Tỉnh Gia Lai","toàn bộ",
+L6945: 24065,"Xã Chư Băh","Thị xã Ayun Pa","Gia Lai",24065,"Xã Ia Rbol",52,"Tỉnh Gia Lai","toàn bộ",
+L6946: 24064,"Xã Ia Rbol","Thị xã Ayun Pa","Gia Lai",24065,"Xã Ia Rbol",52,"Tỉnh Gia Lai","toàn bộ","Xã Ia RBol"
+L6947: 24070,"Xã Ia Rtô","Thị xã Ayun Pa","Gia Lai",24073,"Xã Ia Sao",52,"Tỉnh Gia Lai","toàn bộ","Xã Ia RTô"
+L6948: 24073,"Xã Ia Sao","Thị xã Ayun Pa","Gia Lai",24073,"Xã Ia Sao",52,"Tỉnh Gia Lai","toàn bộ",
+L6949: 23638,"Thị trấn Kbang","Huyện KBang","Gia Lai",23638,"Xã Kbang",52,"Tỉnh Gia Lai","toàn bộ","Thị trấn KBang"
+L6950: 23644,"Xã Đak Rong","Huyện KBang","Gia Lai",23644,"Xã Đak Rong",52,"Tỉnh Gia Lai","toàn bộ","Xã Đăk Roong"
+L6951: 23660,"Xã Đak Smar","Huyện KBang","Gia Lai",23638,"Xã Kbang",52,"Tỉnh Gia Lai","toàn bộ","Xã Đak SMar"
+L6952: 23659,"Xã Đông","Huyện KBang","Gia Lai",23674,"Xã Kông Bơ La",52,"Tỉnh Gia Lai","toàn bộ",
+L6953: 23674,"Xã Kông Bơ La","Huyện KBang","Gia Lai",23674,"Xã Kông Bơ La",52,"Tỉnh Gia Lai","toàn bộ",
+L6954: 23668,"Xã Kông Lơng Khơng","Huyện KBang","Gia Lai",23668,"Xã Tơ Tung",52,"Tỉnh Gia Lai","toàn bộ",
+L6955: 23641,"Xã Kon Pne","Huyện KBang","Gia Lai",23644,"Xã Đak Rong",52,"Tỉnh Gia Lai","toàn bộ",
+L6956: 23650,"Xã Krong","Huyện KBang","Gia Lai",23650,"Xã Krong",52,"Tỉnh Gia Lai","toàn bộ","Xã KRong"
+L6957: 23656,"Xã Lơ Ku","Huyện KBang","Gia Lai",23638,"Xã Kbang",52,"Tỉnh Gia Lai","toàn bộ",
+L6958: 23662,"Xã Nghĩa An","Huyện KBang","Gia Lai",23674,"Xã Kông Bơ La",52,"Tỉnh Gia Lai","toàn bộ",
+L6959: 23647,"Xã Sơn Lang","Huyện KBang","Gia Lai",23647,"Xã Sơn Lang",52,"Tỉnh Gia Lai","toàn bộ",
+L6960: 23653,"Xã Sơ Pai","Huyện KBang","Gia Lai",23647,"Xã Sơn Lang",52,"Tỉnh Gia Lai","toàn bộ",
+L6961: 23665,"Xã Tơ Tung","Huyện KBang","Gia Lai",23668,"Xã Tơ Tung",52,"Tỉnh Gia Lai","toàn bộ",
+L6962: 23677,"Thị trấn Đak Đoa","Huyện Đăk Đoa","Gia Lai",23677,"Xã Đak Đoa",52,"Tỉnh Gia Lai","toàn bộ","Thị trấn Đăk Đoa"
+L6963: 23710,"Xã Adơk","Huyện Đăk Đoa","Gia Lai",23710,"Xã Ia Băng",52,"Tỉnh Gia Lai","toàn bộ","Xã A Dơk"
+L6964: 23684,"Xã Đak Krong","Huyện Đăk Đoa","Gia Lai",23701,"Xã Kon Gang",52,"Tỉnh Gia Lai","toàn bộ","Xã Đăk Krong"
+L6965: 23683,"Xã Đak Sơmei","Huyện Đăk Đoa","Gia Lai",23683,"Xã Đak Sơmei",52,"Tỉnh Gia Lai","toàn bộ","Xã Đăk Sơmei"
+L6966: 23707,"Xã Glar","Huyện Đăk Đoa","Gia Lai",23677,"Xã Đak Đoa",52,"Tỉnh Gia Lai","toàn bộ",
+L6967: 23692,"Xã Hà Bầu","Huyện Đăk Đoa","Gia Lai",23590,"Xã Biển Hồ",52,"Tỉnh Gia Lai","toàn bộ",
+L6968: 23680,"Xã Hà Đông","Huyện Đăk Đoa","Gia Lai",23683,"Xã Đak Sơmei",52,"Tỉnh Gia Lai","toàn bộ",
+L6969: 23686,"Xã Hải Yang","Huyện Đăk Đoa","Gia Lai",23794,"Xã Mang Yang",52,"Tỉnh Gia Lai","toàn bộ",
+L6970: 23701,"Xã Hneng","Huyện Đăk Đoa","Gia Lai",23701,"Xã Kon Gang",52,"Tỉnh Gia Lai","toàn bộ","Xã H' Neng"
+L6971: 23714,"Xã Hnol","Huyện Đăk Đoa","Gia Lai",23714,"Xã KDang",52,"Tỉnh Gia Lai","toàn bộ","Xã HNol"
+L6972: 23719,"Xã Ia Băng","Huyện Đăk Đoa","Gia Lai",23710,"Xã Ia Băng",52,"Tỉnh Gia Lai","toàn bộ",
+L6973: 23716,"Xã Ia Pết","Huyện Đăk Đoa","Gia Lai",23710,"Xã Ia Băng",52,"Tỉnh Gia Lai","toàn bộ",
+L6974: 23698,"Xã KDang","Huyện Đăk Đoa","Gia Lai",23714,"Xã KDang",52,"Tỉnh Gia Lai","toàn bộ","Xã K' Dang"
+L6975: 23689,"Xã Kon Gang","Huyện Đăk Đoa","Gia Lai",23701,"Xã Kon Gang",52,"Tỉnh Gia Lai","toàn bộ",
+L6976: 23695,"Xã Nam Yang","Huyện Đăk Đoa","Gia Lai",23701,"Xã Kon Gang",52,"Tỉnh Gia Lai","toàn bộ",
+L6977: 23704,"Xã Tân Bình","Huyện Đăk Đoa","Gia Lai",23677,"Xã Đak Đoa",52,"Tỉnh Gia Lai","toàn bộ",
+L6978: 23713,"Xã Trang","Huyện Đăk Đoa","Gia Lai",23714,"Xã KDang",52,"Tỉnh Gia Lai","toàn bộ",
+L6979: 23734,"Thị trấn Ia Ly","Huyện Chư Păh","Gia Lai",23734,"Xã Ia Ly",52,"Tỉnh Gia Lai","toàn bộ",
+L6980: 23722,"Thị trấn Phú Hòa","Huyện Chư Păh","Gia Lai",23722,"Xã Chư Păh",52,"Tỉnh Gia Lai","toàn bộ",
+L6981: 23746,"Xã Chư Đang Ya","Huyện Chư Păh","Gia Lai",23590,"Xã Biển Hồ",52,"Tỉnh Gia Lai","toàn bộ","Xã Chư Đăng Ya"
+L6982: 23740,"Xã Đăk Tơ Ver","Huyện Chư Păh","Gia Lai",23728,"Xã Ia Khươl",52,"Tỉnh Gia Lai","toàn bộ",
+L6983: 23725,"Xã Hà Tây","Huyện Chư Păh","Gia Lai",23728,"Xã Ia Khươl",52,"Tỉnh Gia Lai","toàn bộ",
+L6984: 23743,"Xã Hòa Phú","Huyện Chư Păh","Gia Lai",23722,"Xã Chư Păh",52,"Tỉnh Gia Lai","toàn bộ",
+L6985: 23749,"Xã Ia Ka","Huyện Chư Păh","Gia Lai",23749,"Xã Ia Phí",52,"Tỉnh Gia Lai","toàn bộ",
+L6986: 23728,"Xã Ia Khươl","Huyện Chư Păh","Gia Lai",23728,"Xã Ia Khươl",52,"Tỉnh Gia Lai","toàn bộ",
+L6987: 23738,"Xã Ia Kreng","Huyện Chư Păh","Gia Lai",23734,"Xã Ia Ly",52,"Tỉnh Gia Lai","toàn bộ",
+L6988: 23737,"Xã Ia Mơ Nông","Huyện Chư Păh","Gia Lai",23734,"Xã Ia Ly",52,"Tỉnh Gia Lai","toàn bộ",
+L6989: 23752,"Xã Ia Nhin","Huyện Chư Păh","Gia Lai",23749,"Xã Ia Phí",52,"Tỉnh Gia Lai","toàn bộ",
+L6990: 23731,"Xã Ia Phí","Huyện Chư Păh","Gia Lai",23749,"Xã Ia Phí",52,"Tỉnh Gia Lai","toàn bộ",
+L6991: 23755,"Xã Nghĩa Hòa","Huyện Chư Păh","Gia Lai",23722,"Xã Chư Păh",52,"Tỉnh Gia Lai","toàn bộ",
+L6992: 23761,"Xã Nghĩa Hưng","Huyện Chư Păh","Gia Lai",23590,"Xã Biển Hồ",52,"Tỉnh Gia Lai","toàn bộ",
+L6993: 23764,"Thị trấn Ia Kha","Huyện Ia Grai","Gia Lai",23764,"Xã Ia Grai",52,"Tỉnh Gia Lai","toàn bộ",
+L6994: 23771,"Xã Ia Bă","Huyện Ia Grai","Gia Lai",23764,"Xã Ia Grai",52,"Tỉnh Gia Lai","toàn bộ",
+L6995: 23788,"Xã Ia Chia","Huyện Ia Grai","Gia Lai",23788,"Xã Ia Chia",52,"Tỉnh Gia Lai","toàn bộ",
+L6996: 23785,"Xã Ia Dêr","Huyện Ia Grai","Gia Lai",23767,"Xã Ia Hrung",52,"Tỉnh Gia Lai","toàn bộ",
+L6997: 23778,"Xã Ia Grăng","Huyện Ia Grai","Gia Lai",23764,"Xã Ia Grai",52,"Tỉnh Gia Lai","toàn bộ",
+L6998: 23770,"Xã Ia Hrung","Huyện Ia Grai","Gia Lai",23767,"Xã Ia Hrung",52,"Tỉnh Gia Lai","toàn bộ",
+L6999: 23773,"Xã Ia Khai","Huyện Ia Grai","Gia Lai",23776,"Xã Ia Krái",52,"Tỉnh Gia Lai","toàn bộ",
+L7000: 23776,"Xã Ia Krái","Huyện Ia Grai","Gia Lai",23776,"Xã Ia Krái",52,"Tỉnh Gia Lai","toàn bộ","Xã Ia KRai"
+L7001: 23782,"Xã Ia O","Huyện Ia Grai","Gia Lai",23782,"Xã Ia O",52,"Tỉnh Gia Lai","toàn bộ",
+L7002: 23791,"Xã Ia Pếch","Huyện Ia Grai","Gia Lai",23611,"Xã Gào",52,"Tỉnh Gia Lai","toàn bộ",
+L7003: 23767,"Xã Ia Sao","Huyện Ia Grai","Gia Lai",23767,"Xã Ia Hrung",52,"Tỉnh Gia Lai","toàn bộ",
+L7004: 23779,"Xã Ia Tô","Huyện Ia Grai","Gia Lai",23776,"Xã Ia Krái",52,"Tỉnh Gia Lai","toàn bộ",
+L7005: 23768,"Xã Ia Yok","Huyện Ia Grai","Gia Lai",23767,"Xã Ia Hrung",52,"Tỉnh Gia Lai","toàn bộ",
+L7006: 23794,"Thị trấn Kon Dơng","Huyện Mang Yang","Gia Lai",23794,"Xã Mang Yang",52,"Tỉnh Gia Lai","toàn bộ",
+L7007: 23797,"Xã Ayun","Huyện Mang Yang","Gia Lai",23798,"Xã Ayun",52,"Tỉnh Gia Lai","toàn bộ",
+L7008: 23806,"Xã Đak Djrăng","Huyện Mang Yang","Gia Lai",23794,"Xã Mang Yang",52,"Tỉnh Gia Lai","toàn bộ","Xã Đăk Djrăng"
+L7009: 23798,"Xã Đak Jơ Ta","Huyện Mang Yang","Gia Lai",23798,"Xã Ayun",52,"Tỉnh Gia Lai","toàn bộ",
+L7010: 23799,"Xã Đak Ta Ley","Huyện Mang Yang","Gia Lai",23799,"Xã Hra",52,"Tỉnh Gia Lai","toàn bộ",
+L7011: 23821,"Xã Đak Trôi","Huyện Mang Yang","Gia Lai",23818,"Xã Kon Chiêng",52,"Tỉnh Gia Lai","toàn bộ","Xã Đăk Trôi"
+L7012: 23803,"Xã Đăk Yă","Huyện Mang Yang","Gia Lai",23794,"Xã Mang Yang",52,"Tỉnh Gia Lai","toàn bộ",
+L7013: 23815,"Xã Đê Ar","Huyện Mang Yang","Gia Lai",23812,"Xã Lơ Pang",52,"Tỉnh Gia Lai","toàn bộ",

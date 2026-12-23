@@ -1,0 +1,25 @@
+{
+  "scope": "event parent identities; predecessor identities local to resolution; not complete global dedup",
+  "candidate_count": 13828,
+  "identity_counts": {
+    "neither": 490,
+    "subject_only": 9409,
+    "both": 3864,
+    "object_only": 65
+  },
+  "both_by_scope": {
+    "2025_PARENT_EVENT": 3136,
+    "RESOLUTION_LOCAL_PREDECESSOR": 577,
+    "2025_PROVINCE_FORMATION": 52,
+    "NEW_AGRICULTURE_MINISTRY_FORMATION": 2,
+    "FOREIGN_MINISTRY_PERSONNEL": 1,
+    "UNCHANGED_COMMUNE_2025_PARENT": 93,
+    "RENAMED_SAME_BOUNDARY_PARENT": 2,
+    "LANGSON_PERSONNEL": 1
+  },
+  "unique_triples_in_local_scopes": 3864,
+  "duplicate_groups_merged": 0,
+  "duplicate_rows_merged": 0,
+  "remaining_ambiguity": "Predecessor IDs from different resolutions cannot be merged without independent legal identity evidence. Secondary crosswalk alone is not official proof.",
+  "benchmark_or_qid_verification": "not established by this process"
+}

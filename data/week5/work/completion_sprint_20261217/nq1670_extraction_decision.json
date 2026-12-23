@@ -1,0 +1,20 @@
+{
+  "resolution": "1670/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 36,
+    "parent_relations": 36,
+    "predecessor_mentions": 104,
+    "unchanged_units": 2,
+    "updated_parent_relations": 2,
+    "raw_extracted_triples": 142
+  },
+  "evidence": "source1_batch_clause_triage.jsonl and nq1670_updates_evidence.json",
+  "limitations": [
+    "Name and text audit does not verify QIDs or old geographic identity.",
+    "Raw mentions are not semantic deduplication.",
+    "Resolution effective date and administrative commencement differ; fact date convention requires review."
+  ]
+}

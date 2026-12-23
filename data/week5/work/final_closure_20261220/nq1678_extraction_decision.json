@@ -1,0 +1,22 @@
+{
+  "resolution": "1678/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 121,
+    "parent_relations": 121,
+    "predecessor_mentions": 403,
+    "unchanged_units": 9,
+    "updated_parent_relations": 9,
+    "raw_extracted_triples": 533
+  },
+  "evidence": {
+    "clauses": "All 121 regular clauses checked by subject and source IDs.",
+    "unchanged": "nq1678_added_evidence.json; nine unchanged units and pre-reorganization districts corroborated."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Exact fact effective dates remain unverified."
+  ]
+}

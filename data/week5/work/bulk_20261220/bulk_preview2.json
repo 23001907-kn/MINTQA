@@ -1,0 +1,98 @@
+{
+  "found": [
+    {
+      "fact_id": "S1-1657-010-origin-1",
+      "clause": 10,
+      "subject_internal_id": "VN-NEW-2000295",
+      "old_object": "xã Thượng Hà (trước sắp xếp; cần định danh)",
+      "new_object": "xã Thượng Hà (huyện Bảo Lạc, tỉnh Cao Bằng; trước sắp xếp)",
+      "district_before": "Bảo Lạc",
+      "proposal_quote": "13. Thành lập xã Cô Ba trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Thượng Hà và xã Cô Ba (huyện Bảo Lạc), nơi đặt trụ sở làm việc tại trụ sở xã Thượng Hà hiện nay.",
+      "status": "RESOLVED_WITH_CONTEXT",
+      "source_url": "https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf",
+      "resolution": "1657/NQ-UBTVQH15",
+      "qid_verified": null,
+      "object_internal_id": "VN-NEW-3100105"
+    },
+    {
+      "fact_id": "S1-1657-010-origin-2",
+      "clause": 10,
+      "subject_internal_id": "VN-NEW-2000295",
+      "old_object": "xã Cô Ba (trước sắp xếp; cần định danh)",
+      "new_object": "xã Cô Ba (huyện Bảo Lạc, tỉnh Cao Bằng; trước sắp xếp)",
+      "district_before": "Bảo Lạc",
+      "proposal_quote": "13. Thành lập xã Cô Ba trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Thượng Hà và xã Cô Ba (huyện Bảo Lạc), nơi đặt trụ sở làm việc tại trụ sở xã Thượng Hà hiện nay.",
+      "status": "RESOLVED_WITH_CONTEXT",
+      "source_url": "https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf",
+      "resolution": "1657/NQ-UBTVQH15",
+      "qid_verified": null,
+      "object_internal_id": "VN-NEW-3100106"
+    },
+    {
+      "fact_id": "S1-1657-012-origin-1",
+      "clause": 12,
+      "subject_internal_id": "VN-NEW-2000297",
+      "old_object": "xã Hồng An (trước sắp xếp; cần định danh)",
+      "new_object": "xã Hồng An (huyện Bảo Lạc, tỉnh Cao Bằng; trước sắp xếp)",
+      "district_before": "Bảo Lạc",
+      "proposal_quote": "15. Thành lập xã Xuân Trường trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Xuân Trường và xã Hồng An (huyện Bảo Lạc), nơi đặt trụ sở làm việc tại xã Xuân Trường hiện nay.",
+      "status": "RESOLVED_WITH_CONTEXT",
+      "source_url": "https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf",
+      "resolution": "1657/NQ-UBTVQH15",
+      "qid_verified": null,
+      "object_internal_id": "VN-NEW-3100107"
+    },
+    {
+      "fact_id": "S1-1657-012-origin-1-split2-review",
+      "clause": 12,
+      "subject_internal_id": "VN-NEW-2000297",
+      "old_object": "xã Xuân Trường (trước sắp xếp; cần định danh)",
+      "new_object": "xã Xuân Trường (huyện Bảo Lạc, tỉnh Cao Bằng; trước sắp xếp)",
+      "district_before": "Bảo Lạc",
+      "proposal_quote": "15. Thành lập xã Xuân Trường trên cơ sở nhập nguyên trạng 02 ĐVHC: Xã Xuân Trường và xã Hồng An (huyện Bảo Lạc), nơi đặt trụ sở làm việc tại xã Xuân Trường hiện nay.",
+      "status": "RESOLVED_WITH_CONTEXT",
+      "source_url": "https://hdndcaobang.gov.vn/uploads/ky-yeu-sach-dien-tu/1189-to-trinh-va-du-thao-nghi-quyet-ve-chu-truong-sap-nhap-don-vi-hanh-chinh-cap-xa_.pdf",
+      "resolution": "1657/NQ-UBTVQH15",
+      "qid_verified": null,
+      "object_internal_id": "VN-NEW-3100108"
+    }
+  ],
+  "rejected": [
+    [
+      20,
+      "no_proposal"
+    ],
+    [
+      30,
+      "no_proposal"
+    ],
+    [
+      34,
+      "no_proposal"
+    ],
+    [
+      35,
+      "no_proposal"
+    ],
+    [
+      38,
+      "name_mismatch"
+    ],
+    [
+      44,
+      "no_proposal"
+    ],
+    [
+      54,
+      "no_proposal"
+    ],
+    [
+      55,
+      "no_proposal"
+    ],
+    [
+      56,
+      "no_proposal"
+    ]
+  ]
+}

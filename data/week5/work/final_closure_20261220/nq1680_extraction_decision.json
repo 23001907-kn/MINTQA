@@ -1,0 +1,24 @@
+{
+  "resolution": "1680/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 77,
+    "parent_relations": 77,
+    "predecessor_mentions": 263,
+    "unchanged_units": 1,
+    "updated_parent_relations": 1,
+    "raw_extracted_triples": 341
+  },
+  "evidence": {
+    "regular_clauses": "76 NAME_COUNT_MATCH clauses checked against candidate IDs by subject.",
+    "clause_77": "Con Co parent; district predecessor is outside old-commune scope and district had no commune-level subdivision.",
+    "unchanged": "nq1680_updated_evidence.json; Tan Thanh established in Minh Hoa before T1, retained under Quang Tri in 2025.",
+    "official": "https://congbaocdn.chinhphu.vn/CongBaoCP/CongBao/2025/6/45132/56863-1-805-806.pdf#page=31"
+  },
+  "limitations": [
+    "Extraction is not global entity dedup, QID or C1-C5 verification.",
+    "Exact fact effective dates remain to be verified."
+  ]
+}

@@ -1,0 +1,2 @@
+﻿from pathlib import Path
+p=Path('data/week5/delivery_current/summary.py');s=p.read_text(encoding='utf8');old="f\"• NQ 1657: {len(json.loads((WEEK5/'work'/'recovery_20261220'/'nq1657_identity_evidence.json').read_text(encoding='utf8')))} tiền thân có địa bàn cũ; định danh toàn NQ chưa xong.\"";new="f\"• NQ 1657: {sum(1 for x in (WEEK5/'work'/'bulk_20261220'/'entity_catalog.jsonl').open(encoding='utf8') if 'PRE_ARRANGEMENT_CONTEXT_T1_UNCONFIRMED' in x)} tiền thân có địa bàn 2025; T1 chưa xác minh.\"";assert old in s;p.write_text(s.replace(old,new),encoding='utf8')

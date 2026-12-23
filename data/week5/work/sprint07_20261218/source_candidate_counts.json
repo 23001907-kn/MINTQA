@@ -1,0 +1,110 @@
+[
+  {
+    "source": "1",
+    "label": "New",
+    "current_candidates": 13382,
+    "date_field_present_unverified": 0,
+    "both_qid_syntax_only": 0,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "1",
+    "label": "Updated",
+    "current_candidates": 31,
+    "date_field_present_unverified": 8,
+    "both_qid_syntax_only": 0,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "2",
+    "label": "New",
+    "current_candidates": 52,
+    "date_field_present_unverified": 52,
+    "both_qid_syntax_only": 0,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "2",
+    "label": "Updated",
+    "current_candidates": 2,
+    "date_field_present_unverified": 2,
+    "both_qid_syntax_only": 0,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "3",
+    "label": "New",
+    "current_candidates": 10,
+    "date_field_present_unverified": 0,
+    "both_qid_syntax_only": 0,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "4",
+    "label": "Updated",
+    "current_candidates": 4,
+    "date_field_present_unverified": 0,
+    "both_qid_syntax_only": 0,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "5",
+    "label": "Updated",
+    "current_candidates": 7,
+    "date_field_present_unverified": 4,
+    "both_qid_syntax_only": 0,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "6",
+    "label": "New",
+    "current_candidates": 1,
+    "date_field_present_unverified": 1,
+    "both_qid_syntax_only": 1,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  },
+  {
+    "source": "7",
+    "label": "New",
+    "current_candidates": 2,
+    "date_field_present_unverified": 2,
+    "both_qid_syntax_only": 1,
+    "universe_complete": false,
+    "semantic_unique": null,
+    "verified_both_qid": null,
+    "verified_dates": null,
+    "event_count": null
+  }
+]

@@ -1,0 +1,95 @@
+{
+  "resolutions": [
+    {
+      "resolution": "1655/NQ-UBTVQH15",
+      "raw_new": 248,
+      "raw_updated": 1,
+      "raw_total": 249,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\final_execution_20261217\\nq1655_extraction_decision.json"
+    },
+    {
+      "resolution": "1657/NQ-UBTVQH15",
+      "raw_new": 217,
+      "raw_updated": 0,
+      "raw_total": 217,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\completion_sprint_20261217\\nq1657_extraction_decision.json"
+    },
+    {
+      "resolution": "1670/NQ-UBTVQH15",
+      "raw_new": 140,
+      "raw_updated": 2,
+      "raw_total": 142,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\completion_sprint_20261217\\nq1670_extraction_decision.json"
+    },
+    {
+      "resolution": "1661/NQ-UBTVQH15",
+      "raw_new": 174,
+      "raw_updated": 0,
+      "raw_total": 174,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint02_20261217\\nq1661_extraction_decision.json"
+    },
+    {
+      "resolution": "1675/NQ-UBTVQH15",
+      "raw_new": 171,
+      "raw_updated": 0,
+      "raw_total": 171,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint02_20261217\\nq1675_extraction_decision.json"
+    },
+    {
+      "resolution": "1658/NQ-UBTVQH15",
+      "raw_new": 410,
+      "raw_updated": 1,
+      "raw_total": 411,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data/week5/work/sprint05_20261218/nq1658_extraction_decision.json"
+    },
+    {
+      "resolution": "1681/NQ-UBTVQH15",
+      "raw_new": 261,
+      "raw_updated": 5,
+      "raw_total": 266,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint05_20261218\\nq1681_extraction_decision.json"
+    },
+    {
+      "resolution": "1654/NQ-UBTVQH15",
+      "raw_new": 392,
+      "raw_updated": 6,
+      "raw_total": 398,
+      "semantic_unique": null,
+      "qid_verified": null,
+      "distinct_events": null,
+      "scope": "Extraction-level scoped audit; not source-wide or semantic dedup",
+      "evidence": "data\\week5\\work\\sprint05_20261218\\nq1654_extraction_decision.json"
+    }
+  ],
+  "sum_raw_new": 2013,
+  "sum_raw_updated": 15,
+  "sum_raw_total": 2028
+}

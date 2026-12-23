@@ -1,0 +1,11 @@
+﻿import json,pathlib,collections,hashlib,re
+p=pathlib.Path('data/week5');w=p/'work/global_bulk_20261220';d=p/'delivery_current';read=lambda f:[json.loads(x) for x in f.read_text(encoding='utf8').splitlines() if x.strip()]
+f=read(d/'candidate_facts_20_fields.jsonl');by={x['fact_id']:x for x in f};pop=read(d/'popularity_results.jsonl');cat=read(w/'combined_catalog.jsonl'); mappings=read(w/'combined_fact_mapping.jsonl');new=read(w/'contextual_fact_mapping.jsonl'); keys={(x['subject_id'],x['relation'],x['object_id']) for x in mappings}; ids={x['stable_id'] for x in cat};
+assert len(f)==len(by)==13489 and all(len(x)==20 for x in f) and len(pop)==1000
+assert len(new)==426 and len({x['fact_id'] for x in new})==426 and len({x['resolution'] for x in new})==25
+assert all(by[x['fact_id']]['object']==x['new_object'] and by[x['fact_id']]['object_qid'] is None and x['source_quote'] for x in new)
+assert len(cat)==len(ids)==633 and len(mappings)==len({x['fact_id'] for x in mappings})==643 and all(x['object_id'] in ids for x in mappings)
+assert len(keys)==643
+sha=lambda f:hashlib.sha256(f.read_bytes()).hexdigest()
+manifest={'status':'PARTIAL','baseline':'bulk_20261220','batch':{'additional_contextual_mentions':len(new),'additional_resolution_count':25,'additional_scoped_predecessor_keys':len({x['object_internal_id'] for x in new}),'existing_1657_scoped_facts':217,'combined_candidate_mappings':len(mappings),'scoped_entity_records':len(cat),'duplicates_merged':0,'scoped_duplicate_groups':0,'extraction_complete_resolutions':16,'global_identity_dedup_complete_resolutions':0},'limits':['Object keys are scoped to their resolution and do not establish global identity or verified QIDs.','Same pre-arrangement unit may contribute to multiple new subjects; those are different triples.','No official frozen universe, T1 Wikidata verification, or new C1-C5 verdict asserted.'],'validation':['12 pytest passed','schema and 426 candidate mappings checked','4-page PDF and 103 lines match script'],'delivery_sha256':{x.name:sha(x) for x in d.iterdir() if x.is_file() and x.name in ('bao_cao_tuan5.pdf','candidate_facts_20_fields.jsonl','popularity_results.jsonl','summary.py')}}
+(w/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf8');print(json.dumps(manifest,ensure_ascii=False,indent=2))

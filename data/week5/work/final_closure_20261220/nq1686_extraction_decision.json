@@ -1,0 +1,23 @@
+{
+  "resolution": "1686/NQ-UBTVQH15",
+  "extraction_status": "EXTRACTION_COMPLETE",
+  "entity_resolution_status": "PARTIAL",
+  "benchmark_verification_status": "NOT_SOURCE_WIDE_VERIFIED",
+  "coverage": {
+    "new_units": 145,
+    "parent_relations": 145,
+    "predecessor_mentions": 537,
+    "unchanged_units": 21,
+    "updated_parent_relations": 21,
+    "raw_extracted_triples": 703
+  },
+  "evidence": {
+    "regular": "143 regular clauses checked by subject and source IDs.",
+    "specials": "Two exceptions checked; four missing clause 46 predecessor candidates added.",
+    "unchanged": "nq1686_added_evidence.json; 21 unchanged units and prior districts supported by official proposal."
+  },
+  "limitations": [
+    "Extraction is not global identity dedup, QID or C1-C5 verification.",
+    "Individual T1 continuity and fact effective dates remain unverified."
+  ]
+}

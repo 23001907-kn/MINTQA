@@ -1,0 +1,301 @@
+{
+  "subject_count": 642,
+  "subject_counts": {
+    "false": 171,
+    "unknown": 470,
+    "true": 1
+  },
+  "fact_counts": {
+    "false": 267,
+    "unknown": 732,
+    "true": 1
+  },
+  "types": {
+    "works": {
+      "n": 171,
+      "counts": {
+        "false": 49,
+        "unknown": 122
+      },
+      "true_fraction_all": 0.0,
+      "unknown_fraction": 0.7134502923976608
+    },
+    "places": {
+      "n": 88,
+      "counts": {
+        "unknown": 74,
+        "false": 14
+      },
+      "true_fraction_all": 0.0,
+      "unknown_fraction": 0.8409090909090909
+    },
+    "people": {
+      "n": 219,
+      "counts": {
+        "false": 62,
+        "unknown": 156,
+        "true": 1
+      },
+      "true_fraction_all": 0.0045662100456621,
+      "unknown_fraction": 0.7123287671232876
+    },
+    "organizations": {
+      "n": 156,
+      "counts": {
+        "unknown": 111,
+        "false": 45
+      },
+      "true_fraction_all": 0.0,
+      "unknown_fraction": 0.7115384615384616
+    },
+    "events": {
+      "n": 8,
+      "counts": {
+        "unknown": 7,
+        "false": 1
+      },
+      "true_fraction_all": 0.0,
+      "unknown_fraction": 0.875
+    }
+  },
+  "before": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": {
+        "n": 884,
+        "rho": 1.0
+      },
+      "vi_views_2024": {
+        "n": 884,
+        "rho": 0.40224344142889235
+      },
+      "vi_inlinks": {
+        "n": 884,
+        "rho": 0.3886156940912178
+      },
+      "sitelinks_T1": {
+        "n": 879,
+        "rho": 0.3456080455438245
+      },
+      "enwiki_views_2024": {
+        "n": 533,
+        "rho": 0.2178821774612998
+      }
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 884,
+        "rho": 0.40224344142889235
+      },
+      "vi_views_2024": {
+        "n": 905,
+        "rho": 1.0
+      },
+      "vi_inlinks": {
+        "n": 905,
+        "rho": 0.586911862887719
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.4814663718135811
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815401
+      }
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": {
+        "n": 884,
+        "rho": 0.3886156940912179
+      },
+      "vi_views_2024": {
+        "n": 905,
+        "rho": 0.586911862887719
+      },
+      "vi_inlinks": {
+        "n": 905,
+        "rho": 1.0
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.5563510451595344
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.289611717172116
+      }
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": {
+        "n": 879,
+        "rho": 0.34560804554382446
+      },
+      "vi_views_2024": {
+        "n": 900,
+        "rho": 0.4814663718135811
+      },
+      "vi_inlinks": {
+        "n": 900,
+        "rho": 0.5563510451595344
+      },
+      "sitelinks_T1": {
+        "n": 900,
+        "rho": 0.9999999999999998
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      }
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 533,
+        "rho": 0.21788217746129981
+      },
+      "vi_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815402
+      },
+      "vi_inlinks": {
+        "n": 546,
+        "rho": 0.2896117171721159
+      },
+      "sitelinks_T1": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 1.0
+      }
+    }
+  },
+  "after_excluding_true": {
+    "fact_pop_near_T1": {
+      "fact_pop_near_T1": {
+        "n": 883,
+        "rho": 0.9999999999999999
+      },
+      "vi_views_2024": {
+        "n": 883,
+        "rho": 0.4023899906816402
+      },
+      "vi_inlinks": {
+        "n": 883,
+        "rho": 0.3887927045808305
+      },
+      "sitelinks_T1": {
+        "n": 878,
+        "rho": 0.3456342642438074
+      },
+      "enwiki_views_2024": {
+        "n": 533,
+        "rho": 0.2178821774612998
+      }
+    },
+    "vi_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 883,
+        "rho": 0.4023899906816402
+      },
+      "vi_views_2024": {
+        "n": 904,
+        "rho": 1.0
+      },
+      "vi_inlinks": {
+        "n": 904,
+        "rho": 0.5858237640620054
+      },
+      "sitelinks_T1": {
+        "n": 899,
+        "rho": 0.48032792272856
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815401
+      }
+    },
+    "vi_inlinks": {
+      "fact_pop_near_T1": {
+        "n": 883,
+        "rho": 0.3887927045808305
+      },
+      "vi_views_2024": {
+        "n": 904,
+        "rho": 0.5858237640620053
+      },
+      "vi_inlinks": {
+        "n": 904,
+        "rho": 1.0
+      },
+      "sitelinks_T1": {
+        "n": 899,
+        "rho": 0.5553914800356454
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.289611717172116
+      }
+    },
+    "sitelinks_T1": {
+      "fact_pop_near_T1": {
+        "n": 878,
+        "rho": 0.34563426424380744
+      },
+      "vi_views_2024": {
+        "n": 899,
+        "rho": 0.48032792272856
+      },
+      "vi_inlinks": {
+        "n": 899,
+        "rho": 0.5553914800356454
+      },
+      "sitelinks_T1": {
+        "n": 899,
+        "rho": 1.0
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      }
+    },
+    "enwiki_views_2024": {
+      "fact_pop_near_T1": {
+        "n": 533,
+        "rho": 0.21788217746129981
+      },
+      "vi_views_2024": {
+        "n": 546,
+        "rho": 0.5965328242815402
+      },
+      "vi_inlinks": {
+        "n": 546,
+        "rho": 0.2896117171721159
+      },
+      "sitelinks_T1": {
+        "n": 546,
+        "rho": 0.6657847127865926
+      },
+      "enwiki_views_2024": {
+        "n": 546,
+        "rho": 1.0
+      }
+    }
+  },
+  "largest_absolute_delta": {
+    "pair": [
+      "vi_views_2024",
+      "sitelinks_T1"
+    ],
+    "before": {
+      "n": 900,
+      "rho": 0.4814663718135811
+    },
+    "after": {
+      "n": 899,
+      "rho": 0.48032792272856
+    },
+    "delta": -0.001138449085021087
+  },
+  "note": "UNKNOWN retained after excluding TRUE; no claim of absence of bot effect."
+}

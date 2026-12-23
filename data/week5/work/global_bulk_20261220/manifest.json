@@ -1,0 +1,32 @@
+{
+  "status": "PARTIAL",
+  "baseline": "bulk_20261220",
+  "batch": {
+    "additional_contextual_mentions": 426,
+    "additional_resolution_count": 25,
+    "additional_scoped_predecessor_keys": 415,
+    "existing_1657_scoped_facts": 217,
+    "combined_candidate_mappings": 643,
+    "scoped_entity_records": 633,
+    "duplicates_merged": 0,
+    "scoped_duplicate_groups": 0,
+    "extraction_complete_resolutions": 16,
+    "global_identity_dedup_complete_resolutions": 0
+  },
+  "limits": [
+    "Object keys are scoped to their resolution and do not establish global identity or verified QIDs.",
+    "Same pre-arrangement unit may contribute to multiple new subjects; those are different triples.",
+    "No official frozen universe, T1 Wikidata verification, or new C1-C5 verdict asserted."
+  ],
+  "validation": [
+    "12 pytest passed",
+    "schema and 426 candidate mappings checked",
+    "4-page PDF and 103 lines match script"
+  ],
+  "delivery_sha256": {
+    "bao_cao_tuan5.pdf": "c1864b129d6b9926652c1f892ddcb413338b91f4f43753616fb78e68be7a758a",
+    "candidate_facts_20_fields.jsonl": "1d0d9be1b5497384aacb3d147c15b1c1018cab467d89df14a6e3930aec00786e",
+    "popularity_results.jsonl": "04043bc8ff6412cc413a6554eaab01657df83c7dd455a48e54f5074150c9e10e",
+    "summary.py": "95af13396967e0f59354a2f0442e4d1176fb37c1a17153ac00f74d4124ad1617"
+  }
+}
